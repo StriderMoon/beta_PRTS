@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_430_fartth",
+    "fileNo": "KZ13",
+    "codeName": "Fartooth",
+    "realName": "Justyna Valentine",
+    "DateofBirth": "October 10th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "155 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Pinus Sylvestris Knightclub"
+    ],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Pinus Sylvestris"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Pinus Sylvestris (event)",
+        "date": "2022-04-14"
+      },
+      "China": {
+        "event": "Pinus Sylvestris (event)",
+        "date": "2021-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1522,
+    "ATK": 1196,
+    "DEF": 163,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +40"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Concentration"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Concentration",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When no damage is taken in the past 10 seconds, ATK +10%",
+            "When no damage is taken in the past 10 seconds, ATK +13% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When no damage is taken in the past 10 seconds, ATK +15%",
+            "When no damage is taken in the past 10 seconds, ATK +18% (+3%)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stilled Breath",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's skill is active, becomes less likely to be targeted by attacks and attacks ignore the target's Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Ally Support",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,40",
+          "duration": "31",
+          "effect": "Can attack blocked enemies outside of Attack Range. ASPD +90"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "35",
+          "effect": "Can attack blocked enemies outside of Attack Range. ASPD +110"
+        }
+      ]
+    },
+    {
+      "name": "Feathershine Arrows",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,24",
+          "duration": "17",
+          "effect": "Attack Range changes to an infinitely long straight line ahead, ATK +100%. When attacking an enemy outside of the normal Attack Range, damage dealt increases to 130%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "20",
+          "effect": "Attack Range changes to an infinitely long straight line ahead, ATK +140%. When attacking an enemy outside of the normal Attack Range, damage dealt increases to 140%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Homecoming'",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.55, +0.1/hour.",
+      "buffId": "dorm_rec_all&oneself[042]"
+    },
+    {
+      "name": "Pinus Sylvestris α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[002]"
+    }
+  ]
+}

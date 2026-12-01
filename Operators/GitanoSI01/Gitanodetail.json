@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_109_fmout",
+    "fileNo": "SI01",
+    "codeName": "Gitano",
+    "realName": null,
+    "DateofBirth": "January 15th",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "171 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1598,
+    "ATK": 715,
+    "DEF": 118,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Divination"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Divination",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Obtains one of the following buffs permanently when deployed: ATK +7%, ASPD +7, or Max HP +12%",
+            "Obtains one of the following buffs permanently when deployed: ATK +9% (+2%), ASPD +9 (+2), or Max HP +14% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Obtains one of the following buffs permanently when deployed: ATK +13%, ASPD +13, or Max HP +20%",
+            "Obtains one of the following buffs permanently when deployed: ATK +15% (+2%), ASPD +15 (+2), or Max HP +22% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tactical Chant β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,39",
+          "duration": "25",
+          "effect": "ASPD +45"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ASPD +75"
+        }
+      ]
+    },
+    {
+      "name": "Destiny",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "50,90",
+          "duration": "30",
+          "effect": "ATK +70%; Range expands; Attacks all targets within range simultaneously Gitano stops attacking for 13 seconds after using this skill"
+        },
+        {
+          "level": "M3",
+          "sp": "50,85",
+          "duration": "30",
+          "effect": "ATK +100%; Range expands; Attacks all targets within range simultaneously Gitano stops attacking for 10 seconds after using this skill"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Supply Management",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +25% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[010]"
+    },
+    {
+      "name": "Divination",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 25%",
+      "buffId": "meet_spd[030]"
+    }
+  ]
+}

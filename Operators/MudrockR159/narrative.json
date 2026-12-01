@@ -1,0 +1,56 @@
+{
+  "operator": "Mudrock",
+  "story": [
+    {
+      "title": "From Reunion commander to Rhodes Island",
+      "summary": "Mudrock is a Kazdelian Gargoyle who once led a mercenary squad fighting with Reunion in Wolumonde. After being saved from the Echoes of Herkunftshorn by Logos, she chose to join Rhodes Island with the surviving members of her squad and continue helping the Infected in a different way.",
+      "sourceRefs": [
+        "narrative.Mudrock.story"
+      ]
+    },
+    {
+      "title": "Twilight of Wolumonde",
+      "summary": "Mudrock's time in Wolumonde forces her to confront the consequences of the uprising and the people caught in its violence. Her loyalty to her squad and her concern for the Infected shape the choices she makes.",
+      "sourceRefs": [
+        "narrative.Mudrock.story"
+      ]
+    },
+    {
+      "title": "A squad's leader",
+      "summary": "At Rhodes Island, Mudrock remains responsible for the survivors who followed her. She continues to protect them while adapting to a life that no longer requires her to fight as part of Reunion.",
+      "sourceRefs": [
+        "narrative.Mudrock.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The soil golems",
+      "paraphrase": "Mudrock describes the soil she carries as a companion that can move and respond to her.",
+      "sourceRefs": [
+        "narrative.Mudrock.dialogue"
+      ]
+    },
+    {
+      "context": "Privacy and the armor",
+      "paraphrase": "She is uncomfortable walking around Rhodes Island without her armor and apologizes for being unfamiliar with the custom.",
+      "sourceRefs": [
+        "narrative.Mudrock.dialogue"
+      ]
+    },
+    {
+      "context": "Letters from the Sarkaz",
+      "paraphrase": "Mudrock is moved by the letters and thanks she receives from the Sarkaz she has helped.",
+      "sourceRefs": [
+        "narrative.Mudrock.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet, considerate leader",
+      "paraphrase": "She speaks gently and remains attentive to the welfare of her squad, even when she is unsure how to respond to ordinary kindness.",
+      "sourceRefs": [
+        "narrative.Mudrock.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Ceylon",
+  "story": [
+    {
+      "title": "The Obsidian Festival",
+      "summary": "Ceylon returns to Siesta for its Obsidian Festival and uncovers the conspiracy behind the unrest with help from Rhodes Island and Schwarz. After the crisis, she joins Rhodes Island as a research assistant to continue her Originium studies and search for ways to help the Infected.",
+      "sourceRefs": [
+        "narrative.Ceylon.story"
+      ]
+    },
+    {
+      "title": "Ceylon: Heartfelt Present",
+      "summary": "A fieldwork disagreement with her university friend Rinz makes Ceylon realize how intimidating her discipline can seem to others. When Rinz apologizes for hiding an important observation, Ceylon immediately focuses on returning to the laboratory to investigate it together.",
+      "sourceRefs": [
+        "narrative.Ceylon.story"
+      ]
+    },
+    {
+      "title": "A doctor in a moving Siesta",
+      "summary": "After Siesta becomes a nomadic city, Ceylon treats patients there and urges an infected resident to accept proper care. Her work brings her into contact with Adele and other people in need, combining medical service with the research and community ties she has built in Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ceylon.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Research and Oripathy",
+      "paraphrase": "Ceylon is eager to investigate unusual medical findings and hopes Originium research will help her find treatment for the Infected, especially Schwarz.",
+      "sourceRefs": [
+        "narrative.Ceylon.dialogue"
+      ]
+    },
+    {
+      "context": "Schwarz and family",
+      "paraphrase": "She has known Schwarz since childhood and is protective of her. Her attachment to Schwarz is central to why she sought a place at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ceylon.dialogue"
+      ]
+    },
+    {
+      "context": "Tea and daily life",
+      "paraphrase": "Ceylon brings her refined tastes and formal habits into daily life at Rhodes Island, often offering tea and approaching work with an academic seriousness.",
+      "sourceRefs": [
+        "narrative.Ceylon.dialogue"
+      ]
+    },
+    {
+      "context": "Justice and acceptance",
+      "paraphrase": "She dislikes discrimination against infected people and is relieved that Rhodes Island accepts Schwarz while giving her room to learn and contribute.",
+      "sourceRefs": [
+        "narrative.Ceylon.dialogue"
+      ]
+    }
+  ]
+}

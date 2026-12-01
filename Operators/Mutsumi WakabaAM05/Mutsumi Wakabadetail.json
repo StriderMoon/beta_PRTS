@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4183_mortis",
+    "fileNo": "AM05",
+    "codeName": "Mutsumi Wakaba",
+    "realName": null,
+    "DateofBirth": "January 14th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "153 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Average",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "Ave Mujica"
+    ],
+    "faction": [
+      "Ave Mujica"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Somniloquium Serenum",
+        "date": "2026-02-10"
+      },
+      "China": {
+        "event": "Somniloquium Serenum",
+        "date": "2025-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2211,
+    "ATK": 751,
+    "DEF": 285,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 2,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Another \"Her\""
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Another \"Her\"",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +5%; Prob 0; Delta time 0",
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +9%; Prob 0; Delta time 0"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +10%; Prob 0.1; Delta time 1",
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +14%; Prob 0.1; Delta time 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +20%; Prob 0.2; Delta time 1",
+            "Effect values: Damage resistance 0.3; Dark damage mul factor 0.5; DEF +24%; Prob 0.2; Delta time 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Do Not Fear Death",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Fever +1 whenever Mutsumi Wakaba receives damage or Injury"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Fever|nolink=true +2 whenever Mutsumi Wakaba receives damage or Injury; when deployed, Ave Mujica members gain +5% Max HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Fever|nolink=true +3 whenever Mutsumi Wakaba receives damage or Injury; when deployed, Ave Mujica|nolink=true members gain +10% Max HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Belua Multorum es Capitums",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "13-15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,23",
+          "duration": "15",
+          "effect": "DEF +80%, Block +2, more likely to be attacked by enemies; when defeated while skill is active, can also block enemies and benefits from skill effects until the retreats"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "15",
+          "effect": "DEF +120%, Block +2, more likely to be attacked by enemies; when defeated while skill is active, can also block enemies and benefits from skill effects until the retreats"
+        }
+      ]
+    },
+    {
+      "name": "Destruction and Renewal",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,26",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -0.3 s; ATK damage scale 90%; Value 20"
+        },
+        {
+          "level": "M3",
+          "sp": "11,25",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -0.3 s; ATK damage scale 120%; Value 20"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "A Monster of an Actor",
+      "condition": "Base",
+      "effect": "Control Center: effect values +1%, +20, +0.01, +1.",
+      "buffId": "control_mp_bd&trade[000]"
+    },
+    {
+      "name": "Halves of a Whole",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center with Sakiko Togawa, ignores the self Morale loss effect from her own base skill",
+      "buffId": "control_mp_cost_reset[000]"
+    }
+  ]
+}

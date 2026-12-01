@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_344_beewax",
+    "fileNo": "R147",
+    "codeName": "Beeswax",
+    "realName": null,
+    "DateofBirth": "September 15th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Phalanx",
+    "Trait": "Normally does not attack, but has greatly increased DEF and RES; When skill is active, attacks deal AoE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "157 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure/Rerun",
+        "date": "2020-11-26"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure/Rerun",
+        "date": "2020-09-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2005,
+    "ATK": 735,
+    "DEF": 205,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Shambhala's Sanctuary",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's skill is not active, restores 2.5% Max HP per second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's skill is not active, restores 4% Max HP per second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Growing Sandstorm",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,24",
+          "duration": "17",
+          "effect": "Range expands, ATK +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "8,18",
+          "duration": "20",
+          "effect": "Range expands, ATK +60%"
+        }
+      ]
+    },
+    {
+      "name": "Guardian Obelisk",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,26",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 230%; Stun duration 1.5 s"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 300%; Stun duration 3 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Caster Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[050]"
+    },
+    {
+      "name": "Caster Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[051]"
+    }
+  ]
+}

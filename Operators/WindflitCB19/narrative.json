@@ -1,0 +1,28 @@
+{
+  "operator": "Windflit",
+  "story": [
+    {
+      "title": "Gantt Jr.",
+      "summary": "Gantt Jr. grew up in a low-income Columbian worker family and studied mechanical engineering to improve their lives. Rhodes Island hired him to design Originium batteries for combat support.",
+      "sourceRefs": [
+        "narrative.Windflit.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A difficult hiring process",
+      "paraphrase": "Windflit says he received no invitations from elite companies because of his background and initially suspected Rhodes Island's offer was a scam.",
+      "sourceRefs": [
+        "narrative.Windflit.dialogue"
+      ]
+    },
+    {
+      "context": "Engineering curiosity",
+      "paraphrase": "He enjoys dismantling and rebuilding machines with friends and asks whether Rhodes Island offers similar experiments.",
+      "sourceRefs": [
+        "narrative.Windflit.dialogue"
+      ]
+    }
+  ]
+}

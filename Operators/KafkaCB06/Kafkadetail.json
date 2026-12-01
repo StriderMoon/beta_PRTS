@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_214_kafka",
+    "fileNo": "CB06",
+    "codeName": "Kafka",
+    "realName": null,
+    "DateofBirth": "December 1st",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "149 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Mansfield Break",
+        "date": "2021-06-22"
+      },
+      "China": {
+        "event": "Mansfield Break",
+        "date": "2020-12-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1675,
+    "ATK": 525,
+    "DEF": 311,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +150"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Misdirection"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Misdirection",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When skill is active, Block becomes 0 and gain Camouflage"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When skill is active, ATK +8%, Block becomes 0 and Kafka gains Camouflage|nolink=true",
+            "When skill is active, ATK +11% (+3%), Block becomes 0 and Kafka gains Camouflage|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When skill is active, ATK +15%, Block becomes 0 and Kafka gains Camouflage|nolink=true",
+            "When skill is active, ATK +18% (+3%), Block becomes 0 and Kafka gains Camouflage|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cube of Absurdism",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: ATK damage scale 350%; Duration 5"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: ATK damage scale 450%; Duration 5"
+        }
+      ]
+    },
+    {
+      "name": "Shears of Surrealism",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: ATK damage scale 300%; Duration 12"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: ATK damage scale 400%; Duration 15"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Handicrafts α",
+      "condition": "Base",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[001]"
+    },
+    {
+      "name": "Handicrafts β",
+      "condition": "Elite 2",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[011]"
+    }
+  ]
+}

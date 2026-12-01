@@ -1,0 +1,35 @@
+{
+  "operator": "Wild Mane",
+  "story": [
+    {
+      "title": "Iwona Krukowska",
+      "summary": "Iwona is a Kazimierzian Kuranta knight who was disinherited after contracting Oripathy. She was expelled from official competitions after a brawl and later joined Pinus Sylvestris.",
+      "sourceRefs": [
+        "narrative.Wild Mane.story"
+      ]
+    },
+    {
+      "title": "Pinus Sylvestris",
+      "summary": "Iwona finds Justice Knight in a scrap pile and brings her into the knightclub. She supports Ashlock and Flametail's efforts to help the Infected during the Kawalerielki crisis.",
+      "sourceRefs": [
+        "narrative.Wild Mane.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Combat and respect",
+      "paraphrase": "Wild Mane believes that beating an opponent and showing superior strength are direct ways to earn obedience.",
+      "sourceRefs": [
+        "narrative.Wild Mane.dialogue"
+      ]
+    },
+    {
+      "context": "Gold armor",
+      "paraphrase": "She says her armor should be gold because she associates it with lightning and speed.",
+      "sourceRefs": [
+        "narrative.Wild Mane.dialogue"
+      ]
+    }
+  ]
+}

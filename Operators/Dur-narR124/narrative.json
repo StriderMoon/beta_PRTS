@@ -1,0 +1,56 @@
+{
+  "operator": "Dur-nar",
+  "story": [
+    {
+      "title": "A soldier after the army",
+      "summary": "Makayla Springthunder left the Columbian army after objecting to an order that would have sacrificed her squad. Later attempts to lead underfunded security teams and frontier expeditions ended in loss and disgrace; Rhodes Island eventually recruited her as a combat operator and drill instructor.",
+      "sourceRefs": [
+        "narrative.Dur-nar.story"
+      ]
+    },
+    {
+      "title": "Instructor and defender",
+      "summary": "At Rhodes Island, Dur-nar trains new operators and helps them build confidence through practical exercises. Her work with Gummy, Zima, and other young operators shows her firm but caring approach, while she continues supporting the landship through her cooking and snack network.",
+      "sourceRefs": [
+        "narrative.Dur-nar.story"
+      ]
+    },
+    {
+      "title": "Old comrades and old regrets",
+      "summary": "Dur-nar recognizes Frostleaf as someone she once fought beside, possibly on opposing sides, and is relieved to see her safe at Rhodes Island. Memories of soldiers she could not protect still weigh on her, but she directs that experience toward helping the next generation.",
+      "sourceRefs": [
+        "narrative.Dur-nar.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A former soldier's regret",
+      "paraphrase": "Dur-nar downplays her medals and admits that they cannot make up for the lives lost during her service. She wonders whether a better commander could have prevented some of that suffering.",
+      "sourceRefs": [
+        "narrative.Dur-nar.dialogue"
+      ]
+    },
+    {
+      "context": "Defense and equipment",
+      "paraphrase": "She values reliable protective gear and treats her shield and electric blade with care, warning others not to handle them casually.",
+      "sourceRefs": [
+        "narrative.Dur-nar.dialogue"
+      ]
+    },
+    {
+      "context": "Food and squad morale",
+      "paraphrase": "Dur-nar believes good food is one of life's comforts and enjoys organizing snacks for operators, even when she jokes about hiding supplies from instructors.",
+      "sourceRefs": [
+        "narrative.Dur-nar.dialogue"
+      ]
+    },
+    {
+      "context": "Frostleaf and the Doctor",
+      "paraphrase": "She is glad Frostleaf has found a safer life at Rhodes Island and shows concern when the Doctor gets too close to her weapon.",
+      "sourceRefs": [
+        "narrative.Dur-nar.dialogue"
+      ]
+    }
+  ]
+}

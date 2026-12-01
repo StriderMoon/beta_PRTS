@@ -1,0 +1,56 @@
+{
+  "operator": "Surtr",
+  "story": [
+    {
+      "title": "A traveler with missing memories",
+      "summary": "Rhodes Island operators found Surtr near the outskirts of Ursus after mistaking her for a Catastrophe victim. She was actually a traveler looking for somewhere to rest, but her overlapping memories make it difficult for her to distinguish what is real. She continues searching for clues to her past.",
+      "sourceRefs": [
+        "narrative.Surtr.story"
+      ]
+    },
+    {
+      "title": "The mysterious flaming sword",
+      "summary": "Surtr fights with an enormous flaming sword whose origin she cannot remember. The weapon's power is not ordinary Originium Arts and appears to slow the progression of her infection; the memories she experiences are connected to its former wielders.",
+      "sourceRefs": [
+        "narrative.Surtr.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Surtr is assigned to investigate a mission with Meteorite. Her directness and unusual priorities contrast with the formal expectations of an operation, while her search for ice cream remains a recurring concern.",
+      "sourceRefs": [
+        "narrative.Surtr.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A blunt attitude",
+      "paraphrase": "Surtr is impatient when asked to help with tasks she considers a waste of time and expects the Doctor to handle their own work.",
+      "sourceRefs": [
+        "narrative.Surtr.dialogue"
+      ]
+    },
+    {
+      "context": "Choosing to stay",
+      "paraphrase": "She insists that she is at Rhodes Island because she wants to be there, not because she has no other choice.",
+      "sourceRefs": [
+        "narrative.Surtr.dialogue"
+      ]
+    },
+    {
+      "context": "Ice cream and small comforts",
+      "paraphrase": "Despite her sharp manner, she is fond of ice cream and pays attention to everyday comforts.",
+      "sourceRefs": [
+        "narrative.Surtr.dialogue"
+      ]
+    },
+    {
+      "context": "An uncertain past",
+      "paraphrase": "Her memories and identity remain difficult for her to sort out, and she is reluctant to be treated as fragile because of that uncertainty.",
+      "sourceRefs": [
+        "narrative.Surtr.dialogue"
+      ]
+    }
+  ]
+}

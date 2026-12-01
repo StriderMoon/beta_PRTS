@@ -1,0 +1,35 @@
+{
+  "operator": "Windscoot",
+  "story": [
+    {
+      "title": "Cheng",
+      "summary": "Windscoot is Cheng, leader of a Yanese escort firm in Shangshu.",
+      "sourceRefs": [
+        "narrative.Windscoot.story"
+      ]
+    },
+    {
+      "title": "Just Wait for Daybreak",
+      "summary": "He returns to the bandit group that raised him and transforms their criminal cover into a legitimate escort association.",
+      "sourceRefs": [
+        "narrative.Windscoot.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Counting documents",
+      "paraphrase": "Windscoot counts paperwork carefully and claims to be the best counter in his escort association.",
+      "sourceRefs": [
+        "narrative.Windscoot.dialogue"
+      ]
+    },
+    {
+      "context": "Strange clients",
+      "paraphrase": "He tells stories of unusual escort requests and the need to end a contract before carrying someone.",
+      "sourceRefs": [
+        "narrative.Windscoot.dialogue"
+      ]
+    }
+  ]
+}

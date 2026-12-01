@@ -1,0 +1,56 @@
+{
+  "operator": "Flamebringer",
+  "story": [
+    {
+      "title": "A wandering Sarkaz warrior",
+      "summary": "Flamebringer is a mercenary swordsman from Kazdel with a history intertwined with Babel and the Doctor. After the Chernobog incident, he deserts Reunion and refuses W's invitation to return, having grown doubtful of its destructive approach.",
+      "sourceRefs": [
+        "narrative.Flamebringer.story"
+      ]
+    },
+    {
+      "title": "Choosing Rhodes Island",
+      "summary": "After speaking with W, Flamebringer asks to test his sword against Talulah's skill and then walks away rather than rejoin Reunion. He later approaches Rhodes Island and joins, amused that the Doctor does not remember their earlier acquaintance.",
+      "sourceRefs": [
+        "narrative.Flamebringer.story"
+      ]
+    },
+    {
+      "title": "The Convalescent Garden",
+      "summary": "Flamebringer tends rare flowers in the garden and insists on watching them bloom in his own way. His encounters with other operators, including Justice Knight, reveal a private appreciation for growth and the briefness of life beneath his severe exterior.",
+      "sourceRefs": [
+        "narrative.Flamebringer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Life, death, and combat",
+      "paraphrase": "Flamebringer sees life as fragile and values combat that genuinely tests a warrior. Routine exercises and false reassurance do not satisfy him.",
+      "sourceRefs": [
+        "narrative.Flamebringer.dialogue"
+      ]
+    },
+    {
+      "context": "A mercenary's past",
+      "paraphrase": "He recalls surviving an ambush and confronting the people responsible, while hinting that the Doctor was connected to those earlier events.",
+      "sourceRefs": [
+        "narrative.Flamebringer.dialogue"
+      ]
+    },
+    {
+      "context": "The Infected and meaningful conflict",
+      "paraphrase": "Flamebringer rejects pointless fighting rather than denying the suffering of the Infected. He waits for a cause or opponent he believes is worth risking his life for.",
+      "sourceRefs": [
+        "narrative.Flamebringer.dialogue"
+      ]
+    },
+    {
+      "context": "Flowers and quiet interests",
+      "paraphrase": "He asks the Doctor to help with seeds and admits he enjoys growing flowers, finding value in their short but brilliant bloom.",
+      "sourceRefs": [
+        "narrative.Flamebringer.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "profile": {
+    "InternalName": "char_340_shwaz",
+    "fileNo": "SS02",
+    "codeName": "Schwarz",
+    "realName": null,
+    "DateofBirth": "Individual exhibits memory loss regarding this information",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "169 cm",
+    "combatExperience": "20 years",
+    "InfectionStatus": "Originium crystals have appeared on her body. Medical tests have confirmed her infection.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Siesta"
+    ],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Siesta"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2020-04-29"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1833,
+    "ATK": 840,
+    "DEF": 225,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Crossfire"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sharp Arrow",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When attacking, has a 20% chance to increase the current damage of that attack to 130%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Armor Penetration Arrow",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 20% chance to increase the current damage of that attack to 130% and reduce the DEF of the target hit by 10% for 5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 20% chance to increase the current damage of that attack to 160% and reduce the DEF of the target hit by 20% for 5 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crossfire",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Schwarz and at least one more [Sniper] Operator are on the battlefield, all [Sniper] Operators' ATK +8%",
+            "When Schwarz and at least one more [Sniper] Operator are on the battlefield, all [Sniper] Operators' ATK +10%(+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charged Shot",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 190% damage, and increases the chance of triggering this unit's Talent to 70%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack deals 220% damage, and increases the chance of triggering this unit's Talent to 80%"
+        }
+      ]
+    },
+    {
+      "name": "Sharp Eye",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,34",
+          "duration": "36",
+          "effect": "ATK +100%, and increases the chance to activate the Talent to 45%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "40",
+          "effect": "ATK +130%, and increases the chance to activate the Talent to 50%"
+        }
+      ]
+    },
+    {
+      "name": "Final Tactics",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,29",
+          "duration": "21",
+          "effect": "Changes attack range to frontal 3 tiles, Attack Interval increases a bit, ATK +140%, increasing Talent triggering chance to 100%"
+        },
+        {
+          "level": "M3",
+          "sp": "12,25",
+          "duration": "25",
+          "effect": "Changes attack range to frontal 4 tiles, Attack Interval increases a bit, ATK +180%, increasing Talent triggering chance to 100%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Make Tea",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place); if the target is Ceylon, further increases Morale restored by +0.45",
+      "buffId": "dorm_rec_single_P[000]"
+    },
+    {
+      "name": "Black Arrow",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +60%",
+      "buffId": "train_spd&profession[140]"
+    }
+  ]
+}

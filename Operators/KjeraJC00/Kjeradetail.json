@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_4013_kjera",
+    "fileNo": "JC00",
+    "codeName": "Kjera",
+    "realName": null,
+    "DateofBirth": "December 5th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Mech-Accord",
+    "Trait": "Controls a Drone to deal Arts damage to an enemy; When the Drone continuously attacks the same enemy, its damage will increase (up to 110% of the operator's ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag",
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Break the Ice",
+        "date": "2022-06-30"
+      },
+      "China": {
+        "event": "Break the Ice",
+        "date": "2021-12-20"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1475,
+    "ATK": 294,
+    "DEF": 121,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Deference"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Deference",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +5%, when there are two or more ground tiles within Attack Range, the effect becomes ATK +11%",
+            "ATK +8% (+3%), when there are two or more ground tiles within Attack Range, the effect becomes ATK +14% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +10%, when there are two or more ground tiles within Attack Range, the effect becomes ATK +16%",
+            "ATK +13% (+3%), when there are two or more ground tiles within Attack Range, the effect becomes ATK +19% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Unrestrained Heart",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,44",
+          "duration": "25",
+          "effect": "Effect values: ATK +40%; Attack cnt 1; Attack prob 20%; Attack cold 2.5"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "Effect values: ATK +55%; Attack cnt 1; Attack prob 22%; Attack cold 2.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Snow Watcher",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Karlan Trade",
+      "buffId": "meet_spd&team[041]"
+    }
+  ]
+}

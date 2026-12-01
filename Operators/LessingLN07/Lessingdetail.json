@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_4011_lessng",
+    "fileNo": "LN07",
+    "codeName": "Lessing",
+    "realName": "Lessing Maeyer",
+    "DateofBirth": "July 17th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Caprinae",
+    "Height": "175 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2024-04-30"
+      },
+      "China": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2023-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3682,
+    "ATK": 1044,
+    "DEF": 277,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Whetted With Pain"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Pain Focus",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When blocking, take 20% less Physical and Arts damage from enemies not blocked by this unit"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When blocking, take 35% less Physical and Arts damage from enemies not blocked by this unit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Whetted With Pain",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When damage is taken, ATK +12% for 15s (does not stack)",
+            "When damage is taken, ATK +16% (+4%) for 15s (does not stack)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike γ",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 225%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Increases the ATK of next attack to 290%"
+        }
+      ]
+    },
+    {
+      "name": "Clash of the Faithful",
+      "activation": "passive",
+      "spType": null,
+      "duration": "15–24",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "21",
+          "effect": "When deployed, 1st Talent effect increased to 2x, ATK +35%, and attacks become 2-hit combos"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "24",
+          "effect": "When deployed, 1st Talent effect increased to 2.2x, ATK +60%, and attacks become 2-hit combos"
+        }
+      ]
+    },
+    {
+      "name": "Oathbreaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,45",
+          "duration": "20",
+          "effect": "Effect values: Max HP +80%; Lessng s3[atk scale].atk scale 180%; Magical value 600"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "20",
+          "effect": "Effect values: Max HP +110%; Lessng s3[atk scale].atk scale 220%; Magical value 600"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Law of Penance",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the corresponding formulas will only consume 4 Morale",
+      "buffId": "workshop_formula_cost4[010]"
+    },
+    {
+      "name": "Law of Devotion",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the corresponding formulas will only consume 3 Morale",
+      "buffId": "workshop_formula_cost4[011]"
+    }
+  ]
+}

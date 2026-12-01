@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_241_panda",
+    "fileNo": "YD01",
+    "codeName": "FEater",
+    "realName": null,
+    "DateofBirth": "August 10th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Push Stroker",
+    "Trait": "Can attack all blocked enemiesCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "160 cm",
+    "combatExperience": "11 years",
+    "InfectionStatus": "Infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1845,
+    "ATK": 640,
+    "DEF": 382,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Kung Fu"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Kung Fu",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Obtains 20% Physical Dodge",
+            "Obtains 23% (+3%) Physical Dodge"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Obtains 40% Physical Dodge",
+            "Obtains 43% (+3%) Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Raging Iron Fist",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack pushes enemies towards the attack direction moderately and their Movement Speed -21% for 4 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack pushes enemies towards the attack direction greatly and their Movement Speed -30% for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Destructive Fist",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,18",
+          "effect": "Effect values: ATK damage scale 190%; Movement speed -21%; Force 2; Duration 4"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "Effect values: ATK damage scale 250%; Movement speed -30%; Force 3; Duration 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Combat Guidance Video",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +30%",
+      "buffId": "manu_formula_spd[010]"
+    },
+    {
+      "name": "Boxing Guidance Video",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +35%",
+      "buffId": "manu_formula_spd[020]"
+    }
+  ]
+}

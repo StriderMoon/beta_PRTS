@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_4146_nymph",
+    "fileNo": "R182",
+    "codeName": "Nymph",
+    "realName": null,
+    "DateofBirth": "August 31st",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Primal",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental damage",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "156 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Kazdelian Rescue",
+        "date": "2025-02-07"
+      },
+      "China": {
+        "event": "A Kazdelian Rescue",
+        "date": "2024-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1650,
+    "ATK": 655,
+    "DEF": 129,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Key to the Heart"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Soul Stolen",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Element atk scale 0.3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Element atk scale 0.4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Key to the Heart",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Whenever a Necrosis - Player|Necrosis burst effect is triggered within Nymph's attack range, ATK +2%, stacking up to 10 times",
+            "Whenever a Necrosis - Player|Necrosis|nolink=true burst effect is triggered within Nymph's attack range, ATK +2%, stacking up to 12 (+2) times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Strike of the Djall",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,33",
+          "duration": "20",
+          "effect": "Effect values: ATK +80%; Attack ep damage ratio 10%; Attack extra ep damage scale 40%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "Effect values: ATK +110%; Attack ep damage ratio 15%; Attack extra ep damage scale 50%"
+        }
+      ]
+    },
+    {
+      "name": "Fear Blast",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,14",
+          "effect": "Effect values: ATK damage scale 300%; Ep damage ratio 22%; Fear 5; Element atk scale 85%; Projectile range 1.5; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "9,12",
+          "effect": "Effect values: ATK damage scale 400%; Ep damage ratio 25%; Fear 5; Element atk scale 100%; Projectile range 1.5; Ct 2"
+        }
+      ]
+    },
+    {
+      "name": "Crumbling Heart",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "27,55",
+          "duration": "29",
+          "effect": "Effect values: ATK +170%; ASPD 45; Attack max target 2; Attack split atk scale 1; Attack magic atk scale 0"
+        },
+        {
+          "level": "M3",
+          "sp": "36,55",
+          "duration": "35",
+          "effect": "Effect values: ATK +220%; ASPD 60; Attack max target 2; Attack split atk scale 1; Attack magic atk scale 0"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Meditative Rites·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[017]"
+    },
+    {
+      "name": "Meditative Rites·β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[027]"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4114_harold",
+    "fileNo": "VC27",
+    "codeName": "Harold",
+    "realName": null,
+    "DateofBirth": "September 21st",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Wandering",
+    "Trait": "Restores the HP of allied units and recovers Elemental Injury by 50% of ATK (can recover Elemental Injury of unhurt allied units)",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "190 cm",
+    "combatExperience": "41 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Rides to Lake Silberneherze",
+        "date": "2024-06-21"
+      },
+      "China": {
+        "event": "The Rides to Lake Silberneherze",
+        "date": "2023-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1400,
+    "ATK": 385,
+    "DEF": 100,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves I Am the Camp"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "I Am the Camp",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Targets within Attack Range that have taken more than 50% Elemental Injury take 12% less Elemental Injury|nolink=true",
+            "Targets within Attack Range that have taken more than 50% Elemental Injury take 15% (+3%) less Elemental Injury|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Targets within Attack Range that have taken more than 50% Elemental Injury take 15% less Elemental Injury|nolink=true",
+            "Targets within Attack Range that have taken more than 50% Elemental Injury take 18% (+3%) less Elemental Injury|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ATK +70%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +90%"
+        }
+      ]
+    },
+    {
+      "name": "Triage",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,35",
+          "duration": "25",
+          "effect": "Effect values: ASPD 80; Trait scale 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "18,30",
+          "duration": "25",
+          "effect": "Effect values: ASPD 100; Trait scale 250%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd[000]"
+    },
+    {
+      "name": "Making Friends",
+      "condition": "Elite 2",
+      "effect": "Reception Room: base-skill effect is active as specified by its data record.",
+      "buffId": "meet_team&char[000]"
+    }
+  ]
+}

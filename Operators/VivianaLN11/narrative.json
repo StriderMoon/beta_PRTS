@@ -1,0 +1,35 @@
+{
+  "operator": "Viviana",
+  "story": [
+    {
+      "title": "Viviana Droste",
+      "summary": "Viviana is an illegitimate Hochberg noble and Leithanian Elafia who became the Candle Knight.",
+      "sourceRefs": [
+        "narrative.Viviana.story"
+      ]
+    },
+    {
+      "title": "Zwillingstürme im Herbst",
+      "summary": "Viviana combines noble duty, Kazimierz tournaments, and charity work while confronting her hidden family history.",
+      "sourceRefs": [
+        "narrative.Viviana.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Public image",
+      "paraphrase": "Viviana understands both Leithanian and Kazimierzian propaganda and expects people to gossip about her.",
+      "sourceRefs": [
+        "narrative.Viviana.dialogue"
+      ]
+    },
+    {
+      "context": "Her childhood",
+      "paraphrase": "She imagines the deck as a green city and recalls brief but meaningful childhood memories.",
+      "sourceRefs": [
+        "narrative.Viviana.dialogue"
+      ]
+    }
+  ]
+}

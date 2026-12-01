@@ -1,0 +1,35 @@
+{
+  "operator": "Lin",
+  "story": [
+    {
+      "title": "Lin Yühsia",
+      "summary": "Lin is the daughter of the Rat King and president of the Lungmen Young Entrepreneurs' Association. She also inherited influence in Lungmen's criminal underworld.",
+      "sourceRefs": [
+        "narrative.Lin.story"
+      ]
+    },
+    {
+      "title": "Lungmen",
+      "summary": "Lin uses sand and glass Arts and sometimes acts against Reunion and the LGD. She eventually becomes a key, uneasy ally to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Lin.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A useful ally",
+      "paraphrase": "Lin offers protection and private business support, but asks the Doctor to prove the work is worthwhile.",
+      "sourceRefs": [
+        "narrative.Lin.dialogue"
+      ]
+    },
+    {
+      "context": "Lee's intelligence",
+      "paraphrase": "She says Lee is trustworthy for ordinary information but directs the Doctor to her for matters outside his reach.",
+      "sourceRefs": [
+        "narrative.Lin.dialogue"
+      ]
+    }
+  ]
+}

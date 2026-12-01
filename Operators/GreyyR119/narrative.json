@@ -1,0 +1,56 @@
+{
+  "operator": "Greyy",
+  "story": [
+    {
+      "title": "A light in Bolívar",
+      "summary": "Greyy grew up in a poor Bolívarian district where power outages were common. His mother taught him the basics of Arts, and he used salvaged Originium to make a small light for his home and neighbors.",
+      "sourceRefs": [
+        "narrative.Greyy.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "After becoming infected and losing contact with his parents, Greyy was rescued and brought to Rhodes Island. He passed the operator exams and found work maintaining the landship's power systems, hoping to help people as his mother once taught him.",
+      "sourceRefs": [
+        "narrative.Greyy.story"
+      ]
+    },
+    {
+      "title": "Learning in the field",
+      "summary": "On a rescue mission in a Catastrophe warning area, Greyy learns from Leonhardt and Ayerscarpe about the risks operators take and the different ways people respond to danger. Their encouragement helps him see that his willingness to help can make him a reliable operator.",
+      "sourceRefs": [
+        "narrative.Greyy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Electric Arts and power",
+      "paraphrase": "Greyy is fascinated by Rhodes Island's generators and explains that he first learned Arts to bring light to people living through blackouts.",
+      "sourceRefs": [
+        "narrative.Greyy.dialogue"
+      ]
+    },
+    {
+      "context": "His mother and family",
+      "paraphrase": "He remembers that his mother taught him Arts and wishes she could see his work at Rhodes Island. He remains uncertain about what happened to his parents.",
+      "sourceRefs": [
+        "narrative.Greyy.dialogue"
+      ]
+    },
+    {
+      "context": "A helpful, hardworking operator",
+      "paraphrase": "Greyy often volunteers to help the medical staff and take care of errands, grateful for the care he receives in return.",
+      "sourceRefs": [
+        "narrative.Greyy.dialogue"
+      ]
+    },
+    {
+      "context": "Growing confidence",
+      "paraphrase": "He is shy and sometimes doubts himself, but training has expanded his Arts from a small light into a useful source of support for others.",
+      "sourceRefs": [
+        "narrative.Greyy.dialogue"
+      ]
+    }
+  ]
+}

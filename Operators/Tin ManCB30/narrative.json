@@ -1,0 +1,35 @@
+{
+  "operator": "Tin Man",
+  "story": [
+    {
+      "title": "A Sarkaz Revenant",
+      "summary": "Tin Man is an ancient Revenant inhabiting a bionic body who has known Kal'tsit and the Doctor for thousands of years.",
+      "sourceRefs": [
+        "narrative.Tin Man.story"
+      ]
+    },
+    {
+      "title": "Maylander detective",
+      "summary": "He investigates Sarkaz remains and Rhine Lab's Diαbolic project while serving as Maylander's historical detective.",
+      "sourceRefs": [
+        "narrative.Tin Man.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A Maylander detective",
+      "paraphrase": "Tin Man says not every document deserves recording and recognizes the value of his old friends on Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Tin Man.dialogue"
+      ]
+    },
+    {
+      "context": "A lifeless body",
+      "paraphrase": "He jokes that he can smoke in the office because he has no lungs to complain.",
+      "sourceRefs": [
+        "narrative.Tin Man.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "operator": "Cardigan",
+  "story": [
+    {
+      "title": "Cardigan's history",
+      "summary": "Raised in a close family in northern Leithanien, Cardigan first pursued skiing before joining a bobsled patrol and receiving tactical training. She later met Steward and Adnachiel while seeking work in the city. When her friends became Infected, she stayed by them and contacted Rhodes Island to help them obtain treatment.",
+      "sourceRefs": [
+        "narrative.Cardigan.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Hometown, friends, and combat conversations",
+      "paraphrase": "Cardigan's upbeat remarks center on her family-clan codename, snowy hometown, sports, and making friends among the operators. She favors mobility in defense and approaches squad duties with enthusiasm, even when she is a little impulsive.",
+      "sourceRefs": [
+        "narrative.Cardigan.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Hellagur",
+  "story": [
+    {
+      "title": "A veteran turns to medicine",
+      "summary": "After a long career in the Ursus military and Oripathy infection, Hellagur retired and helped run Azazel, an underground clinic for infected people in Chernobog. His military experience and commitment to the clinic's patients made him both a tactician and a guardian to children without a safe home.",
+      "sourceRefs": [
+        "narrative.Hellagur.story"
+      ]
+    },
+    {
+      "title": "Meeting Patriot in Chernobog",
+      "summary": "After Azazel is attacked, Hellagur stays behind to speak with his old comrade Patriot. Patriot invites him to join Reunion, but Hellagur rejects its methods and chooses to go to Rhodes Island, where he can continue helping the Infected.",
+      "sourceRefs": [
+        "narrative.Hellagur.story"
+      ]
+    },
+    {
+      "title": "A home for the children",
+      "summary": "Hellagur's clinic and adopted daughter Neon remain central to his choices. Even when the Ursus authorities and past betrayals force him into conflict, he prioritizes protecting the patients and children who depend on him.",
+      "sourceRefs": [
+        "narrative.Hellagur.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Azazel clinic",
+      "paraphrase": "Hellagur wants to rebuild the clinic damaged in Chernobog so the children can have a safe place to live, and sees this as a duty to his family.",
+      "sourceRefs": [
+        "narrative.Hellagur.dialogue"
+      ]
+    },
+    {
+      "context": "Ursus and the Infected",
+      "paraphrase": "He has lost faith in the empire that once commanded his loyalty and believes infected people may have to fight to survive. He nevertheless refuses to accept violence as an end in itself.",
+      "sourceRefs": [
+        "narrative.Hellagur.dialogue"
+      ]
+    },
+    {
+      "context": "Lessons from military service",
+      "paraphrase": "Hellagur's experience has taught him both to rely on fellow soldiers and to remain wary of them, a contradiction he sees as part of life in war-torn lands.",
+      "sourceRefs": [
+        "narrative.Hellagur.dialogue"
+      ]
+    },
+    {
+      "context": "The Doctor and the future",
+      "paraphrase": "He offers his strength to protect the Doctor and the children, even while admitting that grief makes it difficult for him to think about the past or future.",
+      "sourceRefs": [
+        "narrative.Hellagur.dialogue"
+      ]
+    }
+  ]
+}

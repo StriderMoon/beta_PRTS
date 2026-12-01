@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_4000_jnight",
+    "fileNo": "KZ15",
+    "codeName": "Justice Knight",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Robot"
+    ],
+    "gender": "Female",
+    "race": null,
+    "Height": "160 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Pinus Sylvestris Knightclub"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Pinus Sylvestris"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 495,
+    "ATK": 172,
+    "DEF": 41,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Justice Drive I becomes Justice Drive II"
+    },
+    {
+      "rank": 3,
+      "effect": "Justice Drive II becomes Justice Drive III"
+    },
+    {
+      "rank": 4,
+      "effect": "Justice Drive III becomes Justice Drive IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Justice Drive IV becomes Justice Drive V"
+    },
+    {
+      "rank": 6,
+      "effect": "Justice Drive V becomes Justice Drive VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Justice Drive I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 10% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Justice Drive II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 12 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 13% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Justice Drive III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 14 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 16% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Justice Drive IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 16 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 19% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Justice Drive V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 18 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 22% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Justice Drive VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20 seconds after deployment, all ranged allied units within Attack Range becomes less likely to be attacked and apply 25% Fragile effect to aerial enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Backup Energy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[000]"
+    },
+    {
+      "name": "'Beep beep, activate!'",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Power Plant, increases the productivity of the Factory Wild Mane is assigned to by +5%",
+      "buffId": "power_prod_spd_P[000]"
+    }
+  ]
+}

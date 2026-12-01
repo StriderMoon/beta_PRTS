@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_187_ccheal",
+    "fileNo": "IU07",
+    "codeName": "Gavial",
+    "realName": null,
+    "DateofBirth": "May 1st",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Archosauria",
+    "Height": "163 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Originium crystals are visible on the skin. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1580,
+    "ATK": 450,
+    "DEF": 152,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Battlefield Medic"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Battlefield Medic",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After Gavial is deployed, all [Medic] Operators' ATK +5% and DEF +50, lasting 15 seconds",
+            "After Gavial is deployed, all [Medic] Operators' ATK +7% (+2%) and DEF +70 (+20), lasting 17 (+2) seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After Gavial is deployed, all [Medic] Operators' ATK +10% and DEF +100, lasting 15 seconds",
+            "After Gavial is deployed, all [Medic] Operators' ATK +12% (+2%) and DEF +120 (+20), lasting 17 (+2) seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Vitality Restoration",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "Effect values: Healing bonus 26%; Heal scale 2 52%; HP restored 50%; Interval 1 s; Duration 4; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Effect values: Healing bonus 35%; Heal scale 2 70%; HP restored 50%; Interval 1 s; Duration 5; Ct 3"
+        }
+      ]
+    },
+    {
+      "name": "Vitality Restoration - Wide Range",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,60",
+          "effect": "Buffs all allies within range immediately, restoring HP by 21% of Gavial's ATK (by 50% of Gavial's ATK when the target's HP is lower than 50%) per second, lasting 7 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "50,60",
+          "effect": "Buffs all allies within range immediately, restoring HP by 30% of Gavial's ATK (by 80% of Gavial's ATK when the target's HP is lower than 50%) per second, lasting 10 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pharmacology·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[110]"
+    },
+    {
+      "name": "Medic Expert α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Medic Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[070]"
+    }
+  ]
+}

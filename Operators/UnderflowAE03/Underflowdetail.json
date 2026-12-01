@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_4137_udflow",
+    "fileNo": "AE03",
+    "codeName": "Underflow",
+    "realName": "Secunda",
+    "DateofBirth": "August 1st",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Sentry Protector",
+    "Trait": "Blocks 3 enemies and attacks from long range.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Ægir",
+    "Height": "170 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Aegir"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Path of Life",
+        "date": "2024-12-03"
+      },
+      "China": {
+        "event": "Path of Life",
+        "date": "2024-06-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3253,
+    "ATK": 439,
+    "DEF": 696,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Cell Activity Suppressant"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Cell Activity Suppressant",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals 40 Arts damage per second to targets on attacking, lasting 3 seconds (Damage is doubled against [Sea Monster] enemies)",
+            "Deals 50 (+10) Arts damage per second to targets on attacking, lasting 3 seconds (Damage is doubled against [Sea Monster] enemies)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals 80 Arts damage per second to targets on attacking, lasting 3 seconds (Damage is doubled against [Sea Monster] enemies)",
+            "Deals 90 (+10) Arts damage per second to targets on attacking, lasting 3 seconds (Damage is doubled against [Sea Monster] enemies)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Invasion Response",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +39%, DEF +39%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +50%, DEF +50%"
+        }
+      ]
+    },
+    {
+      "name": "Pinning Maneuver",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,36",
+          "duration": "15",
+          "effect": "Attack Range increases, ATK +40%, ASPD +30. Attacks become toxic finspines that fire directly ahead, piercing through up to 3 enemies and inflicting Slow|nolink=true for 1 second"
+        },
+        {
+          "level": "M3",
+          "sp": "25,32",
+          "duration": "15",
+          "effect": "Attack Range increases, ATK +50%, ASPD +50. Attacks become toxic finspines that fire directly ahead, piercing through up to 4 enemies and inflicting Slow|nolink=true for 1 second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Envoy To Land α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +25%; When Ulpianus is in the Base (excluding Assistants and Activity Room users), increase order acquisition efficiency by an additional +5%",
+      "buffId": "trade_ord_spd_ext[000]"
+    },
+    {
+      "name": "Envoy To Land·β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%; When Ulpianus is in the Base (excluding Assistants and Activity Room users), increase order acquisition efficiency by an additional +10%",
+      "buffId": "trade_ord_spd_ext[001]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Ray",
+  "story": [
+    {
+      "title": "A pitsinker",
+      "summary": "Rayella is a Rim Billiton Cautus who works as a mine guard and safety inspector.",
+      "sourceRefs": [
+        "narrative.Ray.story"
+      ]
+    },
+    {
+      "title": "Sandbeasts",
+      "summary": "Ray keeps a sandbeast companion and explores caves and night deserts while paying back her debts to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ray.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Mine safety",
+      "paraphrase": "Ray mistakes Rhodes Island noises for mine emergencies and apologizes for breaking doors during inspections.",
+      "sourceRefs": [
+        "narrative.Ray.dialogue"
+      ]
+    },
+    {
+      "context": "Sandbeast companions",
+      "paraphrase": "She explains that sandbeasts detect poison gas and that her first one died protecting workers.",
+      "sourceRefs": [
+        "narrative.Ray.dialogue"
+      ]
+    }
+  ]
+}

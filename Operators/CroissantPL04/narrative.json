@@ -1,0 +1,21 @@
+{
+  "operator": "Croissant",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Croissant is a powerful Penguin Logistics defender and cargo carrier who balances delivery work with selling goods on the side. She enjoys shopping and improving her lifestyle, and her strength makes heavy loads and battlefield defense natural parts of her work.",
+      "sourceRefs": [
+        "narrative.Croissant.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Work, shopping, and trust conversations",
+      "paraphrase": "Croissant cheerfully pitches goods, talks about earning and spending money, and connects good equipment with good food. Her lively sales style is paired with genuine enthusiasm for her work and friends.",
+      "sourceRefs": [
+        "narrative.Croissant.dialogue"
+      ]
+    }
+  ]
+}

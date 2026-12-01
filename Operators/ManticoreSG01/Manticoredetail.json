@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_215_mantic",
+    "fileNo": "SG01",
+    "codeName": "Manticore",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Manticore",
+    "Height": "155 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1630,
+    "ATK": 811,
+    "DEF": 343,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Hidden Killer - Medium/Elite"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hidden Killer - Medium",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Stays Invisible normally. The first attack made gains +25% ATK and removes Invisible|Invisibility|nolink=true. Regains Invisible|nolink=true state after not attacking for 6 seconds",
+            "Normally Invisible; the first attack gains +29% ATK and removes Invisibility. It returns after 6s without attacking; ranged attacks cannot target Manticore."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hidden Killer - Elite",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Stays Invisible normally. The first attack made gains +50% ATK and removes Invisible|Invisibility|nolink=true. Regains Invisible|nolink=true state after not attacking for 5 seconds",
+            "Normally Invisible; the first attack gains +54% ATK and removes Invisibility. It returns after 5s without attacking; ranged attacks cannot target Manticore."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Scorpion Venom",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "The Movement Speed of targets hit -35% for 4 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "The Movement Speed of targets hit -50% for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Toxic Overload",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "31–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,20",
+          "duration": "37",
+          "effect": "Attack wind-up and Attack Interval increases. ATK +60% and hit targets are Stun|Stunned|nolink=true for 0.7 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "40",
+          "effect": "Attack wind-up and Attack Interval increases. ATK +90% and hit targets are Stun|Stunned|nolink=true for 1 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Specialist Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[080]"
+    },
+    {
+      "name": "Specialist Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[081]"
+    }
+  ]
+}

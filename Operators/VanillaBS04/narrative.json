@@ -1,0 +1,56 @@
+{
+  "operator": "Vanilla",
+  "story": [
+    {
+      "title": "From Sargon to Blacksteel",
+      "summary": "Vanilla grew up in a harsh, resource-poor Sargonian community and joined Blacksteel to earn money. As a trainee, she was sent to Rhodes Island for further experience, where she works alongside and learns from senior Blacksteel operators Franka and Liskarm.",
+      "sourceRefs": [
+        "narrative.Vanilla.story"
+      ]
+    },
+    {
+      "title": "Let's Throw a Party!",
+      "summary": "Vanilla asks Steward and Melantha to help care for her unusual pets and shares memories of her difficult hometown. She appreciates the chance to build a more fulfilling life at Rhodes Island and wants to join activities with the ship's children.",
+      "sourceRefs": [
+        "narrative.Vanilla.story"
+      ]
+    },
+    {
+      "title": "A place for her animals",
+      "summary": "Vanilla's affection for animals emerges in her care for Originium slugs and a desert metal crab. Her attachment to the creatures reflects the gentler side of an otherwise earnest trainee still adapting to the landship.",
+      "sourceRefs": [
+        "narrative.Vanilla.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Blacksteel training",
+      "paraphrase": "Vanilla is eager to learn from Franka and Liskarm and takes her training seriously, even when the daily routine leaves her exhausted.",
+      "sourceRefs": [
+        "narrative.Vanilla.dialogue"
+      ]
+    },
+    {
+      "context": "A difficult hometown",
+      "paraphrase": "She describes her home as a place where survival was hard and sees Rhodes Island as a much safer environment.",
+      "sourceRefs": [
+        "narrative.Vanilla.dialogue"
+      ]
+    },
+    {
+      "context": "Animals and Originium slugs",
+      "paraphrase": "Vanilla is protective of her pets and is distressed when asked to handle them roughly. Her compassion extends even to creatures other people find unpleasant.",
+      "sourceRefs": [
+        "narrative.Vanilla.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island as home",
+      "paraphrase": "She gradually realizes that life at Rhodes Island offers friendship and enjoyable activities beyond missions, and begins to think of it as a place she belongs.",
+      "sourceRefs": [
+        "narrative.Vanilla.dialogue"
+      ]
+    }
+  ]
+}

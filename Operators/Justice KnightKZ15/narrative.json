@@ -1,0 +1,42 @@
+{
+  "operator": "Justice Knight",
+  "story": [
+    {
+      "title": "A robot found in Kazimierz",
+      "summary": "Justice Knight is a modified Raythean Exister-S1044 unit found in a scrap pile by Wild Mane. Pinus Sylvestris repaired and adopted her as both a helper and a mascot.",
+      "sourceRefs": [
+        "narrative.Justice Knight.story"
+      ]
+    },
+    {
+      "title": "Justice Knight is Here For You!",
+      "summary": "After Rhodes Island engineers improve her abilities, Justice Knight tries to help operators in many small ways. When others do not welcome the help, she learns to interpret consent and social boundaries.",
+      "sourceRefs": [
+        "narrative.Justice Knight.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Document organization",
+      "paraphrase": "Justice Knight sorts the Doctor's files and offers to bring snacks from the cafeteria.",
+      "sourceRefs": [
+        "narrative.Justice Knight.dialogue"
+      ]
+    },
+    {
+      "context": "Natural language",
+      "paraphrase": "Closure and Mayer's voice patch lets her communicate more naturally with Wild Mane and the other operators.",
+      "sourceRefs": [
+        "narrative.Justice Knight.dialogue"
+      ]
+    },
+    {
+      "context": "Misread social signals",
+      "paraphrase": "Justice Knight does not always understand when help is unwanted and becomes confused by requests to leave people alone.",
+      "sourceRefs": [
+        "narrative.Justice Knight.dialogue"
+      ]
+    }
+  ]
+}

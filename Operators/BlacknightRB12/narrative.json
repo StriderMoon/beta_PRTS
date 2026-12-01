@@ -1,0 +1,35 @@
+{
+  "operator": "Blacknight",
+  "story": [
+    {
+      "title": "A Rim Billiton bounty huntress",
+      "summary": "Blacknight is a Savra from Rim Billiton who respects Bai Dingshan and gradually adopts Yanese culture. She uses an arbalest and somniferous slumberfoot creatures in her work.",
+      "sourceRefs": [
+        "narrative.Blacknight.story"
+      ]
+    },
+    {
+      "title": "Blacknight: Souls of the Wilderness",
+      "summary": "At Rhodes Island, Blacknight clashes with Mulberry at first but gradually develops a difficult friendship. She applies for collaborative rather than formal Operator status because she wants to remain close to the wilderness.",
+      "sourceRefs": [
+        "narrative.Blacknight.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Traps and sleep",
+      "paraphrase": "Blacknight says she cannot sleep without her traps around her and warns others not to trigger them.",
+      "sourceRefs": [
+        "narrative.Blacknight.dialogue"
+      ]
+    },
+    {
+      "context": "Fair robbery",
+      "paraphrase": "She argues that her group takes from the corrupt but avoids harming Lungmen traders or Siracusan communities who follow shared rules.",
+      "sourceRefs": [
+        "narrative.Blacknight.dialogue"
+      ]
+    }
+  ]
+}

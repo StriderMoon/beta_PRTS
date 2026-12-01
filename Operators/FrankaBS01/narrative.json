@@ -1,0 +1,21 @@
+{
+  "operator": "Franka",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Franka is Blacksteel Worldwide's biohazard protection and response specialist, experienced in security and combat support. While receiving Oripathy treatment at Rhodes Island, she continues to work as a Blacksteel operator and brings her field expertise to joint operations.",
+      "sourceRefs": [
+        "narrative.Franka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Blacksteel, safety, and trust conversations",
+      "paraphrase": "Franka jokes about contamination protocols, cleaning, and her colleagues, especially Liskarm, while showing confidence in her combat work. Her relaxed banter presents a more playful side than her hazardous-duty specialty suggests.",
+      "sourceRefs": [
+        "narrative.Franka.dialogue"
+      ]
+    }
+  ]
+}

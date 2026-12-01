@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4063_quartz",
+    "fileNo": "CB18",
+    "codeName": "Quartz",
+    "realName": null,
+    "DateofBirth": "August 13th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Crusher",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "173 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 5432,
+    "ATK": 1387,
+    "DEF": 0,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 2,
+    "attackInterval": 2.5,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Wilderness Wanderer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Wilderness Wanderer",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "HP +4%, ATK +4%",
+            "HP +5% (+1%), ATK +5% (+1%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "HP +8%, ATK +8%",
+            "HP +9% (+1%), ATK +9% (+1%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "All-Out Clash",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,45",
+          "duration": "20",
+          "effect": "Increases damage taken by 25%, ASPD +65, each attack deals 100% ATK as Physical damage and has a 25% chance to Stun|Stun|nolink=true the target for 2 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "20",
+          "effect": "Increases damage taken by 25%, ASPD +80, each attack deals 120% ATK as Physical damage and has a 25% chance to Stun|Stun|nolink=true the target for 2 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[000]"
+    },
+    {
+      "name": "Precise Scheduling",
+      "condition": "Elite 1",
+      "effect": "Trading Post: effect parameters +30%, +2%.",
+      "buffId": "trade_ord_spd&formula[000]"
+    }
+  ]
+}

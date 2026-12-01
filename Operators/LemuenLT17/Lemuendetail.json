@@ -1,0 +1,200 @@
+{
+  "profile": {
+    "InternalName": "char_4193_lemuen",
+    "fileNo": "LT17",
+    "codeName": "Lemuen",
+    "realName": null,
+    "DateofBirth": "May 21st",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Sankta",
+    "Height": "169 cm",
+    "combatExperience": "12 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Masses' Travels",
+        "date": "2025-10-14"
+      },
+      "China": {
+        "event": "The Masses' Travels",
+        "date": "2025-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1448,
+    "ATK": 1201,
+    "DEF": 175,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +46"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Diploma Persecutionis Internationalis"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Diploma Persecutionis Internationalis",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Elite or leader enemies who are within a Laterano Operator's Attack Range for more than 10 seconds become Wanted; Lemuen can attack all Wanted enemies",
+            "Elite or leader enemies who are within a Laterano Operator's Attack Range for more than 8 (-2) seconds become Wanted; Lemuen can attack all Wanted enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Interval 8 s; Damage scale 115%",
+            "Effect values: Interval 6 s; Damage scale 118%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Modus Extraditio Fugitivi",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After being deployed for 20 seconds, ATK +10% and Lemuen's ammo-type skills have +1 Ammo capacity"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Salvē Etiam",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Increases ATK to 180% when attacking, and attacks 1 additional target Skill activation grants 5 ammo and the skill ends when all ammo is used (Can manually deactivate skill)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Increases ATK to 210% when attacking, and attacks 1 additional target Skill activation grants 6 ammo and the skill ends when all ammo is used (Can manually deactivate skill)"
+        }
+      ]
+    },
+    {
+      "name": "Honesta Missio",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,34",
+          "effect": "Effect values: ASPD 65; ATK +50%; Attack trigger time 6; Attack aim duration 3; Attack trig cnt 12; Attack interval 0.25; Attack ex atk scale 0.17; Attack main atk scale 180%; Attack fin atk scale 390%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "effect": "Effect values: ASPD 80; ATK +70%; Attack trigger time 7; Attack aim duration 3.5; Attack trig cnt 14; Attack interval 0.25; Attack ex atk scale 0.17; Attack main atk scale 180%; Attack fin atk scale 425%"
+        }
+      ]
+    },
+    {
+      "name": "Salutatio Sclopeti: Memento Mori",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "29,42",
+          "effect": "Effect values: Attack trigger time 5; Attack projectile range 1.5; Attack aim interval 0.5; Attack emit offset 0.2; Attack proj atk scale 1 390%; Attack dist 1 0.8; Attack proj atk scale 2 270%; Attack dist 2 1.5; Attack limited hit time 1"
+        },
+        {
+          "level": "M3",
+          "sp": "32,38",
+          "effect": "Effect values: Attack trigger time 5; Attack projectile range 1.5; Attack aim interval 0.5; Attack emit offset 0.2; Attack proj atk scale 1 450%; Attack dist 1 0.8; Attack proj atk scale 2 300%; Attack dist 2 1.5; Attack limited hit time 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd&multiPar[000]"
+    },
+    {
+      "name": "Amicus",
+      "condition": "Elite 2",
+      "effect": "Trading Post: effect parameters +20%, +25%.",
+      "buffId": "trade_ord_spd&multiPar[100]"
+    }
+  ]
+}

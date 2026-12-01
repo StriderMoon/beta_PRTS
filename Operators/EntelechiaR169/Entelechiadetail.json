@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4010_etlchi",
+    "fileNo": "R169",
+    "codeName": "Entelechia",
+    "realName": null,
+    "DateofBirth": "December 31st",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Reaper",
+    "Trait": "Cannot be healed by allies; Attacks deal AoE damage; Recovers 50 HP for every enemy hit during attacks, up to Block count",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "168 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "See You Soon",
+        "date": "2025-08-07"
+      },
+      "China": {
+        "event": "See You Soon",
+        "date": "2025-02-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2580,
+    "ATK": 700,
+    "DEF": 452,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Second Serving"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Blood Bank"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Blood Bank",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks Steal 50 Max HP from the target (Caps at 900) and deal 100 Arts damage per second to the target for 5s",
+            "Attacks Steal|nolink=true 50 Max HP from the target (Caps at 900) and deal 150 (+50) Arts damage per second to the target for 5s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks Steal|nolink=true 75 Max HP from the target (Caps at 1350) and deal 200 Arts damage per second to the target for 5s",
+            "Attacks Steal|nolink=true 75 Max HP from the target (Caps at 1350) and deal 250 (+50) Arts damage per second to the target for 5s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Serving",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When HP drops below 25% for the first time, immediately recovers 50% of Max HP and reduces Physical damage taken by 10% from that point onwards",
+            "When HP drops below 25% for the first time, immediately recovers 55% (+5%) of Max HP and reduces Physical damage taken by 15% (+5%) from that point onwards"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Chasing the Rose Shadow",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The ATK of next attack increases to 145%, attacking twice consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The ATK of next attack increases to 175%, attacking twice consecutively"
+        }
+      ]
+    },
+    {
+      "name": "Crimson Harvest",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,20",
+          "duration": "12",
+          "effect": "Stops attacking and summons bloody scythes around this unit and 1 other ground unit to slash at all surrounding enemies, dealing 170% ATK as Physical damage every 0.5s"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "12",
+          "effect": "Stops attacking and summons bloody scythes around this unit and 1 other ground unit to slash at all surrounding enemies, dealing 195% ATK as Physical damage every 0.5s"
+        }
+      ]
+    },
+    {
+      "name": "Clinging Desire, Longing Spirit",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,35",
+          "duration": "20",
+          "effect": "Effect values: ATK +110%; ASPD 100; Attack max target 3; Attack max hp scale 60%; Attack def scale 1; Attack magic resistance scale 1"
+        },
+        {
+          "level": "M3",
+          "sp": "22,30",
+          "duration": "20",
+          "effect": "Effect values: ATK +135%; ASPD 100; Attack max target 3; Attack max hp scale 60%; Attack def scale 1; Attack magic resistance scale 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Flawless Heart α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators assigned to that Dormitory, and every recruit slot (excluding initial slot), restores another +0.05 (Only the strongest stacked effect of this type takes place)",
+      "buffId": "dorm_hireToRecAll[001]"
+    },
+    {
+      "name": "Flawless Heart β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators assigned to that Dormitory, and every recruit slot (excluding initial slot), restores another +0.1 (Only the strongest stacked effect of this type takes place)",
+      "buffId": "dorm_hireToRecAll[021]"
+    }
+  ]
+}

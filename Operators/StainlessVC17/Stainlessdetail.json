@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "InternalName": "char_4072_ironmn",
+    "fileNo": "VC17",
+    "codeName": "Stainless",
+    "realName": "Feist",
+    "DateofBirth": "April 11th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "Support",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "178 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Return to Mist",
+        "date": "2023-04-27"
+      },
+      "China": {
+        "event": "Return to Mist",
+        "date": "2022-10-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2723,
+    "ATK": 593,
+    "DEF": 421,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Cost Cutting"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Battlefield Engineer",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can carry 2 (deploy up to 1), with different effects depending on Skill"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can carry 2 (deploy up to 2), with different effects depending on Skill"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can carry 3 (deploy up to 2), with different effects depending on Skill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cost Cutting",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Stainless has a 70% chance to recycle a device if it is destroyed within the 8 tiles surrounding him",
+            "Stainless has a 80% (+10%) chance to recycle a device if it is destroyed within the 8 tiles surrounding him"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Extreme Firepower",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,45",
+          "duration": "17",
+          "effect": "Effect values: ATK damage scale 170%; Fake scale 3"
+        },
+        {
+          "level": "M3",
+          "sp": "20,45",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 200%; Fake scale 4"
+        }
+      ]
+    },
+    {
+      "name": "Efficient Resupply",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,55",
+          "duration": "30",
+          "effect": "Effect values: ATK +40%; DEF +40%; Fake interval 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,50",
+          "duration": "30",
+          "effect": "Effect values: ATK +60%; DEF +60%; Fake interval 2"
+        }
+      ]
+    },
+    {
+      "name": "Prototype of Feist's Metal Crab",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "30",
+          "effect": "Effect values: ATK +40%; ASPD 40"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "30",
+          "effect": "Effect values: ATK +55%; ASPD 55"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Heart to Heart",
+      "condition": "Base",
+      "effect": "Workshop: effect parameters -1.",
+      "buffId": "workshop_formula_cost&dorm[000]"
+    },
+    {
+      "name": "Mind to Mind",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, increases the byproduct production rate by 5% for every 1 Operator with 12 or less Morale assigned to the Dorms",
+      "buffId": "workshop_formula_dorm[002]"
+    }
+  ]
+}

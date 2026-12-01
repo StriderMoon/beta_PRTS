@@ -1,0 +1,56 @@
+{
+  "operator": "Phantom",
+  "story": [
+    {
+      "title": "Lucian and the Crimson Troupe",
+      "summary": "After a Catastrophe destroyed his hometown, Lucian was taken in by the Crimson Troupe and trained as its favored performer, the Solitaire. The Troupe Master's lessons manipulated him into dedicating himself completely to performance, while other mentors taught him Arts, dance, and combat.",
+      "sourceRefs": [
+        "narrative.Phantom.story"
+      ]
+    },
+    {
+      "title": "The Blood Diamond",
+      "summary": "Lucian deliberately contracted Oripathy in pursuit of his acting, gaining Arts that could harm listeners through his voice. On his debut night he killed most of the Troupe, including his mentors, and fled; for years afterward he hunted the remaining members as an independent assassin.",
+      "sourceRefs": [
+        "narrative.Phantom.story"
+      ]
+    },
+    {
+      "title": "Phantom & Crimson Solitaire",
+      "summary": "Lucian joined Rhodes Island as Phantom after hearing a mysterious calling and continued to be haunted by the Troupe and his former identity. While investigating the Crimson Troupe, he confronted the Troupe Master, revealed as the Ageless Tragodia, rejected his teacher's ideals, and inherited the troupe's legacy.",
+      "sourceRefs": [
+        "narrative.Phantom.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An elusive presence",
+      "paraphrase": "Phantom tells the Doctor not to search for him, suggesting that he is always nearby and watching from the shadows.",
+      "sourceRefs": [
+        "narrative.Phantom.dialogue"
+      ]
+    },
+    {
+      "context": "Identity and the mask",
+      "paraphrase": "He struggles to recognize himself beneath his mask and warns that people lost in darkness cannot guide others.",
+      "sourceRefs": [
+        "narrative.Phantom.dialogue"
+      ]
+    },
+    {
+      "context": "Miss.Christine",
+      "paraphrase": "Phantom speaks of Miss.Christine as a mysterious companion whose arrival and departure he cannot explain, but whose presence he accepts.",
+      "sourceRefs": [
+        "narrative.Phantom.dialogue"
+      ]
+    },
+    {
+      "context": "The stage and his past",
+      "paraphrase": "He remains wary of his former life as a performer and assassin, and treats the boundary between the stage and reality as something dangerous.",
+      "sourceRefs": [
+        "narrative.Phantom.dialogue"
+      ]
+    }
+  ]
+}

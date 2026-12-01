@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_4144_chilc",
+    "fileNo": "DD03",
+    "codeName": "Chilchuck",
+    "realName": null,
+    "DateofBirth": "May 18th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Male",
+    "race": "Half-foot (Self-declared)",
+    "Height": "110 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Eastern Continent (Self-declared)",
+    "team": [
+      "Team Laios"
+    ],
+    "faction": [
+      "Laios's Party"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Delicious On Terra",
+        "date": "2025-03-10"
+      },
+      "China": {
+        "event": "Delicious On Terra",
+        "date": "2024-09-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1880,
+    "ATK": 560,
+    "DEF": 277,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Keen Senses"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Keen Senses",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "For 35 seconds after deployment, Chilchuck and allied units within his range will not take damage from environmental effects or Elemental Injury|Elemental damage",
+            "For 40 (+5) seconds after deployment, Chilchuck and allied units within his range will not take damage from environmental effects or Elemental Injury|Elemental damage|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "For 45 seconds after deployment, Chilchuck and allied units within his range will not take damage from environmental effects or Elemental Injury|Elemental damage|nolink=true",
+            "For 50 (+5) seconds after deployment, Chilchuck and allied units within his range will not take damage from environmental effects or Elemental Injury|Elemental damage|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lockpicks",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "3",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,12",
+          "duration": "3",
+          "effect": "Stops attacking; after skill ends, obtain 3-9 DP randomly"
+        },
+        {
+          "level": "M3",
+          "sp": "10,10",
+          "duration": "3",
+          "effect": "Stops attacking; after skill ends, obtain 4-10 DP randomly"
+        }
+      ]
+    },
+    {
+      "name": "Improvisation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,25",
+          "duration": "10",
+          "effect": "Gains 38% Physical Dodge, ASPD +50, and obtains 1 DP with every attack"
+        },
+        {
+          "level": "M3",
+          "sp": "17,22",
+          "duration": "10",
+          "effect": "Gains 45% Physical Dodge, ASPD +60, and obtains 1 DP with every attack"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Half-foot Guild Representative",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[036]"
+    },
+    {
+      "name": "Familiar Flavors",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +1% for every 1 Monster Meal",
+      "buffId": "trade_ord_spd_bd[100]"
+    }
+  ]
+}

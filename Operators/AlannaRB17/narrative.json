@@ -1,0 +1,35 @@
+{
+  "operator": "Alanna",
+  "story": [
+    {
+      "title": "A Rim Billiton mechanic",
+      "summary": "Alanna is a Savra former trucker who became guardian to Warmy and joined Rhodes Island Engineering.",
+      "sourceRefs": [
+        "narrative.Alanna.story"
+      ]
+    },
+    {
+      "title": "One More Time",
+      "summary": "Alanna returns to her ruined hometown with Warmy and learns to share burdens with family again.",
+      "sourceRefs": [
+        "narrative.Alanna.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A repaired gizmo",
+      "paraphrase": "Alanna demonstrates her remote-controlled workshop gizmo and asks the Doctor to help name it.",
+      "sourceRefs": [
+        "narrative.Alanna.dialogue"
+      ]
+    },
+    {
+      "context": "Trucker's weather",
+      "paraphrase": "She watches the wind and uses trucker experience to predict storms.",
+      "sourceRefs": [
+        "narrative.Alanna.dialogue"
+      ]
+    }
+  ]
+}

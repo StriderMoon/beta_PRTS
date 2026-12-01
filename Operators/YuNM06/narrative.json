@@ -1,0 +1,35 @@
+{
+  "operator": "Yu",
+  "story": [
+    {
+      "title": "Yu",
+      "summary": "Yu is the twelfth proxy of Sui who lives as a chef and proprietor in Baizao.",
+      "sourceRefs": [
+        "narrative.Yu.story"
+      ]
+    },
+    {
+      "title": "A Hundred Years in Daily Steps",
+      "summary": "Yu serves generations of diners through his restaurant and reflects on gratitude, loss, and family.",
+      "sourceRefs": [
+        "narrative.Yu.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Cooking",
+      "paraphrase": "Yu insists that he only cooks for a reason and offers to prepare a real lunch instead of snacks.",
+      "sourceRefs": [
+        "narrative.Yu.dialogue"
+      ]
+    },
+    {
+      "context": "Taste",
+      "paraphrase": "He recognizes that a chef cannot satisfy every diner and asks whether his dish is to the Doctor's liking.",
+      "sourceRefs": [
+        "narrative.Yu.dialogue"
+      ]
+    }
+  ]
+}

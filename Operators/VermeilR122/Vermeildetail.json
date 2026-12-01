@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_190_clour",
+    "fileNo": "R122",
+    "codeName": "Vermeil",
+    "realName": null,
+    "DateofBirth": "June 25th",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "153 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Originium crystals visible on skin, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operational Intelligence",
+        "date": "2020-03-25"
+      },
+      "China": {
+        "event": "Operational Intelligence",
+        "date": "2019-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1230,
+    "ATK": 485,
+    "DEF": 162,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hunter's Wisdom",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Improves own Skill Point recovery rate by +0.15/second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Improves own Skill Point recovery rate by +0.3/second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Double Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,24",
+          "duration": "17",
+          "effect": "ATK +30%, each attack hits 1 additional target"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "20",
+          "effect": "ATK +45%, each attack hits 1 additional target"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Junkman",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[0000]"
+    },
+    {
+      "name": "Recycling",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Operators assigned to the Factory increase all capacity limits, add 2% productivity.",
+      "buffId": "manu_prod_spd_variable[000]"
+    }
+  ]
+}

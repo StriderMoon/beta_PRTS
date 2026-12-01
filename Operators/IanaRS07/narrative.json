@@ -1,0 +1,35 @@
+{
+  "operator": "Iana",
+  "story": [
+    {
+      "title": "Nienke Meijer",
+      "summary": "Iana is a Team Rainbow operator whose Gemini Replicator creates tactical holographic diversions.",
+      "sourceRefs": [
+        "narrative.Iana.story"
+      ]
+    },
+    {
+      "title": "Operation Lucent Arrowhead",
+      "summary": "Iana assists Rhodes Island and Team Rainbow after Levi Klitschko's laboratory disappears in the Ural Mountains.",
+      "sourceRefs": [
+        "narrative.Iana.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Multitasking",
+      "paraphrase": "Iana says multitasking has never been a problem for her.",
+      "sourceRefs": [
+        "narrative.Iana.dialogue"
+      ]
+    },
+    {
+      "context": "Seeing the truth",
+      "paraphrase": "She says technology reveals truths that ordinary sight can miss.",
+      "sourceRefs": [
+        "narrative.Iana.dialogue"
+      ]
+    }
+  ]
+}

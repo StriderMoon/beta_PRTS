@@ -1,0 +1,35 @@
+{
+  "operator": "Jieyun",
+  "story": [
+    {
+      "title": "An Anasa guardian",
+      "summary": "Jieyun is an Anasa Teekaz raised in Yan by a shifu who protected her tribe and was a comrade of Chongyue.",
+      "sourceRefs": [
+        "narrative.Jieyun.story"
+      ]
+    },
+    {
+      "title": "Where Vernal Winds Will Never Blow",
+      "summary": "Jieyun tries to steal Chongyue's sword for her shifu's grave but becomes involved in Yumen's political crisis and later joins Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Jieyun.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Wasteland preparation",
+      "paraphrase": "Jieyun insists on carrying fire-starting, defensive, and water-filtering supplies outside the office.",
+      "sourceRefs": [
+        "narrative.Jieyun.dialogue"
+      ]
+    },
+    {
+      "context": "Her shifu",
+      "paraphrase": "She wants to protect the Doctor as her shifu protected people and taught her everything.",
+      "sourceRefs": [
+        "narrative.Jieyun.dialogue"
+      ]
+    }
+  ]
+}

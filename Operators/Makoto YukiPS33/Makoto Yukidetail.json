@@ -1,0 +1,229 @@
+{
+  "profile": {
+    "InternalName": "char_4217_makoto",
+    "fileNo": "PS33",
+    "codeName": "Makoto Yuki",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Fast-Redeploy",
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Undisclosed",
+    "Height": "Undisclosed",
+    "combatExperience": "11th Grade",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": null,
+      "PhysicalResilience": null,
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "S.E.E.S"
+    ],
+    "faction": [
+      "S.E.E.S",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Sur le lac lune vivante",
+        "date": "2026-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2805,
+    "ATK": 785,
+    "DEF": 305,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves S.E.E.S. Leader"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Wild Card"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Wild Card",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "In form, Makoto Yuki will summon a Persona in combat; attack interval increases, ATK +40%, HP +35%. Effect changes based upon Skill.",
+            "In form, Makoto Yuki will summon a Persona in combat; attack interval increases, ATK +45% (+5%), HP +35%. Effect changes based upon Skill."
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: ATK +60%; Attack interval change 0.4 s; Slow duration 5 s; Max hp t1 0.35; Range id x-1",
+            "Effect values: ATK +65%; Attack interval change 0.4 s; Slow duration 5 s; Max hp t1 0.35; Range id x-1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: ATK +80%; Attack interval change 0.4 s; Slow duration 8 s; Max hp t1 0.35; Range id x-1",
+            "Effect values: ATK +85%; Attack interval change 0.4 s; Slow duration 8 s; Max hp t1 0.35; Range id x-1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S.E.E.S. Leader",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When Makoto Yuki's duration Ends, he will unleash an All-Out-Attack with the S.E.E.S., dealing 180% of his ATK as True damage to enemies around all S.E.E.S. members (stackable).",
+            "Effect values: ATK damage scale 200%; Multi attack total cnt 1; Final damage different ratio 100%; Range id x-1"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When Makoto Yuki's duration Ends, he will unleash an All-Out-Attack with the S.E.E.S., dealing 280% of his ATK as True damage to enemies around all S.E.E.S. members (stackable).",
+            "Effect values: ATK damage scale 300%; Multi attack total cnt 1; Final damage different ratio 100%; Range id x-1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Makoto Yuki's duration Ends, he will unleash an All-Out-Attack with the S.E.E.S., dealing 430% of his ATK as True damage to enemies around all S.E.E.S. members (stackable).",
+            "Effect values: ATK damage scale 450%; Multi attack total cnt 1; Final damage different ratio 100%; Range id x-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Harp of Orpheus",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,8",
+          "duration": "0",
+          "effect": "Effect values: ATK damage scale 210%; Attack heal scale 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "7,7",
+          "duration": "0",
+          "effect": "Effect values: ATK damage scale 280%; Attack heal scale 60%"
+        }
+      ]
+    },
+    {
+      "name": "Chains of Thanatos",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,12",
+          "duration": "0",
+          "effect": "Effect values: Attack max target 4; ATK damage scale 220%; Attack prob 35%; Attack fear 1.5; Attack kill atk scale 250%; Attack kill damage 9999999"
+        },
+        {
+          "level": "M3",
+          "sp": "7,12",
+          "duration": "0",
+          "effect": "Effect values: Attack max target 4; ATK damage scale 250%; Attack prob 35%; Attack fear 1.5; Attack kill atk scale 280%; Attack kill damage 9999999"
+        }
+      ]
+    },
+    {
+      "name": "Dawn-Piercing Blade",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,15",
+          "duration": "0",
+          "effect": "Effect values: Talent attack speed 45; ATK damage scale 200%; Attack heal scale 30%; Attack interval 1; Attack prob 35%; Attack max target 4; Attack max target heal 4; Attack block cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "duration": "0",
+          "effect": "Effect values: Talent attack speed 60; ATK damage scale 230%; Attack heal scale 35%; Attack interval 1; Attack prob 40%; Attack max target 4; Attack max target heal 4; Attack block cnt 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Leader's Charisma",
+      "condition": "Base",
+      "effect": "Control Center: effect values +2%, +2.",
+      "buffId": "control_prod_spd[999]"
+    },
+    {
+      "name": "The Meaning of Community",
+      "condition": "Elite 2",
+      "effect": "Factory: effect values +20%, +5%, +20, +5.",
+      "buffId": "manu_prod_spd&bd[000]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Weedy",
+  "story": [
+    {
+      "title": "An Iberian bioengineering researcher",
+      "summary": "Weedy comes from an Iberian family of researchers specializing in bionic science. After the Inquisition shut down her grandfather's institute and confiscated his research, she left to study in Trimounts and later joined Rhodes Island, where she leads the Bioengineering Department.",
+      "sourceRefs": [
+        "narrative.Weedy.story"
+      ]
+    },
+    {
+      "title": "Weedy: Together Aboard",
+      "summary": "During training with Blaze, Weedy tests her water cannon and is taken to Medical after a burst of steam. Later, she meets her Rhine Lab friend Luli and refuses an invitation to return to Iberia, explaining that Rhodes Island and its people have become important to her.",
+      "sourceRefs": [
+        "narrative.Weedy.story"
+      ]
+    },
+    {
+      "title": "A life and lab aboard Rhodes Island",
+      "summary": "Weedy uses her research to improve equipment and help the landship, with Leaf assisting in both laboratory tasks and daily routines. Her strict cleanliness habits remain a challenge for the people working around her.",
+      "sourceRefs": [
+        "narrative.Weedy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Clean water and research",
+      "paraphrase": "Weedy is working with Closure to improve the landship's water purification system so she can ensure the water is clean.",
+      "sourceRefs": [
+        "narrative.Weedy.dialogue"
+      ]
+    },
+    {
+      "context": "Leaf, her bionic seadragon",
+      "paraphrase": "She describes Leaf as a family-derived bionic design that helps with combat support and practical tasks such as carrying objects.",
+      "sourceRefs": [
+        "narrative.Weedy.dialogue"
+      ]
+    },
+    {
+      "context": "Cleanliness and mysophobia",
+      "paraphrase": "Weedy is highly attentive to cleanliness and wants equipment and workspaces kept in sanitary condition.",
+      "sourceRefs": [
+        "narrative.Weedy.dialogue"
+      ]
+    },
+    {
+      "context": "Engineering and cooperation",
+      "paraphrase": "She is proud of the research she contributes to Rhodes Island and appreciates when her work can make daily life safer and more efficient.",
+      "sourceRefs": [
+        "narrative.Weedy.dialogue"
+      ]
+    }
+  ]
+}

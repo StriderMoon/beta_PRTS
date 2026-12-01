@@ -1,0 +1,63 @@
+{
+  "operator": "Nightingale",
+  "story": [
+    {
+      "title": "Liz and the Confessarii",
+      "summary": "Before becoming Nightingale, Liz was created by the Confessarii as part of an effort to house the souls of Sarkaz kings. Shining broke away from the group and freed her, but erased painful memories in the process. Nightingale joined the Followers and later Rhodes Island, where she can receive care and live with greater freedom.",
+      "sourceRefs": [
+        "narrative.Nightingale.story"
+      ]
+    },
+    {
+      "title": "Healing Arts and the Sanctuary",
+      "summary": "Despite severe mobility problems and memory loss, Nightingale has exceptional knowledge of the body and uses Originium Arts to heal. She can also form a protective field that reduces dangerous Arts attacks, making her valuable in battle even when she cannot defend herself conventionally.",
+      "sourceRefs": [
+        "narrative.Nightingale.story"
+      ]
+    },
+    {
+      "title": "Life with the Followers",
+      "summary": "Shining and Nearl brought Nightingale to Rhodes Island and advocated for her treatment and her wish to serve. With support from them, Amiya, and the Doctor, she gradually takes on assignments and begins to connect with more operators, though her memories and sense of identity remain fragile.",
+      "sourceRefs": [
+        "narrative.Nightingale.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Memory and identity",
+      "paraphrase": "Nightingale recalls fragments of confinement, conflict, and a past she cannot fully understand. She tells the Doctor her real name is Liz and wonders how much of her life has been lost.",
+      "sourceRefs": [
+        "narrative.Nightingale.dialogue"
+      ]
+    },
+    {
+      "context": "Birds, freedom, and the cage",
+      "paraphrase": "She often imagines flying freely and treats rooms as another kind of confinement. A small blue bird and the stories it brings give her a glimpse of life beyond the world she remembers.",
+      "sourceRefs": [
+        "narrative.Nightingale.dialogue"
+      ]
+    },
+    {
+      "context": "Healing and protection",
+      "paraphrase": "Nightingale is uneasy about her own power but willingly uses it to keep others safe. She sees the battlefield as a place where lives are lost and wishes to heal rather than harm.",
+      "sourceRefs": [
+        "narrative.Nightingale.dialogue"
+      ]
+    },
+    {
+      "context": "Shining, Amiya, and the Doctor",
+      "paraphrase": "She trusts Shining and feels a strange familiarity with Amiya, while asking the Doctor to help make sense of her memories. She fears that Rhodes Island may reject her if she eventually remembers everything.",
+      "sourceRefs": [
+        "narrative.Nightingale.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and celebrations",
+      "paraphrase": "Nightingale gradually recognizes the warmth of close relationships and wishes for the safety of Shining, Margaret, and the Doctor. Her birthday conversation turns the Doctor's hopes into a source of hope for herself.",
+      "sourceRefs": [
+        "narrative.Nightingale.dialogue"
+      ]
+    }
+  ]
+}

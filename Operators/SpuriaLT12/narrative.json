@@ -1,0 +1,35 @@
+{
+  "operator": "Spuria",
+  "story": [
+    {
+      "title": "Serpilia",
+      "summary": "Spuria is a Sankta engineer and chief engineer of Lateran Curia's Sixth Tribunal.",
+      "sourceRefs": [
+        "narrative.Spuria.story"
+      ]
+    },
+    {
+      "title": "Hortus de Escapismo",
+      "summary": "Spuria appears in Laterano's engineering and institutional conflict around Hortus de Escapismo.",
+      "sourceRefs": [
+        "narrative.Spuria.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Document filtering",
+      "paraphrase": "Spuria wants to hide unimportant reports but accepts the Doctor's need to review everything.",
+      "sourceRefs": [
+        "narrative.Spuria.dialogue"
+      ]
+    },
+    {
+      "context": "Engineering upgrades",
+      "paraphrase": "She misses the ability to modify Rhodes Island equipment and jokes about automated cactus tart delivery.",
+      "sourceRefs": [
+        "narrative.Spuria.dialogue"
+      ]
+    }
+  ]
+}

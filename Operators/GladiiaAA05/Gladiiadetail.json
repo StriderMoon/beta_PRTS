@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_474_glady",
+    "fileNo": "AA05",
+    "codeName": "Gladiia",
+    "realName": null,
+    "DateofBirth": "November 6th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Hookmaster",
+    "Trait": "Can Shift enemies by using skillsCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "181 cm",
+    "combatExperience": "17 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Outstanding",
+      "Mobility": "■■",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Abyssal Hunters"
+    ],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Abyssal Hunters"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Under Tides",
+        "date": "2021-10-21"
+      },
+      "China": {
+        "event": "Under Tides",
+        "date": "2021-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2309,
+    "ATK": 801,
+    "DEF": 331,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Survival of the Fittest"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Waves of Ægir",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all [Abyssal Hunter] Operators recover 1.5% of Max HP per second and receive 15% less Physical and Arts damage from [[Sea Monster|[Seaborn] enemies]]"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all [Abyssal Hunters] Operators recover 2.5% of Max HP per second and receive 25% less Physical and Arts damage from [Seaborn] enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Survival of the Fittest",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking enemies with 3 or less weight, increase ATK to 130%",
+            "When attacking enemies with 3 or less weight, increase ATK to 136% (+6%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Waterless Parting of the Great Ocean",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack drags the target towards this unit moderately, dealing 180% ATK as Physical damage Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack drags the target towards this unit greatly, dealing 210% ATK as Physical damage Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Waterless Grasp of the Raging Seas",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,29",
+          "duration": "20",
+          "effect": "Effect values: Attack interval change 0.5 s; Attack max target 2; ATK damage scale 150%; Attack force 1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,25",
+          "duration": "20",
+          "effect": "Effect values: Attack interval change 0.5 s; Attack max target 2; ATK damage scale 180%; Attack force 2"
+        }
+      ]
+    },
+    {
+      "name": "Waterless Dance of the Shattered Maelstrom",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "24,39",
+          "duration": "8",
+          "effect": "Effect values: ATK damage scale 100%; Attack force 1; Force 1; Projectile delay time 9; Interval 1.5 s; Hit duration 9; Movement speed -50%"
+        },
+        {
+          "level": "M3",
+          "sp": "26,35",
+          "duration": "8",
+          "effect": "Effect values: ATK damage scale 130%; Attack force 2; Force 2; Projectile delay time 9; Interval 1.5 s; Hit duration 9; Movement speed -50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tide Observation",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, for each Abyssal Hunter Operator currently assigned to a non-Dormitory facility, self Morale consumed per hour +0.5; Otherwise, self Morale restored per hour +0.5, with an additional +0.5 if the Abyssal Hunter Operator assigned to the Dormitory has full Morale",
+      "buffId": "control_mp_aegir1[000]"
+    },
+    {
+      "name": "Group Hunting ·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale recovery per hour of all Operators in the Control Center by +0.05; Abyssal Hunters in the Base (excluding Assistants and Activity Room users) gain Special Bonuses (Has Special Interaction Rules with certain skills)",
+      "buffId": "control_mp_aegir2[000]"
+    }
+  ]
+}

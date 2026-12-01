@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_487_bobb",
+    "fileNo": "CB32",
+    "codeName": "Bobbing",
+    "realName": "Eliseo",
+    "DateofBirth": "March 11th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Ritualist",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Injury",
+    "position": "Ranged",
+    "tag": [
+      "Elemental"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "178 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ending a Grand Overture",
+        "date": "2025-04-08"
+      },
+      "China": {
+        "event": "Ending a Grand Overture",
+        "date": "2024-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1305,
+    "ATK": 446,
+    "DEF": 68,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Focused Guidance"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Focused Guidance",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "The first attack against an enemy deals 10% ATK as Burn - Ally|Burn every second for 5s",
+            "The first attack against an enemy deals 12% (+2%) ATK as Burn - Ally|Burn|nolink=true every second for 5s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The first attack against an enemy deals 16% ATK as Burn - Ally|Burn|nolink=true every second for 5s",
+            "The first attack against an enemy deals 18% (+2%) ATK as Burn - Ally|Burn|nolink=true every second for 5s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Nonpeaceful Negotiation",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,13",
+          "effect": "The next attack deals 160% ATK as Arts damage and 100% ATK as Burn - Ally|Burn|nolink=true, prioritizing enemies not under a burst effect"
+        },
+        {
+          "level": "M3",
+          "sp": "0,10",
+          "effect": "The next attack deals 200% ATK as Arts damage and 120% ATK as Burn - Ally|Burn|nolink=true, prioritizing enemies not under a burst effect"
+        }
+      ]
+    },
+    {
+      "name": "\"You Shall Not Pass\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "11",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,27",
+          "duration": "11",
+          "effect": "Effect values: ATK damage scale 100%; Attack ep damage ratio 17%; Attack projectile life time 11"
+        },
+        {
+          "level": "M3",
+          "sp": "10,24",
+          "duration": "11",
+          "effect": "Effect values: ATK damage scale 140%; Attack ep damage ratio 20%; Attack projectile life time 11"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Listener",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all&unfull[000]"
+    },
+    {
+      "name": "Conversationalist",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.2, +0.01/hour.",
+      "buffId": "dorm_rec_all&unfull[001]"
+    }
+  ]
+}

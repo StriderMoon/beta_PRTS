@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_102_texas",
+    "fileNo": "PL02",
+    "codeName": "Texas",
+    "realName": null,
+    "DateofBirth": "June 1st",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "161 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Penguin Logistics"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Penguin Logistics",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1950,
+    "ATK": 500,
+    "DEF": 343,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tactical Delivery",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains 1 extra DP when Texas is in the squad"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 2 extra DP when Texas is in the squad"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Sword Rain",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "26,40",
+          "effect": "Immediately gains 11 DP; Deals 135% ATK as Arts damage twice to all nearby enemies and Stun|Stuns|nolink=true them for 2 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "effect": "Immediately gains 12 DP; Deals 170% ATK as Arts damage twice to all nearby enemies and Stun|Stuns|nolink=true them for 3 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Feud",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the same Trading Post as Lappland , Morale consumed each hour +0.3 , and order acquisition efficiency +65%",
+      "buffId": "trade_ord_spd&cost_P[000]"
+    },
+    {
+      "name": "Tacit Understanding",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the same Trading Post as Exusiai , Morale consumed each hour -0.3",
+      "buffId": "trade_ord_limit&cost_P[010]"
+    }
+  ]
+}

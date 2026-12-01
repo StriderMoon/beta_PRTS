@@ -1,0 +1,56 @@
+{
+  "operator": "Chiave",
+  "story": [
+    {
+      "title": "A self-taught mechanic in Siracusa",
+      "summary": "Chiave is a reckless Siracusan Vulpo who taught himself mechanics while working in a repair shop. He formed a street gang with Aosta and Broca, but after the three contracted Oripathy and fell afoul of a local family, they could no longer return to Vite and wandered the wilderness.",
+      "sourceRefs": [
+        "narrative.Chiave.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "While traveling through the Siracusan wilderness, Chiave's gang faces the breakdown of their vehicle and the uncertainty of life on the road. Chiave's practical mechanical skills and bravado help keep the group moving.",
+      "sourceRefs": [
+        "narrative.Chiave.story"
+      ]
+    },
+    {
+      "title": "A mechanic at Rhodes Island",
+      "summary": "The gang eventually joins Rhodes Island, where Chiave uses his engineering skills to help Closure maintain the organization's robots. His enthusiasm for machines remains central to his work.",
+      "sourceRefs": [
+        "narrative.Chiave.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Looking for something fun",
+      "paraphrase": "Chiave asks the Doctor for something interesting to do and dislikes being stuck with boring tasks.",
+      "sourceRefs": [
+        "narrative.Chiave.dialogue"
+      ]
+    },
+    {
+      "context": "Peppers in the canteen",
+      "paraphrase": "He complains about peppers and jokes about finding a way to remove them from the menu.",
+      "sourceRefs": [
+        "narrative.Chiave.dialogue"
+      ]
+    },
+    {
+      "context": "Living in the moment",
+      "paraphrase": "Chiave likes the idea of seizing the present and thinks the philosophy suits his impulsive personality.",
+      "sourceRefs": [
+        "narrative.Chiave.dialogue"
+      ]
+    },
+    {
+      "context": "His gang",
+      "paraphrase": "Behind his loud confidence, he cares about Aosta and Broca and values the group they built together.",
+      "sourceRefs": [
+        "narrative.Chiave.dialogue"
+      ]
+    }
+  ]
+}

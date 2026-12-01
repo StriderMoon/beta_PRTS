@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_449_glider",
+    "fileNo": "RB06",
+    "codeName": "Honeyberry",
+    "realName": null,
+    "DateofBirth": "March 20th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Wandering",
+    "Trait": "Restores the HP of allied units and recovers Elemental Injury by 50% of ATK (can recover Elemental Injury of unhurt allied units)",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1458,
+    "ATK": 375,
+    "DEF": 107,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +19"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Collective Consciousness"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Collective Consciousness",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Ranged Operators within Attack Range gain Max HP +5%",
+            "Ranged Operators within Attack Range gain Max HP +7% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Ranged Operators within Attack Range gain Max HP +10%",
+            "Ranged Operators within Attack Range gain Max HP +12% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Spiritual Care",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Effect values: Glider s 1.duration 3; Glider s 1.interval 1; Glider s 1.ep heal ratio 70%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Effect values: Glider s 1.duration 3; Glider s 1.interval 1; Glider s 1.ep heal ratio 100%"
+        }
+      ]
+    },
+    {
+      "name": "Rouse",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,49",
+          "duration": "25",
+          "effect": "ATK +35%. Every heal prioritizes 3 Operators with the highest Elemental Injury|nolink=true taken"
+        },
+        {
+          "level": "M3",
+          "sp": "20,45",
+          "duration": "25",
+          "effect": "ATK +50%. Every heal prioritizes 3 Operators with the highest Elemental Injury|nolink=true taken"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Herbalism α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[114]"
+    },
+    {
+      "name": "Herbalism β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[124]"
+    }
+  ]
+}

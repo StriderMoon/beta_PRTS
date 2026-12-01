@@ -1,0 +1,35 @@
+{
+  "operator": "Qiubai",
+  "story": [
+    {
+      "title": "A bandit family",
+      "summary": "Qiubai grew up in a Yanese bandit fort and hated her father's occupation. Chongyue's forces cleared the forts and raised the children, leaving Qiubai obsessed with revenge.",
+      "sourceRefs": [
+        "narrative.Qiubai.story"
+      ]
+    },
+    {
+      "title": "Qiubai: Thawing as the Winter",
+      "summary": "Qiubai abandons revenge after the Yumen crisis and seeks meaning through wandering across Yan before joining Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Qiubai.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Red tape",
+      "paraphrase": "Qiubai says Rhodes Island has too much bureaucracy and prefers direct decisions from the Doctor.",
+      "sourceRefs": [
+        "narrative.Qiubai.dialogue"
+      ]
+    },
+    {
+      "context": "Chongyue",
+      "paraphrase": "She warns that the Grandmaster may want to test her skills but advises him not to remain in conflict forever.",
+      "sourceRefs": [
+        "narrative.Qiubai.dialogue"
+      ]
+    }
+  ]
+}

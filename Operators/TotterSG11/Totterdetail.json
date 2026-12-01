@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4062_totter",
+    "fileNo": "SG11",
+    "codeName": "Totter",
+    "realName": null,
+    "DateofBirth": "June 21st",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Besieger",
+    "Trait": "Attacks the heaviest enemy first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "185 cm",
+    "combatExperience": "20 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Flawed",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Return to Mist",
+        "date": "2023-04-27"
+      },
+      "China": {
+        "event": "Return to Mist",
+        "date": "2022-10-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1550,
+    "ATK": 920,
+    "DEF": 105,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 2.4,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Illuminating Eyes"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Illuminating Eyes",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can attack Invisible enemies. If there are Invisible|nolink=true enemies within attack range, ATK +4%",
+            "Can attack Invisible|nolink=true enemies. If there are Invisible|nolink=true enemies within attack range, ATK +7% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can attack Invisible|nolink=true enemies. If there are Invisible|nolink=true enemies within attack range, ATK +10%",
+            "Can attack Invisible|nolink=true enemies. If there are Invisible|nolink=true enemies within attack range, ATK +13% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can attack Invisible|nolink=true enemies. If there are Invisible|nolink=true enemies within attack range, ATK +17%",
+            "Can attack Invisible|nolink=true enemies. If there are Invisible|nolink=true enemies within attack range, ATK +20% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Sunpiercer",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack targets 1 more enemy and deals 190% ATK as Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack targets 1 more enemy and deals 220% ATK as Physical damage"
+        }
+      ]
+    },
+    {
+      "name": "Prism Break",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,45",
+          "duration": "25",
+          "effect": "ASPD +35, each attack targets 2 more enemies; if only one enemy is hit, deals 210% ATK as Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "30",
+          "effect": "ASPD +50, each attack targets 2 more enemies; if only one enemy is hit, deals 225% ATK as Physical damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Blurry Vision",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Productivity +30%. For every 4 points of Morale difference on self, Productivity -5%",
+      "buffId": "manu_prod_spd_reduce[000]"
+    },
+    {
+      "name": "Blizzard Outside",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, if own Morale difference is greater than 12 , Productivity +10% , storage capacity +6",
+      "buffId": "manu_prod_spd_addition&cost[000]"
+    }
+  ]
+}

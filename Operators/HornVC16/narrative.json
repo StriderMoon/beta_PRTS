@@ -1,0 +1,35 @@
+{
+  "operator": "Horn",
+  "story": [
+    {
+      "title": "Rita Skamandros",
+      "summary": "Horn is the strict lieutenant of Tempest Platoon 2nd Division and daughter of Victoria's White Wolf Count. She is a reliable armored leader who serves Bagpipe's regiment.",
+      "sourceRefs": [
+        "narrative.Horn.story"
+      ]
+    },
+    {
+      "title": "County Hillock",
+      "summary": "Horn investigates illegal Originium and Dublinn activity in Hillock. She is later taken hostage and rescued before joining Rhodes Island and the Victorian forces at Londinium.",
+      "sourceRefs": [
+        "narrative.Horn.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A guard and assistant",
+      "paraphrase": "Horn offers to sort battlefield reports and stand guard while the Doctor rests.",
+      "sourceRefs": [
+        "narrative.Horn.dialogue"
+      ]
+    },
+    {
+      "context": "Her family's name",
+      "paraphrase": "She becomes embarrassed when the Doctor notices her fangs and apologizes for losing control.",
+      "sourceRefs": [
+        "narrative.Horn.dialogue"
+      ]
+    }
+  ]
+}

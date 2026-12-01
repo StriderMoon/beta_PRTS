@@ -1,0 +1,56 @@
+{
+  "operator": "Leizi",
+  "story": [
+    {
+      "title": "A Censor from Yan",
+      "summary": "Lin Qingyan, known as Leizi, served as a Censor in Yan and first encountered Rhodes Island while helping contain the Chernobog crisis. Afterward she signed an investigation agreement with the organization and began taking part in its operations while pursuing her own inquiries.",
+      "sourceRefs": [
+        "narrative.Leizi.story"
+      ]
+    },
+    {
+      "title": "From the Judicial Review Office to Rhodes Island",
+      "summary": "Leizi's official duties and background make Rhodes Island cautious about her presence, but she proves herself a capable combatant and investigator. She later transfers into Yan's Central Judicial Office and visits the landship less often, partly as a self-imposed exile.",
+      "sourceRefs": [
+        "narrative.Leizi.story"
+      ]
+    },
+    {
+      "title": "Investigating the Sui fragments",
+      "summary": "When reports connect Nian, Ling, and Dusk to an incident at Mount Hui-ch'i, Leizi travels to Shangshu and arrives after the main conflict. She seeks leniency for those involved and brings the Sui siblings to meet Yan's Grand Tutor.",
+      "sourceRefs": [
+        "narrative.Leizi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Procedure and responsibility",
+      "paraphrase": "Leizi organizes work by priority and deadline, often completing it herself while explaining the standards she expects from others.",
+      "sourceRefs": [
+        "narrative.Leizi.dialogue"
+      ]
+    },
+    {
+      "context": "Justice and the law",
+      "paraphrase": "She believes justice depends on people speaking up and institutions enforcing the law, rather than treating legal offices as ends in themselves.",
+      "sourceRefs": [
+        "narrative.Leizi.dialogue"
+      ]
+    },
+    {
+      "context": "Secrets and investigation",
+      "paraphrase": "Leizi remains determined to uncover the histories of Rhodes Island's operators, including Blaze, and views the exchange of information as fair.",
+      "sourceRefs": [
+        "narrative.Leizi.dialogue"
+      ]
+    },
+    {
+      "context": "Professional composure",
+      "paraphrase": "Although strict and analytical, Leizi can become flustered by small mishaps and tries to restore her composure before continuing her work.",
+      "sourceRefs": [
+        "narrative.Leizi.dialogue"
+      ]
+    }
+  ]
+}

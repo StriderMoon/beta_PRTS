@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_1033_swire2",
+    "fileNo": "LM22",
+    "codeName": "Swire the Elegant Wit",
+    "realName": "Beatrix Schwire",
+    "DateofBirth": "July 1st",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Merchant",
+    "Trait": "Has reduced Redeployment Time, but DP Cost is not refunded upon retreating; While deployed, 3 DP are consumed every 3 seconds (automatically retreats without sufficient DP)",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "163 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_308_swire",
+    "release": {
+      "global": {
+        "event": "So Long, Adele",
+        "date": "2024-01-16"
+      },
+      "China": {
+        "event": "So Long, Adele",
+        "date": "2023-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2360,
+    "ATK": 810,
+    "DEF": 457,
+    "RES": 0,
+    "redeploymentTime": 25,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Cash Claps Calamity"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Big Spendthrift"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Big Spendthrift",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "While a skill is active, gains 1 Coin each time DP is consumed by this unit's Trait (can be spent through skills)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "While a skill is active, gains 1 Coin each time DP is consumed by this unit's Trait (can be spent through skills), and +3% ATK (stacks up to 5 times)",
+            "While a skill is active, gains 1 Coin each time DP is consumed by this unit's Trait (can be spent through skills), and +3% ATK (stacks up to 6 (+1) times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: SP gained 1; Trait sp 1; ATK +4%; Max stack cnt 8",
+            "Effect values: SP gained 1; Trait sp 1; ATK +4%; Max stack cnt 9"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cash Claps Calamity",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Upon receiving lethal damage, as long as enough DP is available, consumes 5 DP to restore this unit's HP to 70%; the cost of this Talent doubles every time it is activated",
+            "Upon receiving lethal damage, as long as enough DP is available, consumes 5 DP to restore this unit's HP to 80% (+10%); the cost of this Talent doubles every time it is activated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Loyalty and Generosity",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: Attack heal scale 55%; SP gained 2; Attack sp -1"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: Attack heal scale 80%; SP gained 3; Attack sp -1"
+        }
+      ]
+    },
+    {
+      "name": "\"Courtesy Gift\"",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: SP gained 4; ATK damage scale 170%; Slow duration 2 s; Attack sp -1"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: SP gained 5; ATK damage scale 200%; Slow duration 2 s; Attack sp -1"
+        }
+      ]
+    },
+    {
+      "name": "Lavish and Prodigal",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "duration": "∞",
+          "effect": "Effect values: ATK damage scale 120%; Force 0; SP gained 10"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "duration": "∞",
+          "effect": "Effect values: ATK damage scale 150%; Force 1; SP gained 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    },
+    {
+      "name": "Investment Solicitations",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, provides an additional 4% order acquisition efficiency for every order limit increase provided by all other Operators assigned to that Trading Post",
+      "buffId": "trade_ord_spd_variable[000]"
+    }
+  ]
+}

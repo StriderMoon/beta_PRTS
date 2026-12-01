@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_376_therex",
+    "fileNo": "RCX4",
+    "codeName": "THRM-EX",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Does not attack and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "Robot"
+    ],
+    "gender": "Male",
+    "race": null,
+    "Height": "160 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Average",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-12-30"
+      },
+      "China": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1443,
+    "ATK": 260,
+    "DEF": 443,
+    "RES": 50,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 0,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Delayed Detonation 1 becomes Delayed Detonation 2"
+    },
+    {
+      "rank": 3,
+      "effect": "Delayed Detonation 2 becomes Delayed Detonation 3"
+    },
+    {
+      "rank": 4,
+      "effect": "Delayed Detonation 3 becomes Delayed Detonation 4"
+    },
+    {
+      "rank": 5,
+      "effect": "Delayed Detonation 4 becomes Delayed Detonation 5"
+    },
+    {
+      "rank": 6,
+      "effect": "Delayed Detonation 5 becomes Delayed Detonation 6"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Delayed Detonation 1",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 300% ATK Physical damage in 8 nearby tiles, applies 15% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delayed Detonation 2",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 320% ATK Physical damage in 8 nearby tiles, applies 18% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delayed Detonation 3",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 340% ATK Physical damage in 8 nearby tiles, applies 21% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delayed Detonation 4",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 360% ATK Physical damage in 8 nearby tiles, applies 24% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delayed Detonation 5",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 380% ATK Physical damage in 8 nearby tiles, applies 27% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delayed Detonation 6",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "3s after deployment, deals 400% ATK Physical damage in 8 nearby tiles, applies 30% Fragile for 8s, then retreats."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Backup Energy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[000]"
+    },
+    {
+      "name": "Enthusiasm",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Power Plant, reduces the Morale consumed each hour by -0.52",
+      "buffId": "power_rec_spd&cost[000]"
+    }
+  ]
+}

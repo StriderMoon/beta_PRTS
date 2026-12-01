@@ -1,0 +1,35 @@
+{
+  "operator": "Vigil",
+  "story": [
+    {
+      "title": "Leontuzzo Bellone",
+      "summary": "Leontuzzo is the only son of Bernardo Bellone and the heir to a Siracusan mafia power structure he later rejects.",
+      "sourceRefs": [
+        "narrative.Vigil.story"
+      ]
+    },
+    {
+      "title": "Mayor of Nuova Volsinii",
+      "summary": "After the Bellone family's disbandment, Vigil becomes mayor of the first Siracusan city free from mafia influence and works with Penance and Texas.",
+      "sourceRefs": [
+        "narrative.Vigil.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A political plan",
+      "paraphrase": "Vigil insists on meaningful work and expects the Doctor to present a plan worth his time.",
+      "sourceRefs": [
+        "narrative.Vigil.dialogue"
+      ]
+    },
+    {
+      "context": "Siracusan order",
+      "paraphrase": "He compares famiglie to wolves tearing prey apart and describes official order as civilization's refined form of that struggle.",
+      "sourceRefs": [
+        "narrative.Vigil.dialogue"
+      ]
+    }
+  ]
+}

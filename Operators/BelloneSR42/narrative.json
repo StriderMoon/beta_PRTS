@@ -1,0 +1,35 @@
+{
+  "operator": "Bellone",
+  "story": [
+    {
+      "title": "Demetri Certaldo",
+      "summary": "Bellone is Demetri Certaldo Bellone, the Bellone don raised alongside Leontuzzo.",
+      "sourceRefs": [
+        "narrative.Bellone.story"
+      ]
+    },
+    {
+      "title": "Il Siracusano",
+      "summary": "Demetri manages Bellone interests through Volsinii and confronts Lavinia and Leontuzzo's plans for Nuova Volsinii.",
+      "sourceRefs": [
+        "narrative.Bellone.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Famiglie",
+      "paraphrase": "Bellone says Nuova Volsinii has no famiglie, though corporations and mafia are often structurally similar.",
+      "sourceRefs": [
+        "narrative.Bellone.dialogue"
+      ]
+    },
+    {
+      "context": "A Don's training",
+      "paraphrase": "He recalls carrying intelligence bags and teaching Leontuzzo business and fighting.",
+      "sourceRefs": [
+        "narrative.Bellone.dialogue"
+      ]
+    }
+  ]
+}

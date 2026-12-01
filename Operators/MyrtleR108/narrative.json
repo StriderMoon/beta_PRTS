@@ -1,0 +1,56 @@
+{
+  "operator": "Myrtle",
+  "story": [
+    {
+      "title": "A Durin joins Rhodes Island",
+      "summary": "Myrtle arrived at Rhodes Island unexpectedly after Durin found her and brought her back to the landship. Though she had lived underground and was unfamiliar with many things on the surface, her lively attitude and interest in people quickly made her a reliable operator.",
+      "sourceRefs": [
+        "narrative.Myrtle.story"
+      ]
+    },
+    {
+      "title": "A capable field leader",
+      "summary": "Myrtle's cheerful manner should not be mistaken for inexperience: she has a talent for command and works to encourage and support the operators around her. Her mission-report guidance shows her trying to make the landship's practical routines easier for everyone.",
+      "sourceRefs": [
+        "narrative.Myrtle.story"
+      ]
+    },
+    {
+      "title": "Curiosity about the surface",
+      "summary": "As one of the few Durin operators living above ground, Myrtle is eager to explore Rhodes Island, learn how its machines work, and try its food. She takes pride in her homeland and hopes to share it with the Doctor when she is ready.",
+      "sourceRefs": [
+        "narrative.Myrtle.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Confidence and leadership",
+      "paraphrase": "Myrtle insists that her small stature does not make her a child and is proud of the respect she earned back home.",
+      "sourceRefs": [
+        "narrative.Myrtle.dialogue"
+      ]
+    },
+    {
+      "context": "The banner and golden apple",
+      "paraphrase": "She explains that her banner came from home and that her golden apple is a familiar, well-loved object there.",
+      "sourceRefs": [
+        "narrative.Myrtle.dialogue"
+      ]
+    },
+    {
+      "context": "Life on the surface",
+      "paraphrase": "Myrtle is curious about Rhodes Island's machines, food, and daily life, while still needing time to adjust to the surface.",
+      "sourceRefs": [
+        "narrative.Myrtle.dialogue"
+      ]
+    },
+    {
+      "context": "Her people and home",
+      "paraphrase": "She is fond of her Durin homeland and offers to take the Doctor there, though she wants to choose the right time for the journey.",
+      "sourceRefs": [
+        "narrative.Myrtle.dialogue"
+      ]
+    }
+  ]
+}

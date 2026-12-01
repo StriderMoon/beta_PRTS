@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_466_qanik",
+    "fileNo": "SI03",
+    "codeName": "Qanipalaat",
+    "realName": null,
+    "DateofBirth": "December 12th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Vulpo",
+    "Height": "169 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1500,
+    "ATK": 625,
+    "DEF": 119,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Tundra Survival"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tundra Survival",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Inflicts 10% Arts Fragility on all Aerial units within range",
+            "Inflicts 12% (+2%) Arts Fragility|nolink=true on all Aerial units within range"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Inflicts 20% Arts Fragility|nolink=true on all Aerial units within range",
+            "Inflicts 22% (+2%) Arts Fragility|nolink=true on all Aerial units within range"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Frigid Wind",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "30",
+          "effect": "ASPD +60, prioritizes attacking Aerial enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ASPD +90, prioritizes attacking Aerial enemies"
+        }
+      ]
+    },
+    {
+      "name": "Falling Snow",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "7",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "7",
+          "effect": "Effect values: Max target 2; Interval 0.5 s; Trigger atk scale 60%; Critical damage scale 230%; Levitate duration 7"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "7",
+          "effect": "Effect values: Max target 2; Interval 0.5 s; Trigger atk scale 75%; Critical damage scale 300%; Levitate duration 7"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rescue Team - External Contact",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%",
+      "buffId": "hire_spd_cost&clue[001]"
+    },
+    {
+      "name": "Rescue Team - Preserve Strength",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +35% , and for every recruit slot (excluding initial slot), Morale consumed per hour -0.1",
+      "buffId": "hire_spd_cost&clue[000]"
+    }
+  ]
+}

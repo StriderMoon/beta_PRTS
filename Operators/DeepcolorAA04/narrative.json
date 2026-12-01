@@ -1,0 +1,21 @@
+{
+  "operator": "Deepcolor",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Deepcolor's background is uncertain. Her own account describes a Columbia upbringing, formal art studies, and later work in design, while Rhodes Island records caution that some details do not align with independent information. She is nevertheless recognized for skill with Originium Arts and battlefield coordination.",
+      "sourceRefs": [
+        "narrative.Deepcolor.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Art, identity, and trust conversations",
+      "paraphrase": "Deepcolor speaks in surreal artistic images and is both fascinated by and uneasy about her works and abilities. Though she worries about being misunderstood, she gradually invites the Doctor into her creative world and shares more of how she sees it.",
+      "sourceRefs": [
+        "narrative.Deepcolor.dialogue"
+      ]
+    }
+  ]
+}

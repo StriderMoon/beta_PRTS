@@ -1,0 +1,21 @@
+{
+  "operator": "Istina",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Istina was a middle-school student in Chernobog who wrote about Originium Arts and developed strong control-type Arts. After the city's catastrophe, she joined Rhodes Island, where she contributes intelligence and data analysis alongside field support. Her experience with the Ursus student group informs her views on survival and home.",
+      "sourceRefs": [
+        "narrative.Istina.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Books, Chernobog, and trust conversations",
+      "paraphrase": "Istina speaks thoughtfully about the students' survival and the loss of their former home. She finds safety and comfort in Rhodes Island's library, and shares her interest in mystery fiction, politics, and sociology.",
+      "sourceRefs": [
+        "narrative.Istina.dialogue"
+      ]
+    }
+  ]
+}

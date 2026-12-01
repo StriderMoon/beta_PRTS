@@ -1,0 +1,35 @@
+{
+  "operator": "Degenbrecher",
+  "story": [
+    {
+      "title": "The Black Knight",
+      "summary": "Degenbrecher grew up in Leithanien, won three Kazimierz Majors, and became known as the Black Knight.",
+      "sourceRefs": [
+        "narrative.Degenbrecher.story"
+      ]
+    },
+    {
+      "title": "Silverash's bodyguard",
+      "summary": "Enciodes Silverash hired Degenbrecher after Kazimierzian capitalists targeted her. She became a member of Karlan Trade and a highly skilled bodyguard.",
+      "sourceRefs": [
+        "narrative.Degenbrecher.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Karlan Trade",
+      "paraphrase": "Degenbrecher makes clear that she is assisting Rhodes Island but is not Enciodes's messenger.",
+      "sourceRefs": [
+        "narrative.Degenbrecher.dialogue"
+      ]
+    },
+    {
+      "context": "Copying scripture",
+      "paraphrase": "She copied Pramanix's scripture as an exercise and found that it helped her relax.",
+      "sourceRefs": [
+        "narrative.Degenbrecher.dialogue"
+      ]
+    }
+  ]
+}

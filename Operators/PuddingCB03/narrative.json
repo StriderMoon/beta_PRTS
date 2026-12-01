@@ -1,0 +1,35 @@
+{
+  "operator": "Pudding",
+  "story": [
+    {
+      "title": "A Columbian electrical engineer",
+      "summary": "Pudding contracted Oripathy while investigating in the countryside and came to Rhodes Island for treatment and work. She quickly joined Engineering and became an assistant to Closure.",
+      "sourceRefs": [
+        "narrative.Pudding.story"
+      ]
+    },
+    {
+      "title": "A childhood friend",
+      "summary": "Pudding moved with her family from Aegir to Columbia and was lonely at school, so her mother gave her a stuffed companion named Pillow.",
+      "sourceRefs": [
+        "narrative.Pudding.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Overtime in Engineering",
+      "paraphrase": "Pudding asks to share the Doctor's desk and proposes that they finish their work together.",
+      "sourceRefs": [
+        "narrative.Pudding.dialogue"
+      ]
+    },
+    {
+      "context": "The sound of electricity",
+      "paraphrase": "She explains that the crackle of currents has soothed her since childhood.",
+      "sourceRefs": [
+        "narrative.Pudding.dialogue"
+      ]
+    }
+  ]
+}

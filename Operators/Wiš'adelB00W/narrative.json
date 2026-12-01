@@ -1,0 +1,84 @@
+{
+  "operator": "Wiš'adel",
+  "story": [
+    {
+      "title": "Reunion and Chernobog",
+      "summary": "W's clashes with Rhodes Island during the Chernobog crisis conceal a separate vendetta against Kazdel's Military Commission. Her path intersects with the fates of Misha, Skullshatterer, and Talulah; after surviving a near-fatal confrontation, she helps Rhodes Island stop Chernobog and later leaves to pursue her own course as a mercenary.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    },
+    {
+      "title": "Babel, Theresa, and a new name",
+      "summary": "W's loyalty to Babel and her attachment to Theresa shape her pursuit of revenge after Theresa's death. Years later, following the events in Londinium, Theresa gives her the name Wiš'adel, associated with a hope for a home in Kazdel. Wiš'adel becomes a leading figure in the country's postwar future and works with Rhodes Island as a strategic partner.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    },
+    {
+      "title": "Archive File 1: the revenant's weapon",
+      "summary": "Rhodes Island's engineers discover that Wiš'adel's destructive new launcher is connected to an ancient Sarkaz revenant. Tests reveal that the revenant's Arts and Wiš'adel's explosives can cause damage far beyond what the limited materials should allow, leaving Engineering unsure how to safely manage the weapon.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    },
+    {
+      "title": "Archive Files 2-3: plans and leadership",
+      "summary": "A notebook found by Security contains numerous practical schemes for striking Theresis and the Military Commission, alongside precautions intended to protect the Doctor. Other observations portray Wiš'adel as more deliberate than her reckless reputation suggests: she channels her hatred into calculated plans and gives younger mercenaries a reason to keep moving toward a future for Kazdel.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    },
+    {
+      "title": "Archive File 4: a message to Kazdel",
+      "summary": "Near the end of the war, Wiš'adel broadcasts a call for Sarkaz soldiers to stop following the Military Commission and return home. The message helps preserve people needed to rebuild Kazdel and becomes part of the groundwork for the new Babel government's later cooperation with other countries.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    },
+    {
+      "title": "Promotion Record: the Kazdel sunrise",
+      "summary": "The record traces how Wiš'adel used darkness first as protection and later as cover for her hunts, while explosions became her way of confronting it. In peacetime, she keeps returning to a modest shop before dawn and quietly greets the sunrise over her homeland.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The name Wiš'adel and the future of Kazdel",
+      "paraphrase": "She insists that the name Theresa chose for her is personal, not another mercenary codename, and connects it to the possibility of a home for the Sarkaz. Her remarks mix ambition for Kazdel with her familiar irreverence.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.dialogue"
+      ]
+    },
+    {
+      "context": "Theresa, Amiya, and the Doctor",
+      "paraphrase": "Her conversations reveal grief and resentment tied to Theresa, skepticism toward Amiya's leadership, and a habit of testing the Doctor with threats and questions about the past. Beneath the hostility, she acknowledges the Doctor's candor and chooses to keep working alongside them.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.dialogue"
+      ]
+    },
+    {
+      "context": "Ines, Hoederer, and the revenant",
+      "paraphrase": "She jokes about her former comrades' plans and regularly complains about the ancient revenant sharing her weapon, while still relying on its abilities. Their exchanges show how her mercenary circle remains important to her.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.dialogue"
+      ]
+    },
+    {
+      "context": "Squad leadership and combat",
+      "paraphrase": "Wiš'adel takes charge without seeking approval, treats explosives as her signature solution, and taunts opponents throughout an operation. Her bravado also gives way to practical warnings when the Doctor is in immediate danger.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.dialogue"
+      ]
+    },
+    {
+      "context": "Results, daily life, and celebrations",
+      "paraphrase": "Her reactions to victories and setbacks turn quickly from sarcasm to thoughts of the ongoing Originium crisis and returning to Kazdel. Facility remarks, holidays, and birthday exchanges blend dark humor with memories of Babel and a guarded wish to celebrate safely with the Doctor again.",
+      "sourceRefs": [
+        "narrative.Wiš'adel.dialogue"
+      ]
+    }
+  ]
+}

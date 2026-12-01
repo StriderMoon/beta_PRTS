@@ -1,0 +1,56 @@
+{
+  "operator": "Suzuran",
+  "story": [
+    {
+      "title": "Lisa's family and Rhodes Island",
+      "summary": "Lisa is the daughter of a Higashinese shrine priest and Ingrid Venezia, formerly associated with a Siracusan family. After contracting Oripathy in a targeted attack, she was entrusted to Rhodes Island for treatment and education. She later trained under Kal'tsit and became the field operator Suzuran, determined to help others despite her young age.",
+      "sourceRefs": [
+        "narrative.Suzuran.story"
+      ]
+    },
+    {
+      "title": "Twilight of Wolumonde",
+      "summary": "Suzuran uses her Arts and gentle presence to support people in the aftermath of the Wolumonde crisis. Her compassion helps her connect with others even when they are overwhelmed by fear and grief.",
+      "sourceRefs": [
+        "narrative.Suzuran.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Suzuran brings a storybook to a gathering with Shamare, Mousse, and Popukar and shares the Yanese legend of Dusk Beauty and a Higashinese festival tale. The stories let the operators share traditions from their different homelands.",
+      "sourceRefs": [
+        "narrative.Suzuran.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Her nine tails",
+      "paraphrase": "Suzuran is still trying to understand why she has more tails than other Vulpo and feels unsure whom she can ask about her unusual lineage.",
+      "sourceRefs": [
+        "narrative.Suzuran.dialogue"
+      ]
+    },
+    {
+      "context": "Kindness and consideration",
+      "paraphrase": "She is grateful for how people treat her and tries not to ask for too much, even when she could use additional support.",
+      "sourceRefs": [
+        "narrative.Suzuran.dialogue"
+      ]
+    },
+    {
+      "context": "Helping the Doctor",
+      "paraphrase": "Suzuran offers to help with work and approaches the Doctor with a gentle, earnest manner.",
+      "sourceRefs": [
+        "narrative.Suzuran.dialogue"
+      ]
+    },
+    {
+      "context": "Growing into her role",
+      "paraphrase": "Although she is young, Suzuran wants to become useful to Rhodes Island and to bring comfort to the people around her.",
+      "sourceRefs": [
+        "narrative.Suzuran.dialogue"
+      ]
+    }
+  ]
+}

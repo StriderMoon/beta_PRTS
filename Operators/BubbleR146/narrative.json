@@ -1,0 +1,56 @@
+{
+  "operator": "Bubble",
+  "story": [
+    {
+      "title": "A young warrior from Sargon",
+      "summary": "Bubble is a young girl from a Sargonian warrior tribe whose father sent her to Rhodes Island for Oripathy treatment, describing it as training so she would not be discouraged. She serves as a defender and is known for her energetic, reckless approach to combat.",
+      "sourceRefs": [
+        "narrative.Bubble.story"
+      ]
+    },
+    {
+      "title": "Popukar: Funtime",
+      "summary": "Bubble watches a show with Popukar and talks about the future, imagining herself becoming a great warrior after returning to her tribe. Her excitement and childish enthusiasm are evident even while she is still learning self-control.",
+      "sourceRefs": [
+        "narrative.Bubble.story"
+      ]
+    },
+    {
+      "title": "Learning at Rhodes Island",
+      "summary": "Although Bubble can be a troublemaker, her time at Rhodes Island gives her a chance to train, meet friends, and learn how to be a more capable warrior.",
+      "sourceRefs": [
+        "narrative.Bubble.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A future warrior",
+      "paraphrase": "Bubble imagines growing much larger and becoming strong enough to trample the bad guys.",
+      "sourceRefs": [
+        "narrative.Bubble.dialogue"
+      ]
+    },
+    {
+      "context": "Curiosity and mischief",
+      "paraphrase": "She is curious about what the Doctor keeps in their desk and can be tempted to investigate things she should leave alone.",
+      "sourceRefs": [
+        "narrative.Bubble.dialogue"
+      ]
+    },
+    {
+      "context": "Following the rules",
+      "paraphrase": "Bubble apologizes when she is caught running in the halls and promises to behave better.",
+      "sourceRefs": [
+        "narrative.Bubble.dialogue"
+      ]
+    },
+    {
+      "context": "Admiring Gavial",
+      "paraphrase": "She looks up to Gavial and wants to become a strong warrior like the people she admires.",
+      "sourceRefs": [
+        "narrative.Bubble.dialogue"
+      ]
+    }
+  ]
+}

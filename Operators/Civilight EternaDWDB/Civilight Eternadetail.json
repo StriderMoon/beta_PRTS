@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_4134_cetsyr",
+    "fileNo": "DWDB",
+    "codeName": "Civilight Eterna",
+    "realName": "DWDB-221E",
+    "DateofBirth": "July 11th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Bard",
+    "Trait": "Does not attack but continuously restores the HP of all allies within range (the HP restored per second is equal to 10% of self ATK). Self is unaffected by Inspiration",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "165 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Undisclosed",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-10-31"
+      },
+      "China": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1628,
+    "ATK": 369,
+    "DEF": 226,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves The Echo of Kings"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dust of the Past",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 3; Range radius 1.15; Cooldown 6; Dynamic spd 30; Talent duration 6; Attack trait mul 1.2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 3; Range radius 1.15; Cooldown 6; Dynamic spd 30; Talent duration 6; Attack trait mul 1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Echo of Kings",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all allied units take 10% less damage from [Sarkaz] enemies.",
+            "When deployed, all allied units take 15% (+5%) less damage from [Sarkaz] enemies."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "The Past Lingering",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,75",
+          "duration": "∞",
+          "effect": "Trait effect increases to 28% and Particle generation speed is increased. Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,65",
+          "duration": "∞",
+          "effect": "Trait effect increases to 35% and Particle generation speed is increased. Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "The Future Elusive",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "35",
+          "effect": "Effect values: Extra cnt 6; Outside radius 2; Attack atk 80%; ATK damage scale 260%; Unmoveable duration 3; Dynamic spd 0.9"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "35",
+          "effect": "Effect values: Extra cnt 6; Outside radius 2; Attack atk 100%; ATK damage scale 275%; Unmoveable duration 3.5; Dynamic spd 0.9"
+        }
+      ]
+    },
+    {
+      "name": "The Present Reconstructed",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "35,70",
+          "duration": "30",
+          "effect": "Effect values: Attack atk to hp recovery ratio 75%; Max HP +80%; Attack cetsyr s 3[cal hp ratio].interval 2; Attack cetsyr s 3[collect hp ratio].interval 2"
+        },
+        {
+          "level": "M3",
+          "sp": "35,55",
+          "duration": "30",
+          "effect": "Effect values: Attack atk to hp recovery ratio 90%; Max HP +100%; Attack cetsyr s 3[cal hp ratio].interval 2; Attack cetsyr s 3[collect hp ratio].interval 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "King's Legacy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center with Amiya, self and Amiya's Morale recovered per hour +0.05.",
+      "buffId": "control_mp_cost_double[000]"
+    },
+    {
+      "name": "'Unfinished Story'",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center with Amiya, self and Amiya's Morale recovered per hour +0.1.",
+      "buffId": "control_mp_cost_double[001]"
+    }
+  ]
+}

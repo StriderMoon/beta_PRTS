@@ -1,0 +1,159 @@
+{
+  "profile": {
+    "InternalName": "char_4019_ncdeer",
+    "fileNo": "YD09",
+    "codeName": "Nine-Colored Deer",
+    "realName": null,
+    "DateofBirth": "December 8th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Abjurer",
+    "Trait": "Deals Arts damage; When skill is active, attacks instead restore the HP of allies (heal amount is equal to 75% of ATK)",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "172 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Display of Auspices",
+        "date": "2022-07-14"
+      },
+      "China": {
+        "event": "Display of Auspices",
+        "date": "2022-01-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1685,
+    "ATK": 443,
+    "DEF": 179,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ethereal Incandescent Clouds",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Apply 8% Sanctuary effect to allies within range with less than 40% HP"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Apply 14% Sanctuary|nolink=true effect to allies within range with less than 40% HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Apply 20% Sanctuary|nolink=true effect to allies within range with less than 40% HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fortune Bringer of the Mortal Realm",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "25",
+          "effect": "ATK +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "12,30",
+          "duration": "25",
+          "effect": "ATK +60%"
+        }
+      ]
+    },
+    {
+      "name": "Return to the Immortal Mountain",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "5–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "28,40",
+          "duration": "15",
+          "effect": "ASPD +35 and gain 40% ranged Physical resist. HP ratio required to activate this unit's Talent is increased to 100%"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "20",
+          "effect": "ASPD +50 and gain 70% ranged Physical resist. HP ratio required to activate this unit's Talent is increased to 100%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Causality",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop, a byproduct is guaranteed when 40 points of Causality are accumulated",
+      "buffId": "workshop_formula_bonus1[000]"
+    },
+    {
+      "name": "Karma",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop, a byproduct is guaranteed when 80 points of Karma are accumulated",
+      "buffId": "workshop_formula_bonus2[000]"
+    }
+  ]
+}

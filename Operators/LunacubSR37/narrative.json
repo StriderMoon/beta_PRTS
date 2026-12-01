@@ -1,0 +1,35 @@
+{
+  "operator": "Lunacub",
+  "story": [
+    {
+      "title": "Agnese's Fang",
+      "summary": "Lunacub is a Lupo huntress and the Fang of Agnese, one of Siracusa's Signori dei Lupi. She has to eliminate rival Fangs in an ancient hunger game.",
+      "sourceRefs": [
+        "narrative.Lunacub.story"
+      ]
+    },
+    {
+      "title": "Il Siracusano",
+      "summary": "After failing to eliminate Bernardo Bellone, Lunacub and Agnese meet Rhodes Island. Lunacub later fights Projekt Red and survives Nuova Volsinii.",
+      "sourceRefs": [
+        "narrative.Lunacub.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Danger awareness",
+      "paraphrase": "Lunacub distrusts the enclosed corridors of Rhodes Island and insists that danger must be watched for from every direction.",
+      "sourceRefs": [
+        "narrative.Lunacub.dialogue"
+      ]
+    },
+    {
+      "context": "Wilds and cities",
+      "paraphrase": "She asks how city dwellers survive without hunting or finding food in the wilderness.",
+      "sourceRefs": [
+        "narrative.Lunacub.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "operator": "Adnachiel",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Adnachiel is a Laterano freelancer who joins Rhodes Island's A4 reserve team after excelling in assessments. Colleagues describe him as observant, quick to learn practical skills, and considerate. He spends spare time learning equipment maintenance and uses a personally modified crossbow because he has not completed Laterano's firearms agreement.",
+      "sourceRefs": [
+        "narrative.Adnachiel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, talk, and trust conversations",
+      "paraphrase": "He offers practical help, chats warmly about his A4 teammates, and shares his interests in technical work, handmade desserts, and his unusual halo. His more personal remarks express growing comfort standing beside the Doctor.",
+      "sourceRefs": [
+        "narrative.Adnachiel.dialogue"
+      ]
+    }
+  ]
+}

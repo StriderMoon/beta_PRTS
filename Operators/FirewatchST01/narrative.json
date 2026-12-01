@@ -1,0 +1,21 @@
+{
+  "operator": "Firewatch",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Firewatch has an uncertain past and years of experience in guerrilla and asymmetric fighting near the Kazimierz-Ursus border. After her clan and hometown were destroyed, she joined Rhodes Island's sniper group, carrying grief and a continuing determination to identify those responsible.",
+      "sourceRefs": [
+        "narrative.Firewatch.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Vigilance, loss, and trust conversations",
+      "paraphrase": "Firewatch remains alert to threats around the Doctor and speaks of seeking justice for her lost community. Her memories of Meteorite and her concern for the Doctor reveal grief beneath her guarded, mission-focused demeanor.",
+      "sourceRefs": [
+        "narrative.Firewatch.dialogue"
+      ]
+    }
+  ]
+}

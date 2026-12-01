@@ -1,0 +1,35 @@
+{
+  "operator": "Nine-Colored Deer",
+  "story": [
+    {
+      "title": "A benevolent mountain doctor",
+      "summary": "The Nine-Colored Deer is an ageless Elafia who once lived in a remote Yanese mountain and treated villagers with traditional herbs. After a Catastrophe and dwindling supplies, rumor turned the villagers against her.",
+      "sourceRefs": [
+        "narrative.Nine-Colored Deer.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "After shutting herself away, she meets Rhodes Island personnel while gathering herbs and joins to study modern medicine. She becomes a capable medical contributor and appears to share a mysterious connection with Dusk.",
+      "sourceRefs": [
+        "narrative.Nine-Colored Deer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A calming workspace",
+      "paraphrase": "She says Rhodes Island feels like her mountain forest and invites the Doctor to visit when not busy.",
+      "sourceRefs": [
+        "narrative.Nine-Colored Deer.dialogue"
+      ]
+    },
+    {
+      "context": "Modern herbal medicine",
+      "paraphrase": "She admires Myrrh's processed herbal pills and asks to learn the technique.",
+      "sourceRefs": [
+        "narrative.Nine-Colored Deer.dialogue"
+      ]
+    }
+  ]
+}

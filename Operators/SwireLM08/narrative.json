@@ -1,0 +1,56 @@
+{
+  "operator": "Swire",
+  "story": [
+    {
+      "title": "A socialite joins the Guard Department",
+      "summary": "Beatrix Schwire was saved by the Lungmen Guard Department after being kidnapped, inspiring her to join the force despite her family's wealth and influence. She works alongside Ch'en and Hoshiguma, using a flail and a loudspeaker-equipped drone to coordinate officers.",
+      "sourceRefs": [
+        "narrative.Swire.story"
+      ]
+    },
+    {
+      "title": "Taking responsibility in Lungmen",
+      "summary": "After Ch'en resigns during the Chernobog-Lungmen crisis, Swire is left to handle the fallout and the threats facing the city. Though stressed and sleep-deprived, she resolves to take a leading role in the Guard Department and continues to value her difficult colleagues.",
+      "sourceRefs": [
+        "narrative.Swire.story"
+      ]
+    },
+    {
+      "title": "Service beyond the family business",
+      "summary": "Swire believes Lungmen needs both effective public security and a healthy economy. Her time at Rhodes Island and work with the Guard Department let her put her business knowledge and tactical command skills toward the city's safety.",
+      "sourceRefs": [
+        "narrative.Swire.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Lungmen and Rhodes Island",
+      "paraphrase": "Swire defends Rhodes Island against people who dismiss it and compares its operators' sacrifices to the work of Lungmen's police.",
+      "sourceRefs": [
+        "narrative.Swire.dialogue"
+      ]
+    },
+    {
+      "context": "Ambition and responsibility",
+      "paraphrase": "She wants to improve Lungmen's public services and security while still recognizing the importance of business and finance. She works hard to prepare herself for leadership.",
+      "sourceRefs": [
+        "narrative.Swire.dialogue"
+      ]
+    },
+    {
+      "context": "Ch'en and Hoshiguma",
+      "paraphrase": "Swire complains about Ch'en's harshness and Hoshiguma's teasing, yet their shared history and her efforts to support them show that the rivalry is mixed with affection.",
+      "sourceRefs": [
+        "narrative.Swire.dialogue"
+      ]
+    },
+    {
+      "context": "Daily work and comfort",
+      "paraphrase": "Even when discussing redesigning the office or ordering coffee, Swire approaches ordinary details with the same energetic attention she gives to work.",
+      "sourceRefs": [
+        "narrative.Swire.dialogue"
+      ]
+    }
+  ]
+}

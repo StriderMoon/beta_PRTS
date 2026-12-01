@@ -1,0 +1,184 @@
+{
+  "profile": {
+    "InternalName": "char_157_dagda",
+    "fileNo": "GG04",
+    "codeName": "Dagda",
+    "realName": "Isabelle Montague",
+    "DateofBirth": "July 9th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "155 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Glasgow Gang"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Glasgow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Return to Mist",
+        "date": "2023-04-27"
+      },
+      "China": {
+        "event": "Return to Mist",
+        "date": "2022-10-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2506,
+    "ATK": 574,
+    "DEF": 310,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Gang Spirit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Prob 0.3; ATK damage scale 130%; Atk up max value 1.9; Atk up each time 0.05"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Prob 0.3; ATK damage scale 150%; Atk up max value 2.4; Atk up each time 0.05"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Knight's Honor",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "In [Return to Mist], HP +20%, and each attack restores HP equal to 20% of damage dealt"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Counter Technique",
+      "activation": "auto",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next time Physical damage would be taken, reduce it by 50%, and the ATK of the next attack is increased to 180%"
+        },
+        {
+          "level": "M3",
+          "sp": "3,4",
+          "effect": "The next time Physical damage would be taken, reduce it by 60%, and the ATK of the next attack is increased to 210%"
+        }
+      ]
+    },
+    {
+      "name": "Search and Destroy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "15",
+          "effect": "ATK +28%, attacks hit twice; Talent activation rate increased toname=skill 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "15",
+          "effect": "ATK +35%, attacks hit twice; Talent activation rate increased toname=skill 60%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession3[150]"
+    },
+    {
+      "name": "Combat Techniques: Fighter",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[151]"
+    }
+  ]
+}

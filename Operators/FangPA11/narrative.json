@@ -1,0 +1,21 @@
+{
+  "operator": "Fang",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Fang leads Reserve Team A1 and previously served with a Columbian garrison alongside Beagle and Kroos. At Rhodes Island she works to keep the team coordinated and dependable, balancing her own combat ability with responsibility for her friends and subordinates.",
+      "sourceRefs": [
+        "narrative.Fang.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Team leadership and trust conversations",
+      "paraphrase": "Fang takes her leadership duties seriously, checks on teammates, and seeks guidance to improve the team's training. She values A1 as her home and expresses a strong commitment to protecting its members and Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Fang.dialogue"
+      ]
+    }
+  ]
+}

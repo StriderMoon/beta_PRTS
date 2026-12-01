@@ -1,0 +1,28 @@
+{
+  "operator": "Humus",
+  "story": [
+    {
+      "title": "Humus",
+      "summary": "Humus supervises a disposal plant in the Columbian wilderness and joins Rhodes Island for Oripathy treatment and waste-management work.",
+      "sourceRefs": [
+        "narrative.Humus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Reusing scraps",
+      "paraphrase": "Humus builds cookers, heaters, TV parts, and sickles from scavenged equipment.",
+      "sourceRefs": [
+        "narrative.Humus.dialogue"
+      ]
+    },
+    {
+      "context": "Pioneer life",
+      "paraphrase": "He contrasts fixed waste-management work with the freedom of Pioneer teams.",
+      "sourceRefs": [
+        "narrative.Humus.dialogue"
+      ]
+    }
+  ]
+}

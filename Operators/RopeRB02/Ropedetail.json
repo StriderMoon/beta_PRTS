@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_236_rope",
+    "fileNo": "RB02",
+    "codeName": "Rope",
+    "realName": null,
+    "DateofBirth": "April 4th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Hookmaster",
+    "Trait": "Can Shift enemies by using skillsCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "155 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Lungmen",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1720,
+    "ATK": 728,
+    "DEF": 325,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +22"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Auditory Training"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Auditory Training",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Obtains 15% Physical Dodge",
+            "Obtains 19% (+4%) Physical Dodge"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Obtains 30% Physical Dodge",
+            "Obtains 34% (+4%) Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Hook Shot",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack deals 160% of ATK Physical damage to its target and drags it towards this unit moderately"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack deals 190% of ATK Physical damage to its target and drags it towards this unit greatly"
+        }
+      ]
+    },
+    {
+      "name": "Double Hook",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,19",
+          "effect": "The next attack deals 180% of ATK Physical damage to up to 2 target and drags them towards this unit moderately"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "effect": "The next attack deals 225% of ATK Physical damage to up to 2 target and drags them towards this unit greatly"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[020]"
+    },
+    {
+      "name": "Negotiation",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order limit +5 and Morale consumed per hour -0.25",
+      "buffId": "trade_ord_limit&cost[000]"
+    }
+  ]
+}

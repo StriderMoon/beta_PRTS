@@ -1,0 +1,35 @@
+{
+  "operator": "Ling",
+  "story": [
+    {
+      "title": "Ling, the poet of Sui",
+      "summary": "Ling is the third eldest proxy of Sui and a poetic Feranmut who can reshape dreams, space, and time. She is also an old military strategist who protected Yumen for nearly a century.",
+      "sourceRefs": [
+        "narrative.Ling.story"
+      ]
+    },
+    {
+      "title": "Ling: From a Long Dream Woken",
+      "summary": "Ling travels through dreams and listens to ordinary people's hopes. She uses wine, poetry, and strategy to guide Nian and Dusk without fully submitting to Sui's plans.",
+      "sourceRefs": [
+        "narrative.Ling.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sui and poetry",
+      "paraphrase": "Ling speaks of Sui and Nian with detached affection, emphasizing that love for wine and the world matters more than a scholarly explanation of their nature.",
+      "sourceRefs": [
+        "narrative.Ling.dialogue"
+      ]
+    },
+    {
+      "context": "A dreamlike reunion",
+      "paraphrase": "She tells the Doctor to remain themselves and not imitate an imagined past.",
+      "sourceRefs": [
+        "narrative.Ling.dialogue"
+      ]
+    }
+  ]
+}

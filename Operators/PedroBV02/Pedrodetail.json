@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_4234_pedro",
+    "fileNo": "BV02",
+    "codeName": "Pedro",
+    "realName": null,
+    "DateofBirth": "October 12th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Supportive Ranger",
+    "Trait": "Can use Triggered Effects to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "163 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal/Average",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Bolívar Diagnosed",
+        "date": "2026-07-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1580,
+    "ATK": 765,
+    "DEF": 210,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 225,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Guerrilla Tactics"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Guerrilla Tactics",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When there are at least 2 allies in attack range, ATK +5%",
+            "When there are at least 2 allies in attack range, ATK 7% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there are at least 2 allies in attack range, ATK +10%",
+            "When there are at least 2 allies in attack range, ATK +12% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Marking Shot",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Effect values: Max target 2; ATK damage scale 120%; Debuff atk scale 180%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Effect values: Max target 2; ATK damage scale 135%; Debuff atk scale 220%"
+        }
+      ]
+    },
+    {
+      "name": "Alternate Evacuation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,28",
+          "effect": "Effect values: ATK damage scale 180%; Duration 8; Taunt level -1; Max target 3; HP restored 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "19,22",
+          "effect": "Effect values: ATK damage scale 210%; Duration 8; Taunt level -1; Max target 3; HP restored 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Supporter Specialization alpha",
+      "condition": "Base",
+      "effect": "Training Room: specialization training speed +30%.",
+      "buffId": "train_spd&profession3[190]"
+    },
+    {
+      "name": "Practical Skills: Guerrilla",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%; +45%.",
+      "buffId": "train_spd&profession3[191]"
+    }
+  ]
+}

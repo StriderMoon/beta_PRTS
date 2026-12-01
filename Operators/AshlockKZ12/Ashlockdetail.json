@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_431_ashlok",
+    "fileNo": "KZ12",
+    "codeName": "Ashlock",
+    "realName": "Greynuty Kaliska",
+    "DateofBirth": "March 20th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Fortress",
+    "Trait": "When not blocking enemies, prioritizes dealing ranged AoE Physical damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "164 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Pinus Sylvestris Knightclub"
+    ],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Pinus Sylvestris"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Pinus Sylvestris (event)",
+        "date": "2022-04-14"
+      },
+      "China": {
+        "event": "Pinus Sylvestris (event)",
+        "date": "2021-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3207,
+    "ATK": 865,
+    "DEF": 541,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 27,
+    "block": 3,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Bombardment Studies"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bombardment Studies",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%. If the four adjacent tiles are ground tiles, ATK +8% instead",
+            "ATK +6% (+2%). If the four adjacent tiles are ground tiles, ATK +10% (+2%) instead"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +8%. If the four adjacent tiles are ground tiles, ATK +16% instead",
+            "ATK +10% (+2%). If the four adjacent tiles are ground tiles, ATK +18% (+2%) instead"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Focused Bombardment",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "duration": "10",
+          "effect": "Cannot block enemies and only carry out ranged attacks. Attack Interval reduces, ATK +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,18",
+          "duration": "10",
+          "effect": "Cannot block enemies and only carry out ranged attacks. Attack Interval reduces significantly, ATK +55%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pinus Sylvestris α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[002]"
+    },
+    {
+      "name": "Pinus Sylvestris β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[012]"
+    }
+  ]
+}

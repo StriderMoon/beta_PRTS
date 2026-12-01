@@ -1,0 +1,56 @@
+{
+  "operator": "Folinic",
+  "story": [
+    {
+      "title": "Louisa and the Sarcophagus researchers",
+      "summary": "Louisa, known as Folinic, is the daughter of Astrov and Lillia, researchers involved in the Chernobog Sarcophagus project. After her parents were lost in the political turmoil surrounding their work, Kal'tsit arranged for her to be adopted in Chernobog. Folinic later joined Rhodes Island following the Chernobog crisis and trained to become a combat medic.",
+      "sourceRefs": [
+        "narrative.Folinic.story"
+      ]
+    },
+    {
+      "title": "A demanding medical operator",
+      "summary": "Folinic serves Rhodes Island's Medical Department and is strict about the responsibilities of both patients and operators. She combines treatment with combat readiness, using medical reagents that can also be adapted into toxins when she needs to defend herself.",
+      "sourceRefs": [
+        "narrative.Folinic.story"
+      ]
+    },
+    {
+      "title": "Phantom: Cooperation",
+      "summary": "When she discovers that Phantom has hidden his injuries, Folinic insists on registering and examining him. She brings medical equipment to treat him immediately, while firmly warning him not to use his Arts during the examination.",
+      "sourceRefs": [
+        "narrative.Folinic.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assessing the Doctor's health",
+      "paraphrase": "Folinic evaluates the Doctor's surroundings and asks about physical discomfort, approaching each concern as a medical issue to investigate.",
+      "sourceRefs": [
+        "narrative.Folinic.dialogue"
+      ]
+    },
+    {
+      "context": "Exercise and prevention",
+      "paraphrase": "She recommends regular exercise for common complaints and expects the Doctor to take her medical advice seriously.",
+      "sourceRefs": [
+        "narrative.Folinic.dialogue"
+      ]
+    },
+    {
+      "context": "Medical Department routine",
+      "paraphrase": "Folinic describes the routine work of the Medical Department, including meetings, examinations, and keeping up with operators' health.",
+      "sourceRefs": [
+        "narrative.Folinic.dialogue"
+      ]
+    },
+    {
+      "context": "Following Kal'tsit's example",
+      "paraphrase": "She is serious about her duties and hopes to develop into a doctor worthy of the standards Kal'tsit set for her.",
+      "sourceRefs": [
+        "narrative.Folinic.dialogue"
+      ]
+    }
+  ]
+}

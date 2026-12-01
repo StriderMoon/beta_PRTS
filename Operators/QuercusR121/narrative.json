@@ -1,0 +1,35 @@
+{
+  "operator": "Quercus",
+  "story": [
+    {
+      "title": "The Druid of Gododdin",
+      "summary": "Quercus is a former Victorian soldier who joined Rhodes Island to save lives and gather intelligence. She is also a healer in Gododdin and the proprietor of the Green Spark.",
+      "sourceRefs": [
+        "narrative.Quercus.story"
+      ]
+    },
+    {
+      "title": "A Light Spark in Darkness",
+      "summary": "Quercus and Goldenglow become caught in a conspiracy targeting Caladon's Infected community. Quercus recruits Susie to Rhodes Island after the Green Spark is destroyed.",
+      "sourceRefs": [
+        "narrative.Quercus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An experienced assistant",
+      "paraphrase": "Quercus recalls helping her mother treat people as a child and offers practical assistance to the Doctor.",
+      "sourceRefs": [
+        "narrative.Quercus.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island",
+      "paraphrase": "She welcomes new operators and thinks about how the growing community resists death and hopelessness.",
+      "sourceRefs": [
+        "narrative.Quercus.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_492_quercu",
+    "fileNo": "R121",
+    "codeName": "Quercus",
+    "realName": null,
+    "DateofBirth": "December 22nd",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Abjurer",
+    "Trait": "Deals Arts damage; When skill is active, attacks instead restore the HP of allies (heal amount is equal to 75% of ATK)",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "174 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Light Spark in Darkness",
+        "date": "2022-08-18"
+      },
+      "China": {
+        "event": "A Light Spark in Darkness",
+        "date": "2022-02-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1680,
+    "ATK": 463,
+    "DEF": 172,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": null,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Forest Sanctuary"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Forest Sanctuary",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Apply 8% Sanctuary effect to allies within range with more than 70% HP",
+            "Apply 10% (+2%) Sanctuary|nolink=true effect to allies within range with more than 70% HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Apply 14% Sanctuary|nolink=true effect to allies within range with more than 70% HP",
+            "Apply 16% (+2%) Sanctuary|nolink=true effect to allies within range with more than 70% HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Earth's Benevolence",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,46",
+          "duration": "∞",
+          "effect": "ATK +30% Unlimited duration, can manually deactivate skill"
+        },
+        {
+          "level": "M3",
+          "sp": "0,40",
+          "duration": "∞",
+          "effect": "ATK +40% Unlimited duration, can manually deactivate skill"
+        }
+      ]
+    },
+    {
+      "name": "Echo of Life",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "13–17",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "13,28",
+          "duration": "15",
+          "effect": "ASPD +45, restores 1 SP to the ally being healed"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "17",
+          "effect": "ASPD +60, restores 1 SP to the ally being healed"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sound of the Wind",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, the likelihood of obtaining Glasgow clues is increased (working time improves the likelihood)",
+      "buffId": "meet_team[070]"
+    },
+    {
+      "name": "Information Collation",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, every time that a non-Glasgow clue is collected, the likelihood of obtaining Glasgow clues is increased (working time improves the likelihood)",
+      "buffId": "meet_flag[070]"
+    }
+  ]
+}

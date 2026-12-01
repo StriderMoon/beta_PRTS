@@ -1,0 +1,35 @@
+{
+  "operator": "Jessica the Liberated",
+  "story": [
+    {
+      "title": "Jessica Brynley",
+      "summary": "Jessica is a nervous but capable Blacksteel operative who left her wealthy family expectations to prove herself.",
+      "sourceRefs": [
+        "narrative.Jessica the Liberated.story"
+      ]
+    },
+    {
+      "title": "The Liberated",
+      "summary": "At Davistown, Jessica becomes more independent and joins the heist against the bank schemes that have harmed the community.",
+      "sourceRefs": [
+        "narrative.Jessica the Liberated.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Desk work",
+      "paraphrase": "Jessica admits that office work is difficult for her and that she has made little progress sorting files.",
+      "sourceRefs": [
+        "narrative.Jessica the Liberated.dialogue"
+      ]
+    },
+    {
+      "context": "Franka and Liskarm",
+      "paraphrase": "She asks whether she can serve on missions with Franka and Liskarm after meeting them again.",
+      "sourceRefs": [
+        "narrative.Jessica the Liberated.dialogue"
+      ]
+    }
+  ]
+}

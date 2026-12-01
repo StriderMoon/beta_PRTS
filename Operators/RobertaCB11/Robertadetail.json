@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_484_robrta",
+    "fileNo": "CB11",
+    "codeName": "Roberta",
+    "realName": "Roberta Baker",
+    "DateofBirth": "May 10th",
+    "rarity": 4,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Anaty",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stormwatch",
+        "date": "2022-03-17"
+      },
+      "China": {
+        "event": "Stormwatch",
+        "date": "2021-09-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2470,
+    "ATK": 535,
+    "DEF": 415,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 35,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Modeler Debugging"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Modeler Debugging",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Carries 2 Modelers (max 3 deployed at once). Modelers grant DEF +10% and 1 Shield to the melee unit ahead (lasts for 15 seconds, DEF increase does not stack)",
+            "Carries 2 Modelers (max 3 deployed at once). Modelers grant DEF +13% (+3%) and 1 Shield|nolink=true to the melee unit ahead (lasts for 15 seconds, DEF increase does not stack)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Carries 3 Modelers (max 3 deployed at once). Modelers grant DEF +20% and 1 Shield|nolink=true to the melee unit ahead (lasts for 25 seconds, DEF increase does not stack)",
+            "Carries 3 Modelers (max 3 deployed at once). Modelers grant DEF +23% (+3%) and 1 Shield|nolink=true to the melee unit ahead (lasts for 25 seconds, DEF increase does not stack)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Carries 3 Modelers (max 3 deployed at once). Modelers grant DEF +30% and 2 Shield|Shields|nolink=true to the melee unit ahead (lasts for 25 seconds, DEF increase does not stack)",
+            "Effect values: Cnt 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Siracusan-Style Makeup",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +35%, DEF +35%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "35",
+          "effect": "ATK +50%, DEF +50%"
+        }
+      ]
+    },
+    {
+      "name": "Full Auto Modeler",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "Stops attacking; Block +1, DEF +50%; When the skill ends, obtain 1 Modeler"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "25",
+          "effect": "Stops attacking; Block +1, DEF +80%; When the skill ends, obtain 1 Modeler"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Engineering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[200]"
+    },
+    {
+      "name": "Standardization β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    }
+  ]
+}

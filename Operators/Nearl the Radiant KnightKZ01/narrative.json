@@ -1,0 +1,35 @@
+{
+  "operator": "Nearl the Radiant Knight",
+  "story": [
+    {
+      "title": "Margaret Nearl",
+      "summary": "Margaret Nearl is the Radiant Knight, granddaughter of Kazimierz national hero Kirill Nearl. After being exiled, she joined the Followers and Rhodes Island and later returned to help Maria and the Infected.",
+      "sourceRefs": [
+        "narrative.Nearl the Radiant Knight.story"
+      ]
+    },
+    {
+      "title": "Near Light",
+      "summary": "Nearl defeats the Blood Knight and restores public support for the Infected. She later remains in Kawalerielki to help quell unrest and improve conditions for marginalized people.",
+      "sourceRefs": [
+        "narrative.Nearl the Radiant Knight.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Kazimierz and Rhodes Island",
+      "paraphrase": "Nearl says she can only let down her guard at Rhodes Island, while Kazimierz remains divided between commerce and its knightly ideals.",
+      "sourceRefs": [
+        "narrative.Nearl the Radiant Knight.dialogue"
+      ]
+    },
+    {
+      "context": "Glad to return",
+      "paraphrase": "She tells the Doctor that being at their side again is reassuring and wishes that the light remain with them.",
+      "sourceRefs": [
+        "narrative.Nearl the Radiant Knight.dialogue"
+      ]
+    }
+  ]
+}

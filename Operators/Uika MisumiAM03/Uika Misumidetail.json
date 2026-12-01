@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4184_dolris",
+    "fileNo": "AM03",
+    "codeName": "Uika Misumi",
+    "realName": "Misumi Hatsune",
+    "DateofBirth": "June 26th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Bard",
+    "Trait": "Does not attack but continuously restores the HP of all allies within range (the HP restored per second is equal to 10% of self ATK). Self is unaffected by Inspiration.",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "Ave Mujica"
+    ],
+    "faction": [
+      "Ave Mujica"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Somniloquium Serenum",
+        "date": "2026-02-10"
+      },
+      "China": {
+        "event": "Somniloquium Serenum",
+        "date": "2025-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1410,
+    "ATK": 309,
+    "DEF": 253,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 7,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mask of Lies"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mask of Lies",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Attack heal cd 5; Attack heal scale 0.15",
+            "Effect values: Attack heal cd 5; Attack heal scale 0.2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Attack heal cd 4; Attack heal scale 0.2",
+            "Effect values: Attack heal cd 4; Attack heal scale 0.25"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Attack heal cd 4; Attack heal scale 0.3",
+            "Effect values: Attack heal cd 4; Attack heal scale 0.35"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Do Not Fear Sorrow",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Fever +2 whenever healing an Ave Mujica member"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Normal cnt 3; ATK damage scale 15%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Normal cnt 5; ATK damage scale 30%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cogito Ergo",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "23,40",
+          "duration": "30",
+          "effect": "Effect values: Attack atk 40%; Attack def 0.4; Attack heal value s1 80"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "30",
+          "effect": "Effect values: Attack atk 55%; Attack def 0.55; Attack heal value s1 100"
+        }
+      ]
+    },
+    {
+      "name": "Paeniteo Ergo",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "12",
+          "effect": "Effect values: Attack atk 90%; Interval 0.3 s; ATK damage scale 80%; Attack heal scale 20%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "12",
+          "effect": "Effect values: Attack atk 100%; Interval 0.3 s; ATK damage scale 100%; Attack heal scale 25%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Idol's Aura",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, for every Operator in the Dormitories, Passion +1.",
+      "buffId": "control_dorm_bd[000]"
+    },
+    {
+      "name": "Resonant Bond",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Operators in Dormitories recover +0.05 Morale per hour (Only the strongest effect of this type takes place); when assigned to the Control Center with Sakiko Togawa, Morale consumed per hour by Sakiko Togawa +0.1",
+      "buffId": "control_dorm_rec2[000]"
+    }
+  ]
+}

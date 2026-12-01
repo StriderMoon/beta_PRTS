@@ -1,0 +1,35 @@
+{
+  "operator": "Lappland the Decadenza",
+  "story": [
+    {
+      "title": "Lappland",
+      "summary": "Lappland the Decadenza is Lappland in a new Siracusan phase of her life.",
+      "sourceRefs": [
+        "narrative.Lappland the Decadenza.story"
+      ]
+    },
+    {
+      "title": "Il Siracusano",
+      "summary": "Lappland embraces Nuova Volsinii's new customs and remains obsessed with Texas and Siracusan tradition.",
+      "sourceRefs": [
+        "narrative.Lappland the Decadenza.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Tailored lives",
+      "paraphrase": "Lappland says Siracusans mask up for formal occasions and that every job needs a good tailor.",
+      "sourceRefs": [
+        "narrative.Lappland the Decadenza.dialogue"
+      ]
+    },
+    {
+      "context": "Nuova Volsinii",
+      "paraphrase": "She watches the city's old power holders lose their seats as new opportunities rush in.",
+      "sourceRefs": [
+        "narrative.Lappland the Decadenza.dialogue"
+      ]
+    }
+  ]
+}

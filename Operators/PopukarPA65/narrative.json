@@ -1,0 +1,63 @@
+{
+  "operator": "Popukar",
+  "story": [
+    {
+      "title": "The founding of Reserve Team A6",
+      "summary": "Popukar worries that A6's arguments mean the team is falling apart. With Orchid's help, she sees the squad make peace and learns that their care for one another matters more than their disagreements.",
+      "sourceRefs": [
+        "narrative.Popukar.story"
+      ]
+    },
+    {
+      "title": "Stories of Afternoon",
+      "summary": "Popukar tells Orchid about her lonely life before Rhodes Island and is puzzled by the kindness she receives from the older operators. She grows attached to A6, listens closely to her teammates' pasts, and wants the group to stay together like a family.",
+      "sourceRefs": [
+        "narrative.Popukar.story"
+      ]
+    },
+    {
+      "title": "Funtime and a hero's medal",
+      "summary": "Stories with Bubble and the other young operators reveal Popukar's gaps in memory and the unusual power linked to her infection. In another account, she discovers Spot's old comic and helps him open up to A6, affirming how much she admires her teammates.",
+      "sourceRefs": [
+        "narrative.Popukar.story"
+      ]
+    },
+    {
+      "title": "Before Rhodes Island",
+      "summary": "Popukar was exploited as a child laborer at a lumberyard before Kal'tsit brought her to Rhodes Island for treatment. Though she failed the operator examination, her strength and sincere nature earned her a place in A6, where she found a supportive home.",
+      "sourceRefs": [
+        "narrative.Popukar.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A6 as a family",
+      "paraphrase": "Popukar hopes her teammates will stop fighting and remain together. She notices their moods, wants to help them reconcile, and feels happiest when the squad gets along.",
+      "sourceRefs": [
+        "narrative.Popukar.dialogue"
+      ]
+    },
+    {
+      "context": "Memory and unusual strength",
+      "paraphrase": "She is confused by occasional lapses in memory and by the strength she can display when she loses control. She wants to use that power to protect the people she cares about.",
+      "sourceRefs": [
+        "narrative.Popukar.dialogue"
+      ]
+    },
+    {
+      "context": "Care for the Doctor",
+      "paraphrase": "Popukar offers tea and comfort when the Doctor seems tired, and she enjoys the reassurance of having the Doctor nearby.",
+      "sourceRefs": [
+        "narrative.Popukar.dialogue"
+      ]
+    },
+    {
+      "context": "Chainsaw and field work",
+      "paraphrase": "She is still learning how to handle her chainsaw and battlefield strength safely. Her lines mix earnest concern for others with a child's uncertainty about tactics and responsibility.",
+      "sourceRefs": [
+        "narrative.Popukar.dialogue"
+      ]
+    }
+  ]
+}

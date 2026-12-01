@@ -1,0 +1,151 @@
+{
+  "profile": {
+    "InternalName": "char_278_orchid",
+    "fileNo": "PA61",
+    "codeName": "Orchid",
+    "realName": null,
+    "DateofBirth": "January 15th",
+    "rarity": 3,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "164 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Showed physical sign of Originium, infection confirmed.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [
+      "Reserve Team A6"
+    ],
+    "faction": [
+      "Op Reserve A6",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 935,
+    "ATK": 378,
+    "DEF": 83,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +19"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Casting Speed Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +5"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +9"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,45",
+          "duration": "25",
+          "effect": "ATK +25%; ASPD +25"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Psychology",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +40%",
+      "buffId": "hire_spd[020]"
+    },
+    {
+      "name": "Supply Management",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +25% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[010]"
+    }
+  ]
+}

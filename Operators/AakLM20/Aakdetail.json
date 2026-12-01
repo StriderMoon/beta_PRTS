@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_225_haak",
+    "fileNo": "LM20",
+    "codeName": "Aak",
+    "realName": null,
+    "DateofBirth": "March 25th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Geek",
+    "Trait": "Continually loses HP over time",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "161 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [
+      "Lee's Detective Agency"
+    ],
+    "faction": [
+      "Lee's Detective Agency"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ancient Forge",
+        "date": "2020-07-29"
+      },
+      "China": {
+        "event": "Ancient Forge",
+        "date": "2020-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2034,
+    "ATK": 703,
+    "DEF": 152,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +150"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Pharmaceutical Diffusion"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Drug Cocktail Administration",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: HP restored 13%; ATK damage scale 130%; Slow duration 1 s; Stun duration 0.6 s"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: HP restored 14%; ATK damage scale 140%; Slow duration 1.2 s; Stun duration 0.8 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: HP restored 15%; ATK damage scale 150%; Slow duration 1.4 s; Stun duration 1 s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pharmaceutical Diffusion",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases healing effects on this unit by 20%",
+            "Increases healing effects on this unit by 25% (+5%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Rapid Fire",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,30",
+          "duration": "26",
+          "effect": "ASPD +70"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ASPD +100"
+        }
+      ]
+    },
+    {
+      "name": "Type-γ Stimpack",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,34",
+          "duration": "30",
+          "effect": "Effect values: Max HP +50%; DEF +50%; Damage per hit 500"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "30",
+          "effect": "Effect values: Max HP +80%; DEF +80%; Damage per hit 500"
+        }
+      ]
+    },
+    {
+      "name": "Durian-Flavored Stimpack",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "27,41",
+          "duration": "20",
+          "effect": "Effect values: ATK +35%; ASPD 35; Damage per hit 500"
+        },
+        {
+          "level": "M3",
+          "sp": "30,35",
+          "duration": "20",
+          "effect": "Effect values: ATK +50%; ASPD 50; Damage per hit 500"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Neuroticism",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases the likelihood of obtaining Clues corresponding to the factions of Operators assigned to the Reception Room, but also increases the Morale consumption of Operators assigned to the Control Center by +1.5",
+      "buffId": "control_clue_cost[000]"
+    },
+    {
+      "name": "Surgical Precision",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Medic Operators' Specialization training speed +60%",
+      "buffId": "train_spd&profession[170]"
+    }
+  ]
+}

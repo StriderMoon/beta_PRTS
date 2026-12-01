@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_415_flint",
+    "fileNo": "SG06",
+    "codeName": "Flint",
+    "realName": "Kemar",
+    "DateofBirth": "September 17th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "144 cm",
+    "combatExperience": "15 years (Self-reported)",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Great Chief Returns",
+        "date": "2021-02-25"
+      },
+      "China": {
+        "event": "The Great Chief Returns",
+        "date": "2020-08-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2495,
+    "ATK": 545,
+    "DEF": 334,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Featherweight"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Featherweight",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals 20% more damage to enemies that are not blocked by this unit",
+            "Deals 25% (+5%) more damage to enemies that are not blocked by this unit"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals 40% more damage to enemies that are not blocked by this unit",
+            "Deals 45% (+5%) more damage to enemies that are not blocked by this unit"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Relentless",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 190%, pushes the target towards the attack direction slightly|with a force of 0 and Slow|Slows|nolink=true the target for 1 second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 230%, pushes the target towards the attack direction slightly|with a force of 0 and Slow|Slows|nolink=true the target for 1 second"
+        }
+      ]
+    },
+    {
+      "name": "Display of Might",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,35",
+          "duration": "20",
+          "effect": "Cannot block enemies, ATK +40%, ASPD +40. Each attack Slow|Slows|nolink=true the target for 0.3 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "20",
+          "effect": "Cannot block enemies, ATK +55%, ASPD +55. Each attack Slow|Slows|nolink=true the target for 0.3 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[020]"
+    },
+    {
+      "name": "Austerity",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[220]"
+    }
+  ]
+}

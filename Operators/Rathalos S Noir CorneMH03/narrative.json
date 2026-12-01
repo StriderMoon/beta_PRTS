@@ -1,0 +1,28 @@
+{
+  "operator": "Rathalos S Noir Corne",
+  "story": [
+    {
+      "title": "Rathalos S Noir Corne",
+      "summary": "Rathalos S Noir Corne is the Monster Hunter-themed version of Noir Corne who joins Yato and the Terra Research Commission.",
+      "sourceRefs": [
+        "narrative.Rathalos S Noir Corne.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Field preparation",
+      "paraphrase": "Noir Corne learns to prepare food and equipment for hunting and says Yato is strict about packing.",
+      "sourceRefs": [
+        "narrative.Rathalos S Noir Corne.dialogue"
+      ]
+    },
+    {
+      "context": "Felyne gear",
+      "paraphrase": "He is amazed by the sturdy hunting armor and fire-focused techniques.",
+      "sourceRefs": [
+        "narrative.Rathalos S Noir Corne.dialogue"
+      ]
+    }
+  ]
+}

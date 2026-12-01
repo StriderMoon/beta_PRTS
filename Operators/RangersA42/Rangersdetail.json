@@ -1,0 +1,129 @@
+{
+  "profile": {
+    "InternalName": "char_503_rang",
+    "fileNo": "A42",
+    "codeName": "Rangers",
+    "realName": null,
+    "DateofBirth": "July 22nd",
+    "rarity": 2,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "Starter"
+    ],
+    "gender": "Male",
+    "race": "Savra",
+    "Height": "179 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Non-infected as confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 780,
+    "ATK": 269,
+    "DEF": 66,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 7,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ASPD +6"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +6"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -5 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Anti-Air Master",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases ATK to 150%|The description in-game states ATK +50%, which is incorrect when attacking aerial targets"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Personnel Management α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +20%",
+      "buffId": "hire_spd[000]"
+    },
+    {
+      "name": "Strong Despite Years",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 60%",
+      "buffId": "workshop_proc_probability[021]"
+    }
+  ]
+}

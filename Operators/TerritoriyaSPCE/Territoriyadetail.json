@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4246_dminon",
+    "fileNo": "SPCE",
+    "codeName": "Territoriya",
+    "realName": "Rankin",
+    "DateofBirth": "The earliest recorded sighting occurred on January 21st, 1102",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "Crowd-Control"
+    ],
+    "gender": "Undisclosed",
+    "race": "Undisclosed",
+    "Height": "192 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "■■",
+      "PhysicalResilience": "■■",
+      "TacticalAcumen": "Flawed",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Vremya, v Put'!",
+        "date": "2026-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1590,
+    "ATK": 927,
+    "DEF": 346,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves This Body as the Border"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Substantial Collapse",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "\"Dominion\" permeates this unit's Attack Range. Ground enemies within \"Dominion\" have ASPD -5 and take 10% of Territoriya's ATK as Arts damage every second."
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "\"Dominion\" permeates this unit's Attack Range. Ground enemies within \"Dominion\" have ASPD -10 and take 10% of Territoriya's ATK as Arts damage every second."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "\"Dominion\" permeates this unit's Attack Range. Ground enemies within \"Dominion\" have ASPD -15 and take 13% of Territoriya's ATK as Arts damage every second."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "This Body as the Border",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit retreats, deal 500% ATK as Arts Damage and apply Stun for 5 seconds to all enemies within \"Dominion\"; afterwards, all \"Dominion\" disappears.",
+            "When this unit retreats, deal 600% (+100%) ATK as Arts Damage and apply Stun|nolink=true for 5 seconds to all enemies within \"Dominion\"; afterwards, all \"Dominion\" disappears."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Halt",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "18,35",
+          "duration": "20",
+          "effect": "ASPD +70. Each enemy is Slow|slowed|nolink=true for 4 seconds the first time it steps onto \"Dominion\"."
+        },
+        {
+          "level": "M3",
+          "sp": "22,30",
+          "duration": "20",
+          "effect": "ASPD +80. Each enemy is Slow|slowed|nolink=true for 5 seconds the first time it steps onto \"Dominion\"."
+        }
+      ]
+    },
+    {
+      "name": "Put To The Sword",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "29,50",
+          "duration": "20",
+          "effect": "Effect values: ATK +55%; ASPD 30"
+        },
+        {
+          "level": "M3",
+          "sp": "35,45",
+          "duration": "20",
+          "effect": "Effect values: ATK +75%; ASPD 30"
+        }
+      ]
+    },
+    {
+      "name": "No Man's Land",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,51",
+          "duration": "36",
+          "effect": "Effect values: ATK +70%; Attack aoe atk scale 60%; ASPD 30; Attack cd 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "30,45",
+          "duration": "36",
+          "effect": "Effect values: ATK +100%; Attack aoe atk scale 80%; ASPD 40; Attack cd 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Unrestricted Recycling",
+      "condition": "Base",
+      "effect": "Recycling Room: material conversion efficiency +20%; Morale consumption -0.1/hour.",
+      "buffId": "recycle_spd&cost[100]"
+    },
+    {
+      "name": "Unrestricted Conversion",
+      "condition": "Elite 2",
+      "effect": "Recycling Room: material conversion efficiency +30%; Morale consumption -0.1/hour.",
+      "buffId": "recycle_spd&cost[110]"
+    }
+  ]
+}

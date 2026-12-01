@@ -1,0 +1,151 @@
+{
+  "profile": {
+    "InternalName": "char_122_beagle",
+    "fileNo": "PA14",
+    "codeName": "Beagle",
+    "realName": null,
+    "DateofBirth": "March 2nd",
+    "rarity": 3,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "154 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [
+      "Reserve Team A1"
+    ],
+    "faction": [
+      "Op Reserve A1",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2035,
+    "ATK": 295,
+    "DEF": 490,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "DEF Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +5%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +10%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "DEF Up α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,40",
+          "duration": "30",
+          "effect": "DEF +50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Warehouse Organization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +6 and productivity +10%",
+      "buffId": "manu_prod_spd&limit[000]"
+    },
+    {
+      "name": "Liveliness",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.2, +0.4/hour.",
+      "buffId": "dorm_rec_single&oneself[000]"
+    }
+  ]
+}

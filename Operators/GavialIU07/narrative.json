@@ -1,0 +1,21 @@
+{
+  "operator": "Gavial",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Gavial left her home in Acahualla after contracting Oripathy and eventually joined Rhodes Island. Despite exceptional physical and tactical ability, she chose to work as a combat medic, combining frontline strength with medical treatment and rehabilitation.",
+      "sourceRefs": [
+        "narrative.Gavial.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medical work, hometown, and trust conversations",
+      "paraphrase": "Gavial is direct and forceful about treatment, sometimes overlooking how intimidating she can seem to patients. She discusses her choice to become a doctor, misses her hometown, and recognizes a shared understanding with the Doctor.",
+      "sourceRefs": [
+        "narrative.Gavial.dialogue"
+      ]
+    }
+  ]
+}

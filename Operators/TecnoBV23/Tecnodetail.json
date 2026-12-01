@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_4164_tecno",
+    "fileNo": "BV23",
+    "codeName": "Tecno",
+    "realName": null,
+    "DateofBirth": "August 30th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Shaper",
+    "Trait": "Deals Arts Damage; Can create Summons by defeating enemies, and can attack enemies blocked by these Summons",
+    "position": "Ranged",
+    "tag": [
+      "Summon"
+    ],
+    "gender": "Female",
+    "race": "Durin",
+    "Height": "130 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2025-06-05"
+      },
+      "China": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2024-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1655,
+    "ATK": 519,
+    "DEF": 70,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": null,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Freestyle Puppetry",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "After defeating any ground enemy within range, a Puppet Dancer spawns where they fall (up to 2 at a time); Puppet Dancers deal Arts damage"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After defeating any ground enemy within range, a Puppet Dancer spawns where they fall (up to 3 at a time); Puppet Dancers deal Arts damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After defeating any ground enemy within range, a Puppet Dancer spawns where they fall (up to 5 at a time); Puppet Dancers deal Arts damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lockin'",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,28",
+          "duration": "25",
+          "effect": "ATK +40%, Puppet Dancer Block +1, Max HP +40%, DEF +90%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "ATK +50%, Puppet Dancer Block +1, Max HP +50%, DEF +100%"
+        }
+      ]
+    },
+    {
+      "name": "Poppin'",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,40",
+          "duration": "20",
+          "effect": "Effect values: ASPD 70; Tecno s 2[token][mode].attack speed 70"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "20",
+          "effect": "Effect values: ASPD 100; Tecno s 2[token][mode].attack speed 100"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Familiarity",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Crystal-type materials, all Morale costs -1",
+      "buffId": "workshop_formula_cost5[000]"
+    },
+    {
+      "name": "DIY Crystal",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Crystal-type materials, the byproduct chance is increased by 80%",
+      "buffId": "workshop_formula_device[070]"
+    }
+  ]
+}

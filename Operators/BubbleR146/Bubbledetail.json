@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_381_bubble",
+    "fileNo": "R146",
+    "codeName": "Bubble",
+    "realName": null,
+    "DateofBirth": "March 19th",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Cerato",
+    "Height": "135 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Maria Nearl",
+        "date": "2021-04-08"
+      },
+      "China": {
+        "event": "Maria Nearl",
+        "date": "2020-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3416,
+    "ATK": 370,
+    "DEF": 645,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 75
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Spiked Shield",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Enemies that attacked Bubble have their ATK reduced by 5% for 5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies that attacked Bubble have their ATK reduced by 8% for 5 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "DEF Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,38",
+          "duration": "35",
+          "effect": "DEF +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "35",
+          "effect": "DEF +80%"
+        }
+      ]
+    },
+    {
+      "name": "\"Beaten Up\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,49",
+          "duration": "25",
+          "effect": "Stops attacking; DEF +85% and increases the likelihood of being targeted by enemy attacks. When attacked, deals 40% DEF as Physical damage to the target"
+        },
+        {
+          "level": "M3",
+          "sp": "0,45",
+          "duration": "25",
+          "effect": "Stops attacking; DEF +125% and increases the likelihood of being targeted by enemy attacks. When attacked, deals 50% DEF as Physical damage to the target"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Hoarder",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[010]"
+    },
+    {
+      "name": "Bigger is Better!",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, increases the productivity of Operators in that Factory based upon their increased capacity limit. Operators with 16 or less increased capacity limit gain 1% productivity; Operators with greater than 16 increased capacity limit gain 3% productivity (This effect does not stack with Recycling and takes priority over it).",
+      "buffId": "manu_prod_spd_variable3[000]"
+    }
+  ]
+}

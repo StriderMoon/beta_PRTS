@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_4080_lin",
+    "fileNo": "LM21",
+    "codeName": "Lin",
+    "realName": null,
+    "DateofBirth": "November 9th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Phalanx",
+    "Trait": "Normally does not attack, but has greatly increased DEF and RES; When skill is active, attacks deal AoE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "166 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-07-28"
+      },
+      "China": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-01-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2048,
+    "ATK": 849,
+    "DEF": 242,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Shrouded Strength"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Foolproof Plan"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Foolproof Plan",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Value 150; ATK damage scale 60%; Stun duration 1 s; Interval 12 s",
+            "Effect values: Value 150; ATK damage scale 70%; Stun duration 1 s; Interval 12 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Value 200; ATK damage scale 100%; Stun duration 1 s; Interval 8 s",
+            "Effect values: Value 200; ATK damage scale 110%; Stun duration 1 s; Interval 8 s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shrouded Strength",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "50% chance to recover 1 SP when attacked",
+            "55% (+5%) chance to recover 1 SP when attacked"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Elegance",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Can switch between the original state and the following state: Attack interval slightly increased, ATK +40%, attacks Slow|slow the target for|nolink=true 0.9 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Can switch between the original state and the following state: Attack interval slightly increased, ATK +60%, attacks Slow|slow the target for|nolink=true 1 second"
+        }
+      ]
+    },
+    {
+      "name": "Shelter",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,35",
+          "duration": "25",
+          "effect": "ASPD +90, less likely to be attacked by enemies, all allies within attack range gain Talent 1 effect while skill is active"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "25",
+          "effect": "ASPD +130, less likely to be attacked by enemies, all allies within attack range gain Talent 1 effect while skill is active"
+        }
+      ]
+    },
+    {
+      "name": "Riving Lighttails",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "24–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,52",
+          "duration": "28",
+          "effect": "Effect values: ATK +160%; Talent scale 2.5"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "duration": "30",
+          "effect": "Effect values: ATK +200%; Talent scale 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Special Connection",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +20%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[111]"
+    },
+    {
+      "name": "Meritocracy",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, +10% HR contacting speed for every Recruit slot other than the initial slot",
+      "buffId": "hire_spd_cost&extra[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Ascalon",
+  "story": [
+    {
+      "title": "A Babel defector",
+      "summary": "Ascalon was a Kazdelian Military Commission officer who defected to Babel after ideological conflict and later directs Rhodes Island's S.W.E.E.P.",
+      "sourceRefs": [
+        "narrative.Ascalon.story"
+      ]
+    },
+    {
+      "title": "A vow to Theresa",
+      "summary": "Ascalon blames herself for Theresa's death and has stayed close to Kal'tsit ever since.",
+      "sourceRefs": [
+        "narrative.Ascalon.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A hidden schedule",
+      "paraphrase": "Ascalon swaps with another assistant and warns the Doctor that they will soon get used to her methods.",
+      "sourceRefs": [
+        "narrative.Ascalon.dialogue"
+      ]
+    },
+    {
+      "context": "S.W.E.E.P.",
+      "paraphrase": "She says S.W.E.E.P. takes care of work while other staff rest and refuses to explain the branch further.",
+      "sourceRefs": [
+        "narrative.Ascalon.dialogue"
+      ]
+    }
+  ]
+}

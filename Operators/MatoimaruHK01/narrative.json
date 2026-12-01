@@ -1,0 +1,49 @@
+{
+  "operator": "Matoimaru",
+  "story": [
+    {
+      "title": "Warrior, crafts, and self-control",
+      "summary": "Matoimaru is a powerful Oni warrior who recognizes that her strength and impulsiveness can cause problems. She takes up flower arrangement to build control and show others a gentler side, while her enthusiasm for sparring and soccer often turns into energetic group activities.",
+      "sourceRefs": [
+        "narrative.Matoimaru.story"
+      ]
+    },
+    {
+      "title": "Oni's Warrant",
+      "summary": "When a lottery scam targets her adoptive father, Matoimaru returns to her village and helps expose the fraud. She restrains the angry residents until the authorities arrive, then accepts her father's apology and promises to look after him, showing how she has grown beyond her earlier gullibility.",
+      "sourceRefs": [
+        "narrative.Matoimaru.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Hobbies, food, and Oni identity",
+      "paraphrase": "Matoimaru eagerly talks about martial arts, soccer, and flower arranging, offers the Doctor food, and pushes back against rumors about her people.",
+      "sourceRefs": [
+        "narrative.Matoimaru.dialogue"
+      ]
+    },
+    {
+      "context": "Strength and battlefield conduct",
+      "paraphrase": "She takes pride in her resilience and combat strength, while recognizing that she must learn to control her power and avoid damaging things or acting without a plan.",
+      "sourceRefs": [
+        "narrative.Matoimaru.dialogue"
+      ]
+    },
+    {
+      "context": "Trust in the Doctor",
+      "paraphrase": "Matoimaru admits that she has been deceived before and values the Doctor's guidance. She pledges loyalty because she believes the Doctor will not betray her, and promises to protect them when operations go badly.",
+      "sourceRefs": [
+        "narrative.Matoimaru.dialogue"
+      ]
+    },
+    {
+      "context": "Team life and celebrations",
+      "paraphrase": "She invites the crew to spar or play soccer, asks for help directing her strength, and marks special occasions with flowers or a team activity.",
+      "sourceRefs": [
+        "narrative.Matoimaru.dialogue"
+      ]
+    }
+  ]
+}

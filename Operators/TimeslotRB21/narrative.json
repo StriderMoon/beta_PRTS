@@ -1,0 +1,28 @@
+{
+  "operator": "Timeslot",
+  "story": [
+    {
+      "title": "Amelia the communications engineer",
+      "summary": "Timeslot is Amelia, formerly an engineering director at Vastcom Red Earh and now a Rhodes Island communications engineer and dessert-shop partner.",
+      "sourceRefs": [
+        "narrative.Timeslot.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Building trust",
+      "paraphrase": "Amelia is nervous around authority but slowly learns to trust Jacinta, Angelina, and the Doctor.",
+      "sourceRefs": [
+        "narrative.Timeslot.dialogue"
+      ]
+    },
+    {
+      "context": "Connecting the land",
+      "paraphrase": "She hopes to extend communication towers farther and make every place easier to reach.",
+      "sourceRefs": [
+        "narrative.Timeslot.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Virtuosa",
+  "story": [
+    {
+      "title": "Arturia Giallo",
+      "summary": "Arturia is Federico's cousin, a Sankta musician whose emotional Arts can awaken hidden desires and drive listeners to destruction.",
+      "sourceRefs": [
+        "narrative.Virtuosa.story"
+      ]
+    },
+    {
+      "title": "Prelude Suite",
+      "summary": "Virtuosa collaborates with Echoes of Herkunftshorn and seeks answers from the Witch King while evading the Lateran authorities.",
+      "sourceRefs": [
+        "narrative.Virtuosa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A music concert",
+      "paraphrase": "Virtuosa asks what emotional state Amiya would reveal if her music touched her.",
+      "sourceRefs": [
+        "narrative.Virtuosa.dialogue"
+      ]
+    },
+    {
+      "context": "Music and chaos",
+      "paraphrase": "She says music is not merely order but a flowing will that expresses selfhood.",
+      "sourceRefs": [
+        "narrative.Virtuosa.dialogue"
+      ]
+    }
+  ]
+}

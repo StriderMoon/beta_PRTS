@@ -1,0 +1,154 @@
+{
+  "profile": {
+    "InternalName": "char_281_popka",
+    "fileNo": "PA65",
+    "codeName": "Popukar",
+    "realName": null,
+    "DateofBirth": "July 2nd",
+    "rarity": 3,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "144 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Crystals visible on surface, infection confirmed.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rim Billiton",
+    "team": [
+      "Reserve Team A6"
+    ],
+    "faction": [
+      "Op Reserve A6",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1858,
+    "ATK": 495,
+    "DEF": 245,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves HP Up"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "HP Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +3%; ATK +3%",
+            "Max HP +5% (+2%); ATK +5% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +6%; ATK +6%",
+            "Max HP +8% (+2%); ATK +8% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,40",
+          "duration": "20",
+          "effect": "ATK +50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Trouble Maker",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +25% , capacity limit -12 , and Morale consumed per hour +0.25",
+      "buffId": "manu_prod_spd&limit&cost[010]"
+    },
+    {
+      "name": "Harmony",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.4, +0.2/hour.",
+      "buffId": "dorm_rec_single&oneself[020]"
+    }
+  ]
+}

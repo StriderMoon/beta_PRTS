@@ -1,0 +1,42 @@
+{
+  "operator": "Frost",
+  "story": [
+    {
+      "title": "Frost on Terra",
+      "summary": "Frost and the other Rainbow operators arrive on Terra after the Watchtower 33 incident. During their travels and cooperation with Rhodes Island, she remains pragmatic and observant, with particular interest in survival and mechanical engineering.",
+      "sourceRefs": [
+        "narrative.Frost.story"
+      ]
+    },
+    {
+      "title": "A hunter's approach",
+      "summary": "Frost uses her Welcome Mats and fieldcraft to protect allies and control the battlefield. After completing the Long Spring mission, she continues traveling with Team Rainbow as they search for a way back to Earth.",
+      "sourceRefs": [
+        "narrative.Frost.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Planning and organization",
+      "paraphrase": "Frost is practical and orderly, ready to help the Doctor review schedules, reports, and other work.",
+      "sourceRefs": [
+        "narrative.Frost.dialogue"
+      ]
+    },
+    {
+      "context": "Learning from the field",
+      "paraphrase": "She believes cooperation helps overcome obstacles and looks for interesting things beyond the city.",
+      "sourceRefs": [
+        "narrative.Frost.dialogue"
+      ]
+    },
+    {
+      "context": "Hunter and prey",
+      "paraphrase": "Frost regards the battlefield as a contest shaped by nature and circumstances, where the roles of hunter and hunted can change.",
+      "sourceRefs": [
+        "narrative.Frost.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "profile": {
+    "InternalName": "char_2023_ling",
+    "fileNo": "NM03",
+    "codeName": "Ling",
+    "realName": null,
+    "DateofBirth": "March 3rd",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Support",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "166 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Sui"
+    ],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Sui"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Invitation to Wine",
+        "date": "2022-07-29"
+      },
+      "China": {
+        "event": "Invitation to Wine",
+        "date": "2022-01-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1079,
+    "ATK": 473,
+    "DEF": 138,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves So is Writ, an Ode to Wine"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lantern Lit, Thy Dream Sought",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can use up to 3 Summons (max 3 deployed at once). Summons' effect changes based upon Skill"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can use up to 4 Summons (max 3 deployed at once). Summons' effect changes based upon Skill"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can use up to 5 Summons (max 3 deployed at once). Summons' effect changes based upon Skill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "So is Writ, an Ode to Wine",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When a summon is defeated/absorbed/retrieved, Ling gains +2 SP and ATK +2% (ATK increase stacks up to 5 times)",
+            "When a summon is defeated/absorbed/retrieved, Ling gains +3 (+1) SP and ATK +2% (ATK increase stacks up to 5 times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When a summon is defeated/absorbed/retrieved, Ling gains +3 SP and ATK +3% (ATK increase stacks up to 5 times)",
+            "When a summon is defeated/absorbed/retrieved, Ling gains +4 (+1) SP and ATK +3% (ATK increase stacks up to 5 times)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Sips of Wine",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "25",
+          "effect": "Effect values: ATK +38%; ASPD 38; Cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "25",
+          "effect": "Effect values: ATK +50%; ASPD 50; Cnt 1"
+        }
+      ]
+    },
+    {
+      "name": "Amidst Pleasant Melodies",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,16",
+          "effect": "Effect values: ATK damage scale 370%; Cnt 1; Ling s2 unmovable.duration 2.5; Value 2; HP restored 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "5,13",
+          "effect": "Effect values: ATK damage scale 450%; Cnt 1; Ling s2 unmovable.duration 3; Value 2; HP restored 50%"
+        }
+      ]
+    },
+    {
+      "name": "To Remain Oneself",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,45",
+          "duration": "30",
+          "effect": "Effect values: ATK +70%; DEF +60%; ATK damage scale 20%; Interval 0.5 s; Cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "15,40",
+          "duration": "30",
+          "effect": "Effect values: ATK +100%; DEF +100%; ATK damage scale 20%; Interval 0.5 s; Cnt 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Keep the Wine Flowing",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, remove any Morale reduction effects from Sui Operators assigned to the Control Center that affect themselves",
+      "buffId": "control_facCostReset[000]"
+    },
+    {
+      "name": "'Vast Mountains and Rivers'",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center and own Morale is above 12,Worldly Plight +15; When own Morale is below12, Perception Information +10 instead",
+      "buffId": "control_costToBD[000]"
+    }
+  ]
+}

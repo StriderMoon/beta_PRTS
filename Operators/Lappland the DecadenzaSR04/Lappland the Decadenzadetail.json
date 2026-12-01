@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_1038_whitw2",
+    "fileNo": "SR04",
+    "codeName": "Lappland the Decadenza",
+    "realName": null,
+    "DateofBirth": "November 11th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Mech-Accord",
+    "Trait": "Controls a Drone to deal Arts damage to an enemy; When the Drone continuously attacks the same enemy, its damage will increase (up to 110% of the operator's ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "162 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_140_whitew",
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1503,
+    "ATK": 342,
+    "DEF": 117,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Honor of Siracusa"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Alpha Wolf"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Alpha Wolf",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Interval 30 s; Scale 1.06; Attack silence duration 1",
+            "Effect values: Interval 26 s; Scale 1.06; Attack silence duration 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Interval 20 s; Scale 1.1; Attack silence duration 2",
+            "Effect values: Interval 16 s; Scale 1.1; Attack silence duration 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Honor of Siracusa",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all [Siracusa] Operators gain +5 Initial SP",
+            "When this unit is in the squad, all [Siracusa] Operators gain +6 (+1) Initial SP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lament of the Apathetic",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,12",
+          "effect": "Effect values: ATK +23%; Attack cnt 0"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "effect": "Effect values: ATK +35%; Attack cnt 0"
+        }
+      ]
+    },
+    {
+      "name": "Hurricane Chase",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12–22",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,28",
+          "duration": "18",
+          "effect": "Effect values: ATK +80%; Attack cnt 3; Attack prob 10%; Attack fear 1"
+        },
+        {
+          "level": "M3",
+          "sp": "18,28",
+          "duration": "22",
+          "effect": "Effect values: ATK +120%; Attack cnt 3; Attack prob 10%; Attack fear 1"
+        }
+      ]
+    },
+    {
+      "name": "Finale: Catastrofe",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "38,63",
+          "duration": "40",
+          "effect": "Effect values: ATK +60%; Attack cnt 2; Attack times 1.3; Attack move speed -40%; Attack magic atk scale 100%; Attack fear 2; Attack projectile move speed 1; Attack range radius 0.9; Attack projectile turn speed 5"
+        },
+        {
+          "level": "M3",
+          "sp": "38,54",
+          "duration": "40",
+          "effect": "Effect values: ATK +80%; Attack cnt 2; Attack times 1.3; Attack move speed -50%; Attack magic atk scale 120%; Attack fear 3; Attack projectile move speed 1; Attack range radius 0.9; Attack projectile turn speed 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Unrestrained Magnificence",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster and Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf[300]"
+    },
+    {
+      "name": "Siracusan Revelry",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +5% for each Siracusa Operator in the Base (excluding Assistants and Activity Room users, caps at 7 Operators)",
+      "buffId": "train_spd_tag[040]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Bison",
+  "story": [
+    {
+      "title": "A young logistics executive",
+      "summary": "Bison Pides is the son of MountainDash Logistics' CEO and has been trained to inherit the company. Despite his age, he handles messenger work and helps coordinate MountainDash's partnership with Penguin Logistics, learning to operate beyond the protection of his father.",
+      "sourceRefs": [
+        "narrative.Bison.story"
+      ]
+    },
+    {
+      "title": "Caught between rival forces",
+      "summary": "During the Sauin crisis, Bison finds himself amid a confrontation involving Penguin Logistics, Siracusan crime groups, and the Rat King. His training helps him defend himself and prove that he can contribute in dangerous situations rather than merely rely on his family's position.",
+      "sourceRefs": [
+        "narrative.Bison.story"
+      ]
+    },
+    {
+      "title": "Courier: Run Like the Wind",
+      "summary": "Bison reviews Courier's proposal for improving transport through the Terra Nullius region. He tries to persuade Courier to partner with MountainDash or establish a company, believing it could help develop the villages, while Courier ultimately chooses his own path.",
+      "sourceRefs": [
+        "narrative.Bison.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Logistics and leadership",
+      "paraphrase": "Bison is eager to help with practical tasks and company management, and offers the Doctor his knowledge of how a conventional logistics business operates.",
+      "sourceRefs": [
+        "narrative.Bison.dialogue"
+      ]
+    },
+    {
+      "context": "Penguin Logistics",
+      "paraphrase": "He initially finds Penguin Logistics' unusual methods difficult to understand, but gradually recognizes the value of its trust and flexibility.",
+      "sourceRefs": [
+        "narrative.Bison.dialogue"
+      ]
+    },
+    {
+      "context": "Lungmen and family",
+      "paraphrase": "Bison is proud to be a Lungmen native and is conscious of the expectations created by his father's position, which motivates him to prove himself independently.",
+      "sourceRefs": [
+        "narrative.Bison.dialogue"
+      ]
+    },
+    {
+      "context": "Helping his colleagues",
+      "paraphrase": "He enjoys using his strength to carry supplies and support colleagues, often joining Croissant on errands and looking out for her spending.",
+      "sourceRefs": [
+        "narrative.Bison.dialogue"
+      ]
+    }
+  ]
+}

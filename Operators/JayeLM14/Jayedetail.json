@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_272_strong",
+    "fileNo": "LM14",
+    "codeName": "Jaye",
+    "realName": null,
+    "DateofBirth": "September 17th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Merchant",
+    "Trait": "Has reduced Redeployment Time, but DP Cost is not refunded upon retreating; While deployed, 3 DP are consumed every 3 seconds (automatically retreats without sufficient DP)",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Ursus",
+    "Height": "174 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2021-01-20"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2020-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2284,
+    "ATK": 674,
+    "DEF": 378,
+    "RES": 0,
+    "redeploymentTime": 25,
+    "DP": 7,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment cooldown -3"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Anatomy Master"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Anatomy Master",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases ATK to 125% when attacking [Infected Creatures]",
+            "Increases ATK to 130% (+5%) when attacking [Infected Creatures]"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases ATK to 145% when attacking [Infected Creatures]",
+            "Increases ATK to 150% (+5%) when attacking [Infected Creatures]"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shell Splitter",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "duration": "∞",
+          "effect": "ATK +45%, attacks Silence the target for 1 second(s) Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "duration": "∞",
+          "effect": "ATK +70%, attacks Silence the target for 2 second(s) Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Sashimi Platter",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,11",
+          "duration": "∞",
+          "effect": "ATK +40%, each attack heals a nearby friendly unit's HP equal to 40% of the damage dealt Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "duration": "∞",
+          "effect": "ATK +60%, each attack heals a nearby friendly unit's HP equal to 50% of the damage dealt Unlimited duration"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Street Economics",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, increases order acquisition efficiency by +4% for every difference of 1 order(s) between the current number of orders and the maximum number of orders",
+      "buffId": "trade_ord_limit_diff[000]"
+    },
+    {
+      "name": "Basic Needs",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, reduces the order limit by -1 for every 10% order acquisition efficiency provided by all other Operators stationed at that Trading Post (to a minimum of 1); Furthermore, increases order acquisition efficiency by +4% for every 1 order(s) (Special Interaction Rules apply with certain skills)",
+      "buffId": "trade_ord_limit_count[000]"
+    }
+  ]
+}

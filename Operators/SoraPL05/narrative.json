@@ -1,0 +1,56 @@
+{
+  "operator": "Sora",
+  "story": [
+    {
+      "title": "To the Stage!",
+      "summary": "Sora's wish to escape the demands of her idol career brings her into contact with Texas and Penguin Logistics. After Texas helps her through a kidnapping, Sora performs on her own terms and joins Penguin Logistics as a messenger while continuing to sing.",
+      "sourceRefs": [
+        "narrative.Sora.story"
+      ]
+    },
+    {
+      "title": "A friend behind the idol",
+      "summary": "Sora's later stories show her balancing performance work with her friendships at Penguin Logistics. During the events in Siracusa, she uses a stage production to reflect on Texas's past and affirm the person Texas has become.",
+      "sourceRefs": [
+        "narrative.Sora.story"
+      ]
+    },
+    {
+      "title": "A voice on the battlefield",
+      "summary": "Though she is best known as an entertainer, Sora's voice and Arts can support allies in dangerous operations. She continues learning how to be both a performer and a dependable operator.",
+      "sourceRefs": [
+        "narrative.Sora.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Idol and operator",
+      "paraphrase": "Sora loves singing and wants to make fans happy, but sometimes wonders how to contribute beyond performing. She is eager to learn the practical side of field work.",
+      "sourceRefs": [
+        "narrative.Sora.dialogue"
+      ]
+    },
+    {
+      "context": "Texas and Penguin Logistics",
+      "paraphrase": "She is deeply grateful to Texas for saving her and wants to stay close to her. Her comments also reveal a little jealousy when Texas spends time with Exusiai, alongside affection for the whole crew.",
+      "sourceRefs": [
+        "narrative.Sora.dialogue"
+      ]
+    },
+    {
+      "context": "Music as support",
+      "paraphrase": "Sora hopes her songs can encourage allies and even help bring conflict to an end. She asks to learn more practical skills so she can support the team in other ways too.",
+      "sourceRefs": [
+        "narrative.Sora.dialogue"
+      ]
+    },
+    {
+      "context": "Public image and personal secrets",
+      "paraphrase": "Her upbeat idol persona contrasts with her reluctance to discuss her background and unusual appearance. She is playful about the mystery but not ready to explain it.",
+      "sourceRefs": [
+        "narrative.Sora.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4245_alga",
+    "fileNo": "US52",
+    "codeName": "Olga",
+    "realName": null,
+    "DateofBirth": "5 December",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%.",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "162 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Vremya, v Put'!",
+        "date": "2026-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1988,
+    "ATK": 640,
+    "DEF": 421,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Seize the Initiative"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Seize the Initiative",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Operators in the surrounding 8 tiles gain +2% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +2% ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK.",
+            "Operators in the surrounding 8 tiles gain +2% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +4% (+2%) ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK."
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Operators in the surrounding 8 tiles gain +5% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +2% ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK.",
+            "Operators in the surrounding 8 tiles gain +5% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +4% (+2%) ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Operators in the surrounding 8 tiles gain +5% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +5% ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK.",
+            "Operators in the surrounding 8 tiles gain +5% ATK; when an Elite or Leader enemy is in range, all surrounding Operators gain an additional +7% (+2%) ATK, and prioritizes the Elite or Leader enemy in range with the highest ATK."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Overlapping Pressure",
+      "activation": "auto",
+      "spType": "attack",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "duration": "-1",
+          "effect": "The next attack deals 110% of ATK as Physical damage and attacks twice consecutively."
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "duration": "-1",
+          "effect": "The next attack deals 110% of ATK as Physical damage and attacks twice consecutively."
+        }
+      ]
+    },
+    {
+      "name": "Only For My Answer",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,30",
+          "duration": "15",
+          "effect": "ATK +30%, attack range increased, and Talent effect increased to 1.1x; each attack makes the target more likely to be attacked by allies and inflicts Slow for 2 seconds."
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "15",
+          "effect": "ATK +30%, attack range increased, and Talent effect increased to 1.1x; each attack makes the target more likely to be attacked by allies and inflicts Slow for 2 seconds."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Diplomatic Aptitude",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&sami[200]"
+    },
+    {
+      "name": "Collective Wisdom",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&sami[210]"
+    }
+  ]
+}

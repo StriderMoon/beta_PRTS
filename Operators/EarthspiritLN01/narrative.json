@@ -1,0 +1,21 @@
+{
+  "operator": "Earthspirit",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Earthspirit is a geologist who supports Rhodes Island with terrain analysis, geological surveys, and early Catastrophe warnings. She is deeply focused on research but protects a disciplined work-life routine, maintaining her professionalism even while managing Oripathy.",
+      "sourceRefs": [
+        "narrative.Earthspirit.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Geology, Oripathy, and trust conversations",
+      "paraphrase": "Earthspirit talks about geological tools and her work with rocks, sometimes describing uncanny impressions from the stones she studies. She acknowledges the limits her illness places on her work and expresses gratitude for Rhodes Island's care.",
+      "sourceRefs": [
+        "narrative.Earthspirit.dialogue"
+      ]
+    }
+  ]
+}

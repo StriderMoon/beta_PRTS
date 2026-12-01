@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_498_inside",
+    "fileNo": "LT13",
+    "codeName": "Insider",
+    "realName": "Richele Colombo",
+    "DateofBirth": "November 14th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Sankta",
+    "Height": "184 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Hortus de Escapismo",
+        "date": "2023-12-21"
+      },
+      "China": {
+        "event": "Hortus de Escapismo",
+        "date": "2023-06-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1440,
+    "ATK": 522,
+    "DEF": 178,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fire Support",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After being deployed for 20 seconds, increases the ammo capacity for this unit's skills by +2"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After being deployed for 20 seconds, increases the ammo capacity for this unit's skills by +3, and increases the ammo cap for a random Laterano Operator's ammo-based skill by +1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Don't Invite Trouble\"",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,13",
+          "effect": "Each attack deals 200% of ATK as Physical damage Skill activation grants 4 ammo and the skill ends when all ammo are used (Can manually deactivate skill)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Each attack deals 230% of ATK as Physical damage Skill activation grants 4 ammo and the skill ends when all ammo are used (Can manually deactivate skill)"
+        }
+      ]
+    },
+    {
+      "name": "\"Problem Solver\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "effect": "Effect values: ATK +100%; Attack interval change -0.3 s; Attack trigger time 14"
+        },
+        {
+          "level": "M3",
+          "sp": "14,20",
+          "effect": "Effect values: ATK +130%; Attack interval change -0.3 s; Attack trigger time 14"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Networking",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed +30%.",
+      "buffId": "hire_spd&clue[110]"
+    },
+    {
+      "name": "Donut Party",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.4, +0.4/hour.",
+      "buffId": "dorm_rec_single&oneself[040]"
+    }
+  ]
+}

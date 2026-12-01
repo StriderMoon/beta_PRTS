@@ -1,0 +1,130 @@
+{
+  "profile": {
+    "InternalName": "char_500_noirc",
+    "fileNo": "A43",
+    "codeName": "Noir Corne",
+    "realName": null,
+    "DateofBirth": "August 30th",
+    "rarity": 2,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Starter"
+    ],
+    "gender": "Male",
+    "race": "Oni",
+    "Height": "180 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Higashi",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4",
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1670,
+    "ATK": 240,
+    "DEF": 315,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +45"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -5 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +45"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Improved Armor",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Max HP and DEF +12%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Warehouse Organization β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and productivity +10%",
+      "buffId": "manu_prod_spd&limit[001]"
+    },
+    {
+      "name": "Order Management α",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +10% and the order limit +2",
+      "buffId": "trade_ord_spd&limit[000]"
+    }
+  ]
+}

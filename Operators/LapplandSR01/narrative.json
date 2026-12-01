@@ -1,0 +1,21 @@
+{
+  "operator": "Lappland",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Lappland's origin and personal history remain largely unknown. Rhodes Island employs her for high-risk assaults and search operations, where she brings formidable destructive ability. Her conversations and links to Texas hint at a complicated past she does not fully explain.",
+      "sourceRefs": [
+        "narrative.Lappland.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Combat, Texas, and trust conversations",
+      "paraphrase": "Lappland speaks with unsettling confidence about violence and strength, and shows intense interest in Texas's life after their separation. Her remarks portray someone who enjoys dangerous work while remaining difficult to read.",
+      "sourceRefs": [
+        "narrative.Lappland.dialogue"
+      ]
+    }
+  ]
+}

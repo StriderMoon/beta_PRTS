@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "InternalName": "char_240_wyvern",
+    "fileNo": "BS04",
+    "codeName": "Vanilla",
+    "realName": null,
+    "DateofBirth": "February 16th",
+    "rarity": 3,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery"
+    ],
+    "gender": "Female",
+    "race": "Vouivre",
+    "Height": "172 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Vouivre",
+    "team": [],
+    "faction": [
+      "Blacksteel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1270,
+    "ATK": 355,
+    "DEF": 240,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "ATK Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +8%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Command - Reinforcement",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,20",
+          "duration": "10",
+          "effect": "Gain 6 Deployment Points; ATK +35%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    },
+    {
+      "name": "Order Distribution α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    }
+  ]
+}

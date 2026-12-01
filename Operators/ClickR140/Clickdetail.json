@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_328_cammou",
+    "fileNo": "R140",
+    "codeName": "Click",
+    "realName": null,
+    "DateofBirth": "May 9th",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Mech-Accord",
+    "Trait": "Controls a Drone to deal Arts damage to an enemy; When the Drone continuously attacks the same enemy, its damage will increase (up to 110% of the operator's ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "144 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-10-28"
+      },
+      "China": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1440,
+    "ATK": 315,
+    "DEF": 120,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +6"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Coordinated",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Click and her Drones gain +6 ASPD"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Click and her Drones gain +12 ASPD"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Synchronized Attack",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,45",
+          "duration": "26",
+          "effect": "Effect values: ATK +58%; Attack prob 23%; Attack stun 0.7"
+        },
+        {
+          "level": "M3",
+          "sp": "20,45",
+          "duration": "30",
+          "effect": "Effect values: ATK +70%; Attack prob 27%; Attack stun 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Vlog",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, the Morale consumed when producing Battle Records is reduced by -0.25",
+      "buffId": "manu_formula_cost[000]"
+    },
+    {
+      "name": "Editing β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, capacity limit is increased by +15 when producing Battle Records",
+      "buffId": "manu_formula_limit[010]"
+    }
+  ]
+}

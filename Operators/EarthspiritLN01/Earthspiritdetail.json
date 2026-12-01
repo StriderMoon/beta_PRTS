@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "InternalName": "char_183_skgoat",
+    "fileNo": "LN01",
+    "codeName": "Earthspirit",
+    "realName": "Glacier Wegenie",
+    "DateofBirth": "April 5th",
+    "rarity": 4,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "161 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Showed physical signs of Originium poisoning, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1205,
+    "ATK": 480,
+    "DEF": 101,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Geological Survey"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Geological Survey",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Extends Slow duration slightly",
+            "Extends Slow|nolink=true duration moderately"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Quicksand Conversion",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,48",
+          "duration": "25",
+          "effect": "Stops attacking; Enemies within range are Slow|Slowed|nolink=true every 1.6 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "15,40",
+          "duration": "25",
+          "effect": "Stops attacking; Enemies within range are Slow|Slowed|nolink=true every 1.4 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Catastrophe Messenger α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%",
+      "buffId": "hire_spd_cost[010]"
+    },
+    {
+      "name": "Clocking Out On Time",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +45% and Morale consumed per hour +2",
+      "buffId": "hire_spd_cost[200]"
+    }
+  ]
+}

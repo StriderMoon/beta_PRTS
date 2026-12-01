@@ -1,0 +1,49 @@
+{
+  "operator": "Flametail",
+  "story": [
+    {
+      "title": "Sona, the Flametail Knight",
+      "summary": "Sona was an ordinary village girl who contracted Oripathy after a Catastrophe. She resented Kazimierz's noble families for abandoning the Infected and became a competition knight.",
+      "sourceRefs": [
+        "narrative.Flametail.story"
+      ]
+    },
+    {
+      "title": "Pinus Sylvestris",
+      "summary": "Sona teams with Ashlock to found Pinus Sylvestris, an Infected knightclub that challenges Kazimierz's Major and its corporate sponsors.",
+      "sourceRefs": [
+        "narrative.Flametail.story"
+      ]
+    },
+    {
+      "title": "Maria Nearl",
+      "summary": "Flametail befriends Maria and taunts her during matches, using the rivalry to expose the hypocrisy of Kazimierz's knight system.",
+      "sourceRefs": [
+        "narrative.Flametail.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Rhodes Island surprises",
+      "paraphrase": "Flametail considers it extraordinary that Kazimierz has a company willing to treat the Infected as people.",
+      "sourceRefs": [
+        "narrative.Flametail.dialogue"
+      ]
+    },
+    {
+      "context": "Nearl's records",
+      "paraphrase": "She studies the Radiant Knight's battle records and worries about Wild Mane sparring with her.",
+      "sourceRefs": [
+        "narrative.Flametail.dialogue"
+      ]
+    },
+    {
+      "context": "Direct rivalry",
+      "paraphrase": "Flametail speaks with teasing confidence and is more interested in action than formal deference.",
+      "sourceRefs": [
+        "narrative.Flametail.dialogue"
+      ]
+    }
+  ]
+}

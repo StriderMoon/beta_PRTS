@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_173_slchan",
+    "fileNo": "JC06",
+    "codeName": "Cliffheart",
+    "realName": null,
+    "DateofBirth": "November 28th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Hookmaster",
+    "Trait": "Can Shift enemies by using skillsCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "163 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag",
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1970,
+    "ATK": 765,
+    "DEF": 340,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Karlan Hunter"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Karlan Hunter",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK and DEF +6% when Cliffheart is not blocking any enemies",
+            "ATK and DEF +8% (+2%) when Cliffheart is not blocking any enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK and DEF +12% when Cliffheart is not blocking any enemies",
+            "ATK and DEF +14% (+2%) when Cliffheart is not blocking any enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Chain Hook",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Drags the target to Cliffheart moderately in the next attack, dealing 135% of ATK Arts damage to it"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Drags the target to Cliffheart greatly in the next attack, dealing 180% of ATK Arts damage to it"
+        }
+      ]
+    },
+    {
+      "name": "Binding Chains",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,19",
+          "effect": "Immediately drags up to 2 targets in a large frontal area towards this unit moderately, dealing 170% True damage and Stun|stunning|nolink=true for 1.5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "effect": "Immediately drags up to 3 targets in a large frontal area towards this unit greatly, dealing 200% True damage and Stun|stunning|nolink=true for 3 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Explorer's Passion",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.25, +0.5/hour.",
+      "buffId": "dorm_rec_single&oneself[001]"
+    },
+    {
+      "name": "Karlan Trade β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +15% and the order limit +4",
+      "buffId": "trade_ord_spd&limit[021]"
+    }
+  ]
+}

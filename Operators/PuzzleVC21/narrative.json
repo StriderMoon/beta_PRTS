@@ -1,0 +1,35 @@
+{
+  "operator": "Puzzle",
+  "story": [
+    {
+      "title": "Fischer",
+      "summary": "Fischer is a Victorian Vouivre military intelligence officer who contracted Oripathy during an investigation.",
+      "sourceRefs": [
+        "narrative.Puzzle.story"
+      ]
+    },
+    {
+      "title": "Puzzle",
+      "summary": "He infiltrates Rhodes Island under Caster's authority as an Oripathy patient while continuing to monitor Harmonie and Loughshinny.",
+      "sourceRefs": [
+        "narrative.Puzzle.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Disguised secretary",
+      "paraphrase": "Puzzle says his assistant duties mirror an old mission in which he extracted valuable intelligence from a target.",
+      "sourceRefs": [
+        "narrative.Puzzle.dialogue"
+      ]
+    },
+    {
+      "context": "A jigsaw",
+      "paraphrase": "He explains that a puzzle has a unique answer and becomes angry when Justice Knight completes it for him.",
+      "sourceRefs": [
+        "narrative.Puzzle.dialogue"
+      ]
+    }
+  ]
+}

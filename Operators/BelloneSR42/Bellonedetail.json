@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_4037_demetr",
+    "fileNo": "SR42",
+    "codeName": "Bellone",
+    "realName": "Demetri Certaldo",
+    "DateofBirth": "August 6th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Male",
+    "race": "Lupo",
+    "Height": "180 cm",
+    "combatExperience": "15 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Average"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Crossing",
+        "date": "2026-08-13"
+      },
+      "China": {
+        "event": "Crossing",
+        "date": "2026-03-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2625,
+    "ATK": 605,
+    "DEF": 355,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves The Way of the Famiglia"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "The Way of the Famiglia",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Attack def -0.05; Attack limited stack cnt 5; Attack s2 limited stack cnt 8; Attack def dec duration 10; Min hp ratio 100%; Max hp ratio 20%; Min add on scale 0; Max add on scale 0.2",
+            "Effect values: Attack def -0.05; Attack limited stack cnt 5; Attack s2 limited stack cnt 8; Attack def dec duration 10; Min hp ratio 100%; Max hp ratio 20%; Min add on scale 0; Max add on scale 0.28"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Attack def -0.07; Attack limited stack cnt 5; Attack s2 limited stack cnt 8; Attack def dec duration 10; Min hp ratio 100%; Max hp ratio 20%; Min add on scale 0; Max add on scale 0.28",
+            "Effect values: Attack def -0.07; Attack limited stack cnt 5; Attack s2 limited stack cnt 8; Attack def dec duration 10; Min hp ratio 100%; Max hp ratio 20%; Min add on scale 0; Max add on scale 0.36"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Street Smarts",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 40% Physical and Arts Dodge; increases to 80% after deployment, gradually decaying over 20s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "A Don's Plenty",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 210% ATK as Physical damage twice"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack deals 250% ATK as Physical damage twice"
+        }
+      ]
+    },
+    {
+      "name": "An Advisor's Tricks",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12-22",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,26",
+          "duration": "18",
+          "effect": "Effect values: ATK damage scale 170%; Attack max target 3; ASPD 60"
+        },
+        {
+          "level": "M3",
+          "sp": "14,22",
+          "duration": "22",
+          "effect": "Effect values: ATK damage scale 200%; Attack max target 3; ASPD 80"
+        }
+      ]
+    },
+    {
+      "name": "Riscossione",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "23,39",
+          "duration": "30",
+          "effect": "Effect values: Attack demetr s3[bonus].attack speed 40; Attack demetr s3[bonus].atk 140%; Attack demetr s3[bonus].prob atk scale 150%; Attack demetr s3[bonus].prob 40%; Attack demetr s3[target timer].time stack 2; Attack finish listener duration 3; Attack demetr s3[target timer].interval 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "27,35",
+          "duration": "30",
+          "effect": "Effect values: Attack demetr s3[bonus].attack speed 50; Attack demetr s3[bonus].atk 170%; Attack demetr s3[bonus].prob atk scale 185%; Attack demetr s3[bonus].prob 50%; Attack demetr s3[target timer].time stack 2; Attack finish listener duration 3; Attack demetr s3[target timer].interval 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Famiglia Business α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +25%; When Vigil is in the Base (excluding Assistants and Activity Room users), increase order acquisition efficiency by an additional +5%",
+      "buffId": "trade_ord_spd_ext[020]"
+    },
+    {
+      "name": "Famiglia Business β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%; When Vigil is in the Base (excluding Assistants and Activity Room users), increase order acquisition efficiency by an additional +10%",
+      "buffId": "trade_ord_spd_ext[021]"
+    }
+  ]
+}

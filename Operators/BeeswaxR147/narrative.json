@@ -1,0 +1,56 @@
+{
+  "operator": "Beeswax",
+  "story": [
+    {
+      "title": "A priestess seeking Carnelian",
+      "summary": "Ankhesena, codenamed Beeswax, is a Sargonian priestess who came to Rhodes Island looking for her older sister Carnelian. Since Carnelian chose not to return home, Beeswax stayed aboard as an operator, using geokinetic Arts connected to her faith.",
+      "sourceRefs": [
+        "narrative.Beeswax.story"
+      ]
+    },
+    {
+      "title": "Beeswax: Trail of Sands",
+      "summary": "Beeswax continues to adjust to Rhodes Island while holding onto her desert traditions and seeking a closer connection with Carnelian. Her quiet and gentle manner contrasts with the strength of the Arts she can wield.",
+      "sourceRefs": [
+        "narrative.Beeswax.story"
+      ]
+    },
+    {
+      "title": "Heart of Surging Flame",
+      "summary": "At the Siesta barbecue stall, Beeswax helps Ifrit and Cutter repair a stove and tries to interpret Ifrit's blunt remarks kindly, helping keep the interaction friendly.",
+      "sourceRefs": [
+        "narrative.Beeswax.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Getting used to her codename",
+      "paraphrase": "Beeswax repeats her codename to become more accustomed to hearing it and worries that she might fail to respond when others call her.",
+      "sourceRefs": [
+        "narrative.Beeswax.dialogue"
+      ]
+    },
+    {
+      "context": "Gentle support",
+      "paraphrase": "She offers to stay with the Doctor during a hard day's work, though she playfully threatens to tap them with her staff if they slack off.",
+      "sourceRefs": [
+        "narrative.Beeswax.dialogue"
+      ]
+    },
+    {
+      "context": "Helping her colleagues",
+      "paraphrase": "Beeswax notices when others are frightened and tries to help them, even when the problem seems small to her.",
+      "sourceRefs": [
+        "narrative.Beeswax.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet desert upbringing",
+      "paraphrase": "She is reserved and modest, and is still learning how to express herself in the busier environment of Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Beeswax.dialogue"
+      ]
+    }
+  ]
+}

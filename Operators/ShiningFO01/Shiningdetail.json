@@ -1,0 +1,214 @@
+{
+  "profile": {
+    "InternalName": "char_147_shining",
+    "fileNo": "FO01",
+    "codeName": "Shining",
+    "realName": null,
+    "DateofBirth": "October 7th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "175 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.As a Sarkaz, not being infected is both a blessing and a curse.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Kazdel",
+    "team": [
+      "Followers"
+    ],
+    "faction": [
+      "Followers"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1613,
+    "ATK": 530,
+    "DEF": 138,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Code of Law"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Black Fiend's Protection"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Black Fiend's Protection",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "DEF of allies within range +20",
+            "DEF of allies within range +25 (+5)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF of allies within range +40",
+            "DEF of allies within range +45 (+5)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF of allies within range +60",
+            "DEF of allies within range +65 (+5)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Code of Law",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +10",
+            "ASPD +13 (+3)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Creed",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,44",
+          "duration": "20",
+          "effect": "ATK +67%; ASPD +20"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "20",
+          "effect": "ATK +80%; ASPD +20"
+        }
+      ]
+    },
+    {
+      "name": "Auto Protect",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,7",
+          "effect": "Effect values: DEF +35%; ATK damage scale 35%; Duration 3; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: DEF +50%; ATK damage scale 50%; Duration 3; Ct 3"
+        }
+      ]
+    },
+    {
+      "name": "Creed Field",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "100,120",
+          "duration": "60",
+          "effect": "ATK +40% All allies within range DEF +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "115,120",
+          "duration": "60",
+          "effect": "ATK +50% All allies within range DEF +100%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Thoughtfulness",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    },
+    {
+      "name": "Mercy",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.75 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[020]"
+    }
+  ]
+}

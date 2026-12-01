@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_4227_gallus",
+    "fileNo": "RCX7",
+    "codeName": "GALLUS²",
+    "realName": null,
+    "DateofBirth": "May 4 (estimated by Kal'tsit based on bone samples)",
+    "rarity": 1,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Attacks deal Arts damage and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Ranged",
+    "tag": [
+      "Robot",
+      "Debuff"
+    ],
+    "gender": "Self-identified Female",
+    "race": "Another Chicken",
+    "Height": "120 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "A shrubland somewhere in eastern Terra",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Critical Phase Transition",
+        "date": "2026-10-14"
+      },
+      "China": {
+        "event": "Critical Phase Transition",
+        "date": "2026-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 525,
+    "ATK": 261,
+    "DEF": 52,
+    "RES": 10,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "\"Come And Catch Me\" I becomes \"Come And Catch Me\" II"
+    },
+    {
+      "rank": 3,
+      "effect": "\"Come And Catch Me\" II becomes \"Come And Catch Me\" III"
+    },
+    {
+      "rank": 4,
+      "effect": "\"Come And Catch Me\" III becomes \"Come And Catch Me\" IV"
+    },
+    {
+      "rank": 5,
+      "effect": "\"Come And Catch Me\" IV becomes \"Come And Catch Me\" V"
+    },
+    {
+      "rank": 6,
+      "effect": "\"Come And Catch Me\" V becomes \"Come And Catch Me\" VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "\"Come And Catch Me\" I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -15% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Come And Catch Me\" II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -17% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Come And Catch Me\" III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -19% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Come And Catch Me\" IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -21% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Come And Catch Me\" V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -23% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Come And Catch Me\" VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 20s after deployment, attacks inflict -25% RES to enemies for 10s, and prioritizes enemies without this effect"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Clucktrical Engineering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[0010]"
+    },
+    {
+      "name": "Cluck Incentive Mechanism",
+      "condition": "Base",
+      "effect": "Power Plant: drone recharge speed +5%.",
+      "buffId": "power_rec_spd_ext&tag[000]"
+    }
+  ]
+}

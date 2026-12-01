@@ -1,0 +1,144 @@
+{
+  "profile": {
+    "InternalName": "char_123_fang",
+    "fileNo": "PA11",
+    "codeName": "Fang",
+    "realName": null,
+    "DateofBirth": "December 2nd",
+    "rarity": 3,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "158 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Medical tests confirm she is infected.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazimierz",
+    "team": [
+      "Reserve Team A1"
+    ],
+    "faction": [
+      "Op Reserve A1",
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1325,
+    "ATK": 325,
+    "DEF": 260,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lightweight",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DP Cost -1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge α",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,25",
+          "effect": "Instantly gain 6 Deployment Points."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Hothead",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +20% in the first hour and thereafter +1% per hour, up to +25%",
+      "buffId": "manu_prod_spd_addition[030]"
+    },
+    {
+      "name": "Order Distribution β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    }
+  ]
+}

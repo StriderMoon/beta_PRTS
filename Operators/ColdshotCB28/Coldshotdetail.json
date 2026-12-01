@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4104_coldst",
+    "fileNo": "CB28",
+    "codeName": "Coldshot",
+    "realName": "Anna Mitterrand",
+    "DateofBirth": "July 26th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Hunter",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "173 cm",
+    "combatExperience": "18 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2024-03-19"
+      },
+      "China": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2023-09-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1855,
+    "ATK": 958,
+    "DEF": 224,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 105,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Not to be Outdone"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Not to be Outdone",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "If no attack is made for 2 seconds, the next attack deals 120% of ATK as Physical damage",
+            "If no attack is made for 2 seconds, the next attack deals 123% (+3%) of ATK as Physical damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "If no attack is made for 2 seconds, the next attack deals 130% of ATK as Physical damage",
+            "If no attack is made for 2 seconds, the next attack deals 133% (+3%) of ATK as Physical damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Party Night",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "40",
+          "effect": "Increases reload interval, ATK +100%, and attacks Slow|nolink=true the target for 1 second"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "40",
+          "effect": "Increases reload interval, ATK +140%, and attacks Slow|nolink=true the target for 1 second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Million Dollar Smile",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[009]"
+    },
+    {
+      "name": "Wet Your Whistles",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.8/hour.",
+      "buffId": "dorm_rec_all&single[000]"
+    }
+  ]
+}

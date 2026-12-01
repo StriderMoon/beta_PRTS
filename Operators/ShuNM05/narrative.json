@@ -1,0 +1,35 @@
+{
+  "operator": "Shu",
+  "story": [
+    {
+      "title": "Shu",
+      "summary": "Shu is the sixth Sui proxy and a Nongye Tianshi who learned agriculture from Shennong and seeks crops that survive contaminated soil.",
+      "sourceRefs": [
+        "narrative.Shu.story"
+      ]
+    },
+    {
+      "title": "Here a People Sows",
+      "summary": "Shu sacrifices herself to cleanse contamination in Dahuang and returns as her own self with help from her siblings and Yan's court.",
+      "sourceRefs": [
+        "narrative.Shu.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Growth",
+      "paraphrase": "Shu compares life to seeds germinating and reminds the Doctor to keep drinking water.",
+      "sourceRefs": [
+        "narrative.Shu.dialogue"
+      ]
+    },
+    {
+      "context": "Seeds and causality",
+      "paraphrase": "She encourages He Sheng to consider causality and the way choices remain connected across generations.",
+      "sourceRefs": [
+        "narrative.Shu.dialogue"
+      ]
+    }
+  ]
+}

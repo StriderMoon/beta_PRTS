@@ -1,0 +1,35 @@
+{
+  "operator": "Caper",
+  "story": [
+    {
+      "title": "Carlie Lander",
+      "summary": "Carlie is a mischievous Bolívarian Cautus who contracted Oripathy and became a hired troublemaker in the civil war.",
+      "sourceRefs": [
+        "narrative.Caper.story"
+      ]
+    },
+    {
+      "title": "Caper: Happy Place",
+      "summary": "Carlie searches for a place where she and her mother can be happy, while continuing to cause elaborate pranks.",
+      "sourceRefs": [
+        "narrative.Caper.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A paid leave application",
+      "paraphrase": "Caper is delighted that the Doctor appears to have approved her paid leave.",
+      "sourceRefs": [
+        "narrative.Caper.dialogue"
+      ]
+    },
+    {
+      "context": "Twirly-Twirl",
+      "paraphrase": "She treats her chakram like a toy and demonstrates how it can return after being thrown.",
+      "sourceRefs": [
+        "narrative.Caper.dialogue"
+      ]
+    }
+  ]
+}

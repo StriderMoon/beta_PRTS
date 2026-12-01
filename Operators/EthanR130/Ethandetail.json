@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_355_ethan",
+    "fileNo": "R130",
+    "codeName": "Ethan",
+    "realName": null,
+    "DateofBirth": "January 29th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Savra",
+    "Height": "163 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Originium crystals present in the body, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 3",
+        "date": "2020-05-13"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1530,
+    "ATK": 742,
+    "DEF": 337,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": 450,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +150"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Entwined",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 25% chance to Bind the target for 2 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 25% chance to Bind|nolink=true the target for 3 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fancy Maneuvers",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Hitting the target with normal attack deals extra 70 Arts Damage for 4 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "Hitting the target with normal attack deals extra 100 Arts Damage for 4 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Suspended Cross",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,25",
+          "duration": "24",
+          "effect": "ATK +50%, increasing the chance to trigger Talent to 2.5 times"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "duration": "30",
+          "effect": "ATK +70%, increasing the chance to trigger Talent to 3 times"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "WRITER",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +40%",
+      "buffId": "hire_spd[030]"
+    },
+    {
+      "name": "Concealed Gourmet",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.75 per hour",
+      "buffId": "dorm_rec_oneself[030]"
+    }
+  ]
+}

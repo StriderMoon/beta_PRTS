@@ -1,0 +1,35 @@
+{
+  "operator": "Umiri Yahata",
+  "story": [
+    {
+      "title": "Umiri Yahata",
+      "summary": "Umiri Yahata is Timoris of Ave Mujica and a bassist who works across Japan's music scene.",
+      "sourceRefs": [
+        "narrative.Umiri Yahata.story"
+      ]
+    },
+    {
+      "title": "Somniloquium Serenum",
+      "summary": "Umiri appears in Morpheus's dreamscape as Ave Mujica resumes working together.",
+      "sourceRefs": [
+        "narrative.Umiri Yahata.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping with work",
+      "paraphrase": "Umiri says she has handled the Doctor's paperwork and has no further issues.",
+      "sourceRefs": [
+        "narrative.Umiri Yahata.dialogue"
+      ]
+    },
+    {
+      "context": "Respecting personality",
+      "paraphrase": "She observes that Rhodes Island operators have strong personalities but still treat one another with respect.",
+      "sourceRefs": [
+        "narrative.Umiri Yahata.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Chilchuck",
+  "story": [
+    {
+      "title": "Chilchuck Tims",
+      "summary": "Chilchuck is a half-foot locksmith and scout from Laios's Party who is unusually good at locks and caution.",
+      "sourceRefs": [
+        "narrative.Chilchuck.story"
+      ]
+    },
+    {
+      "title": "Delicious on Terra",
+      "summary": "Chilchuck and Laios's party arrive in Terra and learn to survive among monsters, poisoned food, and unfamiliar societies.",
+      "sourceRefs": [
+        "narrative.Chilchuck.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Practical caution",
+      "paraphrase": "Chilchuck says paperwork and missions are separate responsibilities and objects to being treated like a child.",
+      "sourceRefs": [
+        "narrative.Chilchuck.dialogue"
+      ]
+    },
+    {
+      "context": "Monster cooking",
+      "paraphrase": "He complains that Laios and Senshi's cooking makes everyone else in the party look interested in monsters.",
+      "sourceRefs": [
+        "narrative.Chilchuck.dialogue"
+      ]
+    }
+  ]
+}

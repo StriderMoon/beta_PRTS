@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4143_sensi",
+    "fileNo": "DD04",
+    "codeName": "Senshi",
+    "realName": null,
+    "DateofBirth": "October 2nd",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Dwarf (Self-declared)",
+    "Height": "140 cm",
+    "combatExperience": "76 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Average",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Izganda (Self-declared)",
+    "team": [
+      "Team Laios"
+    ],
+    "faction": [
+      "Laios's Party"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Delicious On Terra",
+        "date": "2025-03-10"
+      },
+      "China": {
+        "event": "Delicious On Terra",
+        "date": "2024-09-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2770,
+    "ATK": 470,
+    "DEF": 580,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ten Years of Monster Cooking Experience",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +5%, +5% Healing effectiveness"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +10%, +10% Healing effectiveness"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "A Meal For One",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "3",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "duration": "3",
+          "effect": "Effect values: Healing bonus 250%; ATK +17%; ASPD 17; Max HP +22%; Up duration 8"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "duration": "3",
+          "effect": "Effect values: Healing bonus 280%; ATK +20%; ASPD 20; Max HP +25%; Up duration 8"
+        }
+      ]
+    },
+    {
+      "name": "Monster Meals For Many",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,25",
+          "duration": "10",
+          "effect": "Effect values: Tick heal scale 38%; Healing bonus 150%; Magic sp 10"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "10",
+          "effect": "Effect values: Tick heal scale 45%; Healing bonus 180%; Magic sp 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Veteran Cook",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.15, +0.15/hour.",
+      "buffId": "dorm_rec_all&tag[000]"
+    },
+    {
+      "name": "Senshi's Diner",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, provide 1 Monster Meal for every level of the current Dormitory",
+      "buffId": "dorm_rec_bd_dungeon[000]"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "profile": {
+    "InternalName": "char_159_peacok",
+    "fileNo": "MN01",
+    "codeName": "Conviction",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival",
+      "Crowd-Control",
+      "Nuker"
+    ],
+    "gender": "Conviction",
+    "race": "Unknown (Suspected Liberi)",
+    "Height": "145 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "April Fools",
+        "date": "2021-04-01"
+      },
+      "China": {
+        "event": "April Fools",
+        "date": "2020-04-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3483,
+    "ATK": 929,
+    "DEF": 166,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 222,
+      "ATK": 22,
+      "DEF": 22
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    }
+  ],
+  "talent": [
+    {
+      "name": "Safe Landing",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "DP Cost -2, Redeployment Time -8 seconds. This unit is Stun|Stunned for 10 seconds upon deployment"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DP Cost -4, Redeployment Time -15 seconds. This unit is Stun|Stunned|nolink=true for 10 seconds upon deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Judgment",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Increases the ATK of next attack to 170% (Has a 5% chance to instead become 680%) Can store 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200% (Has a 5% chance to instead become 800%) Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Genesis",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,17",
+          "effect": "Immediately deals 260% ATK as Arts damage to all nearby enemies and disables their special abilities for 3 seconds Has a 50% chance to fail, instead Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "5,12",
+          "effect": "Immediately deals 350% ATK as Arts damage to all nearby enemies and disables their special abilities for 5 seconds Has a 50% chance to fail, instead Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Apocalypse",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.7 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[030]"
+    },
+    {
+      "name": "Boxing Guidance Video",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +35%",
+      "buffId": "manu_formula_spd[020]"
+    }
+  ]
+}

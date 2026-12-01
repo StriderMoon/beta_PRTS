@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_4221_ju",
+    "fileNo": "YD28",
+    "codeName": "Ju",
+    "realName": null,
+    "DateofBirth": "Claims to have forgotten",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Besieger",
+    "Trait": "Attacks the heaviest enemy first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Undisclosed",
+    "Height": "182 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-07-16"
+      },
+      "China": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-02-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1600,
+    "ATK": 990,
+    "DEF": 120,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 25,
+    "block": 1,
+    "attackInterval": 2.4,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dogmatist",
+      "details": [
+        {
+          "condition": "Elite 0",
+          "descriptions": [
+            "Lethal hits leave the target at 1 HP and inflict Wounded; Ju avoids Wounded enemies, and the killer gains 1 SP."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Lethal hits leave the target at 1 HP and inflict Wounded; Ju avoids Wounded enemies, and the killer gains 2 SP."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fine Bow, Difficult Draw",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "The next attack deals 225% ATK as Physical damage; will not target enemies above 50% HP Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "The next attack deals 250% ATK as Physical damage; will not target enemies above 50% HP Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Fine Wings, Difficult Flight",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,44",
+          "duration": "30",
+          "effect": "Effect values: ATK +75%; Attack max target s2 2; Atk scale s2 extra 100%; HP restored 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "30",
+          "effect": "Effect values: ATK +100%; Attack max target s2 2; Atk scale s2 extra 100%; HP restored 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Craftsman's Heart α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, increases the byproduct production rate by 60%, and decreases the Morale consumption of recipes that cost 8 Morale or more by -2",
+      "buffId": "workshop_formula_cost2[110]"
+    },
+    {
+      "name": "Craftsman's Heart β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, increases the byproduct production rate by 80%, and decreases the Morale consumption of recipes that cost 4 Morale or more by -2",
+      "buffId": "workshop_formula_cost2[111]"
+    }
+  ]
+}

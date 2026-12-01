@@ -1,0 +1,28 @@
+{
+  "operator": "Thumpy",
+  "story": [
+    {
+      "title": "Explorer of Great Spring",
+      "summary": "Tarneey, called Thumpy, leaves Rim Billiton's Great Spring to become a Rhodes Island explorer and seek broader horizons.",
+      "sourceRefs": [
+        "narrative.Thumpy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Leaving family behind",
+      "paraphrase": "Thumpy misses the lively noise of home after experiencing the wilderness and is planning far journeys.",
+      "sourceRefs": [
+        "narrative.Thumpy.dialogue"
+      ]
+    },
+    {
+      "context": "Growing confidence",
+      "paraphrase": "She overcomes the expectations placed on her and recognizes that many others now seek her travel advice.",
+      "sourceRefs": [
+        "narrative.Thumpy.dialogue"
+      ]
+    }
+  ]
+}

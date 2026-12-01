@@ -1,0 +1,21 @@
+{
+  "operator": "Manticore",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Manticore's past is mostly unknown, though records suggest she performed lethal covert work before joining Rhodes Island. Her ability to conceal herself and infiltrate targets makes her valuable in special operations, but the same power has left her feeling isolated from others.",
+      "sourceRefs": [
+        "narrative.Manticore.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Stealth, belonging, and trust conversations",
+      "paraphrase": "Manticore worries that her Arts make people overlook or fear her, and questions whether she will remain useful if they change. She wants to help with dangerous tasks and gradually seeks reassurance that she can also be accepted as a friend.",
+      "sourceRefs": [
+        "narrative.Manticore.dialogue"
+      ]
+    }
+  ]
+}

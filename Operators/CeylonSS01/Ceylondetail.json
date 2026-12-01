@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_348_ceylon",
+    "fileNo": "SS01",
+    "codeName": "Ceylon",
+    "realName": null,
+    "DateofBirth": "September 25th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Therapist",
+    "Trait": "Has a large healing range, but the healing amount on farther targets is reduced to 80%",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "162 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Siesta"
+    ],
+    "nation": "Siesta (Independent City)",
+    "team": [],
+    "faction": [
+      "Siesta"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2020-04-29"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1455,
+    "ATK": 468,
+    "DEF": 126,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lake Walker"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lake Walker",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +3%, when there is water terrain on the battlefield, the effect becomes ATK +9%",
+            "ATK +4% (+1%), when there is water terrain on the battlefield, the effect becomes ATK +15% (+6%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +5%, when there is water terrain on the battlefield, the effect becomes ATK +18%",
+            "ATK +6% (+1%), when there is water terrain on the battlefield, the effect becomes ATK +24% (+6%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Concentrated Hydrotherapy",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "Increases next healing's amount to 170% of ATK. The amount will not be reduced by trait effects Can charge for 2 times"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Increases next healing's amount to 200% of ATK. The amount will not be reduced by trait effects Can charge for 3 times"
+        }
+      ]
+    },
+    {
+      "name": "Water Blessing",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "32,80",
+          "duration": "30",
+          "effect": "ATK +50%, each attack heals 1 additional target. While the skill is active, all allies within range gain Status Resistance|status resistance|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "40,80",
+          "duration": "40",
+          "effect": "ATK +60%, each attack heals 1 additional target. While the skill is active, all allies within range gain Status Resistance|status resistance|nolink=true"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Scholar",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[129]"
+    },
+    {
+      "name": "Originium Study",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Originium formula related productivity +35%",
+      "buffId": "manu_formula_spd[212]"
+    }
+  ]
+}

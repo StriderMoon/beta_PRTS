@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_450_necras",
+    "fileNo": "DB01",
+    "codeName": "Necrass",
+    "realName": "Eblana Dublinn",
+    "DateofBirth": "October 16th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Shaper",
+    "Trait": "Deals Arts Damage; Can create Summons by defeating enemies, and can attack enemies blocked by these Summons",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Draco",
+    "Height": "172 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Tara"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-08-28"
+      },
+      "China": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1924,
+    "ATK": 633,
+    "DEF": 133,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Deathbed Deliverance"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Rekindle",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Max token cnt 2; Max HP +50%; ATK +50%; DEF +20%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Max token cnt 3; Max HP +50%; ATK +50%; Block cnt 1; DEF +20%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Max token cnt 3; Max HP +100%; ATK +100%; Block cnt 1; DEF +40%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deathbed Deliverance",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Necrass and her summons attack enemies with less than 50% HP, increases ATK to 140%",
+            "When Necrass and her summons attack enemies with less than 60% (+10%) HP, increases ATK to 145% (+5%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Dread Desire",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,17",
+          "effect": "Effect values: ATK damage scale 370%; Range radius 1.5"
+        },
+        {
+          "level": "M3",
+          "sp": "8,13",
+          "effect": "Effect values: ATK damage scale 450%; Range radius 1.5"
+        }
+      ]
+    },
+    {
+      "name": "Snap the Withered",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "11,22",
+          "duration": "12",
+          "effect": "Effect values: ATK damage scale 130%; Additional token cnt 2; Hit duration 12; Interval 0.5 s; Max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "14,20",
+          "duration": "12",
+          "effect": "Effect values: ATK damage scale 160%; Additional token cnt 2; Hit duration 12; Interval 0.5 s; Max target 2"
+        }
+      ]
+    },
+    {
+      "name": "Crown the Dead",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,21",
+          "effect": "Effect values: Attack atk 0.8; ATK damage scale 650%; Attack max stack cnt 6; Attack max valid stack cnt -1; Attack necras s 3[attack cnt].max stack cnt 2; Attack hp ratio 20%; Attack def 0.4; Attack max hp 0.8; Attack magic resistance 0; Attack block cnt 1; Attack ability range forward extend 1"
+        },
+        {
+          "level": "M3",
+          "sp": "5,16",
+          "effect": "Effect values: Attack atk 0.8; ATK damage scale 800%; Attack max stack cnt 6; Attack max valid stack cnt -1; Attack necras s 3[attack cnt].max stack cnt 3; Attack hp ratio 20%; Attack def 0.4; Attack max hp 0.8; Attack magic resistance 0; Attack block cnt 1; Attack ability range forward extend 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Caster Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[052]"
+    },
+    {
+      "name": "Pyral Psychopomp",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +65%.",
+      "buffId": "train_spd&profession2[650]"
+    }
+  ]
+}

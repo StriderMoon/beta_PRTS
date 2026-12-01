@@ -1,0 +1,35 @@
+{
+  "operator": "Mitm",
+  "story": [
+    {
+      "title": "Pohl",
+      "summary": "Mitm is Pohl, a Kazdel Sarkaz informant known as the Consultant who grew up orphaned and became resourceful and guarded.",
+      "sourceRefs": [
+        "narrative.Mitm.story"
+      ]
+    },
+    {
+      "title": "A Kazdelian Rescue",
+      "summary": "Pohl helps Nymph recover Revenant fragments and mediates dangerous gang disputes with a craftily negotiated solution.",
+      "sourceRefs": [
+        "narrative.Mitm.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Consultant fees",
+      "paraphrase": "Mitm asks for per diem pay and is willing to sort files but wants the Doctor to clarify the work.",
+      "sourceRefs": [
+        "narrative.Mitm.dialogue"
+      ]
+    },
+    {
+      "context": "Kazdel rules",
+      "paraphrase": "He explains that local rules differ from district to district and are rarely written on paper.",
+      "sourceRefs": [
+        "narrative.Mitm.dialogue"
+      ]
+    }
+  ]
+}

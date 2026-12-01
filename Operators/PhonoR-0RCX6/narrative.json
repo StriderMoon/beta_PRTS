@@ -1,0 +1,35 @@
+{
+  "operator": "PhonoR-0",
+  "story": [
+    {
+      "title": "R&V Model",
+      "summary": "PhonoR-0 is a self-propelled Rhodes Island-Banshee witchcraft platform.",
+      "sourceRefs": [
+        "narrative.PhonoR-0.story"
+      ]
+    },
+    {
+      "title": "Episode 14",
+      "summary": "PhonoR-0 appears as Logos's attendant and a mobile witchcraft altar.",
+      "sourceRefs": [
+        "narrative.PhonoR-0.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A patient mind",
+      "paraphrase": "PhonoR-0 tells the Doctor that clutter does not prove a chaotic mind.",
+      "sourceRefs": [
+        "narrative.PhonoR-0.dialogue"
+      ]
+    },
+    {
+      "context": "Love for Logos",
+      "paraphrase": "It says it was born with the Banshees' love for Logos already written into its algorithm.",
+      "sourceRefs": [
+        "narrative.PhonoR-0.dialogue"
+      ]
+    }
+  ]
+}

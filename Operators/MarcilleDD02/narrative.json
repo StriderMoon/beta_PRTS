@@ -1,0 +1,35 @@
+{
+  "operator": "Marcille",
+  "story": [
+    {
+      "title": "Marcille Donato",
+      "summary": "Marcille is Laios's half-elf mage who is skilled in healing and offensive magic.",
+      "sourceRefs": [
+        "narrative.Marcille.story"
+      ]
+    },
+    {
+      "title": "Delicious on Terra",
+      "summary": "Marcille helps the party survive Terra and is forced to confront both monster cuisine and her own weak magic.",
+      "sourceRefs": [
+        "narrative.Marcille.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Office magic",
+      "paraphrase": "Marcille believes she can master the office's magical tools and is embarrassed when one of them explodes.",
+      "sourceRefs": [
+        "narrative.Marcille.dialogue"
+      ]
+    },
+    {
+      "context": "Monster food",
+      "paraphrase": "She refuses to eat Terran monster dishes and becomes horrified whenever Laios or Senshi considers one.",
+      "sourceRefs": [
+        "narrative.Marcille.dialogue"
+      ]
+    }
+  ]
+}

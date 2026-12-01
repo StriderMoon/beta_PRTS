@@ -1,0 +1,35 @@
+{
+  "operator": "Zuo Le",
+  "story": [
+    {
+      "title": "Zuo Le",
+      "summary": "Zuo Le is the youngest Candleholder of the Sui Regulator and son of General Zuo Xuanliao.",
+      "sourceRefs": [
+        "narrative.Zuo Le.story"
+      ]
+    },
+    {
+      "title": "A strict Candleholder",
+      "summary": "Zuo Le prefers quick, decisive action for the future of Yan but is willing to negotiate when force is avoidable.",
+      "sourceRefs": [
+        "narrative.Zuo Le.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A large workload",
+      "paraphrase": "Zuo Le compares the Doctor's paperwork to the library of the Sui Regulator and asks for time to learn his duties.",
+      "sourceRefs": [
+        "narrative.Zuo Le.dialogue"
+      ]
+    },
+    {
+      "context": "His father's blades",
+      "paraphrase": "He explains that a Candleholder cannot rely only on force and studies kung fu as well as policy.",
+      "sourceRefs": [
+        "narrative.Zuo Le.dialogue"
+      ]
+    }
+  ]
+}

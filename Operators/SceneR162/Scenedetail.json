@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_336_folivo",
+    "fileNo": "R162",
+    "codeName": "Scene",
+    "realName": null,
+    "DateofBirth": "December 31st",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Pilosa",
+    "Height": "154 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Flawed",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Blade",
+        "date": "2021-02-04"
+      },
+      "China": {
+        "event": "Contingency Contract Blade",
+        "date": "2020-07-28"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1105,
+    "ATK": 432,
+    "DEF": 155,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": null,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Camera Squad",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon 3 Buggy Cams; Buggy Cams will reveal Invisible enemies within the surrounding 8 tiles"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon 4 Buggy Cams; Buggy Cams will reveal Invisible|nolink=true enemies within the surrounding 8 tiles"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon 5 Buggy Cams; Buggy Cams will reveal Invisible|nolink=true enemies within the surrounding 8 tiles"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Protective Camouflage",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,72",
+          "effect": "Increases the ATK of all Buggy Cams by +30% and grants them Camouflage|nolink=true Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,60",
+          "effect": "Increases the ATK of all Buggy Cams by +60% and grants them Camouflage|nolink=true Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Panoramic Overload",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,30",
+          "duration": "17",
+          "effect": "Immediately obtains 1 Buggy Cam and grants all deployed Buggy Cams increased Detection Range, ATK +80%, DEF +80%, and RES +15 After the skill ends, all Buggy Cams are Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "Immediately obtains 1 Buggy Cam and grants all deployed Buggy Cams increased Detection Range, ATK +130%, DEF +130%, and RES +20 After the skill ends, all Buggy Cams are Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Time-Lapse Photography",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15% in the first hour and thereafter +2% per hour, up to +25%",
+      "buffId": "manu_prod_spd_addition[041]"
+    },
+    {
+      "name": "Editing α",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, capacity limit is increased by +12 when producing Battle Records",
+      "buffId": "manu_formula_limit[0000]"
+    }
+  ]
+}

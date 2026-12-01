@@ -1,0 +1,56 @@
+{
+  "operator": "Nearl",
+  "story": [
+    {
+      "title": "The Radiant Knight and the Followers",
+      "summary": "Margaret Nearl opposed the commercialization of Kazimierz's knightly tradition and became a celebrated competitor. After she was declared Infected and exiled, she met Shining and Nightingale, and the three formed the Followers to help the Infected before joining Rhodes Island. Her radiant Arts can heal and encourage allies as well as support her fighting.",
+      "sourceRefs": [
+        "narrative.Nearl.story"
+      ]
+    },
+    {
+      "title": "Return to Kazimierz",
+      "summary": "Nearl returned to help her younger sister Maria during the Major and entered the competition again as the Radiant Knight. She defeated the reigning champion and regained public support; it was later revealed that her infection status had been falsified by her grandfather to protect her from political pressure. She stayed in Kazimierz to support the Infected and challenge the system around them.",
+      "sourceRefs": [
+        "narrative.Nearl.story"
+      ]
+    },
+    {
+      "title": "Family and the next generation",
+      "summary": "Nearl's stories show her balancing loyalty to her family's ideals with respect for Maria's choices and concern for Kazimierz's future. She encourages younger operators, including Zima, to grow into responsibility while offering steady support rather than forcing them to follow her path.",
+      "sourceRefs": [
+        "narrative.Nearl.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Knighthood, honor, and the Infected",
+      "paraphrase": "Nearl criticizes the way Kazimierz has turned knighthood into a commercial spectacle. She sees a knight's duty as protecting people in need and refuses to yield to cruelty or violence.",
+      "sourceRefs": [
+        "narrative.Nearl.dialogue"
+      ]
+    },
+    {
+      "context": "The Followers and her family",
+      "paraphrase": "She looks to Shining as a guide and hopes Rhodes Island can continue offering hope to the Infected. Her comments also reveal her concern for Nightingale and her affection for Maria.",
+      "sourceRefs": [
+        "narrative.Nearl.dialogue"
+      ]
+    },
+    {
+      "context": "Shield, combat, and leadership",
+      "paraphrase": "Nearl volunteers for difficult assignments so she can protect others, leads with discipline, and uses her light-based Arts to keep allies fighting. She treats battlefield defense as an extension of her personal convictions.",
+      "sourceRefs": [
+        "narrative.Nearl.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island and celebrations",
+      "paraphrase": "She is grateful to the Doctor and hopes Rhodes Island can help restore hope. Her holiday remarks contrast the comfort of celebration with the hardships faced by people in Kazimierz's poorer settlements.",
+      "sourceRefs": [
+        "narrative.Nearl.dialogue"
+      ]
+    }
+  ]
+}

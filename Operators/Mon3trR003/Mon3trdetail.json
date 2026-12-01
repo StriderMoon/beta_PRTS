@@ -1,0 +1,222 @@
+{
+  "profile": {
+    "InternalName": "char_4179_monstr",
+    "fileNo": "R003",
+    "codeName": "Mon3tr",
+    "realName": null,
+    "DateofBirth": "July 25th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Chain",
+    "Trait": "Restores HP of allies, bouncing between 3 allies. Healing reduced by 25% per bounce.",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "158 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "■■",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "■■",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rhodes Island",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dissociative Recombination",
+        "date": "2025-09-16"
+      },
+      "China": {
+        "event": "Dissociative Recombination",
+        "date": "2025-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1735,
+    "ATK": 528,
+    "DEF": 221,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 500,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improve Self-Repair"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improve Tactical Coordination"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Self-Repair",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1; ATK +3%",
+            "Effect values: Cnt 1; ATK +8%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 1; ATK +5%",
+            "Effect values: Cnt 1; ATK +10%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 1; ATK +15%",
+            "Effect values: Cnt 1; ATK +20%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Coordination",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Whenever Mon3tr or the Reconstruction heals a target, grants Mon3tr and the target ASPD +10 for 10 seconds (does not stack)",
+            "Whenever Mon3tr or the Reconstruction heals a target, grants Mon3tr and the target ASPD +12 (+2) for 10 seconds (does not stack)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Whenever Mon3tr or the Reconstruction heals a target, grants Mon3tr and the target ASPD +20 for 10 seconds (does not stack)",
+            "Whenever Mon3tr or the Reconstruction heals a target, grants Mon3tr and the target ASPD +22 (+2) for 10 seconds (does not stack)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stratagem: Hyperpressurized Link",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next heal is increased to 170% of ATK, and bounce count per heal +1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next heal is increased to 200% of ATK, and bounce count per heal +1"
+        }
+      ]
+    },
+    {
+      "name": "Stratagem: Overload",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,15",
+          "duration": "30",
+          "effect": "Effect values: Talent scale 2.3"
+        },
+        {
+          "level": "M3",
+          "sp": "13,15",
+          "duration": "30",
+          "effect": "Effect values: Talent scale 2.8"
+        }
+      ]
+    },
+    {
+      "name": "Stratagem: Meltdown",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,15",
+          "duration": "25",
+          "effect": "Effect values: ATK +280%; Damage per second 80; Max HP +500000%; Block cnt 2; Attack interval change -1.5 s; Attack heal scale 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "11,15",
+          "duration": "25",
+          "effect": "Effect values: ATK +330%; Damage per second 80; Max HP +500000%; Block cnt 2; Attack interval change -1.5 s; Attack heal scale 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "New to the Job",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[012]"
+    },
+    {
+      "name": "Highest Authority",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Factories' productivity +2% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_prod_spd[1000]"
+    }
+  ]
+}

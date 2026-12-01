@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "InternalName": "char_2024_chyue",
+    "fileNo": "NM04",
+    "codeName": "Chongyue",
+    "realName": "Shuo",
+    "DateofBirth": "January 1st",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Undisclosed",
+    "Height": "188 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "■■",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Sui"
+    ],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Sui"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-07-28"
+      },
+      "China": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-01-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2635,
+    "ATK": 590,
+    "DEF": 363,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves An End to War"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "An End to War",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "18% chance for normal attacks to increase the damage Chongyue deals to the target by 55% for 2.5 seconds",
+            "20% (+2%) chance for normal attacks to increase the damage Chongyue deals to the target by 60% (+5%) for 2.5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "23% chance for normal attacks to increase the damage Chongyue deals to the target by 65% for 2.5 seconds",
+            "25% (+2%) chance for normal attacks to increase the damage Chongyue deals to the target by 70% (+5%) for 2.5 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "All Are Guests",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Chongyue recovers 3 SP if he defeats at least one enemy with a skill"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Abundant",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Deals 290% ATK as Physical damage to the target. When at maximum charges, removes all charges and deals damage for each charge removed Max 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Deals 400% ATK as Physical damage to the target. When at maximum charges, removes all charges and deals damage for each charge removed Max 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Whisk",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,11",
+          "effect": "Effect values: Max target 4; Atk scale down 480%; ATK damage scale 350%"
+        },
+        {
+          "level": "M3",
+          "sp": "9,10",
+          "effect": "Effect values: Max target 4; Atk scale down 650%; ATK damage scale 450%"
+        }
+      ]
+    },
+    {
+      "name": "Anatta",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Effect values: ATK damage scale 300%; Cast cnt 5"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Effect values: ATK damage scale 380%; Cast cnt 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "I am I",
+      "condition": "Base",
+      "effect": "Control Center: effect parameters +0.5, +5.",
+      "buffId": "control_mp_cost&bd_up[000]"
+    },
+    {
+      "name": "Solitary Light",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, Operators working in other buildings recover +0.05 Morale per hour, with an additional +0.05 for every 20 Worldly Plight ( apply with Control Center bonus)",
+      "buffId": "control_mp_bd_cost_expand[000]"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "profile": {
+    "InternalName": "char_1048_orchd2",
+    "fileNo": "MH05",
+    "codeName": "Violet Mizutsune Orchid",
+    "realName": null,
+    "DateofBirth": "January 15th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High-accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "164 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [
+      "Reserve Team A6"
+    ],
+    "faction": [
+      "Op Reserve A6"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_278_orchid",
+    "release": {
+      "global": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-11-16"
+      },
+      "China": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1788,
+    "ATK": 842,
+    "DEF": 231,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Power Coating Specialist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Power Coating Specialist",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On first skill activation, ATK increases to 105% for the next 50 attacks",
+            "On first skill activation, ATK increases to 110% (+5%) for the next 50 attacks"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "On first skill activation, ATK increases to 110% for the next 50 attacks",
+            "On first skill activation, ATK increases to 115% (+5%) for the next 50 attacks"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "On first skill activation, ATK increases to 115% for the next 50 attacks",
+            "On first skill activation, ATK increases to 120% (+5%) for the next 50 attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wiredash",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Redeployment Time -15s; when deployed on a tile adjacent to the previous deployment point, ATK +10% for 30s and can be deployed on melee tiles"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Atk duration 30; ATK +15%; Projectile projectile_chr_orchd2_t; Ignore build type target range x-1; Ignore build type target 1; Ignore build type target dir 0; Not add respawn cost cnt 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,5",
+          "effect": "Effect values: Atk scale 1 120%; Atk scale 2 160%; Stun prob 20%; Stun duration 2 s"
+        },
+        {
+          "level": "M3",
+          "sp": "14,4",
+          "effect": "Effect values: Atk scale 1 160%; Atk scale 2 200%; Stun prob 20%; Stun duration 2 s"
+        }
+      ]
+    },
+    {
+      "name": "Aerial Aim",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "4.2",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,20",
+          "duration": "4.2",
+          "effect": "Effect values: Attack atk scale loop 150%; Attack atk scale end 270%; Attack fly height 0.4; Attack fly duration 0.2; Attack fly end duration 0.2"
+        },
+        {
+          "level": "M3",
+          "sp": "17,20",
+          "duration": "4.2",
+          "effect": "Effect values: Attack atk scale loop 180%; Attack atk scale end 300%; Attack fly height 0.4; Attack fly duration 0.2; Attack fly end duration 0.2"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Piercer",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,25",
+          "effect": "Effect values: ATK damage scale 300%; Atk scale magic 40%; Wait duration 1.5; Dist interval 0.25; Max dist 99; Force 1; Knockback duration 1"
+        },
+        {
+          "level": "M3",
+          "sp": "30,25",
+          "effect": "Effect values: ATK damage scale 360%; Atk scale magic 60%; Wait duration 1.5; Dist interval 0.25; Max dist 99; Force 2; Knockback duration 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Office Person of the Year",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, HR contacting speed +10% (Only the strongest effect of this type takes place)",
+      "buffId": "control_hire_spd_all[000]"
+    },
+    {
+      "name": "The Captain's Self-Awareness",
+      "condition": "Elite 2",
+      "effect": "Trading Post: order-acquisition efficiency +20%.",
+      "buffId": "trade_ord_spd&limit_tag[000]"
+    }
+  ]
+}

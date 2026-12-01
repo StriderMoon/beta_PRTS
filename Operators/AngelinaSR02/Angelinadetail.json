@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_291_aglina",
+    "fileNo": "SR02",
+    "codeName": "Angelina",
+    "realName": null,
+    "DateofBirth": "May 14th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "162 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Crystals visible on skin surface, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1385,
+    "ATK": 542,
+    "DEF": 120,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Part-Time Job"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Accelerator Field"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Accelerator Field",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "All allies' ASPD +3",
+            "All allies' ASPD +4 (+1)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All allies' ASPD +7",
+            "All allies' ASPD +8 (+1)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Part-time Job",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores the HP of all allies by 20 per second when the skill is not activated",
+            "Restores the HP of all allies by 25 (+5) per second when the skill is not activated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Arcane Staff - Quick Charge Mode",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "20–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "duration": "30",
+          "effect": "ATK +80% Automatically activated"
+        },
+        {
+          "level": "M3",
+          "sp": "0,10",
+          "duration": "35",
+          "effect": "ATK +110% Automatically activated"
+        }
+      ]
+    },
+    {
+      "name": "Arcane Staff - Particle Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,20",
+          "duration": "26",
+          "effect": "Attack Interval reduces dramatically, but the Arts damage dealt by every attack is only 40% of ATK Cannot use Normal Attack when the skill is not activated"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "duration": "30",
+          "effect": "Attack Interval reduces dramatically, but the Arts damage dealt by every attack is only 45% of ATK Cannot use Normal Attack when the skill is not activated"
+        }
+      ]
+    },
+    {
+      "name": "Arcane Staff - Anti-Gravity Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,25",
+          "duration": "18",
+          "effect": "Applies Weightless|nolink=true to all enemies on the battlefield, expands Attack Range, ATK +105%, and can attack 5 enemies Cannot use normal attacks while skill is inactive"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "Applies Weightless|nolink=true to all enemies on the battlefield, expands Attack Range, ATK +150%, and can attack 5 enemies Cannot use normal attacks while skill is inactive"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Messenger - Rhodes Island",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Rhodes Island",
+      "buffId": "meet_spd&team[060]"
+    }
+  ]
+}

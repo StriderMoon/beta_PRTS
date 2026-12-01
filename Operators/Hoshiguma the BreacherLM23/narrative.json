@@ -1,0 +1,35 @@
+{
+  "operator": "Hoshiguma the Breacher",
+  "story": [
+    {
+      "title": "Hoshiguma",
+      "summary": "Hoshiguma the Breacher is Hoshiguma in a newer phase of her fight against Lungmen's underworld.",
+      "sourceRefs": [
+        "narrative.Hoshiguma the Breacher.story"
+      ]
+    },
+    {
+      "title": "Ato",
+      "summary": "Hoshiguma confronts Higashinese yakuza and family history while retaining her role in the LGD.",
+      "sourceRefs": [
+        "narrative.Hoshiguma the Breacher.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Old habits",
+      "paraphrase": "Hoshiguma reassures the Doctor that it feels like old times and protects them as before.",
+      "sourceRefs": [
+        "narrative.Hoshiguma the Breacher.dialogue"
+      ]
+    },
+    {
+      "context": "Hannya",
+      "paraphrase": "She says Hannya was reforged and still carries an old bond, even if she prefers her old bike.",
+      "sourceRefs": [
+        "narrative.Hoshiguma the Breacher.dialogue"
+      ]
+    }
+  ]
+}

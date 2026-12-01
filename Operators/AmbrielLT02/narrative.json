@@ -1,0 +1,56 @@
+{
+  "operator": "Ambriel",
+  "story": [
+    {
+      "title": "Leaving Laterano",
+      "summary": "Ambriel is a Sankta sharpshooter who found the expectations of life in Laterano stifling and chose to seek a less conventional path. She joined Rhodes Island as a sniper, bringing an effective but old-fashioned rifle and a talent for long-range ambushes.",
+      "sourceRefs": [
+        "narrative.Ambriel.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Ambriel joins Adnachiel and Arene in a conversation about their homeland, offering the thought that people sometimes revisit familiar places to ease homesickness. She admits she was not suited to Laterano and refuses to pretend that she knows more about its secrets than she does.",
+      "sourceRefs": [
+        "narrative.Ambriel.story"
+      ]
+    },
+    {
+      "title": "A practical operator",
+      "summary": "At Rhodes Island, Ambriel prefers useful assignments and a relaxed daily routine to grand declarations of duty. Her low-key approach does not prevent her from performing well when a mission requires careful observation and distant support.",
+      "sourceRefs": [
+        "narrative.Ambriel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A laid-back approach",
+      "paraphrase": "Ambriel would rather postpone non-urgent work and enjoy her free time, while still completing practical tasks when they matter.",
+      "sourceRefs": [
+        "narrative.Ambriel.dialogue"
+      ]
+    },
+    {
+      "context": "Laterano and obligations",
+      "paraphrase": "She left the rigid expectations of Laterano behind and tries to avoid the Notarial Hall's reminders about her obligations.",
+      "sourceRefs": [
+        "narrative.Ambriel.dialogue"
+      ]
+    },
+    {
+      "context": "A better fit at Rhodes Island",
+      "paraphrase": "Ambriel finds Rhodes Island's practical work more satisfying than her previous duties and appreciates having room to live at her own pace.",
+      "sourceRefs": [
+        "narrative.Ambriel.dialogue"
+      ]
+    },
+    {
+      "context": "Everyday companionship",
+      "paraphrase": "She casually invites the Doctor to share snacks, a movie, or a walk, making friendship feel easy rather than formal.",
+      "sourceRefs": [
+        "narrative.Ambriel.dialogue"
+      ]
+    }
+  ]
+}

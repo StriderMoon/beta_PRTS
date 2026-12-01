@@ -1,0 +1,35 @@
+{
+  "operator": "Ch'en the Holungday",
+  "story": [
+    {
+      "title": "Ch'en at Rhodes Island",
+      "summary": "Ch'en is a Lung from Lungmen and the former chief of the Special Inspection Unit. Her holiday form is associated with her time away from official duties and her growing trust in Rhodes Island after the Chernobog crisis.",
+      "sourceRefs": [
+        "narrative.Ch'en the Holungday.story"
+      ]
+    },
+    {
+      "title": "Dossoles Holiday",
+      "summary": "Ch'en participates in the Dossoles Warrior Championship and helps uncover Tequila and La Pluma's planned terrorist attack. The incident ends with pardons and the siblings joining Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ch'en the Holungday.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Trust in Rhodes Island",
+      "paraphrase": "Ch'en says she no longer doubts Rhodes Island and respects Amiya, Kal'tsit, the Doctor, and the operators who share their purpose.",
+      "sourceRefs": [
+        "narrative.Ch'en the Holungday.dialogue"
+      ]
+    },
+    {
+      "context": "A difficult holiday",
+      "paraphrase": "She admits that her own vacation was terrible, contrasting it with the Doctor's difficult time in Siesta.",
+      "sourceRefs": [
+        "narrative.Ch'en the Holungday.dialogue"
+      ]
+    }
+  ]
+}

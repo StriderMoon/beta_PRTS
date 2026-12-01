@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_220_grani",
+    "fileNo": "VC05",
+    "codeName": "Grani",
+    "realName": null,
+    "DateofBirth": "December 1st",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "154 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2020-02-05"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2019-05-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2235,
+    "ATK": 552,
+    "DEF": 367,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 70
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mounted Police"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mounted Police",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "All [Vanguard] Operators obtain 10% Physical Dodge when Grani is deployed",
+            "All [Vanguard] Operators obtain 15% (+5%) Physical Dodge when Grani is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All [Vanguard] Operators obtain 20% Physical Dodge when Grani is deployed",
+            "All [Vanguard] Operators obtain 25% (+5%) Physical Dodge when Grani is deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "DEF Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "40",
+          "effect": "DEF +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "40",
+          "effect": "DEF +100%"
+        }
+      ]
+    },
+    {
+      "name": "Press the Attack!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "50,74",
+          "duration": "30",
+          "effect": "Range shortens; ATK & DEF +60%; Block +1; Attacks all blocked targets"
+        },
+        {
+          "level": "M3",
+          "sp": "50,70",
+          "duration": "30",
+          "effect": "Range shortens; ATK & DEF +80%; Block +1; Attacks all blocked targets"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Vanguard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[010]"
+    },
+    {
+      "name": "Vanguard Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[011]"
+    }
+  ]
+}

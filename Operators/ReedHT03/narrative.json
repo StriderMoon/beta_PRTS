@@ -1,0 +1,56 @@
+{
+  "operator": "Reed",
+  "story": [
+    {
+      "title": "A shadow of Dublinn",
+      "summary": "Loughshinny Dublinn grew up in the shadow of her older sister Eblana and was drawn into the Dublinn rebellion after their parents were killed. Years of violence left her weary, and she survived the destruction of County Hillock with help from Outcast.",
+      "sourceRefs": [
+        "narrative.Reed.story"
+      ]
+    },
+    {
+      "title": "A new life at Rhodes Island",
+      "summary": "After being rescued and treated for severe Oripathy, Loughshinny joined Rhodes Island under the codename Reed. She initially wanted to remain unnoticed and keep her identity secret, but the landship gave her a chance to begin again outside the fighting.",
+      "sourceRefs": [
+        "narrative.Reed.story"
+      ]
+    },
+    {
+      "title": "Choosing a path of her own",
+      "summary": "Over time, Reed begins to accept her Taran identity and consider a future beyond serving as Eblana's shadow. Her later actions show her using her strength to protect people and help shape a different future for Tara.",
+      "sourceRefs": [
+        "narrative.Reed.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Quiet nights and past violence",
+      "paraphrase": "Reed finds peaceful nights comforting because her earlier life was filled with fire and destruction.",
+      "sourceRefs": [
+        "narrative.Reed.dialogue"
+      ]
+    },
+    {
+      "context": "Identity and secrecy",
+      "paraphrase": "She fears that others may discover who she is and avoids answering questions that could expose her history or place others at risk.",
+      "sourceRefs": [
+        "narrative.Reed.dialogue"
+      ]
+    },
+    {
+      "context": "Oripathy and trust",
+      "paraphrase": "Reed does not fear her infection as much as she fears other dangers, but she is uncomfortable with medical examinations and trusts the Doctor to help her through them.",
+      "sourceRefs": [
+        "narrative.Reed.dialogue"
+      ]
+    },
+    {
+      "context": "Strength and protection",
+      "paraphrase": "Although she dislikes the destructive power she carries, Reed is willing to fight when asked and quietly keeps watch over the Doctor.",
+      "sourceRefs": [
+        "narrative.Reed.dialogue"
+      ]
+    }
+  ]
+}

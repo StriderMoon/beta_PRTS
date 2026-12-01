@@ -1,0 +1,21 @@
+{
+  "operator": "Hoshiguma",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Hoshiguma is an elite member of Lungmen's Special Ops team who earned her place despite prior charges through exceptional field performance. She handles violent crime, VIP protection, disaster response, and emergency rescue, and assists Rhodes Island with tactical command and defense.",
+      "sourceRefs": [
+        "narrative.Hoshiguma.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Protection, duty, and personal conversations",
+      "paraphrase": "Hoshiguma offers steady protection and practical safety advice, while explaining that her serious work persona differs from her off-duty self. She also shares the history of her shield and the respect she has earned through field work.",
+      "sourceRefs": [
+        "narrative.Hoshiguma.dialogue"
+      ]
+    }
+  ]
+}

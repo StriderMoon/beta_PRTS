@@ -1,0 +1,56 @@
+{
+  "operator": "Ptilopsis",
+  "story": [
+    {
+      "title": "The Rhine Lab experiment",
+      "summary": "Joyce Moore volunteered for Rhine Lab's Device #9 experiment in hopes of preserving memories and advancing a late colleague's research. The Originium-based interface changed her speech and thought patterns and contributed to Oripathy and narcolepsy; after the Diabolical Crisis, she left Rhine Lab and joined Rhodes Island's medical and data teams.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.story"
+      ]
+    },
+    {
+      "title": "Stories of Afternoon",
+      "summary": "While rereading her diary, Ptilopsis revisits her arrival at Rhodes Island and conversations with Ansel, Aak, and other operators. She realizes that recording facts is not the same as understanding people, and decides to pay closer attention to the feelings of those she cares about, including Silence and Ifrit.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.story"
+      ]
+    },
+    {
+      "title": "Medical and data work at Rhodes Island",
+      "summary": "Ptilopsis assists Silence with medical research and treatment programs while maintaining Rhodes Island's data systems. Her work gives her a role where her analytical skills are valuable even as she continues managing the effects of her condition.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Computer-like speech and sleep",
+      "paraphrase": "Ptilopsis explains that her unusual, system-like phrasing is an unwanted effect of Originium exposure, and warns that she may fall asleep unexpectedly.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.dialogue"
+      ]
+    },
+    {
+      "context": "Rhine Lab and medical research",
+      "paraphrase": "She describes her former work with Silence at Rhine Lab and her current contributions to data analysis, medical support, and tactical healing.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and self-awareness",
+      "paraphrase": "Ptilopsis acknowledges that her condition and the voice associated with it can be difficult to manage. She asks the Doctor to help guide her if she loses control, showing trust beneath her technical manner.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.dialogue"
+      ]
+    },
+    {
+      "context": "Operational support",
+      "paraphrase": "Her battle and command lines describe healing and tactical work through computer terminology, presenting medical support as a sequence of deliberate processes.",
+      "sourceRefs": [
+        "narrative.Ptilopsis.dialogue"
+      ]
+    }
+  ]
+}

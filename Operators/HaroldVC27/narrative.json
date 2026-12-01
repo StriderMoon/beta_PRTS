@@ -1,0 +1,35 @@
+{
+  "operator": "Harold",
+  "story": [
+    {
+      "title": "Viscount of Craigavon",
+      "summary": "Harold is a Victorian Feline veteran and former military surgeon who became head of House Craigavon.",
+      "sourceRefs": [
+        "narrative.Harold.story"
+      ]
+    },
+    {
+      "title": "A veteran's prosthetic",
+      "summary": "Harold travels to Kjerag and Rhodes Island for help repairing his damaged prosthetic leg.",
+      "sourceRefs": [
+        "narrative.Harold.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A trusted adjutant",
+      "paraphrase": "Harold suggests hiring a trustworthy adjutant to remove tedious paperwork.",
+      "sourceRefs": [
+        "narrative.Harold.dialogue"
+      ]
+    },
+    {
+      "context": "A veteran's humor",
+      "paraphrase": "He chats with Rhodes Island operators over drinks and jokes about youthful folly.",
+      "sourceRefs": [
+        "narrative.Harold.dialogue"
+      ]
+    }
+  ]
+}

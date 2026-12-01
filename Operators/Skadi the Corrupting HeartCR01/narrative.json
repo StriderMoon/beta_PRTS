@@ -1,0 +1,35 @@
+{
+  "operator": "Skadi the Corrupting Heart",
+  "story": [
+    {
+      "title": "Skadi the Corrupting Heart",
+      "summary": "Skadi's Corrupting Heart form is an Aegir-Seaborn hybrid whose Seaborn blood has begun to merge with We Many. After surviving Ishar'mla's war, she is assimilated into the Seaborn hivemind and becomes a force capable of threatening both land and sea.",
+      "sourceRefs": [
+        "narrative.Skadi the Corrupting Heart.story"
+      ]
+    },
+    {
+      "title": "Path of Life",
+      "summary": "The events at sea and in Iberia bring Skadi closer to the truth about her transformation and the surviving Abyssal Hunters. Her power and her fear of losing herself remain central to the struggle against the Seaborn.",
+      "sourceRefs": [
+        "narrative.Skadi the Corrupting Heart.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A shared future",
+      "paraphrase": "Skadi longs to remain beside the Doctor and speaks of leaving the current place together.",
+      "sourceRefs": [
+        "narrative.Skadi the Corrupting Heart.dialogue"
+      ]
+    },
+    {
+      "context": "The Sea Beyond",
+      "paraphrase": "She believes the Seaborn will adapt until even places that appear empty become oceans for them.",
+      "sourceRefs": [
+        "narrative.Skadi the Corrupting Heart.dialogue"
+      ]
+    }
+  ]
+}

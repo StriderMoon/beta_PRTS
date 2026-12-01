@@ -1,0 +1,56 @@
+{
+  "operator": "Ethan",
+  "story": [
+    {
+      "title": "An Infected survivor",
+      "summary": "Before joining Reunion, Ethan used his camouflage Arts to evade Infected hunters, but hiding alone did little to improve other people's lives. He joined Reunion to help the Infected, taking on scouting and propaganda work rather than frontline combat.",
+      "sourceRefs": [
+        "narrative.Ethan.story"
+      ]
+    },
+    {
+      "title": "Leaving Reunion",
+      "summary": "As Reunion became more radical, Ethan grew disillusioned with the movement and left after the Lungmen conflict. A referral from the Lungmen Guard Department brought him to Rhodes Island, where his stealth and infiltration skills became useful in special operations.",
+      "sourceRefs": [
+        "narrative.Ethan.story"
+      ]
+    },
+    {
+      "title": "Small acts aboard the landship",
+      "summary": "Ethan's life at Rhodes Island includes ordinary interactions as well as missions: he sneaks food from the kitchen, gets caught by Matterhorn, and eventually makes him a sandwich. His playful habits soften a past shaped by scarcity and underground conflict.",
+      "sourceRefs": [
+        "narrative.Ethan.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "His time with Reunion",
+      "paraphrase": "Ethan distinguishes his scouting work from Reunion's crimes and admits he joined to help infected people, only to lose faith as the group changed.",
+      "sourceRefs": [
+        "narrative.Ethan.dialogue"
+      ]
+    },
+    {
+      "context": "Camouflage and reconnaissance",
+      "paraphrase": "He describes camouflage as a precise skill that depends on understanding the surrounding environment, and treats stealth work as his specialty.",
+      "sourceRefs": [
+        "narrative.Ethan.dialogue"
+      ]
+    },
+    {
+      "context": "Hardship and humor",
+      "paraphrase": "Ethan jokes about the poor food and boredom he experienced while with Reunion, often using humor to deflect questions about the more painful parts of his past.",
+      "sourceRefs": [
+        "narrative.Ethan.dialogue"
+      ]
+    },
+    {
+      "context": "A new place at Rhodes Island",
+      "paraphrase": "He is comfortable teasing the Doctor and appearing unexpectedly, but his willingness to work with Rhodes Island reflects his desire to do something more useful than merely hide.",
+      "sourceRefs": [
+        "narrative.Ethan.dialogue"
+      ]
+    }
+  ]
+}

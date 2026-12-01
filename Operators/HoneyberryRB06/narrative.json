@@ -1,0 +1,35 @@
+{
+  "operator": "Honeyberry",
+  "story": [
+    {
+      "title": "Zoey Perris",
+      "summary": "Zoey Perris is a Rim Billitonian Zalak whose father contracted Oripathy and whose family was expelled by their village. She taught herself herbal medicine and became a Rhodes Island physician and counselor.",
+      "sourceRefs": [
+        "narrative.Honeyberry.story"
+      ]
+    },
+    {
+      "title": "Honeyberry: A Bitterest Rhizome",
+      "summary": "Honeyberry returns to her village to educate residents about Oripathy and help Infected people regain a place in the community. She also uncovers her childhood friend Lydia's illness and helps arrange a reunion with Carl.",
+      "sourceRefs": [
+        "narrative.Honeyberry.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Mental health support",
+      "paraphrase": "Honeyberry reminds the Doctor not to bottle up stress and offers a conversation room for operator counseling.",
+      "sourceRefs": [
+        "narrative.Honeyberry.dialogue"
+      ]
+    },
+    {
+      "context": "Countering prejudice",
+      "paraphrase": "She explains that Infected people are not more dangerous by nature and criticizes fear caused by ignorance.",
+      "sourceRefs": [
+        "narrative.Honeyberry.dialogue"
+      ]
+    }
+  ]
+}

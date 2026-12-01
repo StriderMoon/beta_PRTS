@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_4015_spuria",
+    "fileNo": "LT12",
+    "codeName": "Spuria",
+    "realName": null,
+    "DateofBirth": "August 20th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Geek",
+    "Trait": "Continually loses HP over time",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Sankta",
+    "Height": "159 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Hortus de Escapismo",
+        "date": "2023-12-21"
+      },
+      "China": {
+        "event": "Hortus de Escapismo",
+        "date": "2023-06-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1893,
+    "ATK": 662,
+    "DEF": 138,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Differential Reloading Experiment",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Prob 0.3; Stun duration 0.5 s; Def penetrate 0.6"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Prob 0.5; Stun duration 1 s; Def penetrate 0.6"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Prob 0.7; Stun duration 1 s; Def penetrate 0.8"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Seize the Moment",
+      "activation": "passive",
+      "spType": null,
+      "duration": "16–24",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "18",
+          "effect": "After deployment, ASPD +70"
+        },
+        {
+          "level": "M3",
+          "duration": "24",
+          "effect": "After deployment, ASPD +100"
+        }
+      ]
+    },
+    {
+      "name": "On-the-Fly Weapon Modding",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "27,46",
+          "duration": "20",
+          "effect": "Grants ATK +20% and ASPD +30 to this unit and the closest Sniper Operator in front of this unit; when attacking, this unit and the Sniper Operator has a 25% chance to Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "20",
+          "effect": "Grants ATK +30% and ASPD +40 to this unit and the closest Sniper Operator in front of this unit; when attacking, this unit and the Sniper Operator has a 20% chance to Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Technology Exchange α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, drone recovery rate is +10% in the first hour and thereafter +1% per hour, up to +15%",
+      "buffId": "power_rec_spd&addition[000]"
+    },
+    {
+      "name": "Take-Away Fruit Tarts",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, reduces the Morale consumed each hour by -0.3",
+      "buffId": "power_rec_spd&cost[010]"
+    }
+  ]
+}

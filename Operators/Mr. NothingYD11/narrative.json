@@ -1,0 +1,49 @@
+{
+  "operator": "Mr. Nothing",
+  "story": [
+    {
+      "title": "Ch'u and the fall of the Lien school",
+      "summary": "Ch'u was an ordinary Yanese peasant and a student of Mrs. Lien Tzu-hsu. When local authorities forced him into a rigged martial-arts duel, he accidentally killed his opponent, and the school was disbanded after Mrs. Lien's death. Carrying guilt, he fled under the alias Mr. Nothing and was eventually rescued by Lava and Kroos.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.story"
+      ]
+    },
+    {
+      "title": "A benefactor at Rhodes Island",
+      "summary": "After meeting Lava and Kroos during his journey, Mr. Nothing regards them as benefactors and joins Rhodes Island, where he puts his martial-arts skills and many practical talents to use.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.story"
+      ]
+    },
+    {
+      "title": "Mr. Nothing: Drowning",
+      "summary": "His operator record revisits the consequences of his past and his efforts to find a way forward, while continuing to rely on the kindness of people who help him.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A self-taught jack-of-all-trades",
+      "paraphrase": "Mr. Nothing boasts that he can cook, fish, farm, perform acupuncture, practice feng shui, and handle many kinds of work.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.dialogue"
+      ]
+    },
+    {
+      "context": "Feng shui consultation",
+      "paraphrase": "He offers to inspect the Doctor's office using a beginner's guide, presenting himself as a knowledgeable geomancer despite his improvised expertise.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.dialogue"
+      ]
+    },
+    {
+      "context": "Gratitude to benefactors",
+      "paraphrase": "He remembers those who helped him and is eager to repay their kindness rather than take it for granted.",
+      "sourceRefs": [
+        "narrative.Mr. Nothing.dialogue"
+      ]
+    }
+  ]
+}

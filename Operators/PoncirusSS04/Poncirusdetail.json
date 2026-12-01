@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_488_buildr",
+    "fileNo": "SS04",
+    "codeName": "Poncirus",
+    "realName": null,
+    "DateofBirth": "November 21st",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Siesta"
+    ],
+    "nation": "Siesta",
+    "team": [],
+    "faction": [
+      "Siesta"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "So Long, Adele",
+        "date": "2024-01-16"
+      },
+      "China": {
+        "event": "So Long, Adele",
+        "date": "2023-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2215,
+    "ATK": 455,
+    "DEF": 360,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 20,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Demolition Team's Code"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Demolition Team's Code",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After being deployed for 30 seconds, Max HP +8%",
+            "After being deployed for 30 seconds, Max HP +11% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After being deployed for 30 seconds, Max HP +15%",
+            "After being deployed for 30 seconds, Max HP +18% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Engineer's Wish",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15, unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "15/∞",
+          "effect": "Immediately generates 11 DP; ATK +20% and DEF +50% for the duration From second activation and on: generates 1 DP every 4 seconds, and has unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "15/∞",
+          "effect": "Immediately generates 12 DP; ATK +35% and DEF +65% for the duration From second activation and on: generates 1 DP every 4 seconds, and has unlimited duration"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Stroke of Luck",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[221]"
+    },
+    {
+      "name": "A Day Without Misfortune",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Building materials, reduces the Morale consumed by all corresponding formulas that cost 4 Morale by -2",
+      "buffId": "workshop_formula_cost3[221]"
+    }
+  ]
+}

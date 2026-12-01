@@ -1,0 +1,127 @@
+{
+  "profile": {
+    "InternalName": "char_009_12fce",
+    "fileNo": "R303",
+    "codeName": "12F",
+    "realName": null,
+    "DateofBirth": "March 3rd",
+    "rarity": 2,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Starter"
+    ],
+    "gender": "Male",
+    "race": "Savra",
+    "Height": "181 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1461,
+    "ATK": 432,
+    "DEF": 50,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +12"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -5 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +12"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dodge Rate Up",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "50% Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Clue Search β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[020]"
+    },
+    {
+      "name": "Training Record",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to the Workshop to process Chips, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[300]"
+    }
+  ]
+}

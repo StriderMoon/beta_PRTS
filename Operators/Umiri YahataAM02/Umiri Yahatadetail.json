@@ -1,0 +1,200 @@
+{
+  "profile": {
+    "InternalName": "char_4186_tmoris",
+    "fileNo": "AM02",
+    "codeName": "Umiri Yahata",
+    "realName": null,
+    "DateofBirth": "April 7th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "158 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Average",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "Ave Mujica"
+    ],
+    "faction": [
+      "Ave Mujica"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Somniloquium Serenum",
+        "date": "2026-02-10"
+      },
+      "China": {
+        "event": "Somniloquium Serenum",
+        "date": "2025-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1729,
+    "ATK": 809,
+    "DEF": 331,
+    "RES": 30,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 30,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Do Not Fear Being Afraid"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Professional",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Enemies damaged by Umiri Yahata have a 15% chance of being Slow|Slowed for 3s"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Enemies damaged by Umiri Yahata have a 18% chance of being Slow|Slowed|nolink=true for 3s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies damaged by Umiri Yahata have a 21% chance of being Slow|Slowed|nolink=true for 3s; when skill is active, Umiri Yahata's Attack Range expands"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Do Not Fear Being Afraid",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Fever +2 whenever inflicting Slow or Fear When deployed, Ave Mujica members deal 3% more damage to Slow|Slowed|nolink=true or Fear|Feared|nolink=true enemies",
+            "Effect values: Damage scale 108%; Cnt 2"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Damage scale 110%; Cnt 2",
+            "Effect values: Damage scale 115%; Cnt 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shuddering Strings",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "2.1",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "duration": "2.1",
+          "effect": "Performs a 5-strike attack, each strike dealing 65% of ATK as Arts damage to ground enemies within Attack Range When other Ave Mujica"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "duration": "2.1",
+          "effect": "Performs a 5-strike attack, each strike dealing 70% of ATK as Arts damage to ground enemies within Attack Range When other Ave Mujica"
+        }
+      ]
+    },
+    {
+      "name": "Drifting Soul",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,42",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 88%; Attack interval 1; Fear 1.5; Talent scale 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 100%; Attack interval 1; Fear 1.5; Talent scale 2.2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Reliable Partner",
+      "condition": "Base",
+      "effect": "Control Center: effect values +10%, +10, +10.",
+      "buffId": "control_hire_spd&bd[000]"
+    },
+    {
+      "name": "Family Approval",
+      "condition": "Elite 2",
+      "effect": "Control Center: effect values +5%, +5.",
+      "buffId": "control_tra_limit&spd2[000]"
+    }
+  ]
+}

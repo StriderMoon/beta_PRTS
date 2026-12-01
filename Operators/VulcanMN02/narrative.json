@@ -1,0 +1,21 @@
+{
+  "operator": "Vulcan",
+  "story": [
+    {
+      "title": "Operator file and archive",
+      "summary": "Vulcan is a Minoan Forte blacksmith at Rhodes Island who came for treatment after contracting Oripathy and stayed to forge, maintain, and improve Operators' weapons. She values practical equipment and traditional craft while accepting modern machinery, and prefers to let her work speak for her. In her recorded work, she repairs Matterhorn's shield, rebuilds it with stronger materials and Originium circuits, and sponsors Ceobe after seeing care in the girl's well-kept weapons.",
+      "sourceRefs": [
+        "narrative.Vulcan.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, trust, and daily conversations",
+      "paraphrase": "Vulcan speaks as a reserved craftsman who worries more about equipment than appearances. She believes worn but reliable weapons show honest use, considers tradition and modern engineering equally important, and gradually warms to the Doctor and Rhodes Island's community despite preferring work and the forge to leadership or socializing.",
+      "sourceRefs": [
+        "narrative.Vulcan.dialogue"
+      ]
+    }
+  ]
+}

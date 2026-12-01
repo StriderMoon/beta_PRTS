@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_185_frncat",
+    "fileNo": "VC04",
+    "codeName": "Mousse",
+    "realName": null,
+    "DateofBirth": "August 19th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts damage",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "154 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2345,
+    "ATK": 644,
+    "DEF": 357,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 35,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Combo"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Combo",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 10% chance to attack twice in a row when attacking",
+            "Has a 13% (+3%) chance to attack twice in a row when attacking"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 20% chance to attack twice in a row when attacking",
+            "Has a 23% (+3%) chance to attack twice in a row when attacking"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Scratch",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "ATK +60% for the next hit; The target's ATK -25% for 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "ATK +75% for the next hit; The target's ATK -40% for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Fury",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,80",
+          "duration": "40",
+          "effect": "ATK and DEF +45%"
+        },
+        {
+          "level": "M3",
+          "sp": "45,80",
+          "duration": "40",
+          "effect": "ATK and DEF +75%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    },
+    {
+      "name": "Baking",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.3, +0.3/hour.",
+      "buffId": "dorm_rec_single&oneself[010]"
+    }
+  ]
+}

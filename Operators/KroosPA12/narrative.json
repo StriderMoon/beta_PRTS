@@ -1,0 +1,21 @@
+{
+  "operator": "Kroos",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Kroos trained with Fang and Beagle at a Columbian garrison after coming from Rim Billiton. Although she prefers to conserve effort, she has become a highly accurate marksman who supports her team through careful positioning and flank attacks.",
+      "sourceRefs": [
+        "narrative.Kroos.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Team, Oripathy, and trust conversations",
+      "paraphrase": "Kroos presents a relaxed, sleepy persona and looks for ways to make difficult days more cheerful. She talks about her A1 teammates and Hibiscus's care, while using games and humor to cope with Oripathy and imagine a peaceful future.",
+      "sourceRefs": [
+        "narrative.Kroos.dialogue"
+      ]
+    }
+  ]
+}

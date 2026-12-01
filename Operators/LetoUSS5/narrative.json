@@ -1,0 +1,35 @@
+{
+  "operator": "Leto",
+  "story": [
+    {
+      "title": "Rosalind Larina",
+      "summary": "Leto is an Ursus Student Self-Governing Group member who escaped Peterheim with Zima and Gummy.",
+      "sourceRefs": [
+        "narrative.Leto.story"
+      ]
+    },
+    {
+      "title": "Kjerag lineage",
+      "summary": "Leto learns that her father is Arctosz Paleroche and later confronts him over abandoning her and her mother.",
+      "sourceRefs": [
+        "narrative.Leto.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A simple exchange",
+      "paraphrase": "Leto offers to help the Doctor with work if the Doctor teaches her in return.",
+      "sourceRefs": [
+        "narrative.Leto.dialogue"
+      ]
+    },
+    {
+      "context": "USSG memories",
+      "paraphrase": "She jokes about fighting other Ursus students and remembers the group following the Doctor.",
+      "sourceRefs": [
+        "narrative.Leto.dialogue"
+      ]
+    }
+  ]
+}

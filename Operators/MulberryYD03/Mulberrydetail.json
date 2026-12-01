@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_473_mberry",
+    "fileNo": "YD03",
+    "codeName": "Mulberry",
+    "realName": "Gu Ning-Ning",
+    "DateofBirth": "June 26th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Wandering",
+    "Trait": "Restores the HP of allied units and recovers Elemental Injury by 50% of ATK (can recover Elemental Injury of unhurt allied units)",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "158 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals lightly distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stormwatch",
+        "date": "2022-03-17"
+      },
+      "China": {
+        "event": "Stormwatch",
+        "date": "2021-09-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1367,
+    "ATK": 388,
+    "DEF": 99,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +19"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Helper"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Helper",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When Mulberry and at least one more Medic Operator are on the battlefield, all Medic Operators gain ATK +6%",
+            "When Mulberry and at least one more Medic Operator are on the battlefield, all Medic Operators gain ATK +7% (+1%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Mulberry and at least one more Medic Operator are on the battlefield, all Medic Operators gain ATK +10%",
+            "When Mulberry and at least one more Medic Operator are on the battlefield, all Medic Operators gain ATK +11% (+1%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Haze",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Effect values: Healing bonus 150%; Ep heal ratio 75%; Cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Effect values: Healing bonus 180%; Ep heal ratio 90%; Cnt 2"
+        }
+      ]
+    },
+    {
+      "name": "Safe Zone",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "50,72",
+          "duration": "30",
+          "effect": "Effect values: Attack interval change 0.33 s; Ep damage resistance 28%"
+        },
+        {
+          "level": "M3",
+          "sp": "50,66",
+          "duration": "30",
+          "effect": "Effect values: Attack interval change 0.26 s; Ep damage resistance 35%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rescue Team - Abacus Calculations",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +10%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[100]"
+    },
+    {
+      "name": "Rescue Team - Resource Inventory",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +20%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[110]"
+    }
+  ]
+}

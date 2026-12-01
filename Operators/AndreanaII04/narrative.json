@@ -1,0 +1,49 @@
+{
+  "operator": "Andreana",
+  "story": [
+    {
+      "title": "Incandescence's bodyguard",
+      "summary": "Andreana was born in Iberia and serves as the bodyguard of Incandescence; the two joined Rhodes Island together. She already had a strong foundation as a sniper and received further professional training before serving as an operator.",
+      "sourceRefs": [
+        "narrative.Andreana.story"
+      ]
+    },
+    {
+      "title": "A skilled Iberian sharpshooter",
+      "summary": "Andreana's background remains largely unknown, but Rhodes Island records her as a capable sniper and bodyguard. Her distinctive ink launcher draws attention because of its resemblance to a Lateran rifle.",
+      "sourceRefs": [
+        "narrative.Andreana.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Incandescence and Monica",
+      "paraphrase": "Andreana often talks about Monica, teasing her unusual ideas and keeping up with her changing codename.",
+      "sourceRefs": [
+        "narrative.Andreana.dialogue"
+      ]
+    },
+    {
+      "context": "The Abyssal Hunters",
+      "paraphrase": "She asks about Skadi and Specter and seems curious about their work, though her own relationship to the group remains unclear.",
+      "sourceRefs": [
+        "narrative.Andreana.dialogue"
+      ]
+    },
+    {
+      "context": "A blunt attitude",
+      "paraphrase": "Andreana is direct with the Doctor and expects them to be straightforward rather than difficult to deal with.",
+      "sourceRefs": [
+        "narrative.Andreana.dialogue"
+      ]
+    },
+    {
+      "context": "Ranged combat",
+      "paraphrase": "She is confident in her sniper role and focuses on the practical use of her weapon in the field.",
+      "sourceRefs": [
+        "narrative.Andreana.dialogue"
+      ]
+    }
+  ]
+}

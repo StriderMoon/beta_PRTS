@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_107_liskam",
+    "fileNo": "BS02",
+    "codeName": "Liskarm",
+    "realName": null,
+    "DateofBirth": "May 18th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Sentry Protector",
+    "Trait": "Blocks 3 enemies and attacks from long range.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vouivre",
+    "Height": "156 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests confirm uninfected status.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Vouivre",
+    "team": [],
+    "faction": [
+      "Blacksteel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3240,
+    "ATK": 425,
+    "DEF": 710,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Thunder Resistance"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tactical Defense",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Restores 1 Skill Point to this Operator and a random ally in the surrounding grids when attacked"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thunder Resistance",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +10",
+            "RES +13 (+3)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charged Defense",
+      "activation": "auto",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "effect": "Blocks the next source of damage; DEF +80% for 8 seconds Automatically activated"
+        },
+        {
+          "level": "M3",
+          "sp": "0,18",
+          "effect": "Blocks the next source of damage; DEF +100% for 8 seconds Automatically activated"
+        }
+      ]
+    },
+    {
+      "name": "Counter Arc",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,38",
+          "duration": "20",
+          "effect": "Attack Interval increases, ATK +125%, attacks deal Arts damage to at most 3 enemies and have a 20% chance to Stun|nolink=true the hit targets for 1 seconds Liskarm is Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "0,34",
+          "duration": "20",
+          "effect": "Attack Interval increases, ATK +200%, attacks deal Arts damage to at most 4 enemies and have a 25% chance to Stun|nolink=true the hit targets for 1 seconds Liskarm is Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pulsed Arc α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[014]"
+    },
+    {
+      "name": "Pulsed Arc β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +20%",
+      "buffId": "power_rec_spd[021]"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "InternalName": "char_4026_vulpis",
+    "fileNo": "SR40",
+    "codeName": "Vulpisfoglia",
+    "realName": "Ingrid Venezia",
+    "DateofBirth": "September 8th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "161 cm",
+    "combatExperience": "25 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2030,
+    "ATK": 562,
+    "DEF": 380,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Accelerando"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fox Hunt",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After dealing damage to an enemy for the first time, Vulpisfoglia deals an additional 20% ATK as Arts damage whenever she deals damage to this enemy during the next 10s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After dealing damage to an enemy for the first time, Vulpisfoglia deals an additional 30% ATK as Arts damage whenever she deals damage to this enemy during the next 10s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Accelerando",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Natural DP regeneration rate +10% while on the field; if Vulpisfoglia does not take damage for 4s, recovers 4% of Max HP every second",
+            "Natural DP regeneration rate +10% while on the field; if Vulpisfoglia does not take damage for 4s, recovers 5% (+1%) of Max HP every second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Discreet Discipline",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,5",
+          "effect": "The next attack deals an additional 245% of ATK as Arts damage, and gains 1 DP Can store 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "8,4",
+          "effect": "The next attack deals an additional 290% of ATK as Arts damage, and gains 1 DP Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Damoclean Interrogation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,21",
+          "effect": "Effect values: Max target 6; ATK damage scale 245%; DP gained 6; Slow duration 4.5 s; Stun duration 4.5 s; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "20,20",
+          "effect": "Effect values: Max target 6; ATK damage scale 300%; DP gained 7; Slow duration 5 s; Stun duration 5 s; Ct 2"
+        }
+      ]
+    },
+    {
+      "name": "La Volpe Nascosta",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,20",
+          "duration": "10",
+          "effect": "Effect values: DP gained 8; ATK +80%; ASPD 170; Attack stun 0.2"
+        },
+        {
+          "level": "M3",
+          "sp": "10,18",
+          "duration": "10",
+          "effect": "Effect values: DP gained 9; ATK +110%; ASPD 180; Attack stun 0.2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd[1000]"
+    },
+    {
+      "name": "Clue Search β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[1010]"
+    }
+  ]
+}

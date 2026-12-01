@@ -1,0 +1,35 @@
+{
+  "operator": "Lee",
+  "story": [
+    {
+      "title": "Lee's Detective Agency",
+      "summary": "Lee is a laid-back Lung from Jiangdong who founded a detective agency in Lungmen and built a close-knit family around Waai Fu, Aak, Hung, and Jaye.",
+      "sourceRefs": [
+        "narrative.Lee.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island cooperation",
+      "summary": "Lee helps Rhodes Island navigate Lungmen's underground world and resolve conflicts involving the Infected. His relaxed manner hides a large network and many rumors about his past.",
+      "sourceRefs": [
+        "narrative.Lee.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Work avoidance",
+      "paraphrase": "Lee complains of a headache over paperwork and tells the Doctor to handle it.",
+      "sourceRefs": [
+        "narrative.Lee.dialogue"
+      ]
+    },
+    {
+      "context": "His adopted family",
+      "paraphrase": "Lee jokes that Waai Fu and Hung keep Aak out of trouble and admits that the people he raised have begun taking care of him.",
+      "sourceRefs": [
+        "narrative.Lee.dialogue"
+      ]
+    }
+  ]
+}

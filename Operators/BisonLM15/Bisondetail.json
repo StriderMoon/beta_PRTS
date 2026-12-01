@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_325_bison",
+    "fileNo": "LM15",
+    "codeName": "Bison",
+    "realName": null,
+    "DateofBirth": "October 15th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": "Forte",
+    "Height": "163 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Code of Brawl",
+        "date": "2020-05-27"
+      },
+      "China": {
+        "event": "Code of Brawl",
+        "date": "2019-11-18"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3456,
+    "ATK": 375,
+    "DEF": 701,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 80
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Interlocked Shield"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Interlocked Shield",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +25; If a Vanguard or Guard is deployed behind Bison, that Vanguard or Guard gains the same effect.",
+            "DEF +45 (+20); If a Vanguard or Guard is deployed behind Bison, that Vanguard or Guard gains the same effect."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +50; If a Vanguard or Guard is deployed behind Bison, that Vanguard or Guard gains the same effect.",
+            "DEF +70 (+20); If a Vanguard or Guard is deployed behind Bison, that Vanguard or Guard gains the same effect."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "DEF Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "40",
+          "effect": "DEF +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "40",
+          "effect": "DEF +100%"
+        }
+      ]
+    },
+    {
+      "name": "Intensified Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,54",
+          "duration": "40",
+          "effect": "Stops attacking; DEF +80%, increases the DEF of allies in the adjacent 4 tiles by +25%, and increases the likelihood of being targeted by enemy attacks"
+        },
+        {
+          "level": "M3",
+          "sp": "20,50",
+          "duration": "40",
+          "effect": "Stops attacking; DEF +120%, increases the DEF of allies in the adjacent 4 tiles by +30%, and increases the likelihood of being targeted by enemy attacks"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "MountainDash Logistics",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd&limit[032]"
+    },
+    {
+      "name": "Young Master",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[033]"
+    }
+  ]
+}

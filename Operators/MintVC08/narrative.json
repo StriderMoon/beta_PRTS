@@ -1,0 +1,56 @@
+{
+  "operator": "Mint",
+  "story": [
+    {
+      "title": "Eleanor, Victorian geologist",
+      "summary": "Eleanor, codenamed Mint, is a geologist and caster affiliated with the Victorian Institution for Higher Studies. She contracted Oripathy during field research and joined Rhodes Island on Skyfire's recommendation, where she assists with geological and Originium research.",
+      "sourceRefs": [
+        "narrative.Mint.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Mint tells the Doctor about settling into life aboard Rhodes Island, including the operator manual, canteen food, and the help Skyfire has given her. She is curious and enthusiastic, though she sometimes worries that she has shared too much.",
+      "sourceRefs": [
+        "narrative.Mint.story"
+      ]
+    },
+    {
+      "title": "A book with a bite",
+      "summary": "Mint carries a distinctive book that can bite people who touch it, a strange companion to her otherwise polite and scholarly manner.",
+      "sourceRefs": [
+        "narrative.Mint.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Books and the library",
+      "paraphrase": "Mint is excited to read Rhodes Island's books and promises to handle them carefully, while asking for directions when the landship is unfamiliar.",
+      "sourceRefs": [
+        "narrative.Mint.dialogue"
+      ]
+    },
+    {
+      "context": "Her unusual book",
+      "paraphrase": "She warns the Doctor that her book may bite and keeps it tied shut to prevent accidents.",
+      "sourceRefs": [
+        "narrative.Mint.dialogue"
+      ]
+    },
+    {
+      "context": "Geology and curiosity",
+      "paraphrase": "Mint is deeply interested in research and can become so absorbed in a question that she loses track of her surroundings.",
+      "sourceRefs": [
+        "narrative.Mint.dialogue"
+      ]
+    },
+    {
+      "context": "Skyfire's guidance",
+      "paraphrase": "She appreciates the help of her senior colleague Skyfire and is eager to contribute to Rhodes Island's research.",
+      "sourceRefs": [
+        "narrative.Mint.dialogue"
+      ]
+    }
+  ]
+}

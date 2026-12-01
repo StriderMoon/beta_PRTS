@@ -1,0 +1,151 @@
+{
+  "profile": {
+    "InternalName": "char_209_ardign",
+    "fileNo": "PA45",
+    "codeName": "Cardigan",
+    "realName": "Merry",
+    "DateofBirth": "August 2nd",
+    "rarity": 3,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "156 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Originium crystals have not been found on the surface of the body, confirming there is no infection.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Leithanien",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op Reserve A4",
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2130,
+    "ATK": 305,
+    "DEF": 475,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +200"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Max HP Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +6%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +12%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Regeneration α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "duration": "0",
+          "effect": "Restores HP by 40% of Max HP"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Warehouse Organization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +6 and productivity +10%",
+      "buffId": "manu_prod_spd&limit[000]"
+    },
+    {
+      "name": "Liveliness",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.2, +0.4/hour.",
+      "buffId": "dorm_rec_single&oneself[000]"
+    }
+  ]
+}

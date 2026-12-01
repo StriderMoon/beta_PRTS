@@ -1,0 +1,189 @@
+{
+  "profile": {
+    "InternalName": "char_4066_highmo",
+    "fileNo": "II10",
+    "codeName": "Highmore",
+    "realName": null,
+    "DateofBirth": "August 23rd",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Reaper",
+    "Trait": "Cannot be healed by allies; Attacks deal AoE damage; Recovers 50 HP for every enemy hit during attacks, up to Block count",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "156 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Mizuki & Caerula Arbor",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Mizuki & Caerula Arbor",
+        "date": "2022-09-27"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2120,
+    "ATK": 670,
+    "DEF": 454,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 250,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sustenance from the Reaper"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sustenance from The Reaper",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Recover 18 Elemental Injury per enemy hit during attacks, up to Block count",
+            "Recover 23 (+5) Elemental Injury per enemy hit during attacks, up to Block count"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Recover 30 Elemental Injury per enemy hit during attacks, up to Block count",
+            "Recover 35 (+5) Elemental Injury per enemy hit during attacks, up to Block count"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Interfluence from Maladie",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "In [Mizuki & Caerula Arbor], ASPD +10, Block +1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "In [Mizuki & Caerula Arbor], ASPD +25, Block +1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Surrendrance from Hindsight",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The ATK of the next attack increases to 135%, attacking twice consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The ATK of the next attack increases to 165%, attacking twice consecutively"
+        }
+      ]
+    },
+    {
+      "name": "Evanescence from Paranoia",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,34",
+          "duration": "20",
+          "effect": "ATK +50%, gain 50% Physical dodge, and recover 7% of Max HP whenever an enemy dies within range"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "ATK +60%, gain 60% Physical dodge, and recover 10% of Max HP whenever an enemy dies within range"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Consciousness Compatibility",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, all Rhine Lab and Pinus Sylvestris skills in the Factory are considered Standardization skills",
+      "buffId": "manu_skill_change[000]"
+    },
+    {
+      "name": "Standardization β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    }
+  ]
+}

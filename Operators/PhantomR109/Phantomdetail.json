@@ -1,0 +1,193 @@
+{
+  "profile": {
+    "InternalName": "char_250_phatom",
+    "fileNo": "R109",
+    "codeName": "Phantom",
+    "realName": "Lucian",
+    "DateofBirth": "January 19th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Crowd-Control",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "185 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Crystals have appeared on his body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Darknights Memoir",
+        "date": "2020-12-10"
+      },
+      "China": {
+        "event": "Darknights Memoir",
+        "date": "2020-04-20"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1645,
+    "ATK": 558,
+    "DEF": 322,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +130"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Phantom in the Mirror",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon a clone with the same abilities as Phantom, but has its own redeployment time"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon a stronger clone with the same abilities as Phantom, but has its own redeployment time"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phantom Mastery",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Redeployment time of clone is reduced by 10 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Phantom of the Night",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "After deployment, immediately gains 40% Physical Dodge and a Barrier|nolink=true that can absorb Physical Damage equal to 50% of this unit's Max HP, lasting for 10 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "After deployment, immediately gains 50% Physical Dodge and a Barrier|nolink=true that can absorb Physical Damage equal to 80% of this unit's Max HP, lasting for 10 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Bloody Opus",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Upon deployment, immediately gains 9 charges of a stacking +16% ATK buff (each attack consumes one charge)"
+        },
+        {
+          "level": "M3",
+          "effect": "Upon deployment, immediately gains 10 charges of a stacking +20% ATK buff (each attack consumes one charge)"
+        }
+      ]
+    },
+    {
+      "name": "Night Raid",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: ATK damage scale 240%; Force 0; Slow duration 3 s; Root 3; Stun duration 3 s"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: ATK damage scale 300%; Force 0; Slow duration 4.5 s; Root 4.5; Stun duration 4.5 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Specialist Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[080]"
+    },
+    {
+      "name": "Masked Phantom",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +60%",
+      "buffId": "train_spd&profession[180]"
+    }
+  ]
+}

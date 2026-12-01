@@ -1,0 +1,28 @@
+{
+  "operator": "Quartz",
+  "story": [
+    {
+      "title": "An adaptable Columbian mercenary",
+      "summary": "Quartz is an ordinary Columbian mercenary who escaped into the barrenlands after Pioneer Team was undersupplied. She is dependable despite limited combat talent.",
+      "sourceRefs": [
+        "narrative.Quartz.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Practical field work",
+      "paraphrase": "Quartz offers to help arrange schedules and cook simple food for field missions.",
+      "sourceRefs": [
+        "narrative.Quartz.dialogue"
+      ]
+    },
+    {
+      "context": "A father's watch",
+      "paraphrase": "She carries a pocket watch given by her father and asks for help maintaining it.",
+      "sourceRefs": [
+        "narrative.Quartz.dialogue"
+      ]
+    }
+  ]
+}

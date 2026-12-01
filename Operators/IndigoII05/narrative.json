@@ -1,0 +1,42 @@
+{
+  "operator": "Indigo",
+  "story": [
+    {
+      "title": "Aria and Iberian lighthouses",
+      "summary": "Aria was an apprentice lighthouse keeper in Iberia who was banished by her master after a tragedy. She traveled alone across the country until she found a ruined lighthouse.",
+      "sourceRefs": [
+        "narrative.Indigo.story"
+      ]
+    },
+    {
+      "title": "Forgotten Lighthouse",
+      "summary": "At a damaged lighthouse, Indigo meets Blue Poison and Glaucus. She helps them uncover a non-Originium energy core and joins Rhodes Island after Blue Poison's accidental attack.",
+      "sourceRefs": [
+        "narrative.Indigo.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A lonely traveler",
+      "paraphrase": "Indigo admits that she struggles to converse, but she trusts her staff and practical skills to keep her alive.",
+      "sourceRefs": [
+        "narrative.Indigo.dialogue"
+      ]
+    },
+    {
+      "context": "Her lighthouse training",
+      "paraphrase": "She recalls tending a lighthouse and her teacher telling her to see more of the land before returning to guard the coast.",
+      "sourceRefs": [
+        "narrative.Indigo.dialogue"
+      ]
+    },
+    {
+      "context": "Blue Poison's gloves",
+      "paraphrase": "Indigo appreciates the modified gloves Blue Poison gave her to prevent accidental poison exposure.",
+      "sourceRefs": [
+        "narrative.Indigo.dialogue"
+      ]
+    }
+  ]
+}

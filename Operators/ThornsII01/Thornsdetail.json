@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_293_thorns",
+    "fileNo": "II01",
+    "codeName": "Thorns",
+    "realName": null,
+    "DateofBirth": "March 17th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Lord",
+    "Trait": "Can launch Ranged Attacks that deal 80% of normal ATK",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": "Aegir",
+    "Height": "177 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2021-01-20"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2020-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2612,
+    "ATK": 711,
+    "DEF": 402,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 70
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Echoes of Ancestral Waves"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Nerve Corrosion"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Nerve Corrosion",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Poisons the targets when attacking, dealing 65 Arts Damage to them per second, lasting 3 seconds (damage is doubled against Ranged enemies)",
+            "Poisons the targets when attacking, dealing 80 (+15) Arts Damage to them per second, lasting 3 seconds (damage is doubled against Ranged enemies)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Poisons the targets when attacking, dealing 125 Arts Damage to them per second, lasting 3 seconds (damage is doubled against Ranged enemies)",
+            "Poisons the targets when attacking, dealing 140 (+15) Arts Damage to them per second, lasting 3 seconds (damage is doubled against Ranged enemies)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Echoes of Ancestral Waves",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "If this unit hasn't attacked for the last 2 seconds, restores 3.5% max HP every second",
+            "If this unit hasn't attacked for the last 2 seconds, restores 4% (+0.5%) max HP every second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Protective Spikes",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,28",
+          "duration": "36",
+          "effect": "Stops attacking; ATK +40%, DEF +70%; When hit by an enemy's normal attack, launches long-ranged spikes at up to 4 enemies in front (0.75-second cooldown)"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "40",
+          "effect": "Stops attacking; ATK +60%, DEF +110%; When hit by an enemy's normal attack, launches long-ranged spikes at up to 4 enemies in front (0.6-second cooldown)"
+        }
+      ]
+    },
+    {
+      "name": "Destreza",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "30, unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,15",
+          "duration": "30/∞",
+          "effect": "Effect values: ATK +40%; ASPD 16; Thorns s 3[b].atk 0.8; Thorns s 3[b].attack speed 32; Thorns s 3[b].duration -1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "duration": "30/∞",
+          "effect": "Effect values: ATK +60%; ASPD 25; Thorns s 3[b].atk 1.2; Thorns s 3[b].attack speed 50; Thorns s 3[b].duration -1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Alchemy'",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 50%",
+      "buffId": "workshop_proc_probability[012]"
+    },
+    {
+      "name": "'Explosion Arts'",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process any material, this Operator's Morale will be restored once for every 2 times no byproducts are produced during processing, equal to the Morale consumed for processing that corresponding formula one time (the final Morale total is calculated after processing is completed)",
+      "buffId": "workshop_formula_recovery[000]"
+    }
+  ]
+}

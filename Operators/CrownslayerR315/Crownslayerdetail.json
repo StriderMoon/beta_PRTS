@@ -1,0 +1,199 @@
+{
+  "profile": {
+    "InternalName": "char_1502_crosly",
+    "fileNo": "R315",
+    "codeName": "Crownslayer",
+    "realName": "Lyudmila Ilyinichna",
+    "DateofBirth": "July 22nd",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Reproba",
+    "Height": "161 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1695,
+    "ATK": 545,
+    "DEF": 325,
+    "RES": 0,
+    "redeploymentTime": 22,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Crownslayer's Glory"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Swallow Your Suffering",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Creates a smoke cloud around herself while skill is active; ground enemies within the cloud have -15% Physical and Arts hit rate"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Creates a smoke cloud around herself while skill is active; ground enemies within the cloud have -20% Physical and Arts hit rate"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crownslayer's Glory",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals 20% more Physical damage to ground enemies that has not yet dealt damage to her",
+            "Deals 22% (+2) more Physical damage to ground enemies that has not yet dealt damage to her"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Smoke and Mirrors",
+      "activation": "passive",
+      "spType": null,
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "10",
+          "effect": "After deployment, ATK +80%, and gains 40% Physical and Arts Dodge."
+        },
+        {
+          "level": "M3",
+          "duration": "10",
+          "effect": "After deployment, ATK +100%, and gains 50% Physical and Arts Dodge."
+        }
+      ]
+    },
+    {
+      "name": "Smokebomb Blast",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: Duration 8; Taunt level -1; Attack atk scale s2 350%; Talent scale 2"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: Duration 8; Taunt level -1; Attack atk scale s2 500%; Talent scale 2.5"
+        }
+      ]
+    },
+    {
+      "name": "Smokescreen Execution",
+      "activation": "passive",
+      "spType": null,
+      "duration": "16",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "16",
+          "effect": "Effect values: Attack s3 cd 2; Attack times 2; Attack hit interval 0.1; Attack atk scale s3 190%; Attack stun 1.5; Mark duration 6"
+        },
+        {
+          "level": "M3",
+          "duration": "16",
+          "effect": "Effect values: Attack s3 cd 2; Attack times 2; Attack hit interval 0.1; Attack atk scale s3 250%; Attack stun 4; Mark duration 6"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Fang's Art",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[031]"
+    },
+    {
+      "name": "Glory In Adversity",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +35%",
+      "buffId": "manu_formula_spd[022]"
+    }
+  ]
+}

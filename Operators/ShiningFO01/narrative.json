@@ -1,0 +1,56 @@
+{
+  "operator": "Shining",
+  "story": [
+    {
+      "title": "Leaving the Confessarii",
+      "summary": "Qui'sarshinnag turned away from the Confessarii after rejecting their political allegiance and cruel Arts experiments. She escaped with Nightingale and later traveled with Margaret Nearl, using her healing Arts to care for the Infected regardless of their origins.",
+      "sourceRefs": [
+        "narrative.Shining.story"
+      ]
+    },
+    {
+      "title": "The Followers",
+      "summary": "As one of the Followers, Shining supports Margaret and Liz through the dangers of Kazimierz and protects them when they are targeted. Her concern for Nightingale and her observations of the suffering of the Infected guide her actions.",
+      "sourceRefs": [
+        "narrative.Shining.story"
+      ]
+    },
+    {
+      "title": "A healer who can fight",
+      "summary": "Shining joins Rhodes Island to continue treating patients, but her past has taught her that healing alone cannot always keep people safe. She keeps her sword sheathed when possible, yet will defend her companions when necessary.",
+      "sourceRefs": [
+        "narrative.Shining.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Healing and compassion",
+      "paraphrase": "Shining is gentle with patients and urges the Doctor to rest when unwell. She believes a medic's work matters, while recognizing that care cannot reach everyone in need.",
+      "sourceRefs": [
+        "narrative.Shining.dialogue"
+      ]
+    },
+    {
+      "context": "The past and the Confessarii",
+      "paraphrase": "She avoids discussing the Confessarii and speaks cautiously about her memories, suggesting that her former life remains painful and private.",
+      "sourceRefs": [
+        "narrative.Shining.dialogue"
+      ]
+    },
+    {
+      "context": "Nearl and the Followers",
+      "paraphrase": "Shining trusts Margaret with her life and respects her willingness to take on others' suffering. Her devotion to the group is expressed as a quiet promise to remain by their side.",
+      "sourceRefs": [
+        "narrative.Shining.dialogue"
+      ]
+    },
+    {
+      "context": "The role of a guardian",
+      "paraphrase": "She sees herself as more than a healer and accepts the responsibility of protecting people she cares about, even when that means returning to battle.",
+      "sourceRefs": [
+        "narrative.Shining.dialogue"
+      ]
+    }
+  ]
+}

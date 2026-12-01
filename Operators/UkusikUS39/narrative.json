@@ -1,0 +1,35 @@
+{
+  "operator": "Ukusik",
+  "story": [
+    {
+      "title": "Sveta Goreva",
+      "summary": "Ukusik is an Ursus Liberi newsgirl and former thief known as the Little Thing that Bites.",
+      "sourceRefs": [
+        "narrative.Ukusik.story"
+      ]
+    },
+    {
+      "title": "People, A People",
+      "summary": "Ukusik works within Deity Grypherburg and supplies local news to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ukusik.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A sick little girl",
+      "paraphrase": "Ukusik warns the Doctor not to underestimate her illness and grudgingly accepts help.",
+      "sourceRefs": [
+        "narrative.Ukusik.dialogue"
+      ]
+    },
+    {
+      "context": "A dead piping system",
+      "paraphrase": "She recalls seeing dead insects and butterflies in Grypherburg's mobility layers.",
+      "sourceRefs": [
+        "narrative.Ukusik.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "operator": "Eyjafjalla",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Eyjafjalla is a volcanologist and Catastrophe researcher whose work brings her into contact with dangerous Originium phenomena. After losing her parents in a volcanic disaster, she carries on their research at Rhodes Island. Her Oripathy has also affected her hearing, while she continues studying and helping with field assessments.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Research, family, and trust conversations",
+      "paraphrase": "Eyjafjalla speaks earnestly about Catastrophe research and completing the work her parents began. She mentions her hearing difficulties and medical care, while also sharing her friendships, reading interests, and appreciation for the Doctor's guidance.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla.dialogue"
+      ]
+    }
+  ]
+}

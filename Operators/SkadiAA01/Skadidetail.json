@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_263_skadi",
+    "fileNo": "AA01",
+    "codeName": "Skadi",
+    "realName": null,
+    "DateofBirth": "March 7th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "166 cm",
+    "combatExperience": "13 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "■■",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Abyssal Hunters"
+    ],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Abyssal Hunters"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2020-02-05"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2019-05-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3866,
+    "ATK": 1015,
+    "DEF": 263,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Abyssal Predator"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Abyssal Predator",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit is in the squad, all [Abyssal Hunter] Operators gain +7% ATK",
+            "When this unit is in the squad, all [Abyssal Hunter] Operators gain +9% (+2%) ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all [Abyssal Hunter] Operators gain +14% ATK",
+            "When this unit is in the squad, all [Abyssal Hunter] Operators gain +16% (+2%) ATK"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Swift Action",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Redeployment Time -10 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Wave Strike",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "ATK +120% for 25 seconds after Skadi is deployed"
+        },
+        {
+          "level": "M3",
+          "effect": "ATK +170% for 30 seconds after Skadi is deployed"
+        }
+      ]
+    },
+    {
+      "name": "Tidal Elegy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35–50",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "60,90",
+          "duration": "41",
+          "effect": "ATK, DEF, and Max HP +100%"
+        },
+        {
+          "level": "M3",
+          "sp": "70,90",
+          "duration": "50",
+          "effect": "ATK, DEF, and Max HP +130%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Solitude",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    },
+    {
+      "name": "Elegy",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +1 per hour",
+      "buffId": "dorm_rec_oneself[020]"
+    }
+  ]
+}

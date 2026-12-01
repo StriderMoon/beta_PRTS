@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4017_puzzle",
+    "fileNo": "VC21",
+    "codeName": "Puzzle",
+    "realName": null,
+    "DateofBirth": "December 5th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Male",
+    "race": "Vouivre",
+    "Height": "177 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "What the Firelight Casts",
+        "date": "2023-07-13"
+      },
+      "China": {
+        "event": "What the Firelight Casts",
+        "date": "2022-12-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1860,
+    "ATK": 566,
+    "DEF": 244,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sequence"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sequence",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK increased to 110% and recover 1 additional SP when hitting an enemy with full HP",
+            "ATK increased to 115% (+5%) and recover 1 additional SP when hitting an enemy with full HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK increased to 120% and recover 2 additional SP when hitting an enemy with full HP",
+            "ATK increased to 125% (+5%) and recover 2 additional SP when hitting an enemy with full HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Key Clue",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack deals 230% ATK as Physical damage, and gains 3 DP"
+        },
+        {
+          "level": "M3",
+          "sp": "2,5",
+          "effect": "The next attack deals 300% ATK as Physical damage, and gains 3 DP"
+        }
+      ]
+    },
+    {
+      "name": "Follow a Lead",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,28",
+          "duration": "8",
+          "effect": "ASPD +60, attacks deal 12% of Puzzle's ATK as Arts damage per second for 16 seconds, stacking up to 10 times; gains 1 DP per attack."
+        },
+        {
+          "level": "M3",
+          "sp": "14,26",
+          "duration": "8",
+          "effect": "ASPD +70, attacks deal 15% of Puzzle's ATK as Arts damage per second for 16 seconds, stacking up to 10 times; gains 1 DP per attack."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Intel Analysis",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are not on the Clue Board.",
+      "buffId": "meet_spd_notOwned[001]"
+    }
+  ]
+}

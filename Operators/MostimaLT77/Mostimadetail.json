@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_213_mostma",
+    "fileNo": "LT77",
+    "codeName": "Mostima",
+    "realName": null,
+    "DateofBirth": "December 12th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Support",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "170 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano",
+      "Lungmen",
+      "Penguin Logistics"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Code of Brawl",
+        "date": "2020-05-27"
+      },
+      "China": {
+        "event": "Code of Brawl",
+        "date": "2019-11-18"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1831,
+    "ATK": 834,
+    "DEF": 132,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 105,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Subjective Time Dilation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Skill Aura - Caster",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, increases the SP recovery rate of all Casters by +0.2/second (only the highest effect of this type takes place)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, increases the SP recovery rate of all Casters by +0.4/second (only the highest effect of this type takes place)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Subjective Time Dilation",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Slows the movement speed of enemies within this unit's attack range by 15%",
+            "Slows the movement speed of enemies within this unit's attack range by 18%(+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Lock of Shattered Time",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "4–7",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,56",
+          "duration": "6",
+          "effect": "Stun|Stuns|nolink=true all enemies within Attack Range and deals 120% ATK as Arts damage to them every second"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "duration": "7",
+          "effect": "Stun|Stuns|nolink=true all enemies within Attack Range and deals 140% ATK as Arts damage to them every second"
+        }
+      ]
+    },
+    {
+      "name": "Key of Chronology",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–27",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "62,110",
+          "duration": "24",
+          "effect": "Attack Range increases, attacks turn into ripples that spread outward, ATK +120%, increases the effect of the second talent by 3×, and attacks knock targets back slightly"
+        },
+        {
+          "level": "M3",
+          "sp": "80,110",
+          "duration": "27",
+          "effect": "Attack Range increases, attacks turn into ripples that spread outward, ATK +170%, increases the effect of the second talent by 3×, and attacks knock targets back slightly"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Messenger - Penguin Logistics",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Penguin Logistics",
+      "buffId": "meet_spd&team[020]"
+    }
+  ]
+}

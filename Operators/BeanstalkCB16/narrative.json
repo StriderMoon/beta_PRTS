@@ -1,0 +1,56 @@
+{
+  "operator": "Beanstalk",
+  "story": [
+    {
+      "title": "A farmer and her Metal Crabs",
+      "summary": "Beanstalk is a Columbian farmer who specializes in breeding and training Metal Crabs, despite others doubting their value. At Rhodes Island, she demonstrates that her crabs can scout, carry supplies, and support combat.",
+      "sourceRefs": [
+        "narrative.Beanstalk.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "While gathering herbs with Utage and Myrrh, Beanstalk listens to unsettling stories about Iberia and decides they have collected enough for the day.",
+      "sourceRefs": [
+        "narrative.Beanstalk.story"
+      ]
+    },
+    {
+      "title": "Beanstalk: The Wilds Do They Call",
+      "summary": "Beanstalk enters a promotional contest to showcase her Metal Crabs. When she discovers that organizers have mistreated wild crabs, she uses the event to free them and invites the rescued group to join her at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Beanstalk.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Beanstalk Breeding Center",
+      "paraphrase": "She proudly introduces her Metal Crabs and asks people to make room when she takes the group out for a walk.",
+      "sourceRefs": [
+        "narrative.Beanstalk.dialogue"
+      ]
+    },
+    {
+      "context": "Pea and her companions",
+      "paraphrase": "Beanstalk is fond of her clever crabs, especially Pea, and likes sharing their abilities and personalities with others.",
+      "sourceRefs": [
+        "narrative.Beanstalk.dialogue"
+      ]
+    },
+    {
+      "context": "A practical combat team",
+      "paraphrase": "She argues that her crabs can fight, haul, and perform other useful work, and resents employers who dismissed her breeding project.",
+      "sourceRefs": [
+        "narrative.Beanstalk.dialogue"
+      ]
+    },
+    {
+      "context": "Training and teamwork",
+      "paraphrase": "Beanstalk gives her crabs clear drills and rewards them for following commands, showing how much care she puts into training them.",
+      "sourceRefs": [
+        "narrative.Beanstalk.dialogue"
+      ]
+    }
+  ]
+}

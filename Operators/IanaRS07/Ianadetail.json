@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4124_iana",
+    "fileNo": "RS07",
+    "codeName": "Iana",
+    "realName": null,
+    "DateofBirth": "August 27th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds",
+    "position": "Melee",
+    "tag": [
+      "Debuff",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "157 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-09-05"
+      },
+      "China": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2436,
+    "ATK": 708,
+    "DEF": 291,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Gemini Replicator"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Gemini Replicator",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Duration 6; Weak[limit] 0; Damage scale 100%; Block cnt -2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Duration 6; Weak[limit] 6; Damage scale 110%; Block cnt -2",
+            "Effect values: Duration 6; Weak[limit] 6; Damage scale 112%; Block cnt -2"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Duration 8; Weak[limit] 8; Damage scale 120%; Block cnt -2",
+            "Effect values: Duration 8; Weak[limit] 8; Damage scale 122%; Block cnt -2"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Mirage Mine",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "When switching to a , immediately deals 340% of ATK as Physical damage to the attacker of the Holographic Mirage as well as the enemies around them"
+        },
+        {
+          "level": "M3",
+          "effect": "When switching to a , immediately deals 400% of ATK as Physical damage to the attacker of the Holographic Mirage as well as the enemies around them"
+        }
+      ]
+    },
+    {
+      "name": "Omniscient Tactics",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8–10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,6",
+          "duration": "10",
+          "effect": "Effect values: ASPD 260; Anti invisible duration 10"
+        },
+        {
+          "level": "M3",
+          "sp": "4,5",
+          "duration": "10",
+          "effect": "Effect values: ASPD 300; Anti invisible duration 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tactic Guidance: Offense",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +10% for each Operator in the Base (excluding Assistants and Activity Room users, caps at 4 Operators)",
+      "buffId": "train_spd_tag[030]"
+    },
+    {
+      "name": "Intel Expert",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases Clue search speed by 5%, with an additional 5% for every 1 Intelligence Reserve",
+      "buffId": "meet_spd_bd[000]"
+    }
+  ]
+}

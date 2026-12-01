@@ -1,0 +1,35 @@
+{
+  "operator": "Brigid",
+  "story": [
+    {
+      "title": "A Taran nomad",
+      "summary": "Brigid is a Perro nomad descended from Labhréathach who works as a Catastrophe Messenger and parcel courier.",
+      "sourceRefs": [
+        "narrative.Brigid.story"
+      ]
+    },
+    {
+      "title": "Day of Departure",
+      "summary": "Brigid rescues survivors from rubble and buries Evelyn after realizing Nemos and Dublinn's soldiers have already saved Ava.",
+      "sourceRefs": [
+        "narrative.Brigid.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A wandering life",
+      "paraphrase": "Brigid is comfortable wandering with burdenbeasts and sharing songs and food with people before moving on.",
+      "sourceRefs": [
+        "narrative.Brigid.dialogue"
+      ]
+    },
+    {
+      "context": "Her tent",
+      "paraphrase": "She helps Lunacub secure a tent and wants to stay on deck where the sky is visible.",
+      "sourceRefs": [
+        "narrative.Brigid.dialogue"
+      ]
+    }
+  ]
+}

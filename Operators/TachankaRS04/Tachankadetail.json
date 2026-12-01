@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "InternalName": "char_459_tachak",
+    "fileNo": "RS04",
+    "codeName": "Tachanka",
+    "realName": null,
+    "DateofBirth": "November 3rd",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Swordmaster",
+    "Trait": "Normal attacks deal damage twice",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Unknown",
+    "Height": "183 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Originium Dust",
+        "date": "2021-08-18"
+      },
+      "China": {
+        "event": "Operation Originium Dust",
+        "date": "2021-03-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2626,
+    "ATK": 621,
+    "DEF": 309,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 24,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Heavy Firepower"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Heavy Firepower",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Attack Range +1 tile, Redeployment Time +20 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attack Range +1 tile, DEF +5%, Redeployment Time +20 seconds",
+            "Attack Range +1 tile, DEF +10% (+5%), Redeployment Time +20 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attack Range +2 tiles, DEF +10%, Redeployment Time +20 seconds",
+            "Attack Range +2 tiles, DEF +15% (+5%), Redeployment Time +20 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Incendiary Grenade",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "effect": "Effect values: Projectile delay time 6; ATK damage scale 40%; Def penetrate fixed 160; Interval 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "Effect values: Projectile delay time 6; ATK damage scale 70%; Def penetrate fixed 200; Interval 1 s"
+        }
+      ]
+    },
+    {
+      "name": "Spray and Pray",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,29",
+          "duration": "4",
+          "effect": "Attack Interval is reduced significantly. Attack random targets within range, with every attack having 11% chance to increase ATK to 170%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "duration": "4",
+          "effect": "Attack Interval is reduced significantly. Attack random targets within range, with every attack having 15% chance to increase ATK to 200%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Team Rainbow",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Operator from Team Rainbow increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[990]"
+    },
+    {
+      "name": "Ursus Specialty Beverage",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, for each Ursus Student Self-Governing Group Operator, Ursus Specialty Beverage+1",
+      "buffId": "control_mp_bd[010]"
+    }
+  ]
+}

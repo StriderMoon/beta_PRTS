@@ -1,0 +1,56 @@
+{
+  "operator": "Tsukinogi",
+  "story": [
+    {
+      "title": "From shrine maiden to Catastrophe Messenger",
+      "summary": "Tsukinogi left her role as a shrine maiden after a Catastrophe struck near her Higashinese hometown. She helped evacuate the surrounding community, but her own family refused to leave during a festival. She later became a Catastrophe Messenger and joined Rhodes Island as a watcher and field observer.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.story"
+      ]
+    },
+    {
+      "title": "Provence: Coworkers",
+      "summary": "While observing the weather aboard Rhodes Island, Tsukinogi notices signs of an approaching Catastrophe with Provence and Leonhardt. She volunteers to accompany Provence to nearby settlements so they can warn residents and help them evacuate.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.story"
+      ]
+    },
+    {
+      "title": "Tsukinogi: An Ordinary Sunset",
+      "summary": "After a Catastrophe ruins an artist's supplies and paintings, Tsukinogi visits him at an evacuation site and listens to his concerns. She offers him art materials and helps him rediscover a reason to create, showing her empathy for people displaced by disaster.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Taking a break",
+      "paraphrase": "Tsukinogi gently reminds the Doctor that resting is beneficial, presenting the advice as an obvious kindness.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.dialogue"
+      ]
+    },
+    {
+      "context": "The work of a Catastrophe Messenger",
+      "paraphrase": "She explains that Catastrophe Messengers do difficult, often thankless work and wonders whether joining Rhodes Island will change how others treat them.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.dialogue"
+      ]
+    },
+    {
+      "context": "Weather and foresight",
+      "paraphrase": "Tsukinogi uses her observations to warn the Doctor about the coming weather and encourages them to prepare.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.dialogue"
+      ]
+    },
+    {
+      "context": "Empathy and insight",
+      "paraphrase": "Her calm, perceptive manner helps her notice when people are troubled and respond with quiet consideration.",
+      "sourceRefs": [
+        "narrative.Tsukinogi.dialogue"
+      ]
+    }
+  ]
+}

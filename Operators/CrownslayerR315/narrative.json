@@ -1,0 +1,35 @@
+{
+  "operator": "Crownslayer",
+  "story": [
+    {
+      "title": "Lyudmila Ilinichna",
+      "summary": "Crownslayer is a Reproba formerly of Reunion who became Talulah's infiltrator and assassin.",
+      "sourceRefs": [
+        "narrative.Crownslayer.story"
+      ]
+    },
+    {
+      "title": "I Portatori dei Velluti",
+      "summary": "Lyudmila lives under Nuova Volsinii's trucker association and questions whether Reunion ideals still guide her.",
+      "sourceRefs": [
+        "narrative.Crownslayer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Nuova Volsinii",
+      "paraphrase": "Crownslayer says truckers have a good life in Nuova Volsinii but believes wolf-fangs never disappear completely.",
+      "sourceRefs": [
+        "narrative.Crownslayer.dialogue"
+      ]
+    },
+    {
+      "context": "Siracusan food",
+      "paraphrase": "She admits that she learned to enjoy pizza and spaghetti with local Sargonian ingredients.",
+      "sourceRefs": [
+        "narrative.Crownslayer.dialogue"
+      ]
+    }
+  ]
+}

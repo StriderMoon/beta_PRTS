@@ -1,0 +1,35 @@
+{
+  "operator": "Reed the Flame Shadow",
+  "story": [
+    {
+      "title": "Loughshinny Dublinn",
+      "summary": "Reed is a Taran Draco who lived in the shadow of her sister Eblana and was forced to serve as Dublinn's pseudo-leader.",
+      "sourceRefs": [
+        "narrative.Reed the Flame Shadow.story"
+      ]
+    },
+    {
+      "title": "The Flame Shadow",
+      "summary": "After Oripathy and the County Hillock disaster, Reed embraces her Taran identity and chooses to lead Dublinn's people toward a future ending the Victorian Crisis.",
+      "sourceRefs": [
+        "narrative.Reed the Flame Shadow.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Becoming a shadow",
+      "paraphrase": "Reed says Dublinn's flame is carried by many people and that she is now only the shadow cast by their fire.",
+      "sourceRefs": [
+        "narrative.Reed the Flame Shadow.dialogue"
+      ]
+    },
+    {
+      "context": "A new home",
+      "paraphrase": "She hopes every person will have a place to return to and believes Rhodes Island can help provide that future.",
+      "sourceRefs": [
+        "narrative.Reed the Flame Shadow.dialogue"
+      ]
+    }
+  ]
+}

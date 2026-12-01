@@ -1,0 +1,35 @@
+{
+  "operator": "Grain Buds",
+  "story": [
+    {
+      "title": "Xiaoman",
+      "summary": "Grain Buds is a Liberi herder from Dahuang who claims to understand and translate animals.",
+      "sourceRefs": [
+        "narrative.Grain Buds.story"
+      ]
+    },
+    {
+      "title": "Here a People Sows",
+      "summary": "Xiaoman tells stories to children and helps Shu care for the people and animals of Dahuang.",
+      "sourceRefs": [
+        "narrative.Grain Buds.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Stockbeasts",
+      "paraphrase": "Grain Buds claims the stockbeasts ask her for snacks and tells her who they like.",
+      "sourceRefs": [
+        "narrative.Grain Buds.dialogue"
+      ]
+    },
+    {
+      "context": "Animal whistles",
+      "paraphrase": "She plays Shu's fowlbeast whistle to call animals home and mark greetings and farewells.",
+      "sourceRefs": [
+        "narrative.Grain Buds.dialogue"
+      ]
+    }
+  ]
+}

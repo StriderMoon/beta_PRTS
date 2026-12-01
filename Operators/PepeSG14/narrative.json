@@ -1,0 +1,35 @@
+{
+  "operator": "Pepe",
+  "story": [
+    {
+      "title": "Djerwnapekhaper Saciut Hatshepsut",
+      "summary": "Pepe is a Sargonian Feline archaeologist descended from Lugalszargus's dynasty and a historian of Sargon's history.",
+      "sourceRefs": [
+        "narrative.Pepe.story"
+      ]
+    },
+    {
+      "title": "Adventure That Cannot Wait for the Sun",
+      "summary": "Pepe explores Sargon's archaeological sites and protects relics while searching for her father's approval and her brother's welfare.",
+      "sourceRefs": [
+        "narrative.Pepe.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A messy office",
+      "paraphrase": "Pepe says even a messy office can feel better than a perfectly tidy one and offers to help sort it.",
+      "sourceRefs": [
+        "narrative.Pepe.dialogue"
+      ]
+    },
+    {
+      "context": "Sargon history",
+      "paraphrase": "She talks about her family's royal scrolls and her ancestor Shahanshah Lugalszargus.",
+      "sourceRefs": [
+        "narrative.Pepe.dialogue"
+      ]
+    }
+  ]
+}

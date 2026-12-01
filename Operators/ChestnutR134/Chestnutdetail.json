@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4041_chnut",
+    "fileNo": "R134",
+    "codeName": "Chestnut",
+    "realName": null,
+    "DateofBirth": "March 15th",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Wandering",
+    "Trait": "Restores the HP of allied units and recovers Elemental Injury by 50% of ATK (can recover Elemental Injury of unhurt allied units)",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Durin",
+    "Height": "132 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Shatterpoint",
+        "date": "2022-10-19"
+      },
+      "China": {
+        "event": "Shatterpoint",
+        "date": "2022-04-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1137,
+    "ATK": 389,
+    "DEF": 101,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +15"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Solidly Grounded"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Solidly Grounded",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Elemental Injury recovery +10% when healing ground units",
+            "Elemental Injury|nolink=true recovery +13% (+3%) when healing ground units"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Elemental Injury|nolink=true recovery +20% when healing ground units",
+            "Elemental Injury|nolink=true recovery +23% (+3%) when healing ground units"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Little By Little",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,14",
+          "effect": "Perform a healing with Elemental Injury|nolink=true recovery increased to 250% Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "8,10",
+          "effect": "Perform a healing with Elemental Injury|nolink=true recovery increased to 300% Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Rising Earth",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,74",
+          "duration": "35",
+          "effect": "Attack Range reduced; ASPD +100; when healing the same target multiple times, healing effect and Elemental Injury|nolink=true recovery are increased to 135%"
+        },
+        {
+          "level": "M3",
+          "sp": "40,70",
+          "duration": "35",
+          "effect": "Attack Range reduced; ASPD +130; when healing the same target multiple times, healing effect and Elemental Injury|nolink=true recovery are increased to 150%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[000]"
+    },
+    {
+      "name": "Geology α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Originium formula related productivity +30%",
+      "buffId": "manu_formula_spd[201]"
+    }
+  ]
+}

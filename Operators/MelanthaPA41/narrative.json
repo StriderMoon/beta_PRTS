@@ -1,0 +1,63 @@
+{
+  "operator": "Melantha",
+  "story": [
+    {
+      "title": "Family, infection, and Reserve Team A4",
+      "summary": "Melantha grew up in a Victorian merchant family involved in spices and aromatherapy, and pursued literature, art, and swordsmanship while attending school. After contracting Oripathy, she came to Rhodes Island for treatment and became captain of Reserve Team A4. Though naturally shy, she learns to lead attentively with support from her teammates.",
+      "sourceRefs": [
+        "narrative.Melantha.story"
+      ]
+    },
+    {
+      "title": "Stories of Afternoon",
+      "summary": "Melantha balances a mission with Vanilla's request for help and lets Steward assist instead. She describes Franka's sword lessons as serious training, attends a health check with Ansel, and is pleased when the team suggests meeting for tea afterward.",
+      "sourceRefs": [
+        "narrative.Melantha.story"
+      ]
+    },
+    {
+      "title": "Adnachiel: Reserve Prophet",
+      "summary": "Melantha helps defuse hostility toward Infected people by posing as a spice merchant and drawing the instigator into negotiations. Later, she and the team visit Adnachiel in prison; when he explains why he must return to Laterano, she lets him leave with the messenger.",
+      "sourceRefs": [
+        "narrative.Melantha.story"
+      ]
+    },
+    {
+      "title": "Archive Files: swordsmanship and team",
+      "summary": "Melantha is close to the other A4 members and grows into her captain role through their support. Her sword style combines influences from different traditions and relies on mobility and tactical attacks, while her records note limits in prolonged direct confrontations.",
+      "sourceRefs": [
+        "narrative.Melantha.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Shyness, family, and home",
+      "paraphrase": "Melantha is quiet and sometimes unsure how to speak with others. She misses her Victorian parents, and her callsign and familiar fragrances help her feel connected to home.",
+      "sourceRefs": [
+        "narrative.Melantha.dialogue"
+      ]
+    },
+    {
+      "context": "Health and treatment",
+      "paraphrase": "She appreciates Ansel's care but does not want special treatment, and tries to remain active despite the gradual effects of Oripathy on her senses.",
+      "sourceRefs": [
+        "narrative.Melantha.dialogue"
+      ]
+    },
+    {
+      "context": "Reserve Team A4 and the Doctor",
+      "paraphrase": "Melantha follows instructions carefully, values her squadmates' support, and hopes to repay them by improving as a fighter. She thanks the Doctor for encouragement and remains committed to taking on missions.",
+      "sourceRefs": [
+        "narrative.Melantha.dialogue"
+      ]
+    },
+    {
+      "context": "Operations and celebrations",
+      "paraphrase": "Her combat remarks are modest but determined, and she keeps advancing after setbacks. On special occasions she shares a small gift from home and hopes to brighten the Doctor's day.",
+      "sourceRefs": [
+        "narrative.Melantha.dialogue"
+      ]
+    }
+  ]
+}

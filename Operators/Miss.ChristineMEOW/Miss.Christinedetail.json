@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4198_christ",
+    "fileNo": "MEOW",
+    "codeName": "Miss.Christine",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Primal",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental damage",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "DPS"
+    ],
+    "gender": "Lady",
+    "race": "Undisclosed",
+    "Height": null,
+    "combatExperience": "Unknown",
+    "InfectionStatus": "We were unable to perform imaging on Miss.Christine or obtain a blood sample. Warfarin eventually abandoned any attempt to track Miss.Christine's infection status.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Act or Die",
+        "date": "2025-11-13"
+      },
+      "China": {
+        "event": "Act or Die",
+        "date": "2025-06-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1324,
+    "ATK": 575,
+    "DEF": 117,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Captivating Delicacy"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Captivating Delicacy",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Enemies within Attack Range take 80% of ATK as Elemental damage when they trigger Paralysis",
+            "Enemies within Attack Range take 90% (+10%) of ATK as Elemental damage when they trigger Paralysis|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies within Attack Range take 120% of ATK as Elemental damage when they trigger Paralysis|nolink=true",
+            "Enemies within Attack Range take 130% (+10%) of ATK as Elemental damage when they trigger Paralysis|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Mealtime Manners",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,37",
+          "duration": "25",
+          "effect": "ATK +20%, attacks 2 targets at once, and attacks deal an additional 15% of Arts damage as Nervous Impairment - Ally|Nervous Impairment|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "25",
+          "effect": "ATK +50%, attacks 2 targets at once, and attacks deal an additional 15% of Arts damage as Nervous Impairment - Ally|Nervous Impairment|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Bacchanalia",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "20",
+          "effect": "Effect values: ATK +0%; Projectile delay time 20; Atk scale ep 75%; Interval 1 s; Projectile range 1.5; ATK damage scale 85%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "20",
+          "effect": "Effect values: ATK +0%; Projectile delay time 20; Atk scale ep 115%; Interval 1 s; Projectile range 1.5; ATK damage scale 115%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Perfect Nap Spot",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[012]"
+    },
+    {
+      "name": "Fancy Feast's Reward",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula productivity +30% when Tragodia is assigned to the same Factory",
+      "buffId": "manu_prod_spd_double[100]"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_493_firwhl",
+    "fileNo": "RB09",
+    "codeName": "Firewhistle",
+    "realName": null,
+    "DateofBirth": "May 6th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Fortress",
+    "Trait": "When not blocking enemies, prioritizes dealing ranged AoE Physical damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "166 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-07-28"
+      },
+      "China": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-01-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2983,
+    "ATK": 882,
+    "DEF": 568,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 27,
+    "block": 3,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Flexible Fighter"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Flexible Fighter",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +6% when not blocking an enemy, DEF +6% when blocking an enemy",
+            "ATK +8% (+2%) when not blocking an enemy, DEF +8% (+2%) when blocking an enemy"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +12% when not blocking an enemy, DEF +12% when blocking an enemy",
+            "ATK +14% (+2%) when not blocking an enemy, DEF +14% (+2%) when blocking an enemy"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Wildfire",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Next attack deals 150% ATK as Physical damage and burns damaged enemies. Burning enemies take 40% of Firewhistle's ATK as Arts damage per second for 4s."
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Next attack deals 185% ATK as Physical damage and burns damaged enemies. Burning enemies take 50% of Firewhistle's ATK as Arts damage per second for 4s."
+        }
+      ]
+    },
+    {
+      "name": "Scorched Earth",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "17",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "19,43",
+          "duration": "17",
+          "effect": "Each attack causes the 4 adjacent tiles to the target to burn for 5s, causing ground enemies within to take 65% of Firewhistle's ATK as Arts damage per second."
+        },
+        {
+          "level": "M3",
+          "sp": "23,40",
+          "duration": "17",
+          "effect": "Each attack causes the 4 adjacent tiles to the target to burn for 6s, causing ground enemies within to take 85% of Firewhistle's ATK as Arts damage per second."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Warm-Up",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, Morale loss of Operators in the Trading Post -0.1 per hour",
+      "buffId": "trade_cost[000]"
+    },
+    {
+      "name": "Advocate",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, other Operators working in the Trading Post have +15% order acquisition efficiency",
+      "buffId": "trade_ord_spd&share[000]"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_1020_reed2",
+    "fileNo": "DB02",
+    "codeName": "Reed the Flame Shadow",
+    "realName": "Loughshinny Dublinn",
+    "DateofBirth": "October 16th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Incantation",
+    "Trait": "Attacks deal Arts damage and heal the HP of an ally within Attack Range for 50% of the damage dealt",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Draco",
+    "Height": "172 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Originium crystals are distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Tara"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_261_sddrag",
+    "release": {
+      "global": {
+        "event": "What the Firelight Casts",
+        "date": "2023-07-13"
+      },
+      "China": {
+        "event": "What the Firelight Casts",
+        "date": "2022-12-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1583,
+    "ATK": 550,
+    "DEF": 84,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Cinder"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Reflected Shine"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Cinder",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When dealing damage, 30% chance to inflict Cinder: ATK -10%, 15% Arts Fragility, does not stack, lasts 6s",
+            "When dealing damage, 30% chance to inflict Cinder: ATK -12% (+2%), 17% (+2%) Arts Fragility|nolink=true, does not stack, lasts 6s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When dealing damage, 30% chance to inflict Cinder: ATK -20%, 30% Arts Fragility|nolink=true, does not stack, lasts 6s",
+            "When dealing damage, 30% chance to inflict Cinder: ATK -22% (+2%), 32% (+2%) Arts Fragility|nolink=true, does not stack, lasts 6s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reflected Shine",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When healing an ally, Reed the Flame Shadow heals herself for 50% of the amount healed",
+            "When healing an ally, Reed the Flame Shadow heals herself for 55% (+5%) of the amount healed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Wither and Thrive",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,33",
+          "duration": "20",
+          "effect": "Effect values: Projectile life time 20; ATK damage scale 190%; Cooldown 1.5; Max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "18,27",
+          "duration": "20",
+          "effect": "Effect values: Projectile life time 20; ATK damage scale 240%; Cooldown 1.5; Max target 2"
+        }
+      ]
+    },
+    {
+      "name": "Ember of Life",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "30",
+          "effect": "Effect values: Talent prob 1; Reed2 skil 3[switch mode].atk 40%; Talent s3 atk scale 30%; Talent aoe scale 110%; Talent range radius 1.7; Talent atk 0; Talent damage scale 1; Max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "30",
+          "effect": "Effect values: Talent prob 1; Reed2 skil 3[switch mode].atk 60%; Talent s3 atk scale 60%; Talent aoe scale 140%; Talent range radius 1.7; Talent atk 0; Talent damage scale 1; Max target 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Red Dragon's Blood",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster and Medic Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf[100]"
+    },
+    {
+      "name": "Leader",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Control Center, all Operators in Dormitories recover +0.05 Morale per hour (strongest effect of the same type applies)",
+      "buffId": "control_dorm_rec[000]"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4014_lunacu",
+    "fileNo": "SR37",
+    "codeName": "Lunacub",
+    "realName": null,
+    "DateofBirth": "October 3rd",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "148 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1536,
+    "ATK": 1034,
+    "DEF": 155,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Wilderness Instinct",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains Camouflage while this unit's skill is not active"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains Camouflage|nolink=true while this unit's skill is not active; Attack Interval reduced slightly after skill activation"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Time to Hunt",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,24",
+          "duration": "18",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "18",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Umbral Ambush",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,54",
+          "duration": "25",
+          "effect": "Gains ASPD +110 and Camouflage|nolink=true for 5 seconds; defeating an enemy during this skill's duration grants Camouflage|nolink=true for 7 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "duration": "25",
+          "effect": "Gains ASPD +140 and Camouflage|nolink=true for 8 seconds; defeating an enemy during this skill's duration grants Camouflage|nolink=true for 8 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Lazy Cub",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[001]"
+    },
+    {
+      "name": "Wilderness Survival",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[011]"
+    }
+  ]
+}

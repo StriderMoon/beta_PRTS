@@ -1,0 +1,28 @@
+{
+  "operator": "Homebound",
+  "story": [
+    {
+      "title": "Nacho Garcia Lopez",
+      "summary": "Nacho is an Aegirian Real-Iberia technician who lost his limbs as a child and received prosthetics from his grandmother.",
+      "sourceRefs": [
+        "narrative.Homebound.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Engineering and injury",
+      "paraphrase": "Nacho quietly cares for others while struggling with the cost and history carried by his prosthetic limbs.",
+      "sourceRefs": [
+        "narrative.Homebound.dialogue"
+      ]
+    },
+    {
+      "context": "Belonging",
+      "paraphrase": "He builds a Rhodes Island model and promises to care for it as he tries to feel at home.",
+      "sourceRefs": [
+        "narrative.Homebound.dialogue"
+      ]
+    }
+  ]
+}

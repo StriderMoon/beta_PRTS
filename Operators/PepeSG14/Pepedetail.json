@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_4058_pepe",
+    "fileNo": "SG14",
+    "codeName": "Pepe",
+    "realName": "Djerwnapekhaper Saciut Hatshepsut",
+    "DateofBirth": "June 12th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Earthshaker",
+    "Trait": "Attacks deal 50% ATK as AOE Physical damage to enemies around the target.",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "155 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2025-01-16"
+      },
+      "China": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2024-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2851,
+    "ATK": 1290,
+    "DEF": 387,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Perfuse With Lotus"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Legacy of the Past"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Legacy of the Past",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Every enemy defeated while her skill is active grants Pepe 1 SP when the skill ends; restores up to 10 SP",
+            "Every enemy defeated while her skill is active grants Pepe 1 SP when the skill ends; restores up to 13 (+3) SP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Every enemy defeated while her skill is active grants Pepe 1 SP when the skill ends; restores up to 14 SP",
+            "Every enemy defeated while her skill is active grants Pepe 1 SP when the skill ends; restores up to 17 (+3) SP"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Perfuse With Lotus",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all [Guard] Operators gain +16% ATK",
+            "When deployed, all [Guard] Operators gain +20% (+4%) ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Get Stamped!",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Effect values: ATK damage scale 230%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: ATK damage scale 290%"
+        }
+      ]
+    },
+    {
+      "name": "Whirling Hammer Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,28",
+          "duration": "18",
+          "effect": "Effect values: ATK +70%; ASPD 70; Attack speed extra 30; Max stack cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "18,25",
+          "duration": "18",
+          "effect": "Effect values: ATK +90%; ASPD 80; Attack speed extra 40; Max stack cnt 2"
+        }
+      ]
+    },
+    {
+      "name": "Shock of Time",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "32,51",
+          "duration": "40",
+          "effect": "Effect values: ATK +180%; Attack stun 0.8; Attack atk 16%; Attack stun main 1.5; Attack ability range forward extend 0.25; Attack max stack cnt 4; Attack interval change 0.2 s"
+        },
+        {
+          "level": "M3",
+          "sp": "35,45",
+          "duration": "40",
+          "effect": "Effect values: ATK +240%; Attack stun 0.8; Attack atk 25%; Attack stun main 1.5; Attack ability range forward extend 0.25; Attack max stack cnt 4; Attack interval change 0.2 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "All-Rounder",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, +1 order limit for every level of that Trading Post",
+      "buffId": "trade_ord_limit&trade&lv[000]"
+    },
+    {
+      "name": "Insightful",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, Special Exclusive Orders will be obtained at a fixed rate (not considered as Defaulted trades). These orders are unaffected by any order acquisition efficiency modifiers",
+      "buffId": "trade_ord_pepe[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Jacinta",
+  "story": [
+    {
+      "title": "Jacinta Campbell",
+      "summary": "Jacinta is a wealthy Rim Billiton girl suffering from Oripathy who joins Rhodes Island and trains to travel.",
+      "sourceRefs": [
+        "narrative.Jacinta.story"
+      ]
+    },
+    {
+      "title": "A Rim Billiton journey",
+      "summary": "Jacinta crosses Rim Billiton with Angelina and others, learning to face danger and help others.",
+      "sourceRefs": [
+        "narrative.Jacinta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Tea and work",
+      "paraphrase": "Jacinta offers tea and sweets and asks whether there is more work for her.",
+      "sourceRefs": [
+        "narrative.Jacinta.dialogue"
+      ]
+    },
+    {
+      "context": "Training",
+      "paraphrase": "She works hard to strengthen her body and promises to keep learning and helping.",
+      "sourceRefs": [
+        "narrative.Jacinta.dialogue"
+      ]
+    }
+  ]
+}

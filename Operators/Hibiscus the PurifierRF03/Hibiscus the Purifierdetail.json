@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_1024_hbisc2",
+    "fileNo": "RF03",
+    "codeName": "Hibiscus the Purifier",
+    "realName": null,
+    "DateofBirth": "June 21st",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Incantation",
+    "Trait": "Attacks deal Arts damage and heal the HP of an ally within Attack Range for 50% of the damage dealt",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "160 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Confirmed Infected according to medical test report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_120_hibisc",
+    "release": {
+      "global": {
+        "event": "Lingering Echoes",
+        "date": "2022-12-27"
+      },
+      "China": {
+        "event": "Lingering Echoes",
+        "date": "2022-06-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1508,
+    "ATK": 511,
+    "DEF": 109,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Dusk and Dawn"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dusk and Dawn",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks inflict 6% Arts Fragility to the target for 5 seconds",
+            "Attacks inflict 8% (+2%) Arts Fragility|nolink=true to the target for 5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks inflict 12% Arts Fragility|nolink=true to the target for 5 seconds",
+            "Attacks inflict 14% (+2%) Arts Fragility|nolink=true to the target for 5 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Nurturing Touch",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,19",
+          "duration": "8",
+          "effect": "Reduces the Movement Speed of 2 enemies within range by -35% and deals 140% ATK as Arts damage to them per second"
+        },
+        {
+          "level": "M3",
+          "sp": "10,18",
+          "duration": "8",
+          "effect": "Reduces the Movement Speed of 2 enemies within range by -45% and deals 170% ATK as Arts damage to them per second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Alternate Operator",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Alternate Operator increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[900]"
+    },
+    {
+      "name": "Nursing Specialist",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[270]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "U-Official",
+  "story": [
+    {
+      "title": "Eureka",
+      "summary": "Eureka is a clumsy Bolívarian TV host who became famous as the streamer U-Official after losing several jobs.",
+      "sourceRefs": [
+        "narrative.U-Official.story"
+      ]
+    },
+    {
+      "title": "Dossoles Holiday",
+      "summary": "Eureka is fired after an accidental live broadcast exposes gossip at Dossoles and later finds similar bad luck in Yan and Sargon.",
+      "sourceRefs": [
+        "narrative.U-Official.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Streaming",
+      "paraphrase": "U-Official asks to livestream from the Doctor's office and becomes embarrassed by her viewers' attention to mistakes.",
+      "sourceRefs": [
+        "narrative.U-Official.dialogue"
+      ]
+    },
+    {
+      "context": "A failed accident",
+      "paraphrase": "She jokes about being rewarded simply for surviving an earthquake because she stayed seated until the end.",
+      "sourceRefs": [
+        "narrative.U-Official.dialogue"
+      ]
+    }
+  ]
+}

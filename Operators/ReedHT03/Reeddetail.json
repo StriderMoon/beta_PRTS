@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_261_sddrag",
+    "fileNo": "HT03",
+    "codeName": "Reed",
+    "realName": "Loughshinny Dublinn",
+    "DateofBirth": "October 16th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "DP-Recovery"
+    ],
+    "gender": "Female",
+    "race": "Draco",
+    "Height": "172 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Originium crystals are distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria",
+      "Tara"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Half Year Anniversary/Warm-Up",
+        "date": "2020-07-15"
+      },
+      "China": {
+        "event": "Drillelectric",
+        "date": "2019-12-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2215,
+    "ATK": 562,
+    "DEF": 364,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Blighted Blood",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +10"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +20"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Soul Spark",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,38",
+          "duration": "26",
+          "effect": "ATK +60%, each attack deals an additional 25% ATK as Arts damage, and restores +1 DP when defeating an enemy."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "30",
+          "effect": "ATK +80%, each attack deals an additional 35% ATK as Arts damage, and restores +1 DP when defeating an enemy."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Solitude",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    },
+    {
+      "name": "Substitute",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[004]"
+    }
+  ]
+}

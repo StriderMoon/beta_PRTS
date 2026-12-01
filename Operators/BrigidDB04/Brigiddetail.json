@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4177_brigid",
+    "fileNo": "DB04",
+    "codeName": "Brigid",
+    "realName": null,
+    "DateofBirth": "February 1st",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Loopshooter",
+    "Trait": "Can only attack while holding a boomerang projectile (projectile takes time to return)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "170 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Tara"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-08-28"
+      },
+      "China": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2350,
+    "ATK": 640,
+    "DEF": 165,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Practiced Knot-Tier"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Practiced Knot-Tier",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After dealing damage 20 times, gains 15% Physical Dodge",
+            "After dealing damage 20 times, gains 18% (+3%) Physical Dodge"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After dealing damage 20 times, gains 35% Physical Dodge",
+            "After dealing damage 20 times, gains 38% (+3%) Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Familiarity",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals 115% of ATK as Physical damage, and the boomerang projectile repeatedly bounces between enemies (max 3 times)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals 130% of ATK as Physical damage, and the boomerang projectile repeatedly bounces between enemies (max 3 times)"
+        }
+      ]
+    },
+    {
+      "name": "Bring to Heel",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,28",
+          "duration": "25",
+          "effect": "ATK +35%, and projectiles will latch onto enemies they hit, Slow|slowing|nolink=true them for 1 second and slashing them 4 extra times"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "25",
+          "effect": "ATK +50%, and projectiles will latch onto enemies they hit, Slow|slowing|nolink=true them for 1 second and slashing them 4 extra times"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Restless Rover α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30% and Morale consumed per hour +1",
+      "buffId": "hire_spd_cost[220]"
+    },
+    {
+      "name": "Restless Rover β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +45% and Morale consumed per hour +1",
+      "buffId": "hire_spd_cost[230]"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "profile": {
+    "InternalName": "char_289_gyuki",
+    "fileNo": "HK01",
+    "codeName": "Matoimaru",
+    "realName": null,
+    "DateofBirth": "January 3rd",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Oni",
+    "Height": "172 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3640,
+    "ATK": 916,
+    "DEF": 156,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 450,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +180"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Demonic Physique"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Demonic Physique",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF -20%; Max HP +20%",
+            "DEF -20%; Max HP +23% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Regeneration β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,24",
+          "effect": "Restores HP by 40% of Max HP"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "effect": "Restores HP by 50% of Max HP"
+        }
+      ]
+    },
+    {
+      "name": "Demonic Power",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,29",
+          "duration": "12",
+          "effect": "DEF reduces to 0; ATK +105%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "15",
+          "effect": "DEF reduces to 0; ATK +150%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tech Theory",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[000]"
+    },
+    {
+      "name": "Order Distribution β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    }
+  ]
+}

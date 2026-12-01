@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_4043_erato",
+    "fileNo": "MN07",
+    "codeName": "Erato",
+    "realName": null,
+    "DateofBirth": "March 14th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Besieger",
+    "Trait": "Attacks the heaviest enemy first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "158 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Deepness",
+        "date": "2022-12-08"
+      },
+      "China": {
+        "event": "Contingency Contract Deepness",
+        "date": "2022-05-19"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1648,
+    "ATK": 957,
+    "DEF": 125,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 2.4,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Song of Dreams",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can attack Sleep|Sleeping enemies"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can attack Sleep|Sleeping|nolink=true enemies, and ignores 40% DEF when attacking Sleep|Sleeping|nolink=true enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can attack Sleep|Sleeping|nolink=true enemies, and ignores 50% DEF when attacking Sleep|Sleeping|nolink=true enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lullaby's Meter",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "The next attack deals 215% ATK as Physical damage and inflicts Sleep|nolink=true for 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,9",
+          "effect": "The next attack deals 240% ATK as Physical damage and inflicts Sleep|nolink=true for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Heroes' Paean",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,29",
+          "duration": "20",
+          "effect": "ATK +38%, ASPD +40; prioritizes Sleep|Sleeping|nolink=true enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "20",
+          "effect": "ATK +50%, ASPD +50; prioritizes Sleep|Sleeping|nolink=true enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[040]"
+    },
+    {
+      "name": "Pluck String",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[240]"
+    }
+  ]
+}

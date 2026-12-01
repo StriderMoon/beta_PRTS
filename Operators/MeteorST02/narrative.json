@@ -1,0 +1,49 @@
+{
+  "operator": "Meteor",
+  "story": [
+    {
+      "title": "From Kazimierz forest to Rhodes Island",
+      "summary": "Meteor was a forest warden in Kazimierz until Oripathy forced her to leave her home and former companions. After a long period of wandering, she sought treatment and a place to serve at Rhodes Island. She keeps using a traditional bow as a link to her past and remains a kind, dependable presence who enjoys bringing people together.",
+      "sourceRefs": [
+        "narrative.Meteor.story"
+      ]
+    },
+    {
+      "title": "Archive Files: adapting to modern life",
+      "summary": "Meteor finds electronic devices difficult and prefers familiar ways of doing things, but her tracking and wilderness skills remain valuable in the field. Her records describe her as reliable, caring, and committed to her old companions and the craft they shared.",
+      "sourceRefs": [
+        "narrative.Meteor.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The forest and Kazimierz",
+      "paraphrase": "Meteor often thinks about the wind, competitions, and companions from her former life in the woods, and wonders what has become of her home.",
+      "sourceRefs": [
+        "narrative.Meteor.dialogue"
+      ]
+    },
+    {
+      "context": "Archery and modern technology",
+      "paraphrase": "She is uncomfortable with electronic equipment but trusts the traditional bow she has practiced with for years. She offers to guide newer operators as they adjust to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Meteor.dialogue"
+      ]
+    },
+    {
+      "context": "Teamwork and combat support",
+      "paraphrase": "Meteor takes a vigilant support role, encourages the squad to work together, and checks on injured teammates after missions. She assures the Doctor that she will remain dependable.",
+      "sourceRefs": [
+        "narrative.Meteor.dialogue"
+      ]
+    },
+    {
+      "context": "Hope and celebrations",
+      "paraphrase": "Her holiday reflections acknowledge the fear Infected people still face, but she sees each new year as a chance for renewal. She marks the Doctor's birthday with a resilient plant as a symbol of lasting companionship.",
+      "sourceRefs": [
+        "narrative.Meteor.dialogue"
+      ]
+    }
+  ]
+}

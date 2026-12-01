@@ -1,0 +1,35 @@
+{
+  "operator": "Angelina the Mellow Wish",
+  "story": [
+    {
+      "title": "Angelina Ajimu",
+      "summary": "Angelina the Mellow Wish is Angelina in a more mature and sentimental stage of her messenger life.",
+      "sourceRefs": [
+        "narrative.Angelina the Mellow Wish.story"
+      ]
+    },
+    {
+      "title": "Till the Lands Become an Orange",
+      "summary": "Angelina travels between places and writes letters for people who cannot meet one another.",
+      "sourceRefs": [
+        "narrative.Angelina the Mellow Wish.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sorting files",
+      "paraphrase": "Angelina says she can sort the Doctor's files by category and remembers the system from work.",
+      "sourceRefs": [
+        "narrative.Angelina the Mellow Wish.dialogue"
+      ]
+    },
+    {
+      "context": "Letters and paper stars",
+      "paraphrase": "She folds a paper star for every letter sent and hopes the letters can stay with people after she is gone.",
+      "sourceRefs": [
+        "narrative.Angelina the Mellow Wish.dialogue"
+      ]
+    }
+  ]
+}

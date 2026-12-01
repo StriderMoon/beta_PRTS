@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4083_chimes",
+    "fileNo": "YD17",
+    "codeName": "Wind Chimes",
+    "realName": null,
+    "DateofBirth": "April 7th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Crusher",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Forte",
+    "Height": "175 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Death in Chunfen",
+        "date": "2023-08-22"
+      },
+      "China": {
+        "event": "A Death in Chunfen",
+        "date": "2023-02-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 5669,
+    "ATK": 1438,
+    "DEF": 0,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 2,
+    "attackInterval": 2.5,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +40"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mountain Traveler"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mountain Traveler",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +5%, gain Vigor effect of +15% ATK when HP is above 50%",
+            "Max HP +5%, gain Vigor|nolink=true effect of +17% (+2%) ATK when HP is above 50%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Max HP +5%, gain Vigor|nolink=true effect of +20% ATK when HP is above 50%",
+            "Max HP +5%, gain Vigor|nolink=true effect of +22% (+2%) ATK when HP is above 50%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Longing for Home",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "5",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,25",
+          "duration": "5",
+          "effect": "Effect values: Damage resistance 30%; ATK +50%; Attack stun 1; ATK damage scale 200%; Maxcnt 5"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "5",
+          "effect": "Effect values: Damage resistance 40%; ATK +50%; Attack stun 1; ATK damage scale 230%; Maxcnt 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Hell and High Water",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, Morale loss of Operators in the Trading Post -0.1 per hour, with an additional -0.01 for every 10 Worldly Plight",
+      "buffId": "trade_cost&bd2[000]"
+    },
+    {
+      "name": "Distant Letter",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, Morale loss of Operators in the Trading Post -0.1 per hour, with an additional -0.02 for every 10 Worldly Plight",
+      "buffId": "trade_cost&bd2[001]"
+    }
+  ]
+}

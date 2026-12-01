@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_2013_cerber",
+    "fileNo": "R155",
+    "codeName": "Ceobe",
+    "realName": null,
+    "DateofBirth": "March 3rd",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "153 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Originium crystals are distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Exceptional",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stories of Afternoon",
+        "date": "2020-08-26"
+      },
+      "China": {
+        "event": "Stories of Afternoon",
+        "date": "2020-02-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1565,
+    "ATK": 667,
+    "DEF": 128,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Thresher"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Thresher",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Each attack deals additional Arts damage to the target equal to 25% of its DEF",
+            "Each attack deals additional Arts damage to the target equal to 29%(+4%) of its DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Each attack deals additional Arts damage to the target equal to 40% of its DEF",
+            "Each attack deals additional Arts damage to the target equal to 44%(+4%) of its DEF"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lone Journey",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there are no other friendly units in the surrounding 4 tiles, ATK +8% and ASPD +8"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Really Cold Axe\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,7",
+          "effect": "Increases the ATK of the next attack by 180%, prioritizing enemies that are not blocked and Bind|Binding|nolink=true them for 2.5 seconds Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "effect": "Increases the ATK of the next attack by 210%, prioritizing enemies that are not blocked and Bind|Binding|nolink=true them for 3 seconds Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "\"Really Hot Knives\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,44",
+          "duration": "36",
+          "effect": "Attack Interval is reduced moderately, and attacks prioritize enemies with the highest DEF"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "40",
+          "effect": "Attack Interval is reduced greatly, and attacks prioritize enemies with the highest DEF"
+        }
+      ]
+    },
+    {
+      "name": "\"Really Heavy Spear\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "55–60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "47,80",
+          "duration": "57",
+          "effect": "Attack range expands, ATK +160%, attacks now deal Physical damage, prioritize enemies with the lowest defense, and silence targets for 3 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "55,80",
+          "duration": "60",
+          "effect": "Attack range expands, ATK +210%, attacks now deal Physical damage, prioritize enemies with the lowest defense, and silence targets for 5 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "I Want It All",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[002]"
+    },
+    {
+      "name": "Right Now",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +20% in the first hour and thereafter +1% per hour, up to +25%",
+      "buffId": "manu_prod_spd_addition[031]"
+    }
+  ]
+}

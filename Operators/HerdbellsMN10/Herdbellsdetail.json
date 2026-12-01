@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_4170_hdbell",
+    "fileNo": "MN10",
+    "codeName": "Herdbells",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Dispatcher",
+    "Trait": "Attack range expands during skill duration",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Shift"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "153 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Flawed",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Vremya, v Put'!",
+        "date": "2026-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2050,
+    "ATK": 1450,
+    "DEF": 400,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 2,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Burdenbeast's Boundaries"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Burdenbeast's Boundaries",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +8% when not blocking enemies",
+            "ATK +10% (+2%) when not blocking enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +10% when not blocking enemies",
+            "ATK +12% (+2%) when not blocking enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cauliflower's Charge",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "The next attack sends a burdenbeast to moderately push all targets struck, dealing 210% of ATK as Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,9",
+          "effect": "The next attack sends a burdenbeast to mooderately push all targets struck, dealing 240% of ATK as Physical damage"
+        }
+      ]
+    },
+    {
+      "name": "Assorted Veggie Platter",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "24,44",
+          "duration": "36",
+          "effect": "Effect values: Attack interval change -0.5 s; ATK +45%; Attack delta atk scale 0.12; Attack max atk scale 1.48; Attack projectile range 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "27,40",
+          "duration": "36",
+          "effect": "Effect values: Attack interval change -0.5 s; ATK +60%; Attack delta atk scale 0.12; Attack max atk scale 1.48; Attack projectile range 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Merita's Select Picks",
+      "condition": "Base",
+      "effect": "Recycling Room: material conversion efficiency +20%.",
+      "buffId": "recycle_spd&cost[001]"
+    },
+    {
+      "name": "Cauliflower Selection",
+      "condition": "Elite 2",
+      "effect": "Recycling Room: material conversion efficiency +30%.",
+      "buffId": "recycle_spd&cost[011]"
+    }
+  ]
+}

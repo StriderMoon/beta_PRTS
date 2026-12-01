@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_496_wildmn",
+    "fileNo": "KZ14",
+    "codeName": "Wild Mane",
+    "realName": "Iwona Krukowska",
+    "DateofBirth": "August 3rd",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "158 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Pinus Sylvestris Knightclub"
+    ],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Pinus Sylvestris"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2225,
+    "ATK": 558,
+    "DEF": 372,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Forward March",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After the first deployment, all undeployed Guard Operators get DP Cost -1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After deployment, all undeployed Guard Operators get DP Cost -1 (each Operator can have a maximum of -5 DP Cost before each deployment)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stabbing Lance",
+      "activation": "passive",
+      "spType": null,
+      "duration": "15–30",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "25",
+          "effect": "After deployment, ASPD +100"
+        },
+        {
+          "level": "M3",
+          "duration": "30",
+          "effect": "After deployment, ASPD +135"
+        }
+      ]
+    },
+    {
+      "name": "Lance Charge",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,40",
+          "duration": "20",
+          "effect": "Attack Range expands, ATK +60%. Attacks will push the target towards the attack direction moderately"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "20",
+          "effect": "Attack Range expands, ATK +80%. Attacks will push the target towards the attack direction moderately"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pinus Sylvestris α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[002]"
+    },
+    {
+      "name": "Pinus Sylvestris β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[012]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Paprika",
+  "story": [
+    {
+      "title": "Paprika's mercenary youth",
+      "summary": "Paprika was orphaned in Columbia and raised by her grandmother. Contracting Oripathy at a young age, she joined Sarkaz mercenaries led by Grimm.",
+      "sourceRefs": [
+        "narrative.Paprika.story"
+      ]
+    },
+    {
+      "title": "The Victorian Crisis",
+      "summary": "Paprika follows the Kazdel Military Commission into Londinium but defects after its leaders sacrifice her comrades. Rhodes Island rescues her and she becomes a battlefield medic.",
+      "sourceRefs": [
+        "narrative.Paprika.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Keeping promises",
+      "paraphrase": "Paprika says she is not good at paperwork but keeps her word and offers to share the burden.",
+      "sourceRefs": [
+        "narrative.Paprika.dialogue"
+      ]
+    },
+    {
+      "context": "W and Ines",
+      "paraphrase": "She sends food to W and Ines and insists that they not know it came from her.",
+      "sourceRefs": [
+        "narrative.Paprika.dialogue"
+      ]
+    }
+  ]
+}

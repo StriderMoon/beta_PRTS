@@ -1,0 +1,35 @@
+{
+  "operator": "Uika Misumi",
+  "story": [
+    {
+      "title": "Uika Misumi",
+      "summary": "Uika Misumi is Doloris of Ave Mujica and the vocalist and lead guitarist of sumimi.",
+      "sourceRefs": [
+        "narrative.Uika Misumi.story"
+      ]
+    },
+    {
+      "title": "Somniloquium Serenum",
+      "summary": "Uika appears in Morpheus's dreamscape and struggles with her split identities and family history.",
+      "sourceRefs": [
+        "narrative.Uika Misumi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Her schedule",
+      "paraphrase": "Uika says she has relied on Umiri for scheduling and is learning to manage it herself.",
+      "sourceRefs": [
+        "narrative.Uika Misumi.dialogue"
+      ]
+    },
+    {
+      "context": "Stargazing",
+      "paraphrase": "She shares stories of her own astronomy while watching Terra's different stars with Astesia.",
+      "sourceRefs": [
+        "narrative.Uika Misumi.dialogue"
+      ]
+    }
+  ]
+}

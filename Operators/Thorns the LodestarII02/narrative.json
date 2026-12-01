@@ -1,0 +1,35 @@
+{
+  "operator": "Thorns the Lodestar",
+  "story": [
+    {
+      "title": "Isidro",
+      "summary": "Thorns the Lodestar is Isidro, an Iberian Aegir alchemist who captains the Cuna de Nene.",
+      "sourceRefs": [
+        "narrative.Thorns the Lodestar.story"
+      ]
+    },
+    {
+      "title": "Exodus from the Pale Sea",
+      "summary": "Thorns leaves Rhodes Island to explore Iberia and the Pale Sea while maintaining cooperation with the landship.",
+      "sourceRefs": [
+        "narrative.Thorns the Lodestar.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "At the wheel",
+      "paraphrase": "Thorns asks the Doctor to steer the Cuna de Nene and explains right and left clearly.",
+      "sourceRefs": [
+        "narrative.Thorns the Lodestar.dialogue"
+      ]
+    },
+    {
+      "context": "Alchemy",
+      "paraphrase": "He leaves to perform alchemical research and warns the Doctor not to get seasick on the deck.",
+      "sourceRefs": [
+        "narrative.Thorns the Lodestar.dialogue"
+      ]
+    }
+  ]
+}

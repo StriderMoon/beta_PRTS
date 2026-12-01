@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_1013_chen2",
+    "fileNo": "R112",
+    "codeName": "Ch'en the Holungday",
+    "realName": null,
+    "DateofBirth": "July 7th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Spreadshooter",
+    "Trait": "Attacks all enemies within range, and deals 150% damage to enemies in the row directly in front of this unit.",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "AoE"
+    ],
+    "gender": "Female",
+    "race": "Lung",
+    "Height": "168 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_010_chen",
+    "release": {
+      "global": {
+        "event": "Dossoles Holiday",
+        "date": "2022-01-14"
+      },
+      "China": {
+        "event": "Dossoles Holiday",
+        "date": "2021-08-02"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2501,
+    "ATK": 773,
+    "DEF": 203,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Frugality"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Frugality",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, Ch'en's ammo-based skills have a 15% chance to not consume the corresponding ammo for each shot (only the highest effect of this type will be applied)",
+            "When deployed, Ch'en's ammo-based skills have a 17% (+2%) chance to not consume the corresponding ammo for each shot (only the highest effect of this type will be applied)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Spareshot chen.prob 0.2; Prob 0.1",
+            "Effect values: Spareshot chen.prob 0.22; Prob 0.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vestiges of Vacation",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +8, when there is a water terrain on the battlefield, the effect becomes ASPD +12"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "High-Pressure Splash",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "ATK +70%, attacks apply this unit's Trait effect to all enemies within range Skill activation grants 4 ammo and the skill ends when all ammo is used (Can manually deactivate skill)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: ATK +100%; Attack trigger time 4"
+        }
+      ]
+    },
+    {
+      "name": "\"Night of Violet\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,24",
+          "effect": "Effect values: ATK +65%; Attack move speed -30%; Attack def -150; Attack projectile life time 5; Attack trigger time 8; Attack another trigger time 20"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "effect": "Effect values: ATK +80%; Attack move speed -35%; Attack def -170; Attack projectile life time 5; Attack trigger time 8; Attack another trigger time 20"
+        }
+      ]
+    },
+    {
+      "name": "\"Holiday Storm\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,60",
+          "effect": "Effect values: ATK +70%; Attack move speed -40%; Attack def -200; Attack projectile life time 5; Attack trigger time 32"
+        },
+        {
+          "level": "M3",
+          "sp": "30,55",
+          "effect": "Effect values: ATK +100%; Attack move speed -45%; Attack def -220; Attack projectile life time 5; Attack trigger time 32"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[040]"
+    },
+    {
+      "name": "Leading By Example",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +65%.",
+      "buffId": "train_spd&profession2[440]"
+    }
+  ]
+}

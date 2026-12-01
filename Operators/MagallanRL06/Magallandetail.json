@@ -1,0 +1,221 @@
+{
+  "profile": {
+    "InternalName": "char_248_mgllan",
+    "fileNo": "RL06",
+    "codeName": "Magallan",
+    "realName": null,
+    "DateofBirth": "October 17th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Slow",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals not present on the body. Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operational Intelligence",
+        "date": "2020-03-25"
+      },
+      "China": {
+        "event": "Operational Intelligence",
+        "date": "2019-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1103,
+    "ATK": 469,
+    "DEF": 140,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Optical Refraction Accessories"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Support Drone - Soaring Dragon",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can use up to 3 drones that do not block (max 3 deployed at once). Drones' effect changes based upon Skill."
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can use up to 4 drones that do not block (max 3 deployed at once). Drones' effect changes based upon Skill."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can use up to 5 drones that do not block (max 3 deployed at once). Drones' effect changes based upon Skill."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Optical Refraction Accessories",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Drones gain Invisible|Invisibility for 12 seconds after deployment (cannot be targeted by enemy ranged attacks)",
+            "Drones gain Invisible|Invisibility|nolink=true for 14 (+2) seconds after deployment (cannot be targeted by enemy ranged attacks)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Drones gain Invisible|Invisibility|nolink=true for 20 seconds after deployment (cannot be targeted by enemy ranged attacks)",
+            "Drones gain Invisible|Invisibility|nolink=true for 22 (+2) seconds after deployment (cannot be targeted by enemy ranged attacks)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "High-Efficiency Freezing Module",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,30",
+          "duration": "15",
+          "effect": "Effect values: Attack interval 3; Attack frozen duration 2.2; Slow duration 0.9 s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "15",
+          "effect": "Effect values: Attack interval 3; Attack frozen duration 2.5; Slow duration 1 s"
+        }
+      ]
+    },
+    {
+      "name": "Laser Mining Module",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "15",
+          "effect": "Effect values: ASPD 100"
+        },
+        {
+          "level": "M3",
+          "sp": "25,38",
+          "duration": "15",
+          "effect": "Effect values: ASPD 150"
+        }
+      ]
+    },
+    {
+      "name": "Armed Combat Module",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "15",
+          "effect": "Effect values: ATK +100%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,38",
+          "duration": "15",
+          "effect": "Effect values: ATK +150%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Multifunctional Robotter",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 50%",
+      "buffId": "workshop_proc_probability[011]"
+    },
+    {
+      "name": "Drone - Soaring Dragon",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process any material, reduces the Morale consumed by all formulas that cost 4 Morale or more by -2",
+      "buffId": "workshop_formula_cost[000]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Lava the Purgatory",
+  "story": [
+    {
+      "title": "Lava's growth as a caster",
+      "summary": "Lava is Hibiscus's younger twin and a member of Rhodes Island's Reserve Team A1. After years of diligent training and guidance from Pith, she grows into a formidable caster known as the Purgatory, developing her Arts and combat skills while retaining her determination to act against injustice.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.story"
+      ]
+    },
+    {
+      "title": "Ancient Forge",
+      "summary": "Lava becomes the hero of Nian's film and confronts Nian after suspecting that her powers are not ordinary Arts. Their battle and Lava's determination to uncover Nian's nature eventually turn into a chaotic production in which Lava challenges Nian's script and insists on shaping her own role.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.story"
+      ]
+    },
+    {
+      "title": "A1 and the cost of teamwork",
+      "summary": "Lava looks back on fighting alongside her Reserve Team A1 teammates with unexpected affection, even though cooperation can frustrate her. Her experiences deepen her understanding of responsibility and the people she fights beside.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Arts research and protection",
+      "paraphrase": "Lava treats Arts research as part of her duty as a caster and connects becoming stronger with protecting others.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.dialogue"
+      ]
+    },
+    {
+      "context": "Her sister Hibiscus",
+      "paraphrase": "She admires Hibiscus's kindness but questions whether people recognize or repay the compassion her sister shows them.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.dialogue"
+      ]
+    },
+    {
+      "context": "Experience over fortune-telling",
+      "paraphrase": "After witnessing hardship firsthand, Lava no longer believes fortune-telling can meaningfully answer people's fears about the future.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.dialogue"
+      ]
+    },
+    {
+      "context": "The A1 team",
+      "paraphrase": "Though she finds teamwork inconvenient, memories of fighting beside her Reserve Team A1 colleagues matter to her.",
+      "sourceRefs": [
+        "narrative.Lava the Purgatory.dialogue"
+      ]
+    }
+  ]
+}

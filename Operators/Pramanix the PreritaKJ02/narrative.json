@@ -1,0 +1,35 @@
+{
+  "operator": "Pramanix the Prerita",
+  "story": [
+    {
+      "title": "Enya Silverash",
+      "summary": "Pramanix the Prerita is Enya, the Karlan Saintess of Kjerag who seeks to reform the conservative court.",
+      "sourceRefs": [
+        "narrative.Pramanix the Prerita.story"
+      ]
+    },
+    {
+      "title": "The Prerita form",
+      "summary": "This form reflects Enya's eventual acceptance of external travel and active leadership beyond the sacred mountain.",
+      "sourceRefs": [
+        "narrative.Pramanix the Prerita.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Administrative scripture",
+      "paraphrase": "Pramanix says her work differs little from organizing Vine-Bead Court scriptures.",
+      "sourceRefs": [
+        "narrative.Pramanix the Prerita.dialogue"
+      ]
+    },
+    {
+      "context": "Ensia",
+      "paraphrase": "She asks to protect Ensia and stays connected through letters and small gifts.",
+      "sourceRefs": [
+        "narrative.Pramanix the Prerita.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "operator": "Gummy",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Gummy was a student in Chernobog before the catastrophe and later joined Rhodes Island as a Defender trainee. She supports the team with Ursus cooking and practical help, using an upbeat outlook to encourage friends who share difficult memories of the disaster.",
+      "sourceRefs": [
+        "narrative.Gummy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Cooking, friends, and trust conversations",
+      "paraphrase": "Gummy proudly talks about her strength, shield, and cooking, while insisting she can contribute rather than be treated as a child. Her cheerfulness is a deliberate way to help her friends focus on better days.",
+      "sourceRefs": [
+        "narrative.Gummy.dialogue"
+      ]
+    }
+  ]
+}

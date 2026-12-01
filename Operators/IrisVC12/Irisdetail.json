@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_338_iris",
+    "fileNo": "VC12",
+    "codeName": "Iris",
+    "realName": null,
+    "DateofBirth": "April 2nd",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Mystic",
+    "Trait": "Attacks deal Arts damage; When unable to find a target, attacks can be stored up and fired all at once (Up to 3 charges)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "147 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Beyond Here",
+        "date": "2021-07-06"
+      },
+      "China": {
+        "event": "Beyond Here",
+        "date": "2021-01-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1535,
+    "ATK": 1259,
+    "DEF": 125,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 130,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +45"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sealed Treasure"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sealed Treasure",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Stored attacks deal 115% damage",
+            "Stored attacks deal 119% (+4%) damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Stored attacks deal 130% damage",
+            "Stored attacks deal 134% (+4%) damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fairytale Guardian",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "5",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,19",
+          "duration": "5",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 40% ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "5,15",
+          "duration": "5",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 50% ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Dreamland's Cradle",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "effect": "Immediately puts up to 2 enemies within Attack Range to Sleep|nolink=true for 7 seconds. Upon waking up, all enemies in their vicinity are dealt 230% ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "effect": "Immediately puts up to 2 enemies within Attack Range to Sleep|nolink=true for 7 seconds. Upon waking up, all enemies in their vicinity are dealt 300% ATK as Arts damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Bedtime Story",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators in that Dormitory (Only the strongest effect of this type triggered). Additionally, for every level of the current Dormitory, 1 level of Dreamland",
+      "buffId": "dorm_rec_bd_n1_n2[000]"
+    },
+    {
+      "name": "Sleep Talking",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, every 1 levels of Dreamland is converted into 1 points of Perception Information",
+      "buffId": "dorm_rec_bd_n1[000]"
+    }
+  ]
+}

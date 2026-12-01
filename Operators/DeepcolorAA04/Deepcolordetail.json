@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_110_deepcl",
+    "fileNo": "AA04",
+    "codeName": "Deepcolor",
+    "realName": null,
+    "DateofBirth": "June 12th",
+    "rarity": 4,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Summon"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "163 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Aegir"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1050,
+    "ATK": 403,
+    "DEF": 125,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tentacle Summoner",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon 2 Tentacles to help in combat"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon 3 Tentacles to help in combat"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon 4 Tentacles to help in combat"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shadow Tentacle",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,34",
+          "duration": "30",
+          "effect": "All Tentacles' ATK and DEF +45%; Restores 50 HP per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "30",
+          "effect": "All Tentacles' ATK and DEF +60%; Restores 70 HP per second"
+        }
+      ]
+    },
+    {
+      "name": "Visual Trap",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–55",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "52,80",
+          "duration": "43",
+          "effect": "Range expands; Allies within range obtain 35% Physical Dodge"
+        },
+        {
+          "level": "M3",
+          "sp": "60,80",
+          "duration": "55",
+          "effect": "Range expands; Allies within range obtain 50% Physical Dodge"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    },
+    {
+      "name": "Focus β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 60%",
+      "buffId": "workshop_proc_probability[020]"
+    }
+  ]
+}

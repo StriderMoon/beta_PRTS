@@ -1,0 +1,130 @@
+{
+  "profile": {
+    "InternalName": "char_502_nblade",
+    "fileNo": "A41",
+    "codeName": "Yato",
+    "realName": null,
+    "DateofBirth": "May 14th",
+    "rarity": 2,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "Starter"
+    ],
+    "gender": "Female",
+    "race": "Oni",
+    "Height": "161 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Higashi",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4",
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1030,
+    "ATK": 232,
+    "DEF": 192,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 7,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -5 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +9"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +9"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fast Redeployment",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Redeployment Time -30 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Order Distribution β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    },
+    {
+      "name": "Standardization α",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[000]"
+    }
+  ]
+}

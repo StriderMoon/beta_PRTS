@@ -1,0 +1,56 @@
+{
+  "operator": "Blemishine",
+  "story": [
+    {
+      "title": "Maria Nearl and the Kazimierz Major",
+      "summary": "Maria Nearl entered the Kazimierz Major after her sister Margaret was exiled and their uncle Młynar declined to inherit the family's knighthood. She hoped to restore House Nearl's standing by becoming Knight Primus, despite facing powerful and experienced competitors.",
+      "sourceRefs": [
+        "narrative.Blemishine.story"
+      ]
+    },
+    {
+      "title": "A knight and an engineer",
+      "summary": "Maria combines her interest in knighthood with practical mechanical skill, helping maintain equipment at Rhodes Island. Her determination is rooted in admiration for her family, especially her sister and aunt Zofia.",
+      "sourceRefs": [
+        "narrative.Blemishine.story"
+      ]
+    },
+    {
+      "title": "Near Light",
+      "summary": "After the Major, Maria continues to take part in Kazimierz's knightly conflicts and confronts the gap between the ideals of chivalry she admires and the commercialized competition surrounding her.",
+      "sourceRefs": [
+        "narrative.Blemishine.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Equipment maintenance",
+      "paraphrase": "Blemishine may hesitate to boast about her swordsmanship or Arts, but readily offers help with maintaining equipment.",
+      "sourceRefs": [
+        "narrative.Blemishine.dialogue"
+      ]
+    },
+    {
+      "context": "Aunt Zofia's training",
+      "paraphrase": "She credits her aunt Zofia with teaching her swordsmanship and speaks of her with affection and respect.",
+      "sourceRefs": [
+        "narrative.Blemishine.dialogue"
+      ]
+    },
+    {
+      "context": "Family and knighthood",
+      "paraphrase": "Maria's sense of duty is closely tied to the Nearl family and to her desire to live up to the example set by Margaret.",
+      "sourceRefs": [
+        "narrative.Blemishine.dialogue"
+      ]
+    },
+    {
+      "context": "A bright, helpful nature",
+      "paraphrase": "She is eager to help others and approaches both technical work and knightly duties with optimism.",
+      "sourceRefs": [
+        "narrative.Blemishine.dialogue"
+      ]
+    }
+  ]
+}

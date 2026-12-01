@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_1023_ghost2",
+    "fileNo": "CR02",
+    "codeName": "Specter the Unchained",
+    "realName": "Laurentina",
+    "DateofBirth": "July 27th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "165 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "No Originium crystals are visible on the surface of the body, but confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Outstanding",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Abyssal Hunters"
+    ],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Abyssal Hunters"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_143_ghost",
+    "release": {
+      "global": {
+        "event": "Stultifera Navis",
+        "date": "2022-11-03"
+      },
+      "China": {
+        "event": "Stultifera Navis",
+        "date": "2022-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2803,
+    "ATK": 737,
+    "DEF": 322,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Ægir's Depths"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Embraced Self",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "reduces the Movement Speed of nearby groundname=:0|Not stated in the in-game description. enemies by 20%, and deals 20% ATK Arts damage to them per second"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "reduces the Movement Speed of nearby groundname=:0 enemies by 30%, and deals 30% ATK Arts damage to them per second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "reduces the Movement Speed of nearby groundname=:0 enemies by 40%, and deals 40% ATK Arts damage to them per second"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ægir's Depths",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "While this unit is in the squad, all Abyssal Hunters Operators gain +20% Max HP",
+            "While this unit is in the squad, all Abyssal Hunters Operators gain +23% (+3%) Max HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "The Skill to Survive",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,40",
+          "duration": "25",
+          "effect": "When activated, exchange HP percentage with the ally with the lowest HP percentage within range. Specter gains ATK +120%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "25",
+          "effect": "When activated, exchange HP percentage with the ally with the lowest HP percentage within range. Specter gains ATK +150%"
+        }
+      ]
+    },
+    {
+      "name": "The Thirst to Survive",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "13–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,35",
+          "duration": "17",
+          "effect": "ATK +100%, ASPD +34. While skill is active, prevents Specter's HP from falling below 1 Will be defeated when the skill ends"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "20",
+          "effect": "ATK +130%, ASPD +50. While skill is active, prevents Specter's HP from falling below 1 Will be defeated when the skill ends"
+        }
+      ]
+    },
+    {
+      "name": "The Pressure to Survive",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "Effect values: ATK +200%; Max HP +160%; Attack atk scale ex 60%; Attack interval change 1 s; Attack hp ratio 3%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "25",
+          "effect": "Effect values: ATK +260%; Max HP +200%; Attack atk scale ex 70%; Attack interval change 1 s; Attack hp ratio 3%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Specialist Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[080]"
+    },
+    {
+      "name": "Ægir Tactics",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +65%.",
+      "buffId": "train_spd&profession2[680]"
+    }
+  ]
+}

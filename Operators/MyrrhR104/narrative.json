@@ -1,0 +1,63 @@
+{
+  "operator": "Myrrh",
+  "story": [
+    {
+      "title": "Myrrh and Harmonia",
+      "summary": "Myrrh and her childhood friend Harmonia came from a secluded region and explored its ruins together. After an accident left Harmonia infected, Myrrh blamed herself and accompanied her to Rhodes Island for treatment. Trauma has left Myrrh with gaps in her memory about what happened, but she remains committed to finding ways to help her friend.",
+      "sourceRefs": [
+        "narrative.Myrrh.story"
+      ]
+    },
+    {
+      "title": "Herbal medicine at Rhodes Island",
+      "summary": "An earnest but socially awkward medic, Myrrh works long hours gathering ingredients and preparing remedies. Her traditional herbal mixture proves effective despite its bitterness; with Kal'tsit's support, she learns a more practical method and continues trying to make it easier for patients to take.",
+      "sourceRefs": [
+        "narrative.Myrrh.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "While gathering herbs with Beanstalk and Utage, Myrrh shares rumors about the isolated settlements near Iberia. Her companions question the tales, but the conversation leaves Myrrh curious about the places beyond Rhodes Island and the truth behind the stories.",
+      "sourceRefs": [
+        "narrative.Myrrh.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medicine and herbal research",
+      "paraphrase": "Myrrh explains the value of medicinal plants, asks for advice on improving her bitter remedies, and works to develop better treatments for the operators.",
+      "sourceRefs": [
+        "narrative.Myrrh.dialogue"
+      ]
+    },
+    {
+      "context": "Harmonia and a promise to help",
+      "paraphrase": "She worries about Harmonia's condition and feels responsible for her friend's infection. Myrrh is determined to find a cure and is grateful when the Doctor helps her regain confidence.",
+      "sourceRefs": [
+        "narrative.Myrrh.dialogue"
+      ]
+    },
+    {
+      "context": "Social confidence and Rhodes Island",
+      "paraphrase": "Myrrh is nervous around unfamiliar people and places, but gradually finds the courage to ask colleagues for help. She grows more comfortable with the Doctor and the medical team over time.",
+      "sourceRefs": [
+        "narrative.Myrrh.dialogue"
+      ]
+    },
+    {
+      "context": "Medical support in the field",
+      "paraphrase": "She enters operations cautiously, focuses on keeping teammates safe, and brings medicine to those who need it. Even when supplies are damaged or a mission goes poorly, she tries to continue helping.",
+      "sourceRefs": [
+        "narrative.Myrrh.dialogue"
+      ]
+    },
+    {
+      "context": "Herbs and celebrations",
+      "paraphrase": "Myrrh offers the Doctor a soothing herbal drink and prepares thoughtful health-related gifts. Her holiday wishes look ahead to growing healthy plants and to a future in which fewer people need medicine.",
+      "sourceRefs": [
+        "narrative.Myrrh.dialogue"
+      ]
+    }
+  ]
+}

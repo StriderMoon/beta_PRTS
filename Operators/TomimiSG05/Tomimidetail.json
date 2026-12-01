@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_411_tomimi",
+    "fileNo": "SG05",
+    "codeName": "Tomimi",
+    "realName": null,
+    "DateofBirth": "February 2nd",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Archosauria",
+    "Height": "142 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Great Chief Returns",
+        "date": "2021-02-25"
+      },
+      "China": {
+        "event": "The Great Chief Returns",
+        "date": "2020-08-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1920,
+    "ATK": 600,
+    "DEF": 119,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Arts of the Wild"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Arts of the Wild",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +50% when this skill is activated",
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +70% (+20%) when this skill is activated"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +75% when this skill is activated",
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +95% (+20%) when this skill is activated"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +100% when this skill is activated",
+            "Range reduces, attacks now deal Physical damage (only to ground enemies), ATK +120% (+20%) when this skill is activated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tribal Techniques",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "30",
+          "effect": "ASPD +60"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ASPD +90"
+        }
+      ]
+    },
+    {
+      "name": "Gavial's Protection Plan",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "18,34",
+          "duration": "27",
+          "effect": "Effect values: Attack tomimi s 2.stun 1.2; Attack tomimi s 2.atk scale 190%; Attack tomimi s 2.prob 70%; Attack interval change 0 s; ATK +0%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "Effect values: Attack tomimi s 2.stun 1.6; Attack tomimi s 2.atk scale 220%; Attack tomimi s 2.prob 100%; Attack interval change 0 s; ATK +0%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Barbecue Master",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place); if the target is Gavial, further increases Morale restored by +0.45",
+      "buffId": "dorm_rec_single_P[001]"
+    },
+    {
+      "name": "Sciolism",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[150]"
+    }
+  ]
+}

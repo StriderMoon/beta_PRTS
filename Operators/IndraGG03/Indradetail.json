@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_155_tiger",
+    "fileNo": "GG03",
+    "codeName": "Indra",
+    "realName": "Hannah Jackson",
+    "DateofBirth": "April 15th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "173 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Glasgow Gang"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Glasgow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2565,
+    "ATK": 530,
+    "DEF": 350,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Quick Fists"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Quick Fists",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 15% chance to Dodge the enemy's Physical Melee Attack. ATK +80% in the next attack if the Dodge is successful",
+            "Has a 18% (+3%) chance to Dodge the enemy's Physical Melee Attack. ATK +80% in the next attack if the Dodge is successful"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 30% chance to Dodge the enemy's Physical Melee Attack. ATK +100% in the next attack if the Dodge is successful",
+            "Has a 33% (+3%) chance to Dodge the enemy's Physical Melee Attack. ATK +100% in the next attack if the Dodge is successful"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Armorcrusher",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The ATK of the next hit +110% and ignores 45% of the target's DEF"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The ATK of the next hit +140% and ignores 60% of the target's DEF"
+        }
+      ]
+    },
+    {
+      "name": "Sundered Soul",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,50",
+          "duration": "25",
+          "effect": "ATK +75%; Damage dealt turns into Arts Damage; Restores HP by 20% of damage dealt when attacking"
+        },
+        {
+          "level": "M3",
+          "sp": "25,50",
+          "duration": "25",
+          "effect": "ATK +120%; Damage dealt turns into Arts Damage; Restores HP by 25% of damage dealt when attacking"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Arraigner",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Glasgow",
+      "buffId": "meet_spd&team[070]"
+    }
+  ]
+}

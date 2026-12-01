@@ -1,0 +1,35 @@
+{
+  "operator": "Santalla",
+  "story": [
+    {
+      "title": "Simone",
+      "summary": "Santalla is a Sami Feline shaman who escaped Ursine persecution and became a Snowpriestess.",
+      "sourceRefs": [
+        "narrative.Santalla.story"
+      ]
+    },
+    {
+      "title": "Polaris",
+      "summary": "Santalla helps Magallan survive a Sami blizzard and reveals her identity as a Rhodes Island operator.",
+      "sourceRefs": [
+        "narrative.Santalla.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Prejudice",
+      "paraphrase": "Santalla admits she once believed all people outside Sami carried weapons and is still adjusting to life in Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Santalla.dialogue"
+      ]
+    },
+    {
+      "context": "Warmth",
+      "paraphrase": "She warms the Doctor with Arts and offers blankets when they complain of cold.",
+      "sourceRefs": [
+        "narrative.Santalla.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4162_cathy",
+    "fileNo": "VC20",
+    "codeName": "Catherine",
+    "realName": null,
+    "DateofBirth": "August 28th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "171 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ending a Grand Overture",
+        "date": "2025-04-08"
+      },
+      "China": {
+        "event": "Ending a Grand Overture",
+        "date": "2024-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2680,
+    "ATK": 550,
+    "DEF": 420,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 20,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Directional Support Signal"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Directional Support Signal",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Wrought by Age",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "ATK +11%, DEF +11% for self and other operators who have a Barrier|nolink=true granted by her Device(s)"
+        },
+        {
+          "level": "M3",
+          "effect": "ATK +15%, DEF +15% for self and other operators who have a Barrier|nolink=true granted by her Device(s)"
+        }
+      ]
+    },
+    {
+      "name": "Tempered by War",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,32",
+          "duration": "30",
+          "effect": "Effect values: Max HP +55%; DEF +15%; Overwrite ratio 6%; Interval 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Effect values: Max HP +70%; DEF +30%; Overwrite ratio 6%; Interval 1 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Model Efficient Worker α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material , the byproduct chance is increased by 50%",
+      "buffId": "workshop_proc_probability&ext[000]"
+    },
+    {
+      "name": "Model Efficient Worker·β",
+      "condition": "Elite 2",
+      "effect": "Dormitory: byproduct rate 50%, 10%.",
+      "buffId": "workshop_proc_probability&ext[001]"
+    }
+  ]
+}

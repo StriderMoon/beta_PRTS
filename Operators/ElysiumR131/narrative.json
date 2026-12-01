@@ -1,0 +1,56 @@
+{
+  "operator": "Elysium",
+  "story": [
+    {
+      "title": "An Iberian Catastrophe Messenger",
+      "summary": "Elysium left Iberia after the Profound Silence and traveled Terra as a Catastrophe Messenger. At Rhodes Island he joined the Third Special Operations Squad under Mantra, serving as her voice and using vocal Arts to strengthen secure communications between field teams.",
+      "sourceRefs": [
+        "narrative.Elysium.story"
+      ]
+    },
+    {
+      "title": "A mediator on and off the battlefield",
+      "summary": "Alongside his communications role, Elysium often helps smooth relationships among Rhodes Island operators. His confident humor and social ease make him an informal mediator as well as a capable squad member.",
+      "sourceRefs": [
+        "narrative.Elysium.story"
+      ]
+    },
+    {
+      "title": "Exodus from the Pale Sea",
+      "summary": "When Thorns disappears near the town of Aarón, Elysium and Weedy travel to investigate. Elysium refuses to abandon the search when evidence points toward the pirates and sets out to find Thorns himself.",
+      "sourceRefs": [
+        "narrative.Elysium.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Communications and teamwork",
+      "paraphrase": "Elysium explains how his Arts amplify communication signals and sees battlefield coordination as a role well suited to him.",
+      "sourceRefs": [
+        "narrative.Elysium.dialogue"
+      ]
+    },
+    {
+      "context": "Giving directions",
+      "paraphrase": "He confidently offers the Doctor directions around the landship, even when his route is far more complicated than necessary.",
+      "sourceRefs": [
+        "narrative.Elysium.dialogue"
+      ]
+    },
+    {
+      "context": "Mantra and squad duty",
+      "paraphrase": "Elysium admits that he is not used to being an assistant, but takes pride in delivering orders and supporting his captain.",
+      "sourceRefs": [
+        "narrative.Elysium.dialogue"
+      ]
+    },
+    {
+      "context": "Thorns and friendly rivalry",
+      "paraphrase": "He describes his competition with Thorns as a serious contest, then clarifies that he means their chess matches.",
+      "sourceRefs": [
+        "narrative.Elysium.dialogue"
+      ]
+    }
+  ]
+}

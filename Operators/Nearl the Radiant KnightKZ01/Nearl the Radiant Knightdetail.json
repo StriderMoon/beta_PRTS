@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_1014_nearl2",
+    "fileNo": "KZ01",
+    "codeName": "Nearl the Radiant Knight",
+    "realName": "Margaret Nearl",
+    "DateofBirth": "April 23rd",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "171 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz",
+      "Followers"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_148_nearl",
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3550,
+    "ATK": 1064,
+    "DEF": 295,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Daybreak"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Brave the Darkness",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: ATK damage scale 50%; Stun duration 2 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: ATK damage scale 80%; Stun duration 3 s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Daybreak",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks ignore 20% DEF",
+            "Attacks ignore 23% (+3%) DEF"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flaming Edge",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,60",
+          "duration": "∞",
+          "effect": "Attack Range expands, ATK +55% and ASPD +38 Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,60",
+          "duration": "∞",
+          "effect": "Attack Range expands, ATK +70% and ASPD +50 Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Night-scouring Gleam",
+      "activation": "passive",
+      "spType": null,
+      "duration": "20–27",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "25",
+          "effect": "Effect values: ATK +120%; Times 3; Respawn time 1.25; Nearl2 s 2[withdraw][combo].respawn time 1; Value 25%"
+        },
+        {
+          "level": "M3",
+          "duration": "27",
+          "effect": "Effect values: ATK +160%; Times 4; Respawn time 1.25; Nearl2 s 2[withdraw][combo].respawn time 1; Value 25%"
+        }
+      ]
+    },
+    {
+      "name": "Blazing Sun's Obeisance",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,50",
+          "duration": "25",
+          "effect": "Effect values: ATK +100%; DEF +70%; Value 100%; Value2 3"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "25",
+          "effect": "Effect values: ATK +140%; DEF +100%; Value 110%; Value2 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Knight Training",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, for each Knight Operator in the Base (excluding Assistants and Activity Room users), Operators' Specialization training speed +5% (caps at 5 Operators)",
+      "buffId": "train_spd_tag[000]"
+    },
+    {
+      "name": "Noble Creed",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, for each Knight Operator in the Base (excluding Assistants and Activity Room users), Operators' Specialization training speed +5% (caps at 8 Operators)",
+      "buffId": "train_spd_tag[010]"
+    }
+  ]
+}

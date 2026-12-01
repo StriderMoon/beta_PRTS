@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_218_cuttle",
+    "fileNo": "II04",
+    "codeName": "Andreana",
+    "realName": null,
+    "DateofBirth": "November 16th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "166 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Abyssal Hunters"
+    ],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Abyssal Hunters"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2021-01-20"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Rerun",
+        "date": "2020-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1498,
+    "ATK": 1070,
+    "DEF": 128,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Abyssal Intuition"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Abyssal Intuition",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit is in the squad, all [Abyssal Hunters] Operators gain +6 ASPD",
+            "When this unit is in the squad, all [Abyssal Hunters] Operators gain +8 (+2) ASPD"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all [Abyssal Hunters] Operators gain +12 ASPD",
+            "When this unit is in the squad, all [Abyssal Hunters] Operators gain +14 (+2) ASPD"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Interdictive Sniping Tactics",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,34",
+          "duration": "30",
+          "effect": "ATK +190%, but normal attacks no longer target enemies below 50% HP; Attacks slow enemies hit by -30% for 4 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +240%, but normal attacks no longer target enemies below 50% HP; Attacks slow enemies hit by -40% for 6 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Solitude",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    },
+    {
+      "name": "Hard to Avoid",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.85 per hour",
+      "buffId": "dorm_rec_oneself[011]"
+    }
+  ]
+}

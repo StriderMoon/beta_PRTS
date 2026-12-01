@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4237_jcinta",
+    "fileNo": "RB20",
+    "codeName": "Jacinta",
+    "realName": null,
+    "DateofBirth": "July 6th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Standard Bearer",
+    "Trait": "Cannot block enemies during the skill duration",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "167 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Till the Lands Become an Orange",
+        "date": "2026-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1548,
+    "ATK": 502,
+    "DEF": 387,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Ladylike Manners"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ladylike Manners",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, this unit and allies within the surrounding 8 tiles gain 8% Anti-Air Sanctuary",
+            "When deployed, this unit and allies within the surrounding 8 tiles gain 10% (+2%) Anti-Air Sanctuary"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, this unit and allies within the surrounding 8 tiles gain 13% Anti-Air Sanctuary",
+            "When deployed, this unit and allies within the surrounding 8 tiles gain 15% (+2%) Anti-Air Sanctuary"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Support γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,29",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "15,26",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        }
+      ]
+    },
+    {
+      "name": "Parasol's Shade",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,34",
+          "duration": "30",
+          "effect": "Effect values: Value 27; Interval 1.11 s; DP gained 1; Talent scale 1.7; Talent range flag 1; Attack heal scale 22%; Attack heal max target 1"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Effect values: Value 27; Interval 1.11 s; DP gained 1; Talent scale 2; Talent range flag 1; Attack heal scale 25%; Attack heal max target 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "A Young Lady's Eye",
+      "condition": "Base",
+      "effect": "Trading Post: order-acquisition efficiency improved.",
+      "buffId": "trade_ord_wt&cost[004]"
+    },
+    {
+      "name": "The Campbell Name",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 20%.",
+      "buffId": "meet_spd[023]"
+    }
+  ]
+}

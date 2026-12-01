@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_204_platnm",
+    "fileNo": "KZ03",
+    "codeName": "Platinum",
+    "realName": "Centaurea",
+    "DateofBirth": "February 13th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "160 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1550,
+    "ATK": 505,
+    "DEF": 165,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves All-Out Attack"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "All-Out Attack",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "The longer the interval from the last attack is, the higher the ATK of the next attack will be (The longest interval is 2.5 seconds and the corresponding ATK increases to 140%)",
+            "Effect values: Attack min delta 1; Attack max delta 2.5; Attack min atk scale 1; Attack max atk scale 1.5"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The longer the interval from the last attack is, the higher the ATK of the next attack will be (The longest interval is 2.5 seconds and the corresponding ATK increases to 180%)",
+            "Effect values: Attack min delta 1; Attack max delta 2.5; Attack min atk scale 1; Attack max atk scale 1.9"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Pegasian Sight",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,63",
+          "duration": "∞",
+          "effect": "ASPD reduces slightly, but ATK +70%; Range expands Infinite duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,50",
+          "duration": "∞",
+          "effect": "ASPD reduces slightly, but ATK +100%; Range expands Infinite duration"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[040]"
+    },
+    {
+      "name": "Sniper Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[041]"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_4229_aphris",
+    "fileNo": "CB35",
+    "codeName": "Aphrissa",
+    "realName": null,
+    "DateofBirth": "April 22nd",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Blast",
+    "Trait": "Deals AOE Arts damage in a long line",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Bolívar Diagnosed",
+        "date": "2026-07-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1660,
+    "ATK": 876,
+    "DEF": 128,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Sampling Optimization"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Link Protocol",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can deploy a \"Repeater\" for 15 seconds, which changes the direction of her attacks and increases their range by 2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can deploy a \"Repeater\" for 20 seconds, which changes the direction of her attacks and increases their range by 2; ATK +15% while the Repeater is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can deploy a \"Repeater\" for 25 seconds, which changes the direction of her attacks and increases their range by 2; ATK +25% while the Repeater is deployed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sampling Optimization",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Operators in attack range ignore 10 RES",
+            "Operators in attack range ignore 13 (+3) RES"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Continuous Mapping",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,40",
+          "duration": "∞",
+          "effect": "ATK +120%, \"Repeater\" duration becomes infinite Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,35",
+          "duration": "∞",
+          "effect": "ATK +165%, \"Repeater\" duration becomes infinite Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Critical Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,20",
+          "duration": "8",
+          "effect": "Fires an infinitely long beam in a straight line ahead, dealing 120% of ATK as Arts damage every 0.5 seconds; The beam's direction can be redirected by friendly Operators."
+        },
+        {
+          "level": "M3",
+          "sp": "16,18",
+          "duration": "8",
+          "effect": "Fires an infinitely long beam in a straight line ahead, dealing 150% of ATK as Arts damage every 0.5 seconds; The beam's direction can be redirected by friendly Operators."
+        }
+      ]
+    },
+    {
+      "name": "The Essence of Chaos",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,45",
+          "effect": "Effect values: Charge time 3 s; ATK +115%; Attack max times 1; Mode default 2; Extra token count 2; Mode down 3; ATK damage scale 155%; Slow duration 0.4 s; Extra ATK damage scale 30%; Extra slow duration 0.4 s; Attack interval change -1.1 s; Attack trigger time 20"
+        },
+        {
+          "level": "M3",
+          "sp": "33,40",
+          "effect": "Effect values: Charge time 3 s; ATK +145%; Attack max times 1; Mode default 2; Extra token count 2; Mode down 3; ATK damage scale 200%; Slow duration 0.4 s; Extra ATK damage scale 30%; Extra slow duration 0.4 s; Attack interval change -1.1 s; Attack trigger time 20"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Originium Analysis",
+      "condition": "Base",
+      "effect": "Factory: Originium productivity +35%.",
+      "buffId": "manu_formula_spd[214]"
+    },
+    {
+      "name": "DIY Orirock",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Orirock-type material, the production rate of byproduct increases by 90%",
+      "buffId": "workshop_formula_device[050]"
+    }
+  ]
+}

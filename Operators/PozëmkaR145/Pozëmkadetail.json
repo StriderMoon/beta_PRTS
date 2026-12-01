@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "InternalName": "char_4055_bgsnow",
+    "fileNo": "R145",
+    "codeName": "Pozëmka",
+    "realName": "Avdotya Nikolayevna Ivanova",
+    "DateofBirth": "March 15th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High-accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "177 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ideal City",
+        "date": "2023-01-13"
+      },
+      "China": {
+        "event": "Ideal City",
+        "date": "2022-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1802,
+    "ATK": 876,
+    "DEF": 193,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Stenographer of Weaknesses"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Automatic Typewriter",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon a \"Typewriter\" for 15s; the \"Typewriter\" has the same skill as this unit, and has its own Redeployment Time"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon a \"Typewriter\" for 20s; the \"Typewriter\" has the same skill as this unit, and has its own Redeployment Time"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon a \"Typewriter\" for 25s; the \"Typewriter\" has the same skill as this unit, and has its own Redeployment Time"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stenographer of Weaknesses",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks from the \"Typewriter\" reduce the target's DEF by 18% for 4 seconds; if the Typewriter is placed within the 4 tiles adjacent to Pozëmka, this effect increases to 23%",
+            "Effect values: 20%, +2%, 5 , +1, 4 , 25%, +2%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Iamb",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,25",
+          "duration": "∞",
+          "effect": "ATK +50%; When attacking, has a 30% chance to deal 160% damage Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "∞",
+          "effect": "ATK +60%; When attacking, has a 40% chance to deal 225% damage Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Précis",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,10",
+          "effect": "Effect values: ATK damage scale 200%; Respawn time 60%"
+        },
+        {
+          "level": "M3",
+          "sp": "9,9",
+          "effect": "Effect values: ATK damage scale 230%; Respawn time 50%"
+        }
+      ]
+    },
+    {
+      "name": "Opprobrium",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "19,39",
+          "duration": "27",
+          "effect": "Attack Range expands, Attack Interval is reduced, and each attack deals 170% damage (Increased to 215% against enemies in the front 3 tiles)"
+        },
+        {
+          "level": "M3",
+          "sp": "23,35",
+          "duration": "30",
+          "effect": "Attack Range expands, Attack Interval is reduced, and each attack deals 200% damage (Increased to 255% against enemies in the front 3 tiles)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sales Promotions",
+      "condition": "Base",
+      "effect": "When this operator is assigned to a Trading Post, for every 1 Pure Gold Production Line, , Trading Post order acquisition efficiency +5%",
+      "buffId": "trade_ord_spd&gold[100]"
+    },
+    {
+      "name": "Zeruertza Resident",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading post, for every 1 Durin Operator in the base (excluding Assistants and Activity Room users, caps at 4), Trading Post gains another 1 Pure Gold Production Line",
+      "buffId": "trade_ord_line_durin[010]"
+    }
+  ]
+}

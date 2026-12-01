@@ -1,0 +1,35 @@
+{
+  "operator": "Harmonie",
+  "story": [
+    {
+      "title": "Rosalie",
+      "summary": "Rosalie is a Gaulish-Victorian Feline intelligence agent who became the Dublinn operative Harmonie.",
+      "sourceRefs": [
+        "narrative.Harmonie.story"
+      ]
+    },
+    {
+      "title": "A double agent",
+      "summary": "Harmonie serves Wellington and secretly monitors Dublinn and Loughshinny. At Rhodes Island she pretends to be an ordinary caster while pursuing her own survival.",
+      "sourceRefs": [
+        "narrative.Harmonie.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Trust and secrecy",
+      "paraphrase": "Harmonie offers to help with files and promises not to leak the Doctor's work while remaining at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Harmonie.dialogue"
+      ]
+    },
+    {
+      "context": "Rita",
+      "paraphrase": "She admits that she once admired Rita and prefers to keep her distance here.",
+      "sourceRefs": [
+        "narrative.Harmonie.dialogue"
+      ]
+    }
+  ]
+}

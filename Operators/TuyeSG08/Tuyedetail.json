@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_402_tuye",
+    "fileNo": "SG08",
+    "codeName": "Tuye",
+    "realName": null,
+    "DateofBirth": "April 15th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Forte",
+    "Height": "153 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Lead Seal",
+        "date": "2021-07-13"
+      },
+      "China": {
+        "event": "Contingency Contract Lead Seal",
+        "date": "2021-01-19"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1550,
+    "ATK": 493,
+    "DEF": 135,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Water Storage"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Water Storage",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "If Tuye does not heal for 4 seconds, increase the heal amount of the next heal to 130% ATK",
+            "If Tuye does not heal for 4 seconds, increase the heal amount of the next heal to 135% ATK (+5%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "If Tuye does not heal for 4 seconds, increase the heal amount of the next heal to 150% ATK",
+            "If Tuye does not heal for 4 seconds, increase the heal amount of the next heal to 155% ATK (+5%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Aqua Loop",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,13",
+          "effect": "Immediately heals a target and grants them a Barrier|nolink=true that lasts for 4 seconds (Can absorb damage equal to 160% of Tuye's ATK)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Immediately heals a target and grants them a Barrier|nolink=true that lasts for 5 seconds (Can absorb damage equal to 200% of Tuye's ATK)"
+        }
+      ]
+    },
+    {
+      "name": "Cardiac Stimulant",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,50",
+          "duration": "∞",
+          "effect": "Effect values: ATK +40%; Max hp ratio 20%; Healing bonus 300%; Skill interval 1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,50",
+          "duration": "∞",
+          "effect": "Effect values: ATK +60%; Max hp ratio 20%; Healing bonus 300%; Skill interval 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Logistics Planning α",
+      "condition": "Base",
+      "effect": "Trading Post: effect parameters +5%, +15%.",
+      "buffId": "trade_ord_spd&gold[000]"
+    },
+    {
+      "name": "Logistics Planning β",
+      "condition": "Elite 2",
+      "effect": "Trading Post: effect parameters +5%, +15%.",
+      "buffId": "trade_ord_spd&gold[010]"
+    }
+  ]
+}

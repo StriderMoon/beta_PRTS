@@ -1,0 +1,56 @@
+{
+  "operator": "Jackie",
+  "story": [
+    {
+      "title": "A Columbian auxiliary officer",
+      "summary": "Jackie is a former auxiliary officer in the Columbian police force and the daughter of a respected officer. She contracted Oripathy while helping people in trouble off duty, then came to Rhodes Island for treatment. She remains a friendly, energetic fighter who prefers close combat.",
+      "sourceRefs": [
+        "narrative.Jackie.story"
+      ]
+    },
+    {
+      "title": "Indra: The Guide to Mutual Learning",
+      "summary": "Jackie trains with Indra and becomes frustrated when her speed does not translate into landing a clean hit. Indra challenges her to keep practicing and improve her technique rather than relying on quickness alone.",
+      "sourceRefs": [
+        "narrative.Jackie.story"
+      ]
+    },
+    {
+      "title": "Keeping fit and ready",
+      "summary": "Jackie maintains her physical conditioning and takes her police training seriously, using exercise to stay prepared for the work she does at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Jackie.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping the Doctor",
+      "paraphrase": "Jackie eagerly offers to help and approaches the Doctor with friendly enthusiasm.",
+      "sourceRefs": [
+        "narrative.Jackie.dialogue"
+      ]
+    },
+    {
+      "context": "Exercise and health",
+      "paraphrase": "She notices when the Doctor has been sitting too long and invites them to stretch and exercise with her.",
+      "sourceRefs": [
+        "narrative.Jackie.dialogue"
+      ]
+    },
+    {
+      "context": "Admiring Dur-nar",
+      "paraphrase": "Jackie is excited to meet Dur-nar in person and is impressed by the operator she previously knew through recruitment materials.",
+      "sourceRefs": [
+        "narrative.Jackie.dialogue"
+      ]
+    },
+    {
+      "context": "A friendly police officer",
+      "paraphrase": "She is well-mannered and upbeat, and enjoys sharing her admiration for her father and fellow operators.",
+      "sourceRefs": [
+        "narrative.Jackie.dialogue"
+      ]
+    }
+  ]
+}

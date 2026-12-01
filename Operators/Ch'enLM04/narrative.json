@@ -1,0 +1,56 @@
+{
+  "operator": "Ch'en",
+  "story": [
+    {
+      "title": "The Special Inspection Unit",
+      "summary": "Ch'en trained as an officer and rose quickly through Lungmen's Guard Department, determined to protect the city and reunite with Talulah, the half-sister taken from her as a child. Her strict sense of justice shaped her work and her complicated relationship with her uncle, Wei Yenwu.",
+      "sourceRefs": [
+        "narrative.Ch'en.story"
+      ]
+    },
+    {
+      "title": "Choosing a different path",
+      "summary": "During the Chernobog-Lungmen crisis, Ch'en witnesses the persecution of the Infected and rejects Wei's orders. She confronts Talulah, then resigns from the Guard Department and joins Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ch'en.story"
+      ]
+    },
+    {
+      "title": "Learning what justice means",
+      "summary": "At Rhodes Island, Ch'en encounters situations that challenge her belief that justice can be achieved by force alone. Her experiences in Dossoles, Victoria, and later missions lead her to consider how to oppose injustice without reducing every conflict to good and evil.",
+      "sourceRefs": [
+        "narrative.Ch'en.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Duty and efficiency",
+      "paraphrase": "Ch'en is direct, disciplined, and focused on executing plans efficiently. She offers to protect the Doctor and expects the team to remain alert.",
+      "sourceRefs": [
+        "narrative.Ch'en.dialogue"
+      ]
+    },
+    {
+      "context": "Lungmen and Wei Yenwu",
+      "paraphrase": "Her memories of Lungmen are vivid, and she still hopes Wei will recognize her efforts even after their conflict.",
+      "sourceRefs": [
+        "narrative.Ch'en.dialogue"
+      ]
+    },
+    {
+      "context": "Amiya and trust",
+      "paraphrase": "Seeing Amiya's trust in the Doctor makes Ch'en wonder what it would be like to rely on someone herself. She is not accustomed to asking for support.",
+      "sourceRefs": [
+        "narrative.Ch'en.dialogue"
+      ]
+    },
+    {
+      "context": "Working at Rhodes Island",
+      "paraphrase": "Although she remains suspicious of Rhodes Island, Ch'en accepts its missions and contributes her experience as a leader and swordswoman.",
+      "sourceRefs": [
+        "narrative.Ch'en.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "May",
+  "story": [
+    {
+      "title": "A rookie detective in Rhodes Island",
+      "summary": "Metis Geraldine comes from a Victorian family of detectives and insists on calling herself a Royal Detective. Her investigation into Emperor and Penguin Logistics brought her to Rhodes Island, where the organization kept her on as a sniper despite her grand claims and uneven performance.",
+      "sourceRefs": [
+        "narrative.May.story"
+      ]
+    },
+    {
+      "title": "The Chosen",
+      "summary": "May works with Istina and Rosa while investigating Penguin Logistics. In their conversations about detective fiction, she argues that a detective's role is to reveal the truth of a crime rather than appoint themselves judge over others.",
+      "sourceRefs": [
+        "narrative.May.story"
+      ]
+    },
+    {
+      "title": "A detective's persistence",
+      "summary": "Although May's day-to-day investigations can be clumsy and theatrical, she keeps pursuing details and proves dependable when the situation becomes serious. Her curiosity about Emperor eventually draws her into the wider Rhodes Island network.",
+      "sourceRefs": [
+        "narrative.May.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Observation and investigation",
+      "paraphrase": "May emphasizes careful observation and insists that she will investigate suspicious behavior, including the Doctor's.",
+      "sourceRefs": [
+        "narrative.May.dialogue"
+      ]
+    },
+    {
+      "context": "The Penguin Logistics case",
+      "paraphrase": "She remains determined to investigate the company and Emperor, but is intimidated by the guards and worries that her undercover cover may be exposed.",
+      "sourceRefs": [
+        "narrative.May.dialogue"
+      ]
+    },
+    {
+      "context": "A detective's principles",
+      "paraphrase": "May believes detectives should uncover facts rather than decide guilt on their own, and treats evidence as more important than dramatic assumptions.",
+      "sourceRefs": [
+        "narrative.May.dialogue"
+      ]
+    },
+    {
+      "context": "The self-proclaimed Royal Detective",
+      "paraphrase": "Her enthusiastic claims about her rank often sound implausible, but her persistence and sincerity show that she takes the work seriously.",
+      "sourceRefs": [
+        "narrative.May.dialogue"
+      ]
+    }
+  ]
+}

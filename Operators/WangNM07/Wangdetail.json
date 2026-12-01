@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_2027_wang",
+    "fileNo": "NM07",
+    "codeName": "Wang",
+    "realName": null,
+    "DateofBirth": "February 2nd",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Trapmaster",
+    "Trait": "Can use traps to assist in combat, but traps cannot be placed on tiles already occupied by an enemy",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Undisclosed",
+    "Height": "188 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "■■",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Sui"
+    ],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Sui"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-07-16"
+      },
+      "China": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-02-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1480,
+    "ATK": 589,
+    "DEF": 174,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 0.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Mold Stones"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Every Move Anticipated"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mold Stones",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can deploy up to 4 weiqi stones (can hold up to 5); stones link together and activate each other; enemies that enter a tile with an active stone will trigger its effects",
+            "Can deploy up to 5 (+1) weiqi stones (can hold up to 6 (+1)); stones link together and activate each other; enemies that enter a tile with an active stone will trigger its effects"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 5; Max cnt 0; Interval 0 s; Attack max spawn cnt 8",
+            "Effect values: Cnt 6; Max cnt 0; Interval 0 s; Attack max spawn cnt 9"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 6; Max cnt 0; Interval 0 s; Attack max spawn cnt 9",
+            "Effect values: Cnt 7; Max cnt 0; Interval 0 s; Attack max spawn cnt 10"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Every Move Anticipated",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When a stone is activated, for every stone in the same straight chain, all stones within that chain deal an additional 10% damage and ignore 9 RES (stacks up to 3 times)",
+            "Effect values: Attack per atk scale 0.12; Attack per magic resist penetrate fixed 10; Attack max trigger cnt 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Play",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "effect": "Passive Effect: When a stone is triggered, target enemy is Slow|Slowed|nolink=1 and receives 120% of Wang's ATK as Arts damage every second for 6.5s Active Effect: Gain 2 stones"
+        },
+        {
+          "level": "M3",
+          "sp": "0,16",
+          "effect": "Passive Effect: When a stone is triggered, target enemy is Slow|Slowed|nolink=1 and receives 135% of Wang's ATK as Arts damage every second for 6.5s Active Effect: Gain 2 stones"
+        }
+      ]
+    },
+    {
+      "name": "Wall of Stars",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Effect values: Cnt 2; ATK damage scale 480%; Attack move speed -0.4; Attack duration 6; Display move speed 40%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "Effect values: Cnt 2; ATK damage scale 580%; Attack move speed -0.5; Attack duration 6; Display move speed 50%"
+        }
+      ]
+    },
+    {
+      "name": "All-Dominating Fight",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "38,54",
+          "effect": "Effect values: Cnt 8; Trigger time 20; ATK damage scale 320%; Ammo discard limit count 1"
+        },
+        {
+          "level": "M3",
+          "sp": "38,50",
+          "effect": "Effect values: Cnt 8; Trigger time 20; ATK damage scale 380%; Ammo discard limit count 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Expedience",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, if Influence is greater than or equal to Territory, all Trading Posts order efficiency +7%; if Territory is greater than Influence, all Factories' productivity +2% (Strongest effect of the same type applies)",
+      "buffId": "control_prod_tra_spd[000]"
+    },
+    {
+      "name": "Painstaking Effort",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +70%.",
+      "buffId": "train_spd&level[000]"
+    }
+  ]
+}

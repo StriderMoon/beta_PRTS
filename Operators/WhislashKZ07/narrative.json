@@ -1,0 +1,56 @@
+{
+  "operator": "Whislash",
+  "story": [
+    {
+      "title": "Zofia, the Whislash Knight",
+      "summary": "Zofia is a member of a branch of the Nearl family and the aunt of Margaret and Maria. She was once a successful competition knight, but an injury to her left arm forced her to retire from the Kazimierz Major circuit. She later became a lady-in-waiting to the Nearl household.",
+      "sourceRefs": [
+        "narrative.Whislash.story"
+      ]
+    },
+    {
+      "title": "Maria's swordsmanship instructor",
+      "summary": "Zofia trains Maria in swordsmanship and encourages her to become a knight, while remaining mindful of the limits imposed by her own injury and retirement.",
+      "sourceRefs": [
+        "narrative.Whislash.story"
+      ]
+    },
+    {
+      "title": "Kazimierz and the Nearl family",
+      "summary": "Her experience as a former competition knight gives her a clear view of the pressures surrounding the Nearl family and the commercialized knightly circuit.",
+      "sourceRefs": [
+        "narrative.Whislash.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Maria and family status",
+      "paraphrase": "Zofia clarifies that Maria calls her aunt because of their family relationship, while joking that she is still young and unmarried.",
+      "sourceRefs": [
+        "narrative.Whislash.dialogue"
+      ]
+    },
+    {
+      "context": "Training and discipline",
+      "paraphrase": "She speaks frankly about the hard work needed to train and expects the Doctor to apply themself rather than avoid effort.",
+      "sourceRefs": [
+        "narrative.Whislash.dialogue"
+      ]
+    },
+    {
+      "context": "Respect for instructors",
+      "paraphrase": "Zofia respects capable instructors such as Dobermann even when their methods differ from her own.",
+      "sourceRefs": [
+        "narrative.Whislash.dialogue"
+      ]
+    },
+    {
+      "context": "A retired knight's confidence",
+      "paraphrase": "She remains proud of her experience as a competition knight and is candid about the injury that ended her career.",
+      "sourceRefs": [
+        "narrative.Whislash.dialogue"
+      ]
+    }
+  ]
+}

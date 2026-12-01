@@ -1,0 +1,56 @@
+{
+  "operator": "Broca",
+  "story": [
+    {
+      "title": "Betrayed by his famiglia",
+      "summary": "Broca was a Siracusan mafioso whose own famiglia betrayed him and left him close to death. Chiave and Aosta rescued him; after contracting Oripathy during his escape, he joined their small gang and traveled with them through the wilderness.",
+      "sourceRefs": [
+        "narrative.Broca.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "As Chiave's Gang travels after defying Famiglia Trin, Broca helps repair their car and defend a caravan from bandits. Rhodes Island later offers the group help, giving them a chance to join despite Broca's initial distrust.",
+      "sourceRefs": [
+        "narrative.Broca.story"
+      ]
+    },
+    {
+      "title": "The first step toward trust",
+      "summary": "After arriving at Rhodes Island, Broca is injured while helping a squad and has to rely on an operator he had argued with. Their conversation helps him recognize that the organization is different from the companies and families he has known, and he agrees to give it a chance.",
+      "sourceRefs": [
+        "narrative.Broca.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Chiave and Aosta",
+      "paraphrase": "Broca feels indebted to Chiave and Aosta for saving his life and will stand by them even when their plans are questionable.",
+      "sourceRefs": [
+        "narrative.Broca.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and responsibility",
+      "paraphrase": "He is cautious about Rhodes Island and dislikes fighting without understanding the reason, but is willing to work and keep watch over the organization.",
+      "sourceRefs": [
+        "narrative.Broca.dialogue"
+      ]
+    },
+    {
+      "context": "Life in Siracusa",
+      "paraphrase": "Broca reflects that ordinary goals such as following orders and living safely can be difficult to achieve in Siracusa, which explains his guarded outlook.",
+      "sourceRefs": [
+        "narrative.Broca.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet craftsman",
+      "paraphrase": "He prefers tinkering and practical work to talking about himself, but is honest when someone takes the time to understand him.",
+      "sourceRefs": [
+        "narrative.Broca.dialogue"
+      ]
+    }
+  ]
+}

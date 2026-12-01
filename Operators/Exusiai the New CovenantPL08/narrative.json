@@ -1,0 +1,35 @@
+{
+  "operator": "Exusiai the New Covenant",
+  "story": [
+    {
+      "title": "Lemuel",
+      "summary": "Exusiai the New Covenant is Lemuel, an older and more mature Sankta after The Masses' Travels.",
+      "sourceRefs": [
+        "narrative.Exusiai the New Covenant.story"
+      ]
+    },
+    {
+      "title": "The New Covenant",
+      "summary": "Exusiai renews bonds with Penguin Logistics and remains committed to her sister Lemuen and friend Mostima.",
+      "sourceRefs": [
+        "narrative.Exusiai the New Covenant.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Overempathy",
+      "paraphrase": "Exusiai says Lemuen's concern is close to overempathy and wants personal space.",
+      "sourceRefs": [
+        "narrative.Exusiai the New Covenant.dialogue"
+      ]
+    },
+    {
+      "context": "Friends apart",
+      "paraphrase": "She believes friends may travel in different lands but still meet anywhere.",
+      "sourceRefs": [
+        "narrative.Exusiai the New Covenant.dialogue"
+      ]
+    }
+  ]
+}

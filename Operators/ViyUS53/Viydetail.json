@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_4226_veen",
+    "fileNo": "US53",
+    "codeName": "Viy",
+    "realName": "Scioppa Razin",
+    "DateofBirth": "June 21st",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Mystic",
+    "Trait": "Attacks deal Arts damage; When unable to find a target, attacks can be stored up and fired all at once (Up to 3 charges).",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Kuranta",
+    "Height": "190 cm",
+    "combatExperience": "16 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Critical Phase Transition",
+        "date": "2026-10-14"
+      },
+      "China": {
+        "event": "Critical Phase Transition",
+        "date": "2026-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1500,
+    "ATK": 1410,
+    "DEF": 121,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 27,
+    "block": 1,
+    "attackInterval": 3,
+    "trustBonus": {
+      "HP": 280,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves \"Before the Sword Swings\""
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "\"Before the Sword Swings\"",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: ATK +2%; ASPD 5",
+            "Effect values: ATK +4%; ASPD 5"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: ATK +10%; ASPD 15",
+            "Effect values: ATK +12%; ASPD 15"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arts of War",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Attack duration 5; Attack value 90; Attack max stack cnt 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"From Wailing Born\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,29",
+          "duration": "18",
+          "effect": "ASPD +75"
+        },
+        {
+          "level": "M3",
+          "sp": "12,25",
+          "duration": "18",
+          "effect": "ASPD +100"
+        }
+      ]
+    },
+    {
+      "name": "\"By Blood Cleansed\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "28",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,34",
+          "duration": "28",
+          "effect": "Effect values: Attack interval change -0.5 s; Attack veen s 2 buff[stack].atk 11%; Attack veen s 2 buff[stack].attack speed 7; Attack veen s 2 buff[stack].max stack cnt 9"
+        },
+        {
+          "level": "M3",
+          "sp": "10,32",
+          "duration": "28",
+          "effect": "Effect values: Attack interval change -0.5 s; Attack veen s 2 buff[stack].atk 15%; Attack veen s 2 buff[stack].attack speed 8; Attack veen s 2 buff[stack].max stack cnt 9"
+        }
+      ]
+    },
+    {
+      "name": "\"With Iron Engraved\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "24,51",
+          "effect": "Effect values: ASPD 140; Attack bounce atk scale 140%; Attack delay 0.4; Attack trigger time 21; Merge hit cnt 3; Attack base atk scale 1"
+        },
+        {
+          "level": "M3",
+          "sp": "28,45",
+          "effect": "Effect values: ASPD 180; Attack bounce atk scale 165%; Attack delay 0.4; Attack trigger time 27; Merge hit cnt 3; Attack base atk scale 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "\"I Don't Get It\"",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster and Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf[301]"
+    },
+    {
+      "name": "\"Learning By Analogy\"",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster and Guard Operators' Specialization training speed +45%",
+      "buffId": "train_spd_doubleProf[310]"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "operator": "Tachanka",
+  "story": [
+    {
+      "title": "A veteran stranded on Terra",
+      "summary": "Tachanka is one of the Team Rainbow operators transported from Earth to Terra after the Watchtower 33 incident. As his squad encounters the dangers facing Terrans, his past experience helps him act as a voice of reason and a protector.",
+      "sourceRefs": [
+        "narrative.Tachanka.story"
+      ]
+    },
+    {
+      "title": "Team Rainbow's heavy support",
+      "summary": "Tachanka and his teammates work with Rhodes Island to complete their mission in Long Spring. They then continue traveling across Terra in search of a way home, offering support to Rhodes Island when their skills are needed.",
+      "sourceRefs": [
+        "narrative.Tachanka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A soldier's perspective",
+      "paraphrase": "Tachanka makes clear that he is a combat veteran rather than a strategist, and speaks candidly about his attachment to his homeland.",
+      "sourceRefs": [
+        "narrative.Tachanka.dialogue"
+      ]
+    },
+    {
+      "context": "Family and survival",
+      "paraphrase": "He shares a photograph of his sister and her children and urges others to survive so their loved ones will not grieve them.",
+      "sourceRefs": [
+        "narrative.Tachanka.dialogue"
+      ]
+    },
+    {
+      "context": "Protecting the team",
+      "paraphrase": "Tachanka is willing to put himself in danger to keep his teammates safe.",
+      "sourceRefs": [
+        "narrative.Tachanka.dialogue"
+      ]
+    }
+  ]
+}

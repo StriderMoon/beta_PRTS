@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4173_nowell",
+    "fileNo": "VC29",
+    "codeName": "Nowell",
+    "realName": null,
+    "DateofBirth": "December 25th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Therapist",
+    "Trait": "Has a large healing range, but the healing amount on farther targets is reduced to 80%",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Vulpo",
+    "Height": "175 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "See You Soon",
+        "date": "2025-08-07"
+      },
+      "China": {
+        "event": "See You Soon",
+        "date": "2025-02-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1367,
+    "ATK": 516,
+    "DEF": 108,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Precise Prescription"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Precise Prescription",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Healing increases to 110% when healing an ally affected by Negative Status|negative status",
+            "Healing increases to 113% (+3%) when healing an ally affected by Negative Status|negative status|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Healing increases to 120% when healing an ally affected by Negative Status|negative status|nolink=true",
+            "Healing increases to 123% (+3%) when healing an ally affected by Negative Status|negative status|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Ceaseless Steps",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ATK +30%, ASPD +35, and prioritizes healing allied units with Negative Status|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +40%, ASPD +40, and prioritizes healing allied units with Negative Status|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Unending Life",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,24",
+          "effect": "Effect values: Max target 3; Status resistance[limit] 12; Interval 1 s; Healing bonus 30%; Nowell s 2[immediately heal].heal scale 0; One minus status resistance 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "effect": "Effect values: Max target 3; Status resistance[limit] 12; Interval 1 s; Healing bonus 45%; Nowell s 2[immediately heal].heal scale 0; One minus status resistance 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Artisan's Dignity",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[117]"
+    },
+    {
+      "name": "Surfeit of Years",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, reduces the Morale consumed by all corresponding formulas that cost 2 Morale by -1",
+      "buffId": "workshop_formula_cost3[102]"
+    }
+  ]
+}

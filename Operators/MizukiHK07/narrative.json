@@ -1,0 +1,49 @@
+{
+  "operator": "Mizuki",
+  "story": [
+    {
+      "title": "A hybrid chef",
+      "summary": "Mizuki is a Higashinese Aegir-Seaborn hybrid raised by Cicero, a bishop of the Church of the Deep. His adoptive guardian fed him Seaborn cells and gradually altered his biology while teaching him to cook.",
+      "sourceRefs": [
+        "narrative.Mizuki.story"
+      ]
+    },
+    {
+      "title": "Dossoles Holiday",
+      "summary": "Mizuki befriends Ch'en during the Warrior Championship and joins Rhodes Island to follow her. His unusual appetite and mysterious origin soon raise concern among the organization.",
+      "sourceRefs": [
+        "narrative.Mizuki.story"
+      ]
+    },
+    {
+      "title": "Mizuki & Caerula Arbor",
+      "summary": "Mizuki confronts his Seaborn nature and Cicero's plan to use him as a bridge between Terrans and the Seaborn. He chooses to preserve his humanity and avoid the worst impulses of his biology.",
+      "sourceRefs": [
+        "narrative.Mizuki.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Food and poetry",
+      "paraphrase": "Mizuki treats food, manga, and games as joys worth protecting and warns that he will remove threats to them.",
+      "sourceRefs": [
+        "narrative.Mizuki.dialogue"
+      ]
+    },
+    {
+      "context": "A disturbing meal",
+      "paraphrase": "He offers the Doctor sashimi prepared with a secret technique that makes the ingredients especially nutritious.",
+      "sourceRefs": [
+        "narrative.Mizuki.dialogue"
+      ]
+    },
+    {
+      "context": "Justice",
+      "paraphrase": "Mizuki says that he does not care for abstract ideas of justice, but becomes disturbed when good people allow villains to escape.",
+      "sourceRefs": [
+        "narrative.Mizuki.dialogue"
+      ]
+    }
+  ]
+}

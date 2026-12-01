@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4171_wulfen",
+    "fileNo": "SG27",
+    "codeName": "Wulfenite",
+    "realName": null,
+    "DateofBirth": "December 1st",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Trapmaster",
+    "Trait": "Can use traps to assist in combat, but traps cannot be placed on tiles already occupied by an enemy",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Phidia",
+    "Height": "159 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-08-28"
+      },
+      "China": {
+        "event": "When Elegies Are Ashes",
+        "date": "2025-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1450,
+    "ATK": 520,
+    "DEF": 160,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 0.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Explorer's Stash"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Explorer's Stash",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can use 1 Ore \"Killer\" (can store up to 2); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period",
+            "Can use 2 (+1) Ore \"Killers\" (can store up to 2); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can use 2 Ore \"Killers\" (can store up to 3); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period",
+            "Can use 3 (+1) Ore \"Killers\" (can store up to 3); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can use 3 Ore \"Killers\" (can store up to 4); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period",
+            "Can use 4 (+1) Ore \"Killers\" (can store up to 4); once an Ore \"Killer\" is deployed, can be manually detonated after an arming period"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"For Scaring Beasts\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,23",
+          "effect": "Effect values: Cnt 1; ATK damage scale 210%; Stun duration 2.5 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "effect": "Effect values: Cnt 1; ATK damage scale 250%; Stun duration 3 s"
+        }
+      ]
+    },
+    {
+      "name": "\"For Stubborn Rocks\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,22",
+          "effect": "Effect values: Cnt 1; ATK damage scale 220%; DEF -25%; Duration 5"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "effect": "Effect values: Cnt 1; ATK damage scale 250%; DEF -25%; Duration 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Go-Getter",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Productivity +20% and capacity limit -8",
+      "buffId": "manu_prod_spd&limit&cost[300]"
+    },
+    {
+      "name": "Storage Guru",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +16 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[1020]"
+    }
+  ]
+}

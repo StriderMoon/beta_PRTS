@@ -1,0 +1,35 @@
+{
+  "operator": "Delphine",
+  "story": [
+    {
+      "title": "Delphine Windermere",
+      "summary": "Delphine is the daughter of the Duke of Windermere who joined Glasgow while carrying out a covert mission in Londinium.",
+      "sourceRefs": [
+        "narrative.Delphine.story"
+      ]
+    },
+    {
+      "title": "Ending a Grand Overture",
+      "summary": "After her mother's death, Delphine gives up a dukedom claim and fights with the re-established Exemplars.",
+      "sourceRefs": [
+        "narrative.Delphine.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A promise",
+      "paraphrase": "Delphine promises to protect the Doctor and never let an assassin work undetected again.",
+      "sourceRefs": [
+        "narrative.Delphine.dialogue"
+      ]
+    },
+    {
+      "context": "Victoria",
+      "paraphrase": "She believes no ruler or duke can change Victoria's historical cycle and warns the Doctor to avoid the mud.",
+      "sourceRefs": [
+        "narrative.Delphine.dialogue"
+      ]
+    }
+  ]
+}

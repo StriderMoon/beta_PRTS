@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_235_jesica",
+    "fileNo": "BS03",
+    "codeName": "Jessica",
+    "realName": "Jessica Brynley",
+    "DateofBirth": "March 3rd",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "147 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Blacksteel",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1320,
+    "ATK": 475,
+    "DEF": 154,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fast Cartridge",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +12"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike β",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Smokescreen",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,44",
+          "duration": "22",
+          "effect": "ATK +50%; 75% chance to dodge Physical and Arts attacks"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "ATK +80%; 75% chance to dodge Physical and Arts attacks"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    },
+    {
+      "name": "Liaison",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Blacksteel Worldwide",
+      "buffId": "meet_spd&team[030]"
+    }
+  ]
+}

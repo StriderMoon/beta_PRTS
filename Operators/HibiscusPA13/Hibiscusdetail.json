@@ -1,0 +1,151 @@
+{
+  "profile": {
+    "InternalName": "char_120_hibisc",
+    "fileNo": "PA13",
+    "codeName": "Hibiscus",
+    "realName": null,
+    "DateofBirth": "June 21st",
+    "rarity": 3,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "153 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [
+      "Reserve Team A1"
+    ],
+    "faction": [
+      "Op Reserve A1",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1220,
+    "ATK": 345,
+    "DEF": 110,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +18"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Healing Up",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +8%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "20",
+          "effect": "ATK +50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Thoughtfulness",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    },
+    {
+      "name": "Nutriology",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[100]"
+    }
+  ]
+}

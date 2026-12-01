@@ -1,0 +1,21 @@
+{
+  "operator": "Angelina",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Angelina was a young Siracusan courier who learned to glide between buildings while delivering sensitive cargo. After becoming Infected, she left her former home and kept working as a messenger. Rhodes Island gave her a place to develop her unusual weight-altering Arts and use her mobility to support the Infected.",
+      "sourceRefs": [
+        "narrative.Angelina.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Messenger, promotion, and trust conversations",
+      "paraphrase": "Angelina talks about the risks of courier work and her uncertainty about fitting in at Rhodes Island. With the Doctor's support, she grows more confident that she can connect Infected and uninfected people; her personal remarks also reveal a hopeful, affectionate side.",
+      "sourceRefs": [
+        "narrative.Angelina.dialogue"
+      ]
+    }
+  ]
+}

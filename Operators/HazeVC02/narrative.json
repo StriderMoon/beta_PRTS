@@ -1,0 +1,21 @@
+{
+  "operator": "Haze",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Haze is a Victorian Infected who escaped quarantine custody after several attempts and later joined Rhodes Island under an alias. Her distinctive Dark Fog Arts can obscure and harm targets as well as strengthen her, and she keeps much of her past private.",
+      "sourceRefs": [
+        "narrative.Haze.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Secrets, escape, and trust conversations",
+      "paraphrase": "Haze jokes about being a stealthy cat and hints at her experience as a runaway and thief. She guards her secrets carefully but gradually trusts the Doctor, while using riddles and dry humor to keep others guessing.",
+      "sourceRefs": [
+        "narrative.Haze.dialogue"
+      ]
+    }
+  ]
+}

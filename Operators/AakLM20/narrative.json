@@ -1,0 +1,21 @@
+{
+  "operator": "Aak",
+  "story": [
+    {
+      "title": "Operator file",
+      "summary": "Aak arrives from Lee's Detective Agency with extensive hands-on medical knowledge, though his casual, hazardous approach unsettles colleagues. His closest connections at Rhodes Island include Hung and Waai Fu, while his shared scientific curiosity brings him into frequent, unusually enthusiastic discussions with Warfarin.",
+      "sourceRefs": [
+        "narrative.Aak.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Talk and trust conversations",
+      "paraphrase": "Aak treats medicine as a way to delay death rather than solve the suffering's deeper causes. His distrust of conventional medicine comes from his father's mistreatment, but he recognizes Rhodes Island's effort to reach people who cannot access care.",
+      "sourceRefs": [
+        "narrative.Aak.dialogue"
+      ]
+    }
+  ]
+}

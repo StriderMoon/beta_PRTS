@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_1050_chen3",
+    "fileNo": "YD30",
+    "codeName": "Ch'en the Dawnstreak",
+    "realName": null,
+    "DateofBirth": "July 7th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts damage",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lung",
+    "Height": "168 cm",
+    "combatExperience": "10 years",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Yan",
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_010_chen",
+    "release": {
+      "global": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-07-16"
+      },
+      "China": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-02-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2910,
+    "ATK": 670,
+    "DEF": 425,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves To Know Time's Flow"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves All-Seeing Eye"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "All-Seeing Eye",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +8%, ASPD +8, and attacks deal Weakness Damage",
+            "ATK +11% (+3%), ASPD +11 (+3), and attacks deal Weakness Damage|nolink=1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +13%, ASPD +13, and attacks deal Weakness Damage|nolink=1",
+            "ATK +16% (+3%), ASPD +16 (+3), and attacks deal Weakness Damage|nolink=1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "To Know Time's Flow",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When not taking damage, every 7s restores a random amount of HP equal to 30% to 160% of ATK and Dodges the next Physical or Arts attack received",
+            "When not taking damage, every 7s restores a random amount of HP equal to 35% (+5%) to 165% (+5%) of ATK and Dodges the next Physical or Arts attack received"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Chi Xiao - Fleeting Night",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,24",
+          "duration": "18",
+          "effect": "ATK +80%, attacks hit twice, and attacks silence the target until the skill ends"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "18",
+          "effect": "ATK +120%, attacks hit twice, and attacks silence the target until the skill ends"
+        }
+      ]
+    },
+    {
+      "name": "Chi Xiao - Shadowless Speed",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "6",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,23",
+          "duration": "6",
+          "effect": "Effect values: ATK damage scale 430%; Chen3 s2[respawn buff].atk 260%; Chen3 s2[respawn buff].prob 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "6",
+          "effect": "Effect values: ATK damage scale 480%; Chen3 s2[respawn buff].atk 300%; Chen3 s2[respawn buff].prob 60%"
+        }
+      ]
+    },
+    {
+      "name": "Chi Xiao - Heaven's Plaint",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,28",
+          "duration": "20",
+          "effect": "Effect values: HP restored 6%; Projectile min atk scale 550%; ATK damage scale 180%; Attack max target 3"
+        },
+        {
+          "level": "M3",
+          "sp": "18,25",
+          "duration": "20",
+          "effect": "Effect values: HP restored 6%; Projectile min atk scale 580%; ATK damage scale 210%; Attack max target 4"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Drifting Wanderer",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are not on the Clue Board.",
+      "buffId": "meet_spd_notOwned[003]"
+    },
+    {
+      "name": "Chivalrous Hero",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases Clue search speed by 20%, with an additional 1% for every 10 Worldly Plight",
+      "buffId": "meet_spd_bd[002]"
+    }
+  ]
+}

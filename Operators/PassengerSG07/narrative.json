@@ -1,0 +1,49 @@
+{
+  "operator": "Passenger",
+  "story": [
+    {
+      "title": "Elliot Glover and the Sand Soldiers",
+      "summary": "Elliot Glover was a Columbian physics prodigy who joined Blaine Formative Technologies in Sargon. When Padishah forces destroyed his research party, Kal'tsit saved Elliot and persuaded him to leave with her rather than die protecting an ancient superweapon.",
+      "sourceRefs": [
+        "narrative.Passenger.story"
+      ]
+    },
+    {
+      "title": "A Walk in the Dust",
+      "summary": "Elliot later becomes a leader in the Reefsteep black market and seeks revenge for the death of his mentor. He intentionally exposes himself to Oripathy and joins Rhodes Island, hoping to treat the disease and reconnect with Kal'tsit.",
+      "sourceRefs": [
+        "narrative.Passenger.story"
+      ]
+    },
+    {
+      "title": "An engineer between worlds",
+      "summary": "As Passenger, Elliot serves Rhodes Island as an engineer and combatant, using his mastery of Originium technology. He remains troubled by Sargon's past and uncertain about where his future belongs.",
+      "sourceRefs": [
+        "narrative.Passenger.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Infected crystal",
+      "paraphrase": "Passenger reflects that people mistake the crystal on his forehead for an ornament and that it reminds him of the folly and pain that led to his infection.",
+      "sourceRefs": [
+        "narrative.Passenger.dialogue"
+      ]
+    },
+    {
+      "context": "Vengeance and restraint",
+      "paraphrase": "He speaks calmly about Sesa's resentment and offers to help him pursue revenge, but promises not to act unless the Doctor approves.",
+      "sourceRefs": [
+        "narrative.Passenger.dialogue"
+      ]
+    },
+    {
+      "context": "The black market",
+      "paraphrase": "Passenger disdains the black market's hollow schemes and prefers to manipulate people and systems with patience rather than join its spectacle.",
+      "sourceRefs": [
+        "narrative.Passenger.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Lutonada",
+  "story": [
+    {
+      "title": "Yellowscarf",
+      "summary": "Lutonada is a Bolívarian Zalak who fought with the True Bolívarians and became a battlefield cleaner.",
+      "sourceRefs": [
+        "narrative.Lutonada.story"
+      ]
+    },
+    {
+      "title": "Remembering the fallen",
+      "summary": "She adopted her name to sympathize with the dead and keeps a grim record of lives lost after battles.",
+      "sourceRefs": [
+        "narrative.Lutonada.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The smell of battle",
+      "paraphrase": "Lutonada asks for distance because she cannot remove the smell that has clung to her.",
+      "sourceRefs": [
+        "narrative.Lutonada.dialogue"
+      ]
+    },
+    {
+      "context": "Personal grave records",
+      "paraphrase": "She asks the Doctor to record her birth and death dates for use as a tomb marker.",
+      "sourceRefs": [
+        "narrative.Lutonada.dialogue"
+      ]
+    }
+  ]
+}

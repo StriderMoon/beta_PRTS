@@ -1,0 +1,56 @@
+{
+  "operator": "Vermeil",
+  "story": [
+    {
+      "title": "The sole survivor",
+      "summary": "After her settlement was destroyed by Ursus mercenaries, Vermeil survived alone in the Siracusan wilderness and devoted herself to revenge. She lost an arm while hunting, and the Sankta Dürrenmatt built her a prosthetic so she could draw a bow again.",
+      "sourceRefs": [
+        "narrative.Vermeil.story"
+      ]
+    },
+    {
+      "title": "Executor: Survival Notorization",
+      "summary": "Executor finds Vermeil after Dürrenmatt's death and delivers a letter explaining the mechanic's final wishes. Vermeil initially distrusts him, but accepts that her benefactor wanted her to live for more than revenge and agrees to go to Rhodes Island for treatment.",
+      "sourceRefs": [
+        "narrative.Vermeil.story"
+      ]
+    },
+    {
+      "title": "Somewhere to make home",
+      "summary": "At Rhodes Island, Vermeil begins to suspend her pursuit of vengeance and adjust to living among other people. She remains a capable hunter and sniper while slowly accepting the trust and support offered by her new team.",
+      "sourceRefs": [
+        "narrative.Vermeil.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Revenge and her settlement",
+      "paraphrase": "Vermeil carries a pendant tied to the mercenaries who destroyed her home, but says she no longer wants to waste energy on people who mock her scars.",
+      "sourceRefs": [
+        "narrative.Vermeil.dialogue"
+      ]
+    },
+    {
+      "context": "Her prosthetic arm",
+      "paraphrase": "She credits Dürrenmatt with giving her a prosthetic that lets her use a bow again and is reluctant to ask others for help maintaining it.",
+      "sourceRefs": [
+        "narrative.Vermeil.dialogue"
+      ]
+    },
+    {
+      "context": "Living with others",
+      "paraphrase": "After years alone, Vermeil is still adjusting to companionship and tests whether the Doctor can be trusted to protect those in their care.",
+      "sourceRefs": [
+        "narrative.Vermeil.dialogue"
+      ]
+    },
+    {
+      "context": "Keeping her scars",
+      "paraphrase": "She chooses not to remove her scars, treating them as proof of the work she has done and the life she is building at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Vermeil.dialogue"
+      ]
+    }
+  ]
+}

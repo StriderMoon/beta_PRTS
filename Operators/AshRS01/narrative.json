@@ -1,0 +1,42 @@
+{
+  "operator": "Ash",
+  "story": [
+    {
+      "title": "Team Rainbow on Terra",
+      "summary": "Ash and the other Rainbow operators are transported from Earth to Terra after the Watchtower 33 incident. They cooperate with Rhodes Island during the Long Spring mission and continue searching for a way home, while remaining willing to assist Rhodes Island when needed.",
+      "sourceRefs": [
+        "narrative.Ash.story"
+      ]
+    },
+    {
+      "title": "A composed squad leader",
+      "summary": "As Team Rainbow's leader, Ash tries to keep the team focused while confronting unfamiliar threats and the suffering of Terra's inhabitants. Her usual composure is tested, and she leans on her teammates as they adapt to their new surroundings.",
+      "sourceRefs": [
+        "narrative.Ash.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Focus and judgment",
+      "paraphrase": "Ash encourages careful assessment and concentration on the immediate task instead of rushing to conclusions.",
+      "sourceRefs": [
+        "narrative.Ash.dialogue"
+      ]
+    },
+    {
+      "context": "Tactics and teamwork",
+      "paraphrase": "She trusts the Doctor to handle strategy while she takes responsibility for tactical execution.",
+      "sourceRefs": [
+        "narrative.Ash.dialogue"
+      ]
+    },
+    {
+      "context": "Breaking through obstacles",
+      "paraphrase": "Ash sees overcoming barriers as a practical way to make progress and is willing to take calculated risks.",
+      "sourceRefs": [
+        "narrative.Ash.dialogue"
+      ]
+    }
+  ]
+}

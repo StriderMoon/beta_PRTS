@@ -1,0 +1,56 @@
+{
+  "operator": "Vigna",
+  "story": [
+    {
+      "title": "A Sarkaz in Columbia",
+      "summary": "Born in Kazdel and raised in Columbia, Vigna grew up facing prejudice against the Sarkaz. She refused to hide her identity and found a powerful outlet in rock music, while building the discipline and strength to fight for Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Vigna.story"
+      ]
+    },
+    {
+      "title": "What You've Gotta Do",
+      "summary": "Vigna hurries through a mission because she hopes to make a concert, but cannot enjoy it after learning another team is in danger. She returns to help them and turns the moment into an impromptu performance for her fellow operators.",
+      "sourceRefs": [
+        "narrative.Vigna.story"
+      ]
+    },
+    {
+      "title": "A frontline guitarist",
+      "summary": "Vigna joins Rhodes Island as a capable vanguard, using her custom spear to protect her allies. Her stories connect the drive she brings to combat with the energy she finds in performing music.",
+      "sourceRefs": [
+        "narrative.Vigna.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Rock music and guitar",
+      "paraphrase": "Vigna is passionate about bands and practices guitar with the same determination she brings to training. She sees music as a way for people to express themselves.",
+      "sourceRefs": [
+        "narrative.Vigna.dialogue"
+      ]
+    },
+    {
+      "context": "Sarkaz identity",
+      "paraphrase": "She speaks openly about the hardships Sarkaz face and believes they should persist rather than give up when others reject them.",
+      "sourceRefs": [
+        "narrative.Vigna.dialogue"
+      ]
+    },
+    {
+      "context": "Discipline and ambition",
+      "paraphrase": "Vigna expects effort from herself and the Doctor, and believes people should train and work for what they want.",
+      "sourceRefs": [
+        "narrative.Vigna.dialogue"
+      ]
+    },
+    {
+      "context": "Teamwork and performance",
+      "paraphrase": "She approaches missions with the enthusiasm of a stage performer but values coordinated action and refuses to abandon teammates who still need help.",
+      "sourceRefs": [
+        "narrative.Vigna.dialogue"
+      ]
+    }
+  ]
+}

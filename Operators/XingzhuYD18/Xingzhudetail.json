@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4172_xingzh",
+    "fileNo": "YD18",
+    "codeName": "Xingzhu",
+    "realName": "Ning Yin",
+    "DateofBirth": "March 24th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Abjurer",
+    "Trait": "Deals Arts damage; When skill is active, attacks instead restore the HP of allies (heal amount is equal to 75% of ATK)",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "166 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Such is the Joy of Our Reunion",
+        "date": "2025-07-17"
+      },
+      "China": {
+        "event": "Such is the Joy of Our Reunion",
+        "date": "2025-01-21"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1746,
+    "ATK": 423,
+    "DEF": 181,
+    "RES": 25,
+    "redeploymentTime": 80,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Friendship Fair, Together Tied"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Friendship Fair, Together Tied",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Grants 7% Sanctuary to 2 other allies within range",
+            "Grants 9% (+2%) Sanctuary|nolink=true to 2 other allies within range"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Grants 10% Sanctuary|nolink=true to 2 other allies within range",
+            "Grants 12% (+2%) Sanctuary|nolink=true to 2 other allies within range"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Filled Tomes, Spilling Sheets",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,11",
+          "effect": "Immediately performs a heal to all targets within range equal to 290% of Xingzhu's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "8,10",
+          "effect": "Immediately performs a heal to all targets within range equal to 330% of Xingzhu's ATK"
+        }
+      ]
+    },
+    {
+      "name": "Fine Food, Soothed Souls",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "22–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "55,78",
+          "duration": "26",
+          "effect": "ASPD +43, heals 1 additional target, and the targets of Xingzhu's talent recover HP equal to 18% of Xingzhu's ATK per second"
+        },
+        {
+          "level": "M3",
+          "sp": "60,75",
+          "duration": "30",
+          "effect": "ASPD +50, heals 1 additional target, and the targets of Xingzhu's talent recover HP equal to 20% of Xingzhu's ATK per second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pensive Stroll α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +20%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[112]"
+    },
+    {
+      "name": "Pensive Stroll β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[121]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Thorns",
+  "story": [
+    {
+      "title": "Isidro, an Iberian alchemist",
+      "summary": "Thorns is an Iberian Aegir orphan who was taken in and trained by Aulus, a bishop of the Church of the Deep. Aulus taught him Iberian swordsmanship and alchemy. Thorns later left the Church and joined Rhodes Island, where he combines precise Destreza swordplay with toxic concoctions.",
+      "sourceRefs": [
+        "narrative.Thorns.story"
+      ]
+    },
+    {
+      "title": "A practical researcher",
+      "summary": "Thorns continues to study pharmacology and test new compounds while serving as a frontline operator. His experiments can be messy and unpredictable, but he approaches them with the same focus he brings to swordsmanship.",
+      "sourceRefs": [
+        "narrative.Thorns.story"
+      ]
+    },
+    {
+      "title": "Exodus from the Pale Sea",
+      "summary": "When Thorns disappears near the town of Aarón, Elysium and Weedy search for him. Thorns' own experiences in Iberia and the sea bring him into conflict with the dangers surrounding the coast and the people drawn into them.",
+      "sourceRefs": [
+        "narrative.Thorns.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Pharmacology experiments",
+      "paraphrase": "Thorns describes the steps in analyzing and purifying an extract and treats failed experiments as an ordinary part of research.",
+      "sourceRefs": [
+        "narrative.Thorns.dialogue"
+      ]
+    },
+    {
+      "context": "Handling his concoctions",
+      "paraphrase": "He cautions the Doctor not to touch the compounds he carries, even when they are not intended to be lethal.",
+      "sourceRefs": [
+        "narrative.Thorns.dialogue"
+      ]
+    },
+    {
+      "context": "Focus and endurance",
+      "paraphrase": "Thorns takes a methodical approach to work and expects the Doctor to remain alert when using one of his preparations.",
+      "sourceRefs": [
+        "narrative.Thorns.dialogue"
+      ]
+    },
+    {
+      "context": "Iberian expertise",
+      "paraphrase": "He is proud of the knowledge and techniques he has brought from Iberia, especially his swordsmanship and alchemy.",
+      "sourceRefs": [
+        "narrative.Thorns.dialogue"
+      ]
+    }
+  ]
+}

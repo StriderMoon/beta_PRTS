@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4169_caledo",
+    "fileNo": "R186",
+    "codeName": "Caleido",
+    "realName": null,
+    "DateofBirth": "August 6",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Primal Protector",
+    "Trait": "Can block 3 enemies and deal Elemental damage.",
+    "position": "Melee",
+    "tag": [
+      "Elemental",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "163 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Average",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Vremya, v Put'!",
+        "date": "2026-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3605,
+    "ATK": 595,
+    "DEF": 518,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Artisan's Expertise"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Artisan's Expertise",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When under the effects of an Elemental Injury burst, recovers 2% of Max. HP per second; during a Frenzy burst, instead recovers 3% Max. HP per second",
+            "When under the effects of an Elemental Injury burst, recovers 2% of Max. HP per second; during a Frenzy burst, instead recovers 5% (+2%) Max. HP per second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When under the effects of an Elemental Injury burst, recovers 2% of Max. HP per second; during a Frenzy burst, instead recovers 6% Max. HP per second",
+            "When under the effects of an Elemental Injury burst, recovers 2% of Max. HP per second; during a Frenzy burst, instead recovers 8% (+2%) Max. HP per second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Zero-Tolerance Cutting",
+      "activation": "auto",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "duration": "-1",
+          "effect": "The next attack deals 190% of ATK as Physical damage to all blocked enemies and inflicts 50% of ATK as Frenzy."
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "duration": "-1",
+          "effect": "The next attack deals 190% of ATK as Physical damage to all blocked enemies and inflicts 50% of ATK as Frenzy."
+        }
+      ]
+    },
+    {
+      "name": "\"Multifaceted Mirror\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "35,55",
+          "duration": "35",
+          "effect": "ATK +50%, Max. HP +50%, and converts 30% of Physical and Arts damage taken into Frenzy damage; attacks hit all blocked enemies and deal 25% of ATK as Frenzy."
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "35",
+          "effect": "ATK +50%, Max. HP +50%, and converts 30% of Physical and Arts damage taken into Frenzy damage; attacks hit all blocked enemies and deal 25% of ATK as Frenzy."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Mirror-Making Fundamentals alpha",
+      "condition": "Base",
+      "effect": "Workshop: byproduct production rate 75%.",
+      "buffId": "workshop_formula_probability[1111]"
+    },
+    {
+      "name": "Mirror-Making Fundamentals beta",
+      "condition": "Elite 2",
+      "effect": "Workshop: byproduct production rate 80%.",
+      "buffId": "workshop_formula_probability[1121]"
+    }
+  ]
+}

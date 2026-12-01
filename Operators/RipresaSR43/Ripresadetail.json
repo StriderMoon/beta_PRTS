@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4031_liesel",
+    "fileNo": "SR43",
+    "codeName": "Ripresa",
+    "realName": "Liesel Memminger",
+    "DateofBirth": "April 7th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts Damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Siracusa",
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Crossing",
+        "date": "2026-08-13"
+      },
+      "China": {
+        "event": "Crossing",
+        "date": "2026-03-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1550,
+    "ATK": 785,
+    "DEF": 125,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Baton Mastery"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Baton Mastery",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When there are 3 or more enemies within an attack's splash area, that attack deals 110% damage",
+            "When there are 3 or more enemies within an attack's splash area, that attack deals 115% (+5%) damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there are 3 or more enemies within an attack's splash area, that attack deals 120% damage",
+            "When there are 3 or more enemies within an attack's splash area, that attack deals 125% (+5%) damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Conductor's Cue",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "The next attack has increased splash area and deals 180% ATK as Arts damage Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "The next attack has increased splash area and deals 210% ATK as Arts damage Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Al Fine",
+      "activation": "Manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,13",
+          "effect": "Effect values: ATK damage scale 160%; Max target cnt 3; Liesel s 2[dot].duration 6; Liesel s 2[dot].atk scale 30%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Effect values: ATK damage scale 180%; Max target cnt 3; Liesel s 2[dot].duration 6; Liesel s 2[dot].atk scale 35%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Professional Manager alpha",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 15%.",
+      "buffId": "meet_spd&cost_condChar[020]"
+    },
+    {
+      "name": "Professional Manager beta",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 35%.",
+      "buffId": "meet_spd&cost_condChar[021]"
+    }
+  ]
+}

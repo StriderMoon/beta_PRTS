@@ -1,0 +1,35 @@
+{
+  "operator": "Swire the Elegant Wit",
+  "story": [
+    {
+      "title": "Beatrix Schwire",
+      "summary": "Swire is a wealthy Feline from Lungmen who became an LGD commissioner and former Senior Superintendent.",
+      "sourceRefs": [
+        "narrative.Swire the Elegant Wit.story"
+      ]
+    },
+    {
+      "title": "The Elegant Wit",
+      "summary": "This elite form reflects Swire's sharper use of social, business, and political skill in Lungmen.",
+      "sourceRefs": [
+        "narrative.Swire the Elegant Wit.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Coffee break",
+      "paraphrase": "Swire tells the Doctor to finish work before the coffee break is over.",
+      "sourceRefs": [
+        "narrative.Swire the Elegant Wit.dialogue"
+      ]
+    },
+    {
+      "context": "Business partnerships",
+      "paraphrase": "She recommends companies to Rhodes Island and jokes that the Doctor may suspect a hostile takeover.",
+      "sourceRefs": [
+        "narrative.Swire the Elegant Wit.dialogue"
+      ]
+    }
+  ]
+}

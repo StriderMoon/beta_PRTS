@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_4027_heyak",
+    "fileNo": "CB88",
+    "codeName": "Ho'olheyak",
+    "realName": null,
+    "DateofBirth": "July 12th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "171 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Lone Trail",
+        "date": "2023-11-07"
+      },
+      "China": {
+        "event": "Lone Trail",
+        "date": "2023-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1770,
+    "ATK": 633,
+    "DEF": 130,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Inherited End"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Inherited End",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking aerial targets, increases ATK to 110%, and silences targets for 1 second",
+            "When attacking aerial targets, increases ATK to 113% (+3%) and silences targets for 1 second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking aerial targets, increases ATK to 120% and silences targets for 3 seconds",
+            "When attacking aerial targets, increases ATK to 123% (+3%) and silences targets for 3 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bygone Wings",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Applies Weightless to enemies with 80% or more HP within Attack Range"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "In Search of Reason",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Effect values: ATK damage scale 240%; Levitate 3; Cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Effect values: ATK damage scale 300%; Levitate 4; Cnt 3"
+        }
+      ]
+    },
+    {
+      "name": "Meandering Stars",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,32",
+          "duration": "16",
+          "effect": "Attacks change to 9 hits, each dealing 35% of ATK as damage to random enemies within attack range; each hit has a 12% chance to Levitate|nolink=true the target for 1 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "16",
+          "effect": "Attacks change to 9 hits, each dealing 45% of ATK as damage to random enemies within attack range; each hit has a 15% chance to Levitate|nolink=true the target for 1 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Well-Read Ravings",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "45",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "42,64",
+          "duration": "45",
+          "effect": "Effect values: Attack min atk scale 2.53; Attack max atk scale 380%; Attack levitate 2; Attack interval change 1.4 s"
+        },
+        {
+          "level": "M3",
+          "sp": "45,60",
+          "duration": "45",
+          "effect": "Effect values: Attack min atk scale 2.8; Attack max atk scale 420%; Attack levitate 2.2; Attack interval change 1.4 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Professional Ethics' α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 15% , and Morale consumed per hour +1",
+      "buffId": "meet_spd&cost_condChar[001]"
+    },
+    {
+      "name": "'Professional Ethics' β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 35% , and Morale consumed per hour +1",
+      "buffId": "meet_spd&cost_condChar[011]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Muelsyse",
+  "story": [
+    {
+      "title": "An Elf of Rhine Lab",
+      "summary": "Muelsyse is the director of Rhine Lab's Ecological Section and one of the few surviving Elves seeking a new homeland.",
+      "sourceRefs": [
+        "narrative.Muelsyse.story"
+      ]
+    },
+    {
+      "title": "Water clones",
+      "summary": "Muelsyse has quietly infiltrated Rhodes Island and watches over Ifrit through water doppelgängers.",
+      "sourceRefs": [
+        "narrative.Muelsyse.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Schedule control",
+      "paraphrase": "Muelsyse takes charge of the Doctor's itinerary and enjoys the authority.",
+      "sourceRefs": [
+        "narrative.Muelsyse.dialogue"
+      ]
+    },
+    {
+      "context": "Ecology",
+      "paraphrase": "She explains ecology as a network of individuals, species, and biocommunities that can be modified through research.",
+      "sourceRefs": [
+        "narrative.Muelsyse.dialogue"
+      ]
+    }
+  ]
+}

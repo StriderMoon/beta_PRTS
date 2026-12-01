@@ -1,0 +1,35 @@
+{
+  "operator": "Enforcer",
+  "story": [
+    {
+      "title": "Ezell Pastore",
+      "summary": "Ezell is a young Lateran Sankta executor who defies the Church to let Cecelia see her deceased mother. In exchange for his pardon, he becomes Cecelia's guardian.",
+      "sourceRefs": [
+        "narrative.Enforcer.story"
+      ]
+    },
+    {
+      "title": "Guide Ahead",
+      "summary": "Ezell accompanies Cecelia through Kazdel while searching for her Sarkaz father. The journey teaches him to balance obedience to Laterano with compassion for Cecelia.",
+      "sourceRefs": [
+        "narrative.Enforcer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Defying orders",
+      "paraphrase": "Enforcer says that Executor's recommendation brought him to Rhodes Island after he had expected punishment for disobeying.",
+      "sourceRefs": [
+        "narrative.Enforcer.dialogue"
+      ]
+    },
+    {
+      "context": "Reading to children",
+      "paraphrase": "He asks about storybooks so he can read to children receiving treatment.",
+      "sourceRefs": [
+        "narrative.Enforcer.dialogue"
+      ]
+    }
+  ]
+}

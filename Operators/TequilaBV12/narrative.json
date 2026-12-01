@@ -1,0 +1,42 @@
+{
+  "operator": "Tequila",
+  "story": [
+    {
+      "title": "Ernesto Salas",
+      "summary": "Tequila is Ernesto Salas, son of Pancho Salas and adoptive brother of Rafaela Silva. After a failed guerrilla operation, he and Rafaela travel with their father while planning to awaken Bolívar to injustice.",
+      "sourceRefs": [
+        "narrative.Tequila.story"
+      ]
+    },
+    {
+      "title": "Dossoles Holiday",
+      "summary": "Ernesto secretly helps plan a terrorist attack during the Warrior Championship. After it is thwarted and he is pardoned, Ch'en invites him to join Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Tequila.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A practiced assistant",
+      "paraphrase": "Tequila finishes his report and tells the Doctor to rest, modestly attributing his efficiency to experience.",
+      "sourceRefs": [
+        "narrative.Tequila.dialogue"
+      ]
+    },
+    {
+      "context": "Dossoles",
+      "paraphrase": "He enjoys showing the Doctor cards and other unusual things from Dossoles.",
+      "sourceRefs": [
+        "narrative.Tequila.dialogue"
+      ]
+    },
+    {
+      "context": "Ch'en and Lin",
+      "paraphrase": "Tequila becomes nervous around Ch'en and Lin because they have beaten him before.",
+      "sourceRefs": [
+        "narrative.Tequila.dialogue"
+      ]
+    }
+  ]
+}

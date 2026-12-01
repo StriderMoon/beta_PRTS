@@ -1,0 +1,21 @@
+{
+  "operator": "Hibiscus",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Born in Londinium, Hibiscus is the older twin of Lava. After contracting Oripathy and coming to Rhodes Island for treatment, she discovered a strong desire to help others and trained as a medic, bringing dedication and enthusiasm to patient care.",
+      "sourceRefs": [
+        "narrative.Hibiscus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medic work, nutrition, and family conversations",
+      "paraphrase": "Hibiscus gives the Doctor health advice and enthusiastically prepares nutritious meals, even when her recipes are not popular. Her conversations show affection for Lava and a growing confidence in her medical training.",
+      "sourceRefs": [
+        "narrative.Hibiscus.dialogue"
+      ]
+    }
+  ]
+}

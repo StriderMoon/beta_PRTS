@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4147_mitm",
+    "fileNo": "R184",
+    "codeName": "Mitm",
+    "realName": "Pohl",
+    "DateofBirth": "September 19th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Sarkaz",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Kazdelian Rescue",
+        "date": "2025-02-07"
+      },
+      "China": {
+        "event": "A Kazdelian Rescue",
+        "date": "2024-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1370,
+    "ATK": 495,
+    "DEF": 122,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Scrapheap Buggies",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon Cherry-3 to assist in combat from a Tactical Point; after being defeated, Cherry-3 will spawn Wreckage in the four adjacent tiles, then automatically respawn 20s later"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon Cherry-3 to assist in combat from a Tactical Point; after being defeated, Cherry-3 will spawn Wreckage in the four adjacent tiles, then automatically respawn 17s later"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon Cherry-3 to assist in combat from a Tactical Point; after being defeated, Cherry-3 will spawn Wreckage in the four adjacent tiles, then automatically respawn 15s later"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Remote Self-Destruct",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,23",
+          "effect": "Instantly gain 6 DP and causes the Cherry-3 to self-destruct, dealing 355% of Mitm's ATK as Physical damage to enemies in the four adjacent tiles"
+        },
+        {
+          "level": "M3",
+          "sp": "9,20",
+          "effect": "Instantly gain 6 DP and causes the Cherry-3 to self-destruct, dealing 400% of Mitm's ATK as Physical damage to enemies in the four adjacent tiles"
+        }
+      ]
+    },
+    {
+      "name": "Power Under Pressure",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,44",
+          "duration": "15",
+          "effect": "Gradually gains 12 DP over the skill duration, ATK +60%; Cherry-3 stops attacking, gains Block +1 and DEF +110% After the skill ends, Cherry-3 will self-destruct"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "15",
+          "effect": "Gradually gains 12 DP over the skill duration, ATK +80%; Cherry-3 stops attacking, gains Block +1 and DEF +140% After the skill ends, Cherry-3 will self-destruct"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Know the Ropes",
+      "condition": "Base",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[003]"
+    },
+    {
+      "name": "Gifted Adviser",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +15% , + 5% per Reception Room level, up to a maximum of 30%",
+      "buffId": "trade_ord_spd&meet[010]"
+    }
+  ]
+}

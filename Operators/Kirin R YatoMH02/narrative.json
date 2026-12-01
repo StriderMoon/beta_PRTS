@@ -1,0 +1,28 @@
+{
+  "operator": "Kirin R Yato",
+  "story": [
+    {
+      "title": "Yato as Kirin R",
+      "summary": "Kirin R Yato is Yato in the Terra Research Commission crossover. She learns Monster Hunter-style combat and adapts her assassin skills to the new gear.",
+      "sourceRefs": [
+        "narrative.Kirin R Yato.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Life in daylight",
+      "paraphrase": "Yato says she is becoming comfortable without her mask and wants more daytime missions.",
+      "sourceRefs": [
+        "narrative.Kirin R Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Felyne combat",
+      "paraphrase": "She admires the Felynes' evasive and combination-heavy combat style and continues training to master it.",
+      "sourceRefs": [
+        "narrative.Kirin R Yato.dialogue"
+      ]
+    }
+  ]
+}

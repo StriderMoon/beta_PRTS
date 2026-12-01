@@ -1,0 +1,147 @@
+{
+  "operator": "Akkord",
+  "story": [
+    {
+      "title": "Background",
+      "summary": "Tonia Klang is a tuner from a remote Leithanien town. After an accident involving a soundfield core during a snowstorm left her with Oripathy, she was referred to Rhodes Island. There, she contributes to music-related work and supports combat operations.",
+      "sourceRefs": [
+        "narrative.Akkord.story"
+      ]
+    },
+    {
+      "title": "Archive File 1",
+      "summary": "Akkord habitually listens for changes in soundfields and records identifying notes in a private system. She uses those observations to inspect and maintain local audio facilities, though the exact nature and purpose of her unusual listening ability remain unclear to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Akkord.story"
+      ]
+    },
+    {
+      "title": "Archive File 2",
+      "summary": "In her hometown, people tend to overlook Akkord because her work is quiet and she is not regarded as a great artist. She nevertheless repairs the town square's distorted sound system, bringing its ambient music back into balance. The small improvement brings life back to the area and reinforces her commitment to work whose value may go unnoticed.",
+      "sourceRefs": [
+        "narrative.Akkord.story"
+      ]
+    },
+    {
+      "title": "Archive File 3",
+      "summary": "A colleague discovers that Akkord's worn notebook contains practical advice for maintaining musical Arts and sound equipment. When Rhodes Island staff treat these notes as useful knowledge, Akkord begins to see that her experience may help others beyond her hometown and make fellow tuners feel less isolated.",
+      "sourceRefs": [
+        "narrative.Akkord.story"
+      ]
+    },
+    {
+      "title": "Archive File 4",
+      "summary": "While helping fellow operators prepare a group performance, Akkord encourages them to accept their different voices rather than hide their imperfections. She coordinates their contributions so each person can take part, showing her belief that patient support can make a group stronger than any one naturally gifted performer.",
+      "sourceRefs": [
+        "narrative.Akkord.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Appointed as Assistant",
+      "paraphrase": "She offers to help and says she can read the effort behind the Doctor's work.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk 1",
+      "paraphrase": "She explains how Leithanien uses musical Arts in everyday surroundings and offers a drink accompanied by a suitable tune.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk 2",
+      "paraphrase": "She downplays her own musical ability and describes herself as a practical tuner rather than a gifted critic or creator.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk 3",
+      "paraphrase": "She describes designing music for her hometown's marketplace and mentions a local sound-based competition, where she serves as a judge.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk after Promotion 1",
+      "paraphrase": "She asks the Doctor to review a plan for assigning different background music to work and rest areas, leaving one playlist choice to them.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk after Promotion 2",
+      "paraphrase": "She rejects grand praise and says she prefers to collect overlooked creative work so children can enjoy it.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk after Trust Increase 1",
+      "paraphrase": "A class photograph reminds her of past doubts about her talent and the fact that she did not graduate.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk after Trust Increase 2",
+      "paraphrase": "She adds musical Arts to flowers for the Medical Department, hoping to comfort patients as well as support their treatment.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Talk after Trust Increase 3",
+      "paraphrase": "She reflects on the pressure and criticism she faced in Leithanien and finds comfort in the steady, unshowy work of a tuner.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Onboard and Idle",
+      "paraphrase": "She says her colleagues back home can manage their work, then apologizes when she realizes her music may have distracted someone.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Battle Record and deployment",
+      "paraphrase": "She compares complicated combat situations to intricate music and approaches deployment as a chance to listen and contribute.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Squad and battle",
+      "paraphrase": "She uses musical timing and tuning as metaphors for coordinating with the squad and responding to enemies.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Results and operation failure",
+      "paraphrase": "She judges the operation through musical imagery, reacting especially strongly when the outcome feels discordant.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Facility, Tap, and Trust Tap",
+      "paraphrase": "She appreciates a quiet workspace and reminds the Doctor that she notices sounds and does not want her horns used as an instrument.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    },
+    {
+      "context": "Seasonal greetings and celebrations",
+      "paraphrase": "She shares music-themed wishes and gifts, and reflects on how a community can find belonging even when its members are imperfect.",
+      "sourceRefs": [
+        "narrative.Akkord.dialogue"
+      ]
+    }
+  ]
+}

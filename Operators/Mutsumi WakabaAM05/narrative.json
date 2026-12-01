@@ -1,0 +1,35 @@
+{
+  "operator": "Mutsumi Wakaba",
+  "story": [
+    {
+      "title": "Mutsumi Wakaba",
+      "summary": "Mutsumi Wakaba is the rhythm guitarist Mortis of Ave Mujica.",
+      "sourceRefs": [
+        "narrative.Mutsumi Wakaba.story"
+      ]
+    },
+    {
+      "title": "Somniloquium Serenum",
+      "summary": "Mutsumi appears in Morpheus's dreamscape and struggles with the identity crisis that follows Ave Mujica.",
+      "sourceRefs": [
+        "narrative.Mutsumi Wakaba.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Quiet presence",
+      "paraphrase": "Mutsumi says she may be in the activity room already and speaks in hesitant short sentences.",
+      "sourceRefs": [
+        "narrative.Mutsumi Wakaba.dialogue"
+      ]
+    },
+    {
+      "context": "A shared hole",
+      "paraphrase": "She recalls Sakiko calling Ave Mujica's members badgers in the same hole.",
+      "sourceRefs": [
+        "narrative.Mutsumi Wakaba.dialogue"
+      ]
+    }
+  ]
+}

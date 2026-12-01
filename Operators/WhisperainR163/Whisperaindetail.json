@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_436_whispr",
+    "fileNo": "R163",
+    "codeName": "Whisperain",
+    "realName": null,
+    "DateofBirth": "March 6th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Therapist",
+    "Trait": "Has a large healing range, but the healing amount on farther targets is reduced to 80%",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "169 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Fan Appreciation Event",
+        "date": "2021-04-30"
+      },
+      "China": {
+        "event": "Fan Appreciation Event",
+        "date": "2020-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1432,
+    "ATK": 492,
+    "DEF": 119,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Tower of Life"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tower of Life",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Allied units with Status Resistance|status resistance within this unit's Attack Range will restore HP per second equal to 3% of Whisperain's ATK (Unaffected by this unit's Trait)",
+            "Effect values: Atk to hp recovery ratio 4%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Atk to hp recovery ratio 6%",
+            "Effect values: Atk to hp recovery ratio 7%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Oriented Diagnosis",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Effect values: Healing bonus 120%; Status resistance[limit] 4; One minus status resistance -0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Effect values: Healing bonus 130%; Status resistance[limit] 5; One minus status resistance -0.5"
+        }
+      ]
+    },
+    {
+      "name": "Pain Suppression",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,59",
+          "duration": "∞",
+          "effect": "Effect values: Attack interval change -0.2 s; Attack status resistance[limit] 3; Attack one minus status resistance -0.5; Talent scale 170%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,55",
+          "duration": "∞",
+          "effect": "Effect values: Attack interval change -0.2 s; Attack status resistance[limit] 4; Attack one minus status resistance -0.5; Talent scale 200%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Itinerant",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +20%. Additionally, for every Recruit slot (Default slots do not count), Memory Fragments +10",
+      "buffId": "hire_spd_bd_n1_n1[100]"
+    },
+    {
+      "name": "Memory Seeker",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, every 1 Memory Fragment is converted into 1 Perception Information. When Morale is fully consumed, remove all Memory Fragments and accumulated Perception Information",
+      "buffId": "hire_spd_bd_n1[000]"
+    }
+  ]
+}

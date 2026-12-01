@@ -1,0 +1,35 @@
+{
+  "operator": "Highmore",
+  "story": [
+    {
+      "title": "An Iberian Seaborn hybrid",
+      "summary": "Highmore is an Iberian Islander whose parents were falsely accused of Church collaboration and whose mother died after her father disappeared.",
+      "sourceRefs": [
+        "narrative.Highmore.story"
+      ]
+    },
+    {
+      "title": "Mizuki & Caerula Arbor",
+      "summary": "Cicero saves Highmore from a witch-hunt and draws her toward the Seaborn Many. Mizuki later prevents her transformation from destroying her humanity and brings her to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Highmore.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An uncertain cure",
+      "paraphrase": "Highmore doubts that human or Sea Terror life can simply be cured and considers her transformation the price of her choices.",
+      "sourceRefs": [
+        "narrative.Highmore.dialogue"
+      ]
+    },
+    {
+      "context": "Mizuki",
+      "paraphrase": "She warns the Doctor not to repeat her mistakes by seeking too much hope in Mizuki's hybrid biology.",
+      "sourceRefs": [
+        "narrative.Highmore.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "operator": "Shaw",
+  "story": [
+    {
+      "title": "From Lungmen's Fire Department to Rhodes Island",
+      "summary": "Shaw earned a reputation as a capable firefighter through a major rescue operation in Lungmen. With the city's support, she joined Rhodes Island to bring professional fire prevention and rescue expertise to a landship whose operators often handle dangerous flames.",
+      "sourceRefs": [
+        "narrative.Shaw.story"
+      ]
+    },
+    {
+      "title": "Fire safety aboard the landship",
+      "summary": "At Rhodes Island, Shaw inspects escape routes and firefighting equipment and tries to teach operators safer habits. Her work is complicated by the ship's fire-wielding operators, but she remains committed to preventing accidents and protecting everyone aboard.",
+      "sourceRefs": [
+        "narrative.Shaw.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Fire prevention and regulations",
+      "paraphrase": "Shaw takes inspections seriously and repeatedly reminds the crew to follow fire-safety rules. Her firefighter training shapes both her daily duties and her support role in combat.",
+      "sourceRefs": [
+        "narrative.Shaw.dialogue"
+      ]
+    },
+    {
+      "context": "Nervousness and fast speech",
+      "paraphrase": "She can be shy and unsure how to phrase things, yet once she starts speaking she may rush through her thoughts. Despite that, she is dedicated and willing to ask for help.",
+      "sourceRefs": [
+        "narrative.Shaw.dialogue"
+      ]
+    },
+    {
+      "context": "Small stature, useful skills",
+      "paraphrase": "Shaw sees her size as an advantage for tasks others cannot handle and takes pride in being useful to the team.",
+      "sourceRefs": [
+        "narrative.Shaw.dialogue"
+      ]
+    },
+    {
+      "context": "The Doctor and fire hazards",
+      "paraphrase": "She trusts the Doctor enough to seek assistance with difficult jobs and brings concerns about risky behavior aboard the ship to their attention.",
+      "sourceRefs": [
+        "narrative.Shaw.dialogue"
+      ]
+    }
+  ]
+}

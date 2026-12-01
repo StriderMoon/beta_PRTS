@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_164_nightm",
+    "fileNo": "VC03",
+    "codeName": "Nightmare",
+    "realName": "Gloria Rebel Pasbelletti",
+    "DateofBirth": "June 1st",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Healing",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "156 cm",
+    "combatExperience": "6 months",
+    "InfectionStatus": "Visible internal blotches, infection confirmed.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2020-02-05"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2019-05-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1510,
+    "ATK": 622,
+    "DEF": 120,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Dual Personality"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dual Personality",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Obtains 20% Physical and Arts Dodge when equipped with skill 1; Obtains 9% ATK when equipped with skill 2",
+            "Obtains 25% (+5%) Physical and Arts Dodge when equipped with skill 1; Obtains 12% (+3%) ATK when equipped with skill 2"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Obtains 40% Physical and Arts Dodge when equipped with skill 1; Obtains 15% ATK when equipped with skill 2",
+            "Obtains 45% (+5%) Physical and Arts Dodge when equipped with skill 1; Obtains 18% (+3%) ATK when equipped with skill 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Drain Soul",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,80",
+          "duration": "60",
+          "effect": "Each attack restores the HP of at most 1 allies by 70% of ATKname=s1"
+        },
+        {
+          "level": "M3",
+          "sp": "50,80",
+          "duration": "60",
+          "effect": "Each attack restores the HP of at most 2 allies by 100% of ATKname=s1"
+        }
+      ]
+    },
+    {
+      "name": "Night Phantom",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "effect": "Effect values: Movement speed -60%; Max target 3; Interval 0.07 s; Value 1200; Duration 7"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "effect": "Effect values: Movement speed -60%; Max target 5; Interval 0.07 s; Value 1200; Duration 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Caster Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[050]"
+    },
+    {
+      "name": "Psychology",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +40%",
+      "buffId": "hire_spd[020]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Zima the Raging Tide",
+  "story": [
+    {
+      "title": "Sonya Mikhailivna",
+      "summary": "Zima the Raging Tide is Zima after returning to Rhodes Island and expanding the Ursus Student Self-Governing Group.",
+      "sourceRefs": [
+        "narrative.Zima the Raging Tide.story"
+      ]
+    },
+    {
+      "title": "People, A People",
+      "summary": "Zima leads the Ursus office and continues confronting the trauma of Chernobog.",
+      "sourceRefs": [
+        "narrative.Zima the Raging Tide.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Office work",
+      "paraphrase": "Zima says paperwork is not her kind of work and still expects the Doctor to work twice as hard.",
+      "sourceRefs": [
+        "narrative.Zima the Raging Tide.dialogue"
+      ]
+    },
+    {
+      "context": "Her students",
+      "paraphrase": "She is proud that the Ursus office and student group returned safely and was set up correctly.",
+      "sourceRefs": [
+        "narrative.Zima the Raging Tide.dialogue"
+      ]
+    }
+  ]
+}

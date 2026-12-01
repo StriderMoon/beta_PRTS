@@ -1,0 +1,56 @@
+{
+  "operator": "Steward",
+  "story": [
+    {
+      "title": "A guide from southern Kjerag",
+      "summary": "Steward grew up in Kjerag, where limited access to Arts education left his natural talent undeveloped. As trade opened the region, he worked as a guide and local assistant for visiting merchants, later joining Rhodes Island after contracting Oripathy while traveling with Adnachiel and Cardigan.",
+      "sourceRefs": [
+        "narrative.Steward.story"
+      ]
+    },
+    {
+      "title": "Reserve Team A4",
+      "summary": "After receiving medical help and passing Rhodes Island's tests, Steward joined Reserve Team A4. He keeps an eye on teammates such as Melantha and Cardigan and takes an interest in the people the landship treats.",
+      "sourceRefs": [
+        "narrative.Steward.story"
+      ]
+    },
+    {
+      "title": "Adnachiel: Reserve Prophet",
+      "summary": "Steward helps address a dispute in Ashford by quietly building support for infected workers and influencing local opinion. His actions show a willingness to use patience and social judgment to make room for the Infected.",
+      "sourceRefs": [
+        "narrative.Steward.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Kjerag and his name",
+      "paraphrase": "Steward speaks calmly about his family name and homeland, and asks the Doctor about snow and life outside Kjerag.",
+      "sourceRefs": [
+        "narrative.Steward.dialogue"
+      ]
+    },
+    {
+      "context": "Arts and learning",
+      "paraphrase": "He recognizes the influence of the mystic who taught him Arts and pays close attention to other operators' techniques.",
+      "sourceRefs": [
+        "narrative.Steward.dialogue"
+      ]
+    },
+    {
+      "context": "Concern for teammates",
+      "paraphrase": "Steward asks the Doctor to look out for Melantha and shows interest in what Adnachiel is thinking, reflecting his attentiveness to his team.",
+      "sourceRefs": [
+        "narrative.Steward.dialogue"
+      ]
+    },
+    {
+      "context": "Infection and a peaceful future",
+      "paraphrase": "He has accepted his identity as an infected person and hopes to use the experience to help create a place where people can live peacefully.",
+      "sourceRefs": [
+        "narrative.Steward.dialogue"
+      ]
+    }
+  ]
+}

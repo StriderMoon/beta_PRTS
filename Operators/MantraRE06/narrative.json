@@ -1,0 +1,35 @@
+{
+  "operator": "Mantra",
+  "story": [
+    {
+      "title": "Yan-kar-as",
+      "summary": "Mantra is a former Sargonian Padishah whose mental Arts allowed her to echo through people's minds.",
+      "sourceRefs": [
+        "narrative.Mantra.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island Elite Op",
+      "summary": "Mantra joined Babel and later Rhodes Island, becoming a taciturn elite operator and Elysium's squad captain.",
+      "sourceRefs": [
+        "narrative.Mantra.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Listening",
+      "paraphrase": "Mantra says she can listen in with authorization and understands how Amiya controls mental overload.",
+      "sourceRefs": [
+        "narrative.Mantra.dialogue"
+      ]
+    },
+    {
+      "context": "Her past",
+      "paraphrase": "She treats the marks left by her old Art tests as fragments that preserve a lost home.",
+      "sourceRefs": [
+        "narrative.Mantra.dialogue"
+      ]
+    }
+  ]
+}

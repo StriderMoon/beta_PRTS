@@ -1,0 +1,200 @@
+{
+  "profile": {
+    "InternalName": "char_4244_tocka",
+    "fileNo": "US50",
+    "codeName": "Toska",
+    "realName": "Fyodor Vladimirovich Lacitsar",
+    "DateofBirth": "December 27th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Supportive Ranger",
+    "Trait": "Can use Triggered Effects to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Ursus",
+    "Height": "189 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Vremya, v Put'!",
+        "date": "2026-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1687,
+    "ATK": 801,
+    "DEF": 225,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Silence of the Night"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +40"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Imprints in the Snow"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Silence of the Night",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's own Trigger effects are activated, recovers 1 SP and heals one friendly Operator in range for 40% ATK.",
+            "When this unit's own Trigger effects are activated, recovers 1 SP and heals one friendly Operator in range for 60% (+20%) ATK."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's own Trigger effects are activated, recovers 2 SP and heals one friendly Operator in range for 80% ATK.",
+            "When this unit's own Trigger effects are activated, recovers 2 SP and heals one friendly Operator in range for 100% (+20%) ATK."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Imprints in the Snow",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Attack t2 buff duration 6; Attack t2 magic atk scale 0.8; Attack projectile range 1.5; Attack t2 atk -0.2",
+            "Effect values: Attack t2 buff duration 8; Attack t2 magic atk scale 0.8; Attack projectile range 1.5; Attack t2 atk -0.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "A Man With Nothing",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,15",
+          "effect": "Effect values: Shield atk scale 190%; Shield time 10; Stun duration 3 s; Max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "8,12",
+          "effect": "Effect values: Shield atk scale 250%; Shield time 10; Stun duration 3 s; Max target 3"
+        }
+      ]
+    },
+    {
+      "name": "A Heart Longing to Howl",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Effect values: ASPD 35; Buff duration 15; Max target 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: ASPD 50; Buff duration 15; Max target 1"
+        }
+      ]
+    },
+    {
+      "name": "A Spring Walked Alone",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "20",
+          "effect": "Effect values: Attack max target 4; Attack stun 0.5; ATK damage scale 190%; ASPD 70; Bonus duration 15; Bonus init atk 90%; Bonus atk dec per sec 0.06; Bonus sp 1"
+        },
+        {
+          "level": "M3",
+          "sp": "13,20",
+          "duration": "20",
+          "effect": "Effect values: Attack max target 4; Attack stun 0.5; ATK damage scale 220%; ASPD 80; Bonus duration 15; Bonus init atk 120%; Bonus atk dec per sec 0.08; Bonus sp 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "“Useless Connections”",
+      "condition": "Base",
+      "effect": "Trading Post: order-acquisition efficiency +15%.",
+      "buffId": "trade_ord_spd&share[100]"
+    },
+    {
+      "name": "“Actually Useful?”",
+      "condition": "Elite 2",
+      "effect": "Trading Post: order-acquisition efficiency +20%.",
+      "buffId": "trade_ord_spd&share[110]"
+    }
+  ]
+}

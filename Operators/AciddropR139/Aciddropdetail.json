@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_366_acdrop",
+    "fileNo": "R139",
+    "codeName": "Aciddrop",
+    "realName": null,
+    "DateofBirth": "August 13th",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "150 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Great Chief Returns",
+        "date": "2021-02-25"
+      },
+      "China": {
+        "event": "The Great Chief Returns",
+        "date": "2020-08-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1576,
+    "ATK": 735,
+    "DEF": 209,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Slideshot Style",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Each attack deals at least 20% of this unit's ATK damage (increases to 30% of ATK when the enemy is in the two frontal tiles)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Each attack deals at least 25% of this unit's ATK damage (increases to 40% of ATK when the enemy is in the two frontal tiles)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fancy Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,40",
+          "duration": "20",
+          "effect": "ASPD +50"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "20",
+          "effect": "ASPD +70"
+        }
+      ]
+    },
+    {
+      "name": "Trigger Time",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,58",
+          "duration": "25",
+          "effect": "ATK +32%, attacks 2 times consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "25",
+          "effect": "ATK +40%, attacks 2 times consecutively"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "B-girl",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +40%",
+      "buffId": "hire_spd[031]"
+    },
+    {
+      "name": "Give me five",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.35, +0.35/hour.",
+      "buffId": "dorm_rec_single&oneself[012]"
+    }
+  ]
+}

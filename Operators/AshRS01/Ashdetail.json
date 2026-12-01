@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_456_ash",
+    "fileNo": "RS01",
+    "codeName": "Ash",
+    "realName": null,
+    "DateofBirth": "December 24th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "170 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Originium Dust",
+        "date": "2021-08-18"
+      },
+      "China": {
+        "event": "Operation Originium Dust",
+        "date": "2021-03-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1689,
+    "ATK": 534,
+    "DEF": 169,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Breaching Specialist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Auxiliary Equipment",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After deployment, immediately throw a Stun Grenade at an enemy within range, Stun|Stunning them and nearby enemies for 3 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After deployment, immediately throw a Stun Grenade at an enemy within range, Stun|Stunning|nolink=true them and nearby enemies for 4 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Breaching Specialist",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "During the first deployment, DP Cost -3 and gain 17 SP after deployment",
+            "During the first deployment, DP Cost -3 and gain 20 (+3) SP after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Supporting Fire",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,49",
+          "duration": "∞",
+          "effect": "ATK +11%, attacks hit 2 times in a row Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,45",
+          "duration": "∞",
+          "effect": "ATK +15%, attacks hit 2 times in a row Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Assault Tactics",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,29",
+          "effect": "Effect values: Attack interval change -0.8 s; Ash s 2[atk scale].atk scale 210%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "effect": "Effect values: Attack interval change -0.8 s; Ash s 2[atk scale].atk scale 250%"
+        }
+      ]
+    },
+    {
+      "name": "Breaching Rounds",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,25",
+          "effect": "Effect values: ATK damage scale 260%; Force 2; Not hitwall scale 360%; Hitwall scale 720%; Range radius 1.5"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "effect": "Effect values: ATK damage scale 300%; Force 2; Not hitwall scale 400%; Hitwall scale 800%; Range radius 1.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Team Rainbow",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Operator from Team Rainbow increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[990]"
+    },
+    {
+      "name": "Intelligence Reserve",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, for each Team Rainbow Operator, Intelligence Reserve+1",
+      "buffId": "control_mp_bd[000]"
+    }
+  ]
+}

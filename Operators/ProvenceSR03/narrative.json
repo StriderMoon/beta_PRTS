@@ -1,0 +1,56 @@
+{
+  "operator": "Provence",
+  "story": [
+    {
+      "title": "A Catastrophe Messenger's work",
+      "summary": "Provence works as a Catastrophe Messenger, tracking environmental signs and helping people prepare for disasters. Unlike colleagues who have grown numb to repeated catastrophe, she stays compassionate and makes protecting others her reason for continuing the work.",
+      "sourceRefs": [
+        "narrative.Provence.story"
+      ]
+    },
+    {
+      "title": "A Perilous Road",
+      "summary": "After an earthquake devastates a remote Victorian town, Provence and Siv join the rescue effort. She refuses to let the people responsible for withholding an evacuation warning escape scrutiny, helping the survivors pursue a case and later sharing in their relief when the town can begin rebuilding.",
+      "sourceRefs": [
+        "narrative.Provence.story"
+      ]
+    },
+    {
+      "title": "Coworkers and a looming Catastrophe",
+      "summary": "While catching up with fellow messengers Leonhardt and Tsukinogi, Provence detects signs of an approaching Catastrophe. She volunteers to warn nearby settlements, prioritizing residents who might otherwise be overlooked even though the medical team will likely reprimand her for overextending herself.",
+      "sourceRefs": [
+        "narrative.Provence.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Catastrophe relief and rescue",
+      "paraphrase": "Provence takes pride in helping people evacuate and return safely. She remains realistic about how difficult rescue work can be, but tries to reassure colleagues and keep their spirits up.",
+      "sourceRefs": [
+        "narrative.Provence.dialogue"
+      ]
+    },
+    {
+      "context": "Wilderness and conservation",
+      "paraphrase": "She values careful use of water and other resources, and treats environmental awareness as part of life in the wilderness.",
+      "sourceRefs": [
+        "narrative.Provence.dialogue"
+      ]
+    },
+    {
+      "context": "Her tail and Oripathy",
+      "paraphrase": "Provence is fond of her distinctive fluffy tail and is comfortable sharing it with people she trusts. She is more guarded about the mutations caused by her infection and reassures the Doctor that she is stable.",
+      "sourceRefs": [
+        "narrative.Provence.dialogue"
+      ]
+    },
+    {
+      "context": "Colleagues and daily life",
+      "paraphrase": "She enjoys her work and downtime at Rhodes Island, while admitting she still feels nervous around Projekt Red. Her relaxed, friendly manner helps balance the dangers of her profession.",
+      "sourceRefs": [
+        "narrative.Provence.dialogue"
+      ]
+    }
+  ]
+}

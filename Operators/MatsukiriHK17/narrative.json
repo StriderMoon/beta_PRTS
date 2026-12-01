@@ -1,0 +1,35 @@
+{
+  "operator": "Matsukiri",
+  "story": [
+    {
+      "title": "Tooru Moriuchi",
+      "summary": "Matsukiri is Tooru Moriuchi, an information broker who also runs an oden yatai and searches for a kami he once knew.",
+      "sourceRefs": [
+        "narrative.Matsukiri.story"
+      ]
+    },
+    {
+      "title": "Bar Shin-Matsuri",
+      "summary": "Moriuchi helps his friend Asai plan a new izakaya and reflects on his own fear of settling down.",
+      "sourceRefs": [
+        "narrative.Matsukiri.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Consolidating work",
+      "paraphrase": "Matsukiri organizes references and notes and says he may nap once today's work is nearly complete.",
+      "sourceRefs": [
+        "narrative.Matsukiri.dialogue"
+      ]
+    },
+    {
+      "context": "Information work",
+      "paraphrase": "He explains that information gathering differs from Rhodes Island rules and that local stories matter.",
+      "sourceRefs": [
+        "narrative.Matsukiri.dialogue"
+      ]
+    }
+  ]
+}

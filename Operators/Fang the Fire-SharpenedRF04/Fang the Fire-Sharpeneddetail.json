@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_1036_fang2",
+    "fileNo": "RF04",
+    "codeName": "Fang the Fire-Sharpened",
+    "realName": null,
+    "DateofBirth": "December 2nd",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "162 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_123_fang",
+    "release": {
+      "global": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-10-31"
+      },
+      "China": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2226,
+    "ATK": 570,
+    "DEF": 360,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lightweight Gambit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Initial DP Cost -2; after retreating, the next Operator has DP Cost -1."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Initial DP Cost -3; after retreating, the next Operator has DP Cost -1."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Impaler Lance",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Next attack strikes twice with 150% ATK. If it defeats an enemy, restore +1 DP. Can store up to 2 charges."
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Next attack strikes twice with 180% ATK. If it defeats an enemy, restore +1 DP. Can store up to 3 charges."
+        }
+      ]
+    },
+    {
+      "name": "Stand Your Ground",
+      "activation": "passive",
+      "spType": null,
+      "duration": "10–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "18",
+          "effect": "ATK +95%, DEF +30%, Blocked enemies +1, attacks all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "20",
+          "effect": "ATK +120%, DEF +40%, Blocked enemies +1, attacks all blocked enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[1000]"
+    },
+    {
+      "name": "Time of Reunion",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, gain +10% productivity for each A1 Detachment Operator in the same Factory.",
+      "buffId": "manu_prod_spd&fraction[000]"
+    }
+  ]
+}

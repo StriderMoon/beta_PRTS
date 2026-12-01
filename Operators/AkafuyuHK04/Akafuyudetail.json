@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_475_akafyu",
+    "fileNo": "HK04",
+    "codeName": "Akafuyu",
+    "realName": null,
+    "DateofBirth": "March 27th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Soloblade",
+    "Trait": null,
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "176 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Under Tides",
+        "date": "2021-10-21"
+      },
+      "China": {
+        "event": "Under Tides",
+        "date": "2021-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3635,
+    "ATK": 728,
+    "DEF": 328,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 1,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 55
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Nobukage-ryu - Hatobu",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Gains up to +50 ASPD Tenacity (reaches maximum bonus when losing 50% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains up to +75 ASPD Tenacity|nolink=true (reaches maximum bonus when losing 60% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains up to +100 ASPD Tenacity|nolink=true (reaches maximum bonus when losing 70% Max HP)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Nobukage-ryu - Kaminari Gatana no Zei",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "duration": "12",
+          "effect": "Cannot block enemies, ATK +50%, and attacks turn into double strikes"
+        },
+        {
+          "level": "M3",
+          "sp": "0,16",
+          "duration": "12",
+          "effect": "Cannot block enemies, ATK +80%, and attacks turn into double strikes"
+        }
+      ]
+    },
+    {
+      "name": "Nobukage-ryu - Juumonji Masaru",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,28",
+          "duration": "20",
+          "effect": "Immediately loses 50% current HP and gain 1 Shield|nolink=true (disappears when the skill ends), ATK +70%, DEF +90%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "20",
+          "effect": "Immediately loses 50% current HP and gain 1 Shield|nolink=true (disappears when the skill ends), ATK +100%, DEF +120%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[020]"
+    },
+    {
+      "name": "Nobukage-ryu",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[120]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Nasti",
+  "story": [
+    {
+      "title": "Nasti Lunorey",
+      "summary": "Nasti is a young Banshee engineer and Rhine Lab Engineering director who built the Uraniborg and secret energy systems.",
+      "sourceRefs": [
+        "narrative.Nasti.story"
+      ]
+    },
+    {
+      "title": "Lone Trail",
+      "summary": "Nasti helps Rhine Lab investigate the Hall of Stasis and Horizon Arc project.",
+      "sourceRefs": [
+        "narrative.Nasti.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Construction plans",
+      "paraphrase": "Nasti brings project plans and says she has no obligation to devote her entire time to the Doctor.",
+      "sourceRefs": [
+        "narrative.Nasti.dialogue"
+      ]
+    },
+    {
+      "context": "Ho'olheyak",
+      "paraphrase": "She treats Ho'olheyak's attention and provocations as trouble and refuses to let them disrupt work.",
+      "sourceRefs": [
+        "narrative.Nasti.dialogue"
+      ]
+    }
+  ]
+}

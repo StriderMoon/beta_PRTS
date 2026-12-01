@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_499_kaitou",
+    "fileNo": "LN21",
+    "codeName": "Diamante",
+    "realName": null,
+    "DateofBirth": "January 7th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Primal",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental damage",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Caprinae",
+    "Height": "180 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2024-04-30"
+      },
+      "China": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2023-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1309,
+    "ATK": 578,
+    "DEF": 111,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Advanced Notice"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Advanced Notice",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "If there is an enemy within attack range under the burst effect of Necrosis - Player|Necrosis, ATK +10%",
+            "If there is an enemy within attack range under the burst effect of Necrosis - Player|Necrosis|nolink=true, ATK +13% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "If there is an enemy within attack range under the burst effect of Necrosis - Player|Necrosis|nolink=true, ATK +18%",
+            "If there is an enemy within attack range under the burst effect of Necrosis - Player|Necrosis|nolink=true, ATK +21% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Laser Cutter",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,33",
+          "duration": "20",
+          "effect": "Effect values: ATK +80%; Attack ep damage ratio 10%; Attack extra ep damage scale 40%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "Effect values: ATK +110%; Attack ep damage ratio 15%; Attack extra ep damage scale 50%"
+        }
+      ]
+    },
+    {
+      "name": "Heat Treatment Discoloration",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,37",
+          "duration": "35",
+          "effect": "ASPD +75, attack 1 additional target; if the target is under the burst effect of Necrosis - Player|Necrosis|nolink=true, deal an additional 60% ATK as Elemental damage"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "35",
+          "effect": "ASPD +90, attack 1 additional target; if the target is under the burst effect of Necrosis - Player|Necrosis|nolink=true, deal an additional 75% ATK as Elemental damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Appraiser's Eyes",
+      "condition": "Base",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[002]"
+    },
+    {
+      "name": "Appraiser's Means",
+      "condition": "Elite 2",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[012]"
+    }
+  ]
+}

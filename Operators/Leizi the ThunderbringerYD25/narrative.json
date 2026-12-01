@@ -1,0 +1,35 @@
+{
+  "operator": "Leizi the Thunderbringer",
+  "story": [
+    {
+      "title": "Lin Qingyan",
+      "summary": "Leizi the Thunderbringer is Lin Qingyan, a Kylin Tianshi and Yanese judicial officer.",
+      "sourceRefs": [
+        "narrative.Leizi the Thunderbringer.story"
+      ]
+    },
+    {
+      "title": "Fantasy in the Mirage",
+      "summary": "Leizi uses her elevated Lei Fa Arts and visits Yan's family and official networks during the central crisis.",
+      "sourceRefs": [
+        "narrative.Leizi the Thunderbringer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Official diligence",
+      "paraphrase": "Leizi insists on reviewing files and expects steady diligence before grand visions.",
+      "sourceRefs": [
+        "narrative.Leizi the Thunderbringer.dialogue"
+      ]
+    },
+    {
+      "context": "Blaze",
+      "paraphrase": "She worries whether Blaze has escaped the chains of her past.",
+      "sourceRefs": [
+        "narrative.Leizi the Thunderbringer.dialogue"
+      ]
+    }
+  ]
+}

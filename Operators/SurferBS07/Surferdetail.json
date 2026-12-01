@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_4052_surfer",
+    "fileNo": "BS07",
+    "codeName": "Surfer",
+    "realName": "Tila",
+    "DateofBirth": "May 3rd",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "165 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Blacksteel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Such is the Joy of Our Reunion",
+        "date": "2025-07-17"
+      },
+      "China": {
+        "event": "Such is the Joy of Our Reunion",
+        "date": "2025-01-21"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1950,
+    "ATK": 560,
+    "DEF": 261,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Solo Traveler"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Solo Traveler",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "If there are no other Operators in the surrounding 4 tiles when deployed, gain 1 DP",
+            "If there are no other Operators in the surrounding 4 tiles when deployed, gain 2 (+1) DP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "If there are no other Operators in the surrounding 4 tiles when deployed, gain 2 DP",
+            "If there are no other Operators in the surrounding 4 tiles when deployed, gain 3 (+1) DP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Search and Seek",
+      "activation": "passive",
+      "spType": null,
+      "duration": "13–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "-,-",
+          "duration": "17",
+          "effect": "After deployment, ATK +70%. Generates 1 DP after each attack"
+        },
+        {
+          "level": "M3",
+          "sp": "-,-",
+          "duration": "20",
+          "effect": "After deployment, ATK +100%. Generates 1 DP after each attack"
+        }
+      ]
+    },
+    {
+      "name": "Quick Learner",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,25",
+          "duration": "10",
+          "effect": "ASPD +40, each attack grants 1 DP, and Steal|Steals|nolink=true 40 DEF from the target (max 200, lasts until skill ends or Surfer is retreated)"
+        },
+        {
+          "level": "M3",
+          "sp": "15,22",
+          "duration": "10",
+          "effect": "ASPD +60, each attack grants 1 DP, and Steal|Steals|nolink=true 55 DEF from the target (max 275, lasts until skill ends or Surfer is retreated)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Networking Expert",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&sami[100]"
+    },
+    {
+      "name": "Information Gathering",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&sami[110]"
+    }
+  ]
+}

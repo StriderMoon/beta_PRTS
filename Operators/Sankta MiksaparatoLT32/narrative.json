@@ -1,0 +1,35 @@
+{
+  "operator": "Sankta Miksaparato",
+  "story": [
+    {
+      "title": "Patrizion Pozzo",
+      "summary": "Sankta Miksaparato is Patrizion Pozzo, a legendary retired Apostolic Knight and Fiammetta's adoptive grandfather.",
+      "sourceRefs": [
+        "narrative.Sankta Miksaparato.story"
+      ]
+    },
+    {
+      "title": "Lateran hardship",
+      "summary": "Patrizion endured exile orders, the loss of loved ones, and the betrayal of former students while serving Laterano.",
+      "sourceRefs": [
+        "narrative.Sankta Miksaparato.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A retired soldier",
+      "paraphrase": "Patrizion says he is ready to enjoy leisure and urges the Doctor to leave the office for a fine day.",
+      "sourceRefs": [
+        "narrative.Sankta Miksaparato.dialogue"
+      ]
+    },
+    {
+      "context": "Fiammetta",
+      "paraphrase": "He recalls training Fiammetta and balancing bickering friendship with grandfatherly responsibility.",
+      "sourceRefs": [
+        "narrative.Sankta Miksaparato.dialogue"
+      ]
+    }
+  ]
+}

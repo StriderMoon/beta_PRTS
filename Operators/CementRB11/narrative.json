@@ -1,0 +1,35 @@
+{
+  "operator": "Cement",
+  "story": [
+    {
+      "title": "Shana Moleman",
+      "summary": "Shana is a Rim Billiton Zalak who founded a construction firm after a mining accident and became known for zero accidents and on-time projects.",
+      "sourceRefs": [
+        "narrative.Cement.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island consultant",
+      "summary": "Cement becomes a non-resident engineering consultant and frontline operator for Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Cement.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Construction discipline",
+      "paraphrase": "Cement says blueprints, minimal disruption, and timely payments are the three rules for working with her crew.",
+      "sourceRefs": [
+        "narrative.Cement.dialogue"
+      ]
+    },
+    {
+      "context": "Drilling and concrete",
+      "paraphrase": "She boasts that her drills are stable, powerful, and unlikely to jam.",
+      "sourceRefs": [
+        "narrative.Cement.dialogue"
+      ]
+    }
+  ]
+}

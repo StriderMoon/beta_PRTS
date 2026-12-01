@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_101_sora",
+    "fileNo": "PL05",
+    "codeName": "Sora",
+    "realName": null,
+    "DateofBirth": "September 12th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Bard",
+    "Trait": "Does not attack but continuously restores the HP of all allies within range (the HP restored per second is equal to 10% of self ATK). Self is unaffected by Inspiration",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Unknown as requested by management agency",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Penguin Logistics"
+    ],
+    "nation": "Unknown as requested by management agency",
+    "team": [],
+    "faction": [
+      "Penguin Logistics"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1356,
+    "ATK": 335,
+    "DEF": 238,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 7,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +140"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Encore",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 50% chance to immediately restore Skill Point by 25% of Max Skill Points when the skill ends"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 50% chance to immediately restore Skill Point by 50% of Max Skill Points when the skill ends"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Hymn of Respite",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "7",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,60",
+          "duration": "7",
+          "effect": "Attack Range expands, all enemies within Attack Range are put to Sleep|nolink=true, and the healing effect of this unit's Trait is increased to 70%"
+        },
+        {
+          "level": "M3",
+          "sp": "45,60",
+          "duration": "7",
+          "effect": "Attack Range expands, all enemies within Attack Range are put to Sleep|nolink=true, and the healing effect of this unit's Trait is increased to 100%"
+        }
+      ]
+    },
+    {
+      "name": "Hymn of Battle",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,45",
+          "duration": "20",
+          "effect": "All other ally units within Attack Range gains Inspiration|nolink=true equal to 90% of this unit's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "25,45",
+          "duration": "30",
+          "effect": "All other ally units within Attack Range gains Inspiration|nolink=true equal to 100% of this unit's ATK"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Idol",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[011]"
+    },
+    {
+      "name": "Penguin Logistics β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[011]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Verdant",
+  "story": [
+    {
+      "title": "A plant hunter",
+      "summary": "Verdant is a Victorian botanist who contracted Oripathy and became a plant hunter and bioengineering specialist.",
+      "sourceRefs": [
+        "narrative.Verdant.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island research",
+      "summary": "Verdant joins Rhodes Island's pharmaceutical development and explores dangerous ecosystems for plant samples.",
+      "sourceRefs": [
+        "narrative.Verdant.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Flowerpots",
+      "paraphrase": "Verdant places scented flowerpots in the office to clear the Doctor's mind.",
+      "sourceRefs": [
+        "narrative.Verdant.dialogue"
+      ]
+    },
+    {
+      "context": "Plant hunting",
+      "paraphrase": "He compares plant hunting to a puzzle and enjoys filling gaps in Perfumer's almanac.",
+      "sourceRefs": [
+        "narrative.Verdant.dialogue"
+      ]
+    }
+  ]
+}

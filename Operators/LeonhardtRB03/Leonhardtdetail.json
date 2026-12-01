@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_373_lionhd",
+    "fileNo": "RB03",
+    "codeName": "Leonhardt",
+    "realName": "Wright",
+    "DateofBirth": "August 13th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AOE",
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Cautus",
+    "Height": "165 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Children of Ursus",
+        "date": "2020-09-29"
+      },
+      "China": {
+        "event": "Children of Ursus",
+        "date": "2020-06-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1637,
+    "ATK": 773,
+    "DEF": 120,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lethal Fragmentation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lethal Fragmentation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "This unit gains +3% ATK for every enemy in range (stacks up to 5 times)",
+            "This unit gains +3% ATK for every enemy in range (stacks up to 6 (+1) times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "This unit gains +4% ATK for every enemy in range (stacks up to 5 times)",
+            "This unit gains +4% ATK for every enemy in range (stacks up to 6 (+1) times)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Deconstruct and Detonate",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,13",
+          "effect": "Range expands, immediately deal 200% Arts damage to all enemies within range and reduces their RES by -12% for 6 seconds Can store up to 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,10",
+          "effect": "Range expands, immediately deal 230% Arts damage to all enemies within range and reduces their RES by -15% for 6 seconds Can store up to 3 charges"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Structural Mechanics",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[220]"
+    },
+    {
+      "name": "Mineral Beneficiation",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Building materials, reduces the Morale consumed by all corresponding formulas that cost 4 Morale by -2",
+      "buffId": "workshop_formula_cost3[220]"
+    }
+  ]
+}

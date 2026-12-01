@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_400_weedy",
+    "fileNo": "R117",
+    "codeName": "Weedy",
+    "realName": null,
+    "DateofBirth": "January 23rd",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Push Stroker",
+    "Trait": "Can attack all blocked enemiesCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "155 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-12-30"
+      },
+      "China": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2133,
+    "ATK": 677,
+    "DEF": 394,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +140"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Industrial Water Cannon",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can deploy a Reserve Water Cannon that lasts for 15s; the Water Cannon can attack 1 target and push it away slightly"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can deploy a Reserve Water Cannon that lasts for 20s; the Water Cannon can attack 1 target and push it away slightly"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Upgraded Water Cannon",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the shift level of the Water Cannon's normal attacks and skills by 1, and Weedy will restore 1 SP per 3 seconds if the Water Cannon is located within 4 tiles of her"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Barrel Burst",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack pushes the targets towards attack direction moderately, dealing 135% ATK as Physical damage and Stun|Stunning|nolink=true them for 0.9 second(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack pushes the targets towards attack direction greatly, dealing 150% ATK as Physical damage and Stun|Stunning|nolink=true them for 1.2 second(s)"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics Mode",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,78",
+          "duration": "∞",
+          "effect": "Attack Interval increases, ATK +170%, Attack Range extends by +1 and becomes a long-range AoE attack, attacks now push enemies away slightly Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "duration": "∞",
+          "effect": "Attack Interval increases, ATK +200%, Attack Range extends by +2 and becomes a long-range AoE attack, attacks now push enemies away moderately Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Liquid Nitrogen Cannon",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,37",
+          "effect": "Effect values: Force 2; Stun duration 0 s; ATK damage scale 320%; Duration 6; Dist 1; Value 1200; Interval 0.07 s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,33",
+          "effect": "Effect values: Force 3; Stun duration 0 s; ATK damage scale 350%; Duration 8; Dist 1; Value 1200; Interval 0.07 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Automation β",
+      "condition": "Base",
+      "effect": "Factory: productivity +10%.",
+      "buffId": "manu_prod_spd&power[010]"
+    },
+    {
+      "name": "Bionic Seadragon",
+      "condition": "Elite 2",
+      "effect": "Factory: productivity +15%.",
+      "buffId": "manu_prod_spd&power[020]"
+    }
+  ]
+}

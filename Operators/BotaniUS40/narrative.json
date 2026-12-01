@@ -1,0 +1,35 @@
+{
+  "operator": "Botani",
+  "story": [
+    {
+      "title": "Tishinna Belyaeva",
+      "summary": "Botani is Tishinna, an Ursus Elafia communications specialist and imperial engineering student.",
+      "sourceRefs": [
+        "narrative.Botani.story"
+      ]
+    },
+    {
+      "title": "People, A People",
+      "summary": "Botani appears in the Ursus political aftermath and helps modern communications at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Botani.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Audio interference",
+      "paraphrase": "Botani asks if the office audio system is malfunctioning and shuts off her own equipment.",
+      "sourceRefs": [
+        "narrative.Botani.dialogue"
+      ]
+    },
+    {
+      "context": "Far North",
+      "paraphrase": "She remembers the high winds of Bresk and found them easier to sleep through than the current silence.",
+      "sourceRefs": [
+        "narrative.Botani.dialogue"
+      ]
+    }
+  ]
+}

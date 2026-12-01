@@ -1,0 +1,21 @@
+{
+  "operator": "Jessica",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Jessica is a Blacksteel operator stationed at Rhodes Island through an exchange-training program. Though her records describe her as a reliable combat asset, they also note deep insecurity; her time with Rhodes Island and mentorship from colleagues help her build confidence.",
+      "sourceRefs": [
+        "narrative.Jessica.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Training, Blacksteel, and trust conversations",
+      "paraphrase": "Jessica admires experienced Blacksteel partners and worries that she is not as capable as her peers. She keeps training, becomes more assertive with encouragement, and values the Doctor's presence as support while she grows.",
+      "sourceRefs": [
+        "narrative.Jessica.dialogue"
+      ]
+    }
+  ]
+}

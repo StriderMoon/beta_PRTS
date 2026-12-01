@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_4212_nasti",
+    "fileNo": "RL11",
+    "codeName": "Nasti",
+    "realName": "Nasti Lunorey",
+    "DateofBirth": "April 9th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "Support",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "171 cm",
+    "combatExperience": "15 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Unrealized Realities",
+        "date": "2026-05-21"
+      },
+      "China": {
+        "event": "Unrealized Realities",
+        "date": "2025-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2585,
+    "ATK": 614,
+    "DEF": 446,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 280,
+      "ATK": null,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Safety First"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Construction Ahead",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can carry 2 (deploy up to 1), with different effects depending on Skill"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can carry 2 (deploy up to 2), with different effects depending on Skill"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can carry 3 (deploy up to 2), with different effects depending on Skill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Safety First",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 10% Sanctuary; after a ranged enemy appears, instead grants herself and all High Ground Operators 15% Sanctuary|nolink=1, and also 1 SP every 6 seconds",
+            "Gains 12% (+2%) Sanctuary|nolink=1; after a ranged enemy appears, instead grants herself and all High Ground Operators 18% (+3%) Sanctuary|nolink=1, and also 1 SP every 6 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Fortify\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35-40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "40",
+          "effect": "Effect values: Talent def 46%; ATK +65%; DEF +65%"
+        },
+        {
+          "level": "M3",
+          "sp": "28,40",
+          "duration": "40",
+          "effect": "Effect values: Talent def 55%; ATK +80%; DEF +80%"
+        }
+      ]
+    },
+    {
+      "name": "\"Execute\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "4",
+          "effect": "Effect values: Attack nasti s2[update shield].interval 0.5; Attack nasti s2[update shield].shield each hp rate 8%; Attack nasti s2[update shield].shield max hp rate 0.64; Talent shield max hp rate 64%; Talent shield each hp rate 4%"
+        },
+        {
+          "level": "M3",
+          "sp": "23,28",
+          "duration": "4",
+          "effect": "Effect values: Attack nasti s2[update shield].interval 0.5; Attack nasti s2[update shield].shield each hp rate 10%; Attack nasti s2[update shield].shield max hp rate 0.8; Talent shield max hp rate 80%; Talent shield each hp rate 5%"
+        }
+      ]
+    },
+    {
+      "name": "Roosting Grounds",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,27",
+          "duration": "15",
+          "effect": "Effect values: ATK +130%; DEF +130%"
+        },
+        {
+          "level": "M3",
+          "sp": "17,25",
+          "duration": "15",
+          "effect": "Effect values: ATK +160%; DEF +160%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rhine Tech β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[011]"
+    },
+    {
+      "name": "High Cost",
+      "condition": "Elite 2",
+      "effect": "Factory: formula productivity +3%.",
+      "buffId": "manu_formula_spd&cost_bd[100]"
+    }
+  ]
+}

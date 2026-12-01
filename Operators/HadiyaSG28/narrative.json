@@ -1,0 +1,35 @@
+{
+  "operator": "Hadiya",
+  "story": [
+    {
+      "title": "Hadiya Bint Talun",
+      "summary": "Hadiya is a Caprinae descended from Sargon's Qarnsayf tribe who grew up in Columbia.",
+      "sourceRefs": [
+        "narrative.Hadiya.story"
+      ]
+    },
+    {
+      "title": "Tonal combat",
+      "summary": "Hadiya studies tribal traditions and combines composite urban swords with her combat training.",
+      "sourceRefs": [
+        "narrative.Hadiya.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sargonian culture",
+      "paraphrase": "Hadiya asks the Doctor to study tribal Sargon languages and lifestyles with her.",
+      "sourceRefs": [
+        "narrative.Hadiya.dialogue"
+      ]
+    },
+    {
+      "context": "Kestrel",
+      "paraphrase": "She admires Kestrel's unusual weapon and wants to learn her fighting style.",
+      "sourceRefs": [
+        "narrative.Hadiya.dialogue"
+      ]
+    }
+  ]
+}

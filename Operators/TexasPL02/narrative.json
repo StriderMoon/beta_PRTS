@@ -1,0 +1,56 @@
+{
+  "operator": "Texas",
+  "story": [
+    {
+      "title": "The last of the Texas family",
+      "summary": "Cellinia Texas grew up between Columbia and Siracusa, learning the customs of the Texas family and becoming acquainted with Lappland. After the family was destroyed in a power struggle, Texas rejected the life mapped out for her and escaped Siracusa.",
+      "sourceRefs": [
+        "narrative.Texas.story"
+      ]
+    },
+    {
+      "title": "A new life with Penguin Logistics",
+      "summary": "Texas eventually traveled east and built a quieter life in Lungmen, helping Emperor establish Penguin Logistics. She works as a courier and combat specialist, forming close bonds with Exusiai, Sora, and Croissant while believing that her past may eventually catch up with her.",
+      "sourceRefs": [
+        "narrative.Texas.story"
+      ]
+    },
+    {
+      "title": "Returning to Siracusa",
+      "summary": "When Texas returns to Siracusa, the old obligations and rivalries surrounding her family resurface. She confronts the legacy she had tried to leave behind and gradually reaches a more stable understanding with Lappland.",
+      "sourceRefs": [
+        "narrative.Texas.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A quiet courier",
+      "paraphrase": "Texas prefers concise conversations and treats deliveries, driving, and protecting her coworkers as straightforward responsibilities.",
+      "sourceRefs": [
+        "narrative.Texas.dialogue"
+      ]
+    },
+    {
+      "context": "Penguin Logistics",
+      "paraphrase": "She is comfortable with her loud, unpredictable colleagues and has found a routine she likes, even if she rarely says so directly.",
+      "sourceRefs": [
+        "narrative.Texas.dialogue"
+      ]
+    },
+    {
+      "context": "The past and the future",
+      "paraphrase": "Texas expects that her history will eventually return to affect her present. She does not dwell on it, but she accepts that she may have to face it.",
+      "sourceRefs": [
+        "narrative.Texas.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and protection",
+      "paraphrase": "She offers to protect the Doctor and appreciates being trusted with important work, though her reserved manner makes affection difficult to read.",
+      "sourceRefs": [
+        "narrative.Texas.dialogue"
+      ]
+    }
+  ]
+}

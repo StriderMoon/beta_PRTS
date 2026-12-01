@@ -1,0 +1,35 @@
+{
+  "operator": "Logos",
+  "story": [
+    {
+      "title": "Aefanyl",
+      "summary": "Logos is a rare male Banshee and successor to the Elegiac Court who casts oral-type Originium Arts.",
+      "sourceRefs": [
+        "narrative.Logos.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island Elite Op",
+      "summary": "Logos rejects the old bone-whistle tradition and uses his Arts to protect Amiya and oppose the Sanguinarch.",
+      "sourceRefs": [
+        "narrative.Logos.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Dispelling curses",
+      "paraphrase": "Logos removes encrypted curses from the Doctor's files and warns that one cannot be cleared.",
+      "sourceRefs": [
+        "narrative.Logos.dialogue"
+      ]
+    },
+    {
+      "context": "Incantation weaving",
+      "paraphrase": "He compares incantation puzzles with Mechanist's engineering and seeks faster solutions.",
+      "sourceRefs": [
+        "narrative.Logos.dialogue"
+      ]
+    }
+  ]
+}

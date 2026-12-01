@@ -1,0 +1,70 @@
+{
+  "operator": "Meteorite",
+  "story": [
+    {
+      "title": "Kazdel, mercenary service, and Rhodes Island",
+      "summary": "Orphaned during Kazdel's conflicts, Meteorite was raised and trained by a Sarkaz mercenary group. A teacher helped her learn to read and offered a different way to endure life on the battlefield. She later fought in campaigns involving the Sarkaz, joined Rhodes Island while seeking a place to serve, and remains focused on her people's future.",
+      "sourceRefs": [
+        "narrative.Meteorite.story"
+      ]
+    },
+    {
+      "title": "Firewatch and the old group",
+      "summary": "Meteorite knew Firewatch through their earlier mercenary ties but avoids telling their shared history on Firewatch's behalf. Her records describe a conflict between her own duty to the Sarkaz and her appreciation for Rhodes Island, while Amiya believes she will continue to stay and help.",
+      "sourceRefs": [
+        "narrative.Meteorite.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "On a mission with Surtr to investigate a collapsed mine, Meteorite offers patience and understanding to a companion struggling with her past and sense of home. She helps locate Surtr after an underground blast and supports the investigation before they return to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Meteorite.story"
+      ]
+    },
+    {
+      "title": "Specter: Merry Christmas!",
+      "summary": "Meteorite reassures Suzuran about Specter's place among the operators and explains that Specter's dangerous work and unusual condition are kept private. The conversation leads Suzuran to ask to hear more of Meteorite's experiences in the future.",
+      "sourceRefs": [
+        "narrative.Meteorite.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sarkaz history and mercenary service",
+      "paraphrase": "Meteorite is candid about the uncertainty of mercenary life and the risks facing Sarkaz people. She treats her work at Rhodes Island as a way to protect them, even though she is not sure their goals will always align.",
+      "sourceRefs": [
+        "narrative.Meteorite.dialogue"
+      ]
+    },
+    {
+      "context": "Firewatch and their shared past",
+      "paraphrase": "She reflects on Firewatch's unresolved grief and makes clear that the details of their old group are Firewatch's to share. Meteorite denies being responsible for the attack on Firewatch's home and expects their separate duties to keep them apart.",
+      "sourceRefs": [
+        "narrative.Meteorite.dialogue"
+      ]
+    },
+    {
+      "context": "Operations and leadership",
+      "paraphrase": "She gives clear field reports, maintains watch over the team, and takes responsibility for protecting others. Her calm operational manner contrasts with her reluctance to take on a command role.",
+      "sourceRefs": [
+        "narrative.Meteorite.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and belonging",
+      "paraphrase": "Meteorite appreciates the chance to work steadily at Rhodes Island and promises to look out for the Doctor. Amiya's willingness to help the Sarkaz makes her reconsider whether she can find a lasting place there.",
+      "sourceRefs": [
+        "narrative.Meteorite.dialogue"
+      ]
+    },
+    {
+      "context": "Children and celebrations",
+      "paraphrase": "She asks the Doctor to pass gifts to the younger operators and marks the Doctor's birthday with a personal promise of protection, showing a gentler side beneath her guarded demeanor.",
+      "sourceRefs": [
+        "narrative.Meteorite.dialogue"
+      ]
+    }
+  ]
+}

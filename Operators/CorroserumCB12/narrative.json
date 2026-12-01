@@ -1,0 +1,42 @@
+{
+  "operator": "Corroserum",
+  "story": [
+    {
+      "title": "Raythean's Warbreaker division",
+      "summary": "Corroserum is a Phidian associate researcher in Raythean's Warbreaker skunkworks group. He appears lazy but becomes focused when a project needs his technical judgment.",
+      "sourceRefs": [
+        "narrative.Corroserum.story"
+      ]
+    },
+    {
+      "title": "Corrosive Arts technology",
+      "summary": "Under an agreement with Rhodes Island, Corroserum develops biological and chemical protection systems while using his nebulizer weapon in combat.",
+      "sourceRefs": [
+        "narrative.Corroserum.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A relaxed researcher",
+      "paraphrase": "Corroserum compares Rhodes Island's atmosphere to more dour corporate laboratories and finds the landship unexpectedly calm.",
+      "sourceRefs": [
+        "narrative.Corroserum.dialogue"
+      ]
+    },
+    {
+      "context": "Boredom at Raythean",
+      "paraphrase": "He disliked projects that only met quotas without allowing his team to add inspiration or improve the work.",
+      "sourceRefs": [
+        "narrative.Corroserum.dialogue"
+      ]
+    },
+    {
+      "context": "Direct communication",
+      "paraphrase": "Corroserum prefers efficient speech and asks the Doctor to tolerate his blunt manner.",
+      "sourceRefs": [
+        "narrative.Corroserum.dialogue"
+      ]
+    }
+  ]
+}

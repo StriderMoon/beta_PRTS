@@ -1,0 +1,56 @@
+{
+  "operator": "Leonhardt",
+  "story": [
+    {
+      "title": "A Catastrophe Messenger and cavern explorer",
+      "summary": "Wright, known as Leonhardt, worked as a consultant for Rim Billiton's Eureka Autonomous Prefecture and explored caverns to study Originium deposits left by Catastrophes. He later joined Rhodes Island as a Catastrophe Messenger and uses his Arts both in combat and to keep his clothes clean.",
+      "sourceRefs": [
+        "narrative.Leonhardt.story"
+      ]
+    },
+    {
+      "title": "Provence: Coworkers",
+      "summary": "Soon after arriving at Rhodes Island, Leonhardt joins Provence in checking on Tsukinogi. When they detect signs of an approaching Catastrophe, he investigates the weather, confirms the danger, and rushes to alert Amiya.",
+      "sourceRefs": [
+        "narrative.Leonhardt.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "Leonhardt, Ayerscarpe, and Greyy respond to a distress signal in a Catastrophe warning area in Rim Billiton. Their rescue mission unfolds under a tight deadline as they work to reach people before the disaster arrives.",
+      "sourceRefs": [
+        "narrative.Leonhardt.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Conversation and company",
+      "paraphrase": "Leonhardt is sociable and offers the Doctor a chat, especially when work has become dull.",
+      "sourceRefs": [
+        "narrative.Leonhardt.dialogue"
+      ]
+    },
+    {
+      "context": "Rim Billiton's history",
+      "paraphrase": "He remembers Savage's accomplishments during the establishment of the autonomous county and its cooperation with Rim Billiton.",
+      "sourceRefs": [
+        "narrative.Leonhardt.dialogue"
+      ]
+    },
+    {
+      "context": "Cautus stereotypes",
+      "paraphrase": "Leonhardt objects to stereotypes about Cautus people and wants others to judge individuals by their own actions.",
+      "sourceRefs": [
+        "narrative.Leonhardt.dialogue"
+      ]
+    },
+    {
+      "context": "Style and exploration",
+      "paraphrase": "He cares about his appearance and takes pride in his Catastrophe Messenger experience and explorations.",
+      "sourceRefs": [
+        "narrative.Leonhardt.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_393_toledo",
+    "fileNo": "II13",
+    "codeName": "De Toledo",
+    "realName": null,
+    "DateofBirth": "March 1st",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Hexer",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "158 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Yet Another Wave",
+        "date": "2026-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1555,
+    "ATK": 435,
+    "DEF": 110,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Noble Lineage"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Noble Lineage",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Applies 8% Fragile effect to blocked enemies within attack range.",
+            "Applies 10% (+2%) Fragile effect to blocked enemies within attack range."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Applies 16% Fragile effect to blocked enemies within attack range.",
+            "Applies 18% (+2%) Fragile effect to blocked enemies within attack range."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tall-Tale Teller",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "26,55",
+          "duration": "27",
+          "effect": "ATK +75%, blocked enemies within range will be inflicted with 19% Enfeeble|nolink=true effect"
+        },
+        {
+          "level": "M3",
+          "sp": "35,55",
+          "duration": "30",
+          "effect": "ATK +100%, blocked enemies within range will be inflicted with 25% Enfeeble|nolink=true effect"
+        }
+      ]
+    },
+    {
+      "name": "Bravado",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,40",
+          "duration": "20",
+          "effect": "Talent effect increased by 1.7x. Summons a Conqueror Legend at a melee tile within range to block enemies; when it appears, Frighten|nolink=true nearby enemies for 4 seconds."
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "Talent effect increased by 2x. Summons a Conqueror Legend at a melee tile within range to block enemies; when it appears, Frighten|nolink=true nearby enemies for 7 seconds."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Win Over the Audience",
+      "condition": "Base",
+      "effect": "Reception Room: recruitment efficiency modifier +20%.",
+      "buffId": "hire_spd_cost[113]"
+    },
+    {
+      "name": "Rally the Crowd",
+      "condition": "Elite 2",
+      "effect": "Reception Room: recruitment efficiency modifier +30%.",
+      "buffId": "hire_spd_cost[122]"
+    }
+  ]
+}

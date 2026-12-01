@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4224_turdus",
+    "fileNo": "US39",
+    "codeName": "Ukusik",
+    "realName": null,
+    "DateofBirth": "June 1st",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Chain",
+    "Trait": "Restores HP of allies, bouncing between 3 allies. Healing reduced by 25% per bounce.",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "147 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "People, A People",
+        "date": "2026-09-16"
+      },
+      "China": {
+        "event": "People, A People",
+        "date": "2026-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1650,
+    "ATK": 440,
+    "DEF": 175,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 180,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Illness, the Best Teacher"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Illness, the Best Teacher",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When receiving her own bouncing heal, Ukusik's healing amount increases to 110%, and she performs an additional unweakened healing bounce",
+            "When receiving her own bouncing heal, Ukusik's healing amount increases to 115% (+5%), and she performs an additional unweakened healing bounce"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When receiving her own bouncing heal, Ukusik's healing amount increases to 120%, and she performs an additional unweakened healing bounce",
+            "When receiving her own bouncing heal, Ukusik's healing amount increases to 125% (+5%), and she performs an additional unweakened healing bounce"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "The Tong Song",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "25",
+          "effect": "ASPD +55, bounces per heal +1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "25",
+          "effect": "ASPD +80, bounces per heal +1"
+        }
+      ]
+    },
+    {
+      "name": "\"Peekaboo!\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,39",
+          "effect": "Loses 15% current HP, then immediately performs a heal, granting additional healing amount of 26% of Ukusik's ATK per second and Camouflage|nolink=1 for 12s to all healed targets"
+        },
+        {
+          "level": "M3",
+          "sp": "30,35",
+          "effect": "Loses 15% current HP, then immediately performs a heal, granting additional healing amount of 35% of Ukusik's ATK per second and Camouflage|nolink=1 for 12s to all healed targets"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "“Extra! Extra!”",
+      "condition": "Base",
+      "effect": "Reception Room: recruitment efficiency modifier +30%; +5%.",
+      "buffId": "hire_spd&clue[120]"
+    },
+    {
+      "name": "Streetwise Rules",
+      "condition": "Elite 2",
+      "effect": "Reception Room: recruitment efficiency modifier +35%; +5%.",
+      "buffId": "hire_spd&clue[121]"
+    }
+  ]
+}

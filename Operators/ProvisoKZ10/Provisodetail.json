@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4032_provs",
+    "fileNo": "KZ10",
+    "codeName": "Proviso",
+    "realName": null,
+    "DateofBirth": "October 30th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Debuff",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "An Obscure Wanderer",
+        "date": "2023-03-31"
+      },
+      "China": {
+        "event": "An Obscure Wanderer",
+        "date": "2022-09-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1298,
+    "ATK": 513,
+    "DEF": 102,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Kazimierz Legal Expertise"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Kazimierz Legal Expertise",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6; the same buff is given to a random [Kazimierz] Operator when deployed",
+            "ASPD +8 (+2); the same buff is given to a random [Kazimierz] Operator when deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +10; the same buff is given to a random [Kazimierz] Operator when deployed",
+            "ASPD +12 (+2); the same buff is given to a random [Kazimierz] Operator when deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Dispute Litigation",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack deals 270% ATK as Arts damage and slightly increases the Trait's Slow|nolink=true duration Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack deals 300% ATK as Arts damage and slightly increases the Trait's Slow|nolink=true duration Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Prevailing Argument",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "6–10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "7",
+          "effect": "Deals 280% ATK as Arts damage to all units within range, causing them to become Slow|Slowed|nolink=true and silenced for 7 seconds, then reduce own attack interval even further"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "10",
+          "effect": "Deals 350% ATK as Arts damage to all units within range, causing them to become Slow|Slowed|nolink=true and silenced for 10 seconds, then reduce own attack interval significantly"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Contract Law",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, if the amount of Pure Gold traded is less than 4, it will be considered a Defaulted trade",
+      "buffId": "trade_ord_law[000]"
+    },
+    {
+      "name": "Damages for Breach α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, if a Pure Gold trade is a Defaulted trade, Pure Gold traded +1",
+      "buffId": "trade_ord_against[000]"
+    }
+  ]
+}

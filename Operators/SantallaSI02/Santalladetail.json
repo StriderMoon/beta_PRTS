@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_341_sntlla",
+    "fileNo": "SI02",
+    "codeName": "Santalla",
+    "realName": null,
+    "DateofBirth": "March 19th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "170 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Black Forest Wills A Dream",
+        "date": "2024-02-27"
+      },
+      "China": {
+        "event": "The Black Forest Wills A Dream",
+        "date": "2023-07-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1640,
+    "ATK": 770,
+    "DEF": 123,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Born of the Biting Cold"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Born of the Biting Cold",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After being deployed for 20 seconds, this unit gains ATK +10% and Status Resistance",
+            "After being deployed for 20 seconds, this unit gains ATK +13% (+3%) and Status Resistance|nolink=true"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After being deployed for 20 seconds, this unit gains ATK +15% and Status Resistance|nolink=true",
+            "After being deployed for 20 seconds, this unit gains ATK +18% (+3%) and Status Resistance|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "\"Witch's Tears\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,44",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -2.4 s; Attack cold 1; ATK damage scale 75%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -2.4 s; Attack cold 1; ATK damage scale 90%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Born of the Biting Cold",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place); if the target is a Sami Operator, further increases Morale restored by +0.45",
+      "buffId": "dorm_rec_single_power[000]"
+    },
+    {
+      "name": "Snowpriest Candidate",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +10% for each Sami Operator in the Base (excluding Assistants and Activity Room users, caps at 3 Operators)",
+      "buffId": "train_spd_power[000]"
+    }
+  ]
+}

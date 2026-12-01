@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "InternalName": "char_1049_catap2",
+    "fileNo": "MH06",
+    "codeName": "Zinogre S Catapult",
+    "realName": "Arleta",
+    "DateofBirth": "August 8th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Mercenary",
+    "Trait": "Can spend DP to strengthen combat abilities",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "163 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [
+      "Reserve Team A6"
+    ],
+    "faction": [
+      "Op Reserve A6",
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_282_catap",
+    "release": {
+      "global": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-11-16"
+      },
+      "China": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3010,
+    "ATK": 544,
+    "DEF": 377,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 2,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Axe Mode Morph"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Axe Mode Morph",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Extend duration ratio each 0.2; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5",
+            "Effect values: Extend duration ratio each 0.3; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Extend duration ratio each 0.3; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5",
+            "Effect values: Extend duration ratio each 0.4; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Extend duration ratio each 0.4; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5",
+            "Effect values: Extend duration ratio each 0.5; Catap2 s[atk equip].atk 0; S2 damage resistance 0.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Condensed Spinning Slash",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,2",
+          "duration": "4",
+          "effect": "Effect values: Attack atk magic 26%; Attack interval change 1 s; DP gained 20; Atk magic 0.26"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "duration": "4",
+          "effect": "Effect values: Attack atk magic 35%; Attack interval change 1 s; DP gained 20; Atk magic 0.35"
+        }
+      ]
+    },
+    {
+      "name": "Super Amped Element Discharge",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,2",
+          "duration": "4",
+          "effect": "Effect values: ATK +85%; DEF +85%; DP gained 5; Attack extra physic atk scale 280%; Attack extra magic atk scale 110%; Retrigger cost 10; Attack atk 0.85; Attack def 0.85"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "duration": "4",
+          "effect": "Effect values: ATK +100%; DEF +100%; DP gained 5; Attack extra physic atk scale 350%; Attack extra magic atk scale 150%; Retrigger cost 10; Attack atk 1; Attack def 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "On a Whim α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard and Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf3[000]"
+    },
+    {
+      "name": "On a Whim β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard and Sniper Operators' Specialization training speed +50%, Morale consumed per hour +1",
+      "buffId": "train_spd_doubleProf3[100]"
+    }
+  ]
+}

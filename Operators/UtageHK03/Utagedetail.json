@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_337_utage",
+    "fileNo": "HK03",
+    "codeName": "Utage",
+    "realName": null,
+    "DateofBirth": "April 4th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Soloblade",
+    "Trait": null,
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "161 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-09-10"
+      },
+      "China": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-03-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3444,
+    "ATK": 693,
+    "DEF": 312,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Serious Mode",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Gains up to +50 ASPD Tenacity (reaches maximum bonus when losing 50% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains up to +75 ASPD Tenacity|nolink=true (reaches maximum bonus when losing 60% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains up to +100 ASPD Tenacity|nolink=true (reaches maximum bonus when losing 70% Max HP)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Space Out",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,15",
+          "duration": "8",
+          "effect": "Stops attacking, Block becomes 0, DEF +160%, and restores HP by 8% of Max HP every second"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "duration": "8",
+          "effect": "Stops attacking, Block becomes 0, DEF +200%, and restores HP by 10% of Max HP every second"
+        }
+      ]
+    },
+    {
+      "name": "Descending Strike - Earth Splitter",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "After deployment, immediately loses 50% current HP. For 15 seconds after deployment, ATK +80% and attacks deal Arts damage"
+        },
+        {
+          "level": "M3",
+          "effect": "After deployment, immediately loses 50% current HP. For 16 seconds after deployment, ATK +110% and attacks deal Arts damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Psychology",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +40%",
+      "buffId": "hire_spd[020]"
+    },
+    {
+      "name": "Clue Search β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[020]"
+    }
+  ]
+}

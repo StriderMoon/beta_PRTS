@@ -1,0 +1,35 @@
+{
+  "operator": "Irene",
+  "story": [
+    {
+      "title": "An Iberian inquisitor",
+      "summary": "Irene was rescued by Dario and raised to be an Iberian Inquisitor. She pursued the Seaborn with absolute faith in Dario's example.",
+      "sourceRefs": [
+        "narrative.Irene.story"
+      ]
+    },
+    {
+      "title": "Stultifera Navis",
+      "summary": "Irene witnesses Dario's sacrifice during the hunt for the Stultifera Navis. Working with Aegirs and Abyssal Hunters forces her to reconsider her suspicion of Islanders.",
+      "sourceRefs": [
+        "narrative.Irene.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Iberia and the sea",
+      "paraphrase": "Irene says her tasks should concern Iberia or the sea and offers to help the Doctor with ordinary work.",
+      "sourceRefs": [
+        "narrative.Irene.dialogue"
+      ]
+    },
+    {
+      "context": "Her handcannon",
+      "paraphrase": "She believes an inquisitor's weapon requires indomitable will rather than ordinary aim.",
+      "sourceRefs": [
+        "narrative.Irene.dialogue"
+      ]
+    }
+  ]
+}

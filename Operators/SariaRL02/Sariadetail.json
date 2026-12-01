@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_202_demkni",
+    "fileNo": "RL02",
+    "codeName": "Saria",
+    "realName": null,
+    "DateofBirth": "April 23rd",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Vouivre",
+    "Height": "174 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3150,
+    "ATK": 485,
+    "DEF": 595,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Rhine Charged Suit"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Rhine Charged Suit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "For every 20 seconds Saria is deployed, ATK +2% and DEF +2%, stacking up to 5 times",
+            "For every 20 seconds Saria is deployed, ATK +3% (+1%) and DEF +3% (+1%), stacking up to 5 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "For every 20 seconds Saria is deployed, ATK +5% and DEF +4%, stacking up to 5 times",
+            "For every 20 seconds Saria is deployed, ATK +6% (+1%) and DEF +5% (+1%), stacking up to 5 times"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Refreshment",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Saria restores an ally's HP, she also restores 1 extra Skill Point to them"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "First Aid",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Restores the HP of a nearby ally with less than 50% HP by 150% of Saria's ATK in the next attack Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Restores the HP of a nearby ally with less than 50% HP by 180% of Saria's ATK in the next attack Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Medicine Dispensing",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Restores the HP of all allies within a certain range by 110% of Saria's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Restores the HP of all allies within a certain range by 140% of Saria's ATK"
+        }
+      ]
+    },
+    {
+      "name": "Calcification",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "55,80",
+          "duration": "22",
+          "effect": "Restores the HP of all nearby allies per second by 20% of Saria's ATK The Arts damage taken by nearby enemies +40% and their Movement Speed -60%"
+        },
+        {
+          "level": "M3",
+          "sp": "70,80",
+          "duration": "30",
+          "effect": "Restores the HP of all nearby allies per second by 35% of Saria's ATK The Arts damage taken by nearby enemies +55% and their Movement Speed -60%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Watchman",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Rhine Lab (rate is influenced by length of worktime)",
+      "buffId": "meet_spd&team[010]"
+    }
+  ]
+}

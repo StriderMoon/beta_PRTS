@@ -1,0 +1,56 @@
+{
+  "operator": "Eunectes",
+  "story": [
+    {
+      "title": "Zumama and the Great Chief",
+      "summary": "Zumama is the technomaniac chieftain of a tribe in Acahualla who wants to modernize her home. She builds a giant robot with the High Priest and challenges her childhood friend Gavial for the title of Great Chief. When the machine runs out of control and threatens the village, the two rivals must work together.",
+      "sourceRefs": [
+        "narrative.Eunectes.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "After Gavial returns to Rhodes Island, Zumama joins the organization, partly out of fascination with its robots and engineering. She brings her mechanical ingenuity and desire to build to the landship.",
+      "sourceRefs": [
+        "narrative.Eunectes.story"
+      ]
+    },
+    {
+      "title": "Ideal City",
+      "summary": "Zumama's engineering interests continue to bring her into contact with Rhodes Island's technology and the people who share her enthusiasm for machines.",
+      "sourceRefs": [
+        "narrative.Eunectes.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A different way of life",
+      "paraphrase": "Eunectes is surprised that Rhodes Island has rules against sleeping wherever one happens to get tired, since that is normal in her tribe.",
+      "sourceRefs": [
+        "narrative.Eunectes.dialogue"
+      ]
+    },
+    {
+      "context": "Lancet-2",
+      "paraphrase": "She is fascinated by Lancet-2 and questions why she cannot share a room with the robot.",
+      "sourceRefs": [
+        "narrative.Eunectes.dialogue"
+      ]
+    },
+    {
+      "context": "Building and engineering",
+      "paraphrase": "Eunectes is eager to work with machines and create new devices, approaching engineering with more enthusiasm than concern for conventional procedure.",
+      "sourceRefs": [
+        "narrative.Eunectes.dialogue"
+      ]
+    },
+    {
+      "context": "An energetic chieftain",
+      "paraphrase": "She is direct and confident, but readily asks the Doctor for help when she encounters unfamiliar rules or technology.",
+      "sourceRefs": [
+        "narrative.Eunectes.dialogue"
+      ]
+    }
+  ]
+}

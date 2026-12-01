@@ -1,0 +1,35 @@
+{
+  "operator": "Pedro",
+  "story": [
+    {
+      "title": "An Ageless Perro",
+      "summary": "Pedro is an ancient Perro or Ageless intelligence officer of the True Bolívarians.",
+      "sourceRefs": [
+        "narrative.Pedro.story"
+      ]
+    },
+    {
+      "title": "Bolívar Diagnosed",
+      "summary": "Pedro assists in operations across Bolívar and warns against harming innocents.",
+      "sourceRefs": [
+        "narrative.Pedro.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Orders",
+      "paraphrase": "Pedro offers to handle any task that is within his ability and asks not to be ordered to kill innocents.",
+      "sourceRefs": [
+        "narrative.Pedro.dialogue"
+      ]
+    },
+    {
+      "context": "Rank and titles",
+      "paraphrase": "He explains that his former comrades used many ranks and only uses honorifics if the Doctor wants them.",
+      "sourceRefs": [
+        "narrative.Pedro.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "operator": "Castle-3",
+  "story": [
+    {
+      "title": "Operator file",
+      "summary": "Castle-3 is a custom six-wheeled operations platform built by Closure. Rhodes Island staff treat the robot as a dependable mascot and combat unit; its records note that it readily accepts Closure's modifications and is pleased by her attention.",
+      "sourceRefs": [
+        "narrative.Castle-3.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant and combat-system messages",
+      "paraphrase": "Castle-3 speaks in a formal, machine-like manner, promoting its durability and battlefield functions while warning against rough handling. It presents itself as a loyal support unit ready to follow the Doctor's orders.",
+      "sourceRefs": [
+        "narrative.Castle-3.dialogue"
+      ]
+    }
+  ]
+}

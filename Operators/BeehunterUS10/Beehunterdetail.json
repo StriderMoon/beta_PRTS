@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_137_brownb",
+    "fileNo": "US10",
+    "codeName": "Beehunter",
+    "realName": "Shura Olev",
+    "DateofBirth": "October 2nd",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "163 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2020-02-05"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure",
+        "date": "2019-05-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2435,
+    "ATK": 513,
+    "DEF": 312,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +180"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Boxer's Concentration"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Boxer's Concentration",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Each consecutive attack on the same target increases ATK by 3%, stacking up to 5 times. Stacks will be lost upon switching targets.",
+            "Each consecutive attack on the same target increases ATK by 4% (+1%), stacking up to 5 times. Stacks will be lost upon switching targets."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Each consecutive attack on the same target increases ATK by 5%, stacking up to 5 times. Stacks will be lost upon switching targets.",
+            "Each consecutive attack on the same target increases ATK by 6% (+1%), stacking up to 5 times. Stacks will be lost upon switching targets."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flexibility",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "40% chance to dodge Physical attacks"
+        },
+        {
+          "level": "M3",
+          "effect": "60% chance to dodge Physical attacks"
+        }
+      ]
+    },
+    {
+      "name": "Soaring Fists",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "10",
+          "effect": "Moderate Attack Interval reduction"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "10",
+          "effect": "Significant Attack Interval reduction"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[020]"
+    },
+    {
+      "name": "Training Record",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process Chips, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[300]"
+    }
+  ]
+}

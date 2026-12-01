@@ -1,0 +1,70 @@
+{
+  "operator": "Mousse",
+  "story": [
+    {
+      "title": "Family, baking, and the kitties",
+      "summary": "Mousse grew up in an affluent Londinium family but chose baking over the paths her accomplished siblings followed. After Oripathy changed her hands, she was isolated in a garden where the creatures she calls kitties became her only companions; her family eventually arranged treatment at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Mousse.story"
+      ]
+    },
+    {
+      "title": "Mousse: Sweetheart",
+      "summary": "When Mousse's mother visits, a series of mishaps leaves Mousse convinced she has disappointed her. With help from friends, baking and sharing a meal give mother and daughter a chance to speak honestly; her mother reassures her that she is proud of the life Mousse has built at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Mousse.story"
+      ]
+    },
+    {
+      "title": "Stories from the Sky",
+      "summary": "During a late-night gathering, Mousse shares a Victorian fairy tale with an unfair ending and listens as the others trade stories from their own cultures. The evening shows her quiet interest in stories and the friendships she has found among the operators.",
+      "sourceRefs": [
+        "narrative.Mousse.story"
+      ]
+    },
+    {
+      "title": "Zima: Burning on a Winter Night",
+      "summary": "Mousse accompanies Zima's team on a mission to recover lost medicine. She follows Zima's lead through a bandit encounter, identifies the missing shipment, and helps evacuate villagers when a fire breaks out.",
+      "sourceRefs": [
+        "narrative.Mousse.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The kitties and daily life",
+      "paraphrase": "Mousse is delighted to find her animal companions around the ship and often asks the Doctor for help when they need care. Their presence gives her comfort, though she worries about the mess they can make.",
+      "sourceRefs": [
+        "narrative.Mousse.dialogue"
+      ]
+    },
+    {
+      "context": "Oripathy and her gloves",
+      "paraphrase": "She is self-conscious about her altered hands and prefers to keep them covered, but feels happier when her symptoms ease enough for her to handle the kitties.",
+      "sourceRefs": [
+        "narrative.Mousse.dialogue"
+      ]
+    },
+    {
+      "context": "Baking and Sora",
+      "paraphrase": "Mousse talks about cakes, pastries, and tea, and is excited to meet her favorite singer Sora. She gradually becomes more willing to share what she makes with others.",
+      "sourceRefs": [
+        "narrative.Mousse.dialogue"
+      ]
+    },
+    {
+      "context": "Confidence and found family",
+      "paraphrase": "She remains shy and fears being a burden in combat, yet works to contribute and thanks the Doctor for their support. Her conversations show that Rhodes Island has become a family where she can feel less unusual.",
+      "sourceRefs": [
+        "narrative.Mousse.dialogue"
+      ]
+    },
+    {
+      "context": "Operations and celebrations",
+      "paraphrase": "Though anxious before battle, Mousse persists and tries to protect the team. She shares homemade pastries and a carefully made gift on special occasions.",
+      "sourceRefs": [
+        "narrative.Mousse.dialogue"
+      ]
+    }
+  ]
+}

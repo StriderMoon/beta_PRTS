@@ -1,0 +1,28 @@
+{
+  "operator": "Doc",
+  "story": [
+    {
+      "title": "Gustave Kateb",
+      "summary": "Doc is a French Team Rainbow medic who joins Rhodes Island and uses a stim pistol for rapid field treatment.",
+      "sourceRefs": [
+        "narrative.Doc.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Keeping the Doctor safe",
+      "paraphrase": "Doc says his job is to keep the Doctor alive and considers it a point of pride.",
+      "sourceRefs": [
+        "narrative.Doc.dialogue"
+      ]
+    },
+    {
+      "context": "Life and death",
+      "paraphrase": "He says experience with death teaches people to appreciate life.",
+      "sourceRefs": [
+        "narrative.Doc.dialogue"
+      ]
+    }
+  ]
+}

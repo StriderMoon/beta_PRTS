@@ -1,0 +1,56 @@
+{
+  "operator": "Mountain",
+  "story": [
+    {
+      "title": "Anthony Simon and the Mansfield conspiracy",
+      "summary": "Anthony Simon, heir to Simon Co., was framed for a crime and sent to Mansfield State Prison as part of a scheme to keep him out of a rival company's reach. He built influence inside the prison over six years. With Silence's help, Kafka infiltrated the facility and freed him, and he later joined Rhodes Island under the codename Mountain.",
+      "sourceRefs": [
+        "narrative.Mountain.story"
+      ]
+    },
+    {
+      "title": "A survivor and fighter",
+      "summary": "Mountain is a hardened but perceptive fighter who uses his strength and judgment to protect others. After escaping prison, he takes refuge at Rhodes Island while considering how to restore the Simon family's reputation.",
+      "sourceRefs": [
+        "narrative.Mountain.story"
+      ]
+    },
+    {
+      "title": "Mountain: Sinner's Path",
+      "summary": "Mountain continues to reflect on the difference between strength and control, relying on discipline and direct action rather than the influence his family's position once afforded him.",
+      "sourceRefs": [
+        "narrative.Mountain.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Protecting the Doctor",
+      "paraphrase": "Mountain reassures the Doctor that he will keep them safe while they work.",
+      "sourceRefs": [
+        "narrative.Mountain.dialogue"
+      ]
+    },
+    {
+      "context": "Respect for Waai Fu",
+      "paraphrase": "He recognizes Waai Fu's serious martial-arts training and looks forward to sparring with her when she is ready.",
+      "sourceRefs": [
+        "narrative.Mountain.dialogue"
+      ]
+    },
+    {
+      "context": "A cellar and good drink",
+      "paraphrase": "Mountain argues that Rhodes Island needs a cellar, believing good alcohol should be savored and can sometimes dull pain.",
+      "sourceRefs": [
+        "narrative.Mountain.dialogue"
+      ]
+    },
+    {
+      "context": "Composure and honor",
+      "paraphrase": "He speaks with calm confidence and values self-control, loyalty, and keeping his word.",
+      "sourceRefs": [
+        "narrative.Mountain.dialogue"
+      ]
+    }
+  ]
+}

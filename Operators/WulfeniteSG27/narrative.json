@@ -1,0 +1,35 @@
+{
+  "operator": "Wulfenite",
+  "story": [
+    {
+      "title": "Muriel",
+      "summary": "Wulfenite is Muriel, a Phidia content creator and geological explorer who contracted Oripathy.",
+      "sourceRefs": [
+        "narrative.Wulfenite.story"
+      ]
+    },
+    {
+      "title": "The Final Adventure",
+      "summary": "Muriel follows BM into a rare ore expedition and regains purpose after sharing it with a fellow infected traveler.",
+      "sourceRefs": [
+        "narrative.Wulfenite.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Ore quiz",
+      "paraphrase": "Wulfenite quizzes the Doctor on mineral names and rewards correct answers with samples.",
+      "sourceRefs": [
+        "narrative.Wulfenite.dialogue"
+      ]
+    },
+    {
+      "context": "Ore beauty",
+      "paraphrase": "She prefers the irregular beauty of ore to the defined beauty of gemstones.",
+      "sourceRefs": [
+        "narrative.Wulfenite.dialogue"
+      ]
+    }
+  ]
+}

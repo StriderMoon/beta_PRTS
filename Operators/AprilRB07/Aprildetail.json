@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_365_aprl",
+    "fileNo": "RB07",
+    "codeName": "April",
+    "realName": null,
+    "DateofBirth": "January 27th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "157 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals are present on the body's surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Rewinding Breeze",
+        "date": "2021-03-25"
+      },
+      "China": {
+        "event": "Rewinding Breeze",
+        "date": "2020-09-23"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1280,
+    "ATK": 528,
+    "DEF": 160,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Experienced Hunter",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Redeployment Time -15 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Redeployment Time -20 seconds, DP Cost -1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Precise Shooting",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Flexible Camouflage",
+      "activation": "passive",
+      "spType": null,
+      "duration": "18–26",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "20",
+          "effect": "After deployment, ATK +70% and gain Camouflage|nolink=true"
+        },
+        {
+          "level": "M3",
+          "duration": "26",
+          "effect": "After deployment, ATK +100% and gain Camouflage|nolink=true"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Management α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +10% and the order limit +2",
+      "buffId": "trade_ord_spd&limit[000]"
+    },
+    {
+      "name": "Inspiration",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[000]"
+    }
+  ]
+}

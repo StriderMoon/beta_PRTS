@@ -1,0 +1,56 @@
+{
+  "operator": "Pinecone",
+  "story": [
+    {
+      "title": "Mina, a Columbian construction worker",
+      "summary": "Mina worked construction in Columbia before becoming involved in Kafka's plan to free Anthony Simon from Mansfield State Prison. She provided an escape route for Kafka, Anthony, and Robin. Afterward she followed Anthony to Rhodes Island and became a construction specialist and field operator under the codename Pinecone.",
+      "sourceRefs": [
+        "narrative.Pinecone.story"
+      ]
+    },
+    {
+      "title": "Pinecone: Yours Sincerely",
+      "summary": "Kafka returns to Rhodes Island with a letter from Pinecone's father, who has found a new job and encourages his daughter to work hard and rest well. Pinecone continues her duties, repairing the greenhouse floor and helping develop a skatepark project for the training grounds.",
+      "sourceRefs": [
+        "narrative.Pinecone.story"
+      ]
+    },
+    {
+      "title": "A construction specialist",
+      "summary": "Pinecone brings experience from a demanding construction job to Rhodes Island and earns trust by carefully checking her work and taking responsibility for repairs.",
+      "sourceRefs": [
+        "narrative.Pinecone.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A brief daydream",
+      "paraphrase": "Pinecone insists that she was not napping, though she admits to having spaced out for a moment.",
+      "sourceRefs": [
+        "narrative.Pinecone.dialogue"
+      ]
+    },
+    {
+      "context": "Rain and home",
+      "paraphrase": "Rain reminds her of construction delays and her father coming home late, but she also finds comfort in staying indoors after the weather clears.",
+      "sourceRefs": [
+        "narrative.Pinecone.dialogue"
+      ]
+    },
+    {
+      "context": "Hard work in Columbia",
+      "paraphrase": "She remembers the exhausting schedule of her former construction job and appreciates having a more supportive workplace.",
+      "sourceRefs": [
+        "narrative.Pinecone.dialogue"
+      ]
+    },
+    {
+      "context": "Careful workmanship",
+      "paraphrase": "Pinecone is conscientious about doing construction and repair work properly, even when she is still building confidence in her new role.",
+      "sourceRefs": [
+        "narrative.Pinecone.dialogue"
+      ]
+    }
+  ]
+}

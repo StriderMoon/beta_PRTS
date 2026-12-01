@@ -1,0 +1,28 @@
+{
+  "operator": "Yukari Takeba",
+  "story": [
+    {
+      "title": "Yukari Takeba",
+      "summary": "Yukari Takeba is a cheerful S.E.E.S student who temporarily studies and fights at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Yukari Takeba.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Student life",
+      "paraphrase": "Yukari decorates a classroom and struggles to adjust to the unfamiliar sounds of the school.",
+      "sourceRefs": [
+        "narrative.Yukari Takeba.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and self-reliance",
+      "paraphrase": "She admits that isolation once felt necessary but recognizes the value of relying on companions.",
+      "sourceRefs": [
+        "narrative.Yukari Takeba.dialogue"
+      ]
+    }
+  ]
+}

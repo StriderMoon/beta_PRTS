@@ -1,0 +1,21 @@
+{
+  "operator": "Warfarin",
+  "story": [
+    {
+      "title": "Operator file and archive",
+      "summary": "Warfarin is a centuries-old vampire and senior Rhodes Island hematologist who founded and administers the blood bank. Once known as the pseudonymous medical author \"Mr. Blood,\" she remained neutral in Kazdel's civil war before Kal'tsit persuaded her to treat Theresa's successor and join Rhodes Island's work toward curing Oripathy. Despite her bloodthirst and eccentric experiments, she exercises strong self-control and places patient care and medical research at the center of her life.",
+      "sourceRefs": [
+        "narrative.Warfarin.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, medical, and trust conversations",
+      "paraphrase": "Warfarin balances a playful fixation on blood with serious, exacting care for patients. She jokes about medical procedures, rare blood types, and her attraction to the Doctor, but repeatedly shows concern for Operators' safety and frustration when they ignore their health.",
+      "sourceRefs": [
+        "narrative.Warfarin.dialogue"
+      ]
+    }
+  ]
+}

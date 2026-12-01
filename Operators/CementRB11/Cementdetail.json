@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_464_cement",
+    "fileNo": "RB11",
+    "codeName": "Cement",
+    "realName": "Shana Moleman",
+    "DateofBirth": "October 25th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Duelist",
+    "Trait": "Only restores SP when blocking enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-10-24"
+      },
+      "China": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-04-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3642,
+    "ATK": 1002,
+    "DEF": 628,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Blueprint Corrections"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Blueprint Corrections",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains 6% Physical damage reduction; effect doubles after being deployed for 35 seconds",
+            "Gains 9% (+3%) Physical damage reduction; effect doubles after being deployed for 35 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 12% Physical damage reduction; effect doubles after being deployed for 35 seconds",
+            "Gains 15% (+3%) Physical damage reduction; effect doubles after being deployed for 35 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stratum Groundbreaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,8",
+          "effect": "Deals 240% ATK as damage to all enemies within Attack Range Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "3,6",
+          "effect": "Deals 280% ATK as damage to all enemies within Attack Range Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Structural Support",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,46",
+          "duration": "60",
+          "effect": "Gains 17 stacks of a buff that grants +17% DEF per stack (a stack is consumed each time damage is taken) Can manually deactivate skill"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "60",
+          "effect": "Gains 20 stacks of a buff that grants +21% DEF per stack (a stack is consumed each time damage is taken) Can manually deactivate skill"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[000]"
+    },
+    {
+      "name": "Tunnel Work",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[021]"
+    }
+  ]
+}

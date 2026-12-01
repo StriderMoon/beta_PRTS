@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_1051_headb2",
+    "fileNo": "USS0",
+    "codeName": "Zima the Raging Tide",
+    "realName": "Sonya Mikhailivna",
+    "DateofBirth": "July 29th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Earthshaker",
+    "Trait": "Attacks deal 50% ATK as AOE Physical damage to enemies around the target.",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "169 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_115_headbr",
+    "release": {
+      "global": {
+        "event": "People, A People",
+        "date": "2026-09-16"
+      },
+      "China": {
+        "event": "People, A People",
+        "date": "2026-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2950,
+    "ATK": 1262,
+    "DEF": 408,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 65
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Human Tide"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +40"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Roiling Rage"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Roiling Rage",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Damage scale 124%; Splash damage per tile +24%; Slow duration 0 s",
+            "Effect values: Damage scale 124%; Splash damage per tile +27%; Slow duration 0 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Damage scale 124%; Splash damage per tile +24%; Slow duration 0.5 s",
+            "Effect values: Damage scale 124%; Splash damage per tile +27%; Slow duration 0.5 s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Human Tide",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When skill is active, all Operators gain +14% ATK and DEF; [Ursus Student Self-Government Group] Operators receive double the effect",
+            "When skill is active, all Operators gain +18% (+4%) ATK and DEF; [Ursus Student Self-Government Group] Operators receive double the effect"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Never Bow",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "30",
+          "effect": "ATK +39%; ASPD +40"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +50%; ASPD +50"
+        }
+      ]
+    },
+    {
+      "name": "Never Surrender",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "16",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "24,53",
+          "duration": "16",
+          "effect": "Effect values: ATK +75%; DEF +50%; Headb2 s 2[second].atk 1.5; Headb2 s 2[second].def 1; SP per high-ground trigger 1"
+        },
+        {
+          "level": "M3",
+          "sp": "36,50",
+          "duration": "16",
+          "effect": "Effect values: ATK +90%; DEF +60%; Headb2 s 2[second].atk 1.8; Headb2 s 2[second].def 1.2; SP per high-ground trigger 1"
+        }
+      ]
+    },
+    {
+      "name": "Unstoppable",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,32",
+          "effect": "Effect values: ATK damage scale 210%; ATK increase per hit +30%; Splash damage multiplier 3.5x; Bind duration 1.5 s; ATK damage scale 80%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,27",
+          "effect": "Effect values: ATK damage scale 240%; ATK increase per hit +30%; Splash damage multiplier 3.5x; Bind duration 2 s; ATK damage scale 100%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Battlefield Leader",
+      "condition": "Base",
+      "effect": "Factory: Battle Records productivity +30%.",
+      "buffId": "manu_formula_spd&bd[000]"
+    },
+    {
+      "name": "Like Family",
+      "condition": "Elite 2",
+      "effect": "Factory: Battle Records productivity +30%; +10%.",
+      "buffId": "manu_formula_spd&bd[001]"
+    }
+  ]
+}

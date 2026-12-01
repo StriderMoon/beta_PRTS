@@ -1,0 +1,35 @@
+{
+  "operator": "Kichisei",
+  "story": [
+    {
+      "title": "Kichisei",
+      "summary": "Kichisei is a Perro gem appraiser who inherited a pachinko and grocery store in Mitsukue after a Sankta grandmother raised her.",
+      "sourceRefs": [
+        "narrative.Kichisei.story"
+      ]
+    },
+    {
+      "title": "Lucky Stars",
+      "summary": "Kichisei refuses to certify fake gems and nearly becomes trapped in a yakuza dispute, until Mitsukue residents resolve the issue for her.",
+      "sourceRefs": [
+        "narrative.Kichisei.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A playful assistant",
+      "paraphrase": "Kichisei asks the Doctor to stop working and come out to have fun.",
+      "sourceRefs": [
+        "narrative.Kichisei.dialogue"
+      ]
+    },
+    {
+      "context": "Mitsukue",
+      "paraphrase": "She advertises Mitsukue as a lively place full of food and people but warns that authenticity is not guaranteed.",
+      "sourceRefs": [
+        "narrative.Kichisei.dialogue"
+      ]
+    }
+  ]
+}

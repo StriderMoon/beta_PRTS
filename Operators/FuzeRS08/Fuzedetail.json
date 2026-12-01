@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4126_fuze",
+    "fileNo": "RS08",
+    "codeName": "Fuze",
+    "realName": null,
+    "DateofBirth": "October 12th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Unknown",
+    "Height": "180 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-09-05"
+      },
+      "China": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2660,
+    "ATK": 795,
+    "DEF": 290,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Ballistic Shield"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ballistic Shield",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains 17% ranged Physical resist",
+            "Gains 20% (+3%) ranged Physical resist"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 27% ranged Physical resist",
+            "Gains 30% (+3%) ranged Physical resist"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Force Recon",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,49",
+          "effect": "Attack range +1, ATK +17%, ASPD +75 Skill activation grants 100 ammo and the skill ends when all ammo is used (Can manually deactivate skill)"
+        },
+        {
+          "level": "M3",
+          "sp": "25,45",
+          "effect": "Attack range +1, ATK +30%, ASPD +90 Skill activation grants 100 ammo and the skill ends when all ammo is used (Can manually deactivate skill)"
+        }
+      ]
+    },
+    {
+      "name": "Cluster Charge",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,34",
+          "effect": "Effect values: ATK damage scale 440%; Skill max trigger time 3"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "effect": "Effect values: ATK damage scale 480%; Skill max trigger time 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tactic Guidance: Offense",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +10% for each Operator in the Base (excluding Assistants and Activity Room users, caps at 4 Operators)",
+      "buffId": "train_spd_tag[1030]"
+    },
+    {
+      "name": "Silent and Hardworking",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Productivity +20%; for every 1 Ursus Specialty Beverage, capacity limit +2",
+      "buffId": "manu_prod_bd[000]"
+    }
+  ]
+}

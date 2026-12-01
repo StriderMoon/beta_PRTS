@@ -1,0 +1,56 @@
+{
+  "operator": "Blaze",
+  "story": [
+    {
+      "title": "Fighting for the Infected",
+      "summary": "Blaze became committed to the Infected after a protest at a Victorian factory turned violent. When the owner withheld Oripathy medicine and soldiers moved against the workers, she helped free the quarantined protesters and reach the medicine, contracting Oripathy herself.",
+      "sourceRefs": [
+        "narrative.Blaze.story"
+      ]
+    },
+    {
+      "title": "An Elite Operator at Rhodes Island",
+      "summary": "After joining Rhodes Island, Blaze became one of its Elite Operators, using her Arts and chainsaw in high-risk operations. She is brash and impatient with paperwork, but places the safety of her teammates and the cause of the Infected above her own comfort.",
+      "sourceRefs": [
+        "narrative.Blaze.story"
+      ]
+    },
+    {
+      "title": "A hidden family history",
+      "summary": "Blaze later learns that her birth family was caught in a political purge in Yan and that her adoptive sister Xingzhu was taken away. She follows Leizi to investigate her adoptive father's death and the history of her family.",
+      "sourceRefs": [
+        "narrative.Blaze.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Infected and Rhodes Island",
+      "paraphrase": "Blaze says she fights for the Infected because she cares about their lives and considers Rhodes Island the best place to do that work.",
+      "sourceRefs": [
+        "narrative.Blaze.dialogue"
+      ]
+    },
+    {
+      "context": "Amiya and the Doctor",
+      "paraphrase": "She admires Amiya's combat ability but wishes the young leader could have more joyful experiences. Blaze also sees herself as a dependable partner to the Doctor.",
+      "sourceRefs": [
+        "narrative.Blaze.dialogue"
+      ]
+    },
+    {
+      "context": "Field work and teamwork",
+      "paraphrase": "Blaze combines her Arts with close-quarters skill to break through enemy lines and trusts her teammates to coordinate with her.",
+      "sourceRefs": [
+        "narrative.Blaze.dialogue"
+      ]
+    },
+    {
+      "context": "The Doctor's past",
+      "paraphrase": "She notices that the Doctor has changed since losing their memories and treats the present Doctor as a distinct person rather than expecting them to match the past.",
+      "sourceRefs": [
+        "narrative.Blaze.dialogue"
+      ]
+    }
+  ]
+}

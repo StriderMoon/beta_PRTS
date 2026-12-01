@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_4213_skybx",
+    "fileNo": "CB54",
+    "codeName": "Skybox",
+    "realName": "Gordon Tannen",
+    "DateofBirth": "July 4th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Skybreaker",
+    "Trait": "Takes off on deployment, and only attacks aerial enemies when in mid-air; on skill activation, descends and deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Male",
+    "race": "Savra",
+    "Height": "184 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Average"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Unrealized Realities",
+        "date": "2026-05-21"
+      },
+      "China": {
+        "event": "Unrealized Realities",
+        "date": "2025-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1558,
+    "ATK": 899,
+    "DEF": 197,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "ATAO! Open Up!",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When damaging an enemy for the first time, disables target's special abilities for 4 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When damaging an enemy for the first time, disables target's special abilities for 7 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Gunpowder Soiree",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "The next attack throws an Originium Bomb with expanded AoE, dealing 240% ATK as Physical damage Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "The next attack throws an Originium Bomb with expanded AoE, dealing 300% ATK as Physical damage Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "EMP Benefaction",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,30",
+          "effect": "Effect values: ATK damage scale 180%; Attack trigger time 10"
+        },
+        {
+          "level": "M3",
+          "sp": "20,25",
+          "effect": "Effect values: ATK damage scale 240%; Attack trigger time 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Overactive",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[1110]"
+    },
+    {
+      "name": "Legitimate Power Theft",
+      "condition": "Elite 2",
+      "effect": "Power Plant: drone recharge speed +20%.",
+      "buffId": "power_rec_spd[024]"
+    }
+  ]
+}

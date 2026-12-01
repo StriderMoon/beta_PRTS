@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4131_odda",
+    "fileNo": "R167",
+    "codeName": "Odda",
+    "realName": null,
+    "DateofBirth": "January 1st",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Earthshaker",
+    "Trait": "Attacks deal 50% ATK as AOE Physical damage to enemies around the target.",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Sarkaz",
+    "Height": "168 cm",
+    "combatExperience": "18 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Babel (event)",
+        "date": "2024-10-10"
+      },
+      "China": {
+        "event": "Babel (event)",
+        "date": "2024-04-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2593,
+    "ATK": 1190,
+    "DEF": 337,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Hammerfall"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hammerfall",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +9% after this unit deals Physical damage 45 times.",
+            "ATK +12% (+3%) after this unit deals Physical damage 45 times."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +15% after this unit deals Physical damage 30 times.",
+            "ATK +18% (+3%) after this unit deals Physical damage 30 times."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Sputterspark",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 180%, and splash area is also increased"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Increases the ATK of next attack to 240%, and splash area is also increased"
+        }
+      ]
+    },
+    {
+      "name": "Hammerforce",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "18",
+          "effect": "ATK +70%, DEF +70%, splash attack causes units with weight 3 or less to Levitate|nolink=true for 0.5s"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "18",
+          "effect": "ATK +100%, DEF +100%, splash attack causes units with weight 3 or less to Levitate|nolink=true for 0.5s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Professional Ethics' α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 15% , and Morale consumed per hour +1",
+      "buffId": "meet_spd&cost_condChar[001]"
+    },
+    {
+      "name": "'Professional Ethics' β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 35% , and Morale consumed per hour +1",
+      "buffId": "meet_spd&cost_condChar[011]"
+    }
+  ]
+}

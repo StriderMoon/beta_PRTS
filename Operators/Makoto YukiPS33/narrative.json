@@ -1,0 +1,28 @@
+{
+  "operator": "Makoto Yuki",
+  "story": [
+    {
+      "title": "Makoto Yuki",
+      "summary": "Makoto Yuki is the leader of S.E.E.S and an exchange-student participant in the Rhodes Island crossover.",
+      "sourceRefs": [
+        "narrative.Makoto Yuki.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A reserved new student",
+      "paraphrase": "Makoto tries to understand Rhodes Island and is slowly reassured by classmates and companions.",
+      "sourceRefs": [
+        "narrative.Makoto Yuki.dialogue"
+      ]
+    },
+    {
+      "context": "Mutual trust",
+      "paraphrase": "He expresses gratitude to the Doctor and notes that companions returning home are deeply important.",
+      "sourceRefs": [
+        "narrative.Makoto Yuki.dialogue"
+      ]
+    }
+  ]
+}

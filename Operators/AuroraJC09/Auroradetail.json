@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_422_aurora",
+    "fileNo": "JC09",
+    "codeName": "Aurora",
+    "realName": null,
+    "DateofBirth": "December 20th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Duelist",
+    "Trait": "Only restores SP when blocking enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "169 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag",
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Break the Ice",
+        "date": "2022-06-30"
+      },
+      "China": {
+        "event": "Break the Ice",
+        "date": "2021-12-20"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 4027,
+    "ATK": 901,
+    "DEF": 640,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 55,
+      "DEF": 55
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Frigid Respite"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Frigid Respite",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's skill is not active and SP is less than or equal to half of the maximum, stops attacking and restores 1.5% Max HP every second",
+            "When this unit's skill is not active and SP is less than or equal to half of the maximum, stops attacking and restores 2% (+0.5%) Max HP every second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's skill is not active and SP is less than or equal to half of the maximum, stops attacking and restores 3% Max HP every second",
+            "When this unit's skill is not active and SP is less than or equal to half of the maximum, stops attacking and restores 3.5% (+0.5%) Max HP every second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Homeland Protector",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,22",
+          "duration": "30",
+          "effect": "Block +2, DEF +180% and gain Status Resistance|Resist|nolink=truesic Aurora is Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "30",
+          "effect": "Block +2, DEF +210% and gain Status Resistance|Resist|nolink=truesic Aurora is Stun"
+        }
+      ]
+    },
+    {
+      "name": "Artificial Snowfall",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "effect": "Effect values: ATK +60%; Attack interval change 0.25 s; Attack cold 2.5; ATK damage scale 300%"
+        },
+        {
+          "level": "M3",
+          "sp": "13,20",
+          "effect": "Effect values: ATK +75%; Attack interval change 0.25 s; Attack cold 2.5; ATK damage scale 330%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Defender Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Defender Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[030]"
+    },
+    {
+      "name": "Polar Survival",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[130]"
+    }
+  ]
+}

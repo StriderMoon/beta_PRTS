@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_196_sunbr",
+    "fileNo": "USS3",
+    "codeName": "Gummy",
+    "realName": "Lada Valueva",
+    "DateofBirth": "October 2nd",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2550,
+    "ATK": 435,
+    "DEF": 562,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Frying Pan Specialist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Frying Pan Specialist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 10% chance to deal 150% damage and Stun the target for 0.5 seconds",
+            "When attacking, has a 13% (+3%) chance to deal 150% damage and Stun|nolink=true the target for 0.5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 15% chance to deal 200% damage and Stun|nolink=true the target for 1 second",
+            "When attacking, has a 18% (+3%) chance to deal 200% damage and Stun|nolink=true the target for 1 second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Provisions",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Restores the HP of a nearby ally by 130% of Gummy's ATK in the next attack Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Restores the HP of a nearby ally by 160% of Gummy's ATK in the next attack Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Cooking",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,34",
+          "duration": "30",
+          "effect": "Start cooking and stops attacking for 10 seconds; DEF +70% Focuses on healing nearby allies after finishing cooking; ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "Start cooking and stops attacking for 10 seconds; DEF +80% Focuses on healing nearby allies after finishing cooking; ATK +80%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Communication",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30% and Morale consumed per hour -0.25",
+      "buffId": "trade_ord_spd&cost[000]"
+    },
+    {
+      "name": "Cooking",
+      "condition": "Elite 1",
+      "effect": "Dormitory: Morale recovery +0.35, +0.35/hour.",
+      "buffId": "dorm_rec_single&oneself[011]"
+    }
+  ]
+}

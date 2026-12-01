@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_130_doberm",
+    "fileNo": "R100",
+    "codeName": "Dobermann",
+    "realName": null,
+    "DateofBirth": "May 27th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "163 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2024,
+    "ATK": 602,
+    "DEF": 382,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +150"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Starter Instructor"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Starter Instructor",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "All three-star Operators' ATK +5%",
+            "All three-star Operators' ATK +6% (+1%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All three-star Operators' ATK +10%",
+            "All three-star Operators' ATK +11% (+1%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike β",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Spur",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "34,74",
+          "duration": "25",
+          "effect": "ATK +50%; The Talent becomes 2.7 times as effective"
+        },
+        {
+          "level": "M3",
+          "sp": "40,70",
+          "duration": "25",
+          "effect": "ATK +80%; The Talent becomes 3 times as effective"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Capable Assistance",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[000]"
+    },
+    {
+      "name": "Drillmaster",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +25%",
+      "buffId": "train_spd[000]"
+    }
+  ]
+}

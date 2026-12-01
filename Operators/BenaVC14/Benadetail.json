@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "InternalName": "char_369_bena",
+    "fileNo": "VC14",
+    "codeName": "Bena",
+    "realName": null,
+    "DateofBirth": "April 3rd",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "143 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Preluding Lights",
+        "date": "2021-12-09"
+      },
+      "China": {
+        "event": "Preluding Lights",
+        "date": "2021-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2435,
+    "ATK": 682,
+    "DEF": 315,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 17,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Bena's Protractor"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bena's Protractor",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Substitute deals Arts damage"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Substitute deals Arts damage and reduces Physical and Arts damage taken by 20%",
+            "Substitute deals Arts damage and reduces Physical and Arts damage taken by 23% (+3%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Substitute deals Arts damage and reduces Physical and Arts damage taken by 40%",
+            "Substitute deals Arts damage and reduces Physical and Arts damage taken by 43% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fervent Trimming",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,39",
+          "duration": "20",
+          "effect": "Max HP -50%, ATK +80% and ignore 30% of the target's DEF"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "20",
+          "effect": "Max HP -50%, ATK +100% and ignore 35% of the target's DEF"
+        }
+      ]
+    },
+    {
+      "name": "Rapid Trimming",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–22",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "18,25",
+          "duration": "22",
+          "effect": "ATK +60%, ASPD +50 and lose 4% HP every attack"
+        },
+        {
+          "level": "M3",
+          "sp": "18,25",
+          "duration": "22",
+          "effect": "ATK +90%, ASPD +80 and lose 4% HP every attack"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Reliable' Helper",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity -20% , capacity limit +17 , and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_spd&limit&cost[020]"
+    },
+    {
+      "name": "Tailoring α",
+      "condition": "Elite 2",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[000]"
+    }
+  ]
+}

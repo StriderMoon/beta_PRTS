@@ -1,0 +1,56 @@
+{
+  "operator": "Sussurro",
+  "story": [
+    {
+      "title": "Choosing medicine",
+      "summary": "Sussurro chose medical studies as a practical career, but her initiative and concern for others were already evident in childhood. During an Oripathy outbreak caused by an industrial accident in Palermo, she volunteered to treat patients, became infected herself, and continued helping.",
+      "sourceRefs": [
+        "narrative.Sussurro.story"
+      ]
+    },
+    {
+      "title": "Emergency treatment aboard Rhodes Island",
+      "summary": "In a Rhodes Island medical team, Sussurro assesses a critically ill patient whose lung crystals are expanding rapidly. She organizes emergency care, stabilizes the patient, and directs the next stage of treatment.",
+      "sourceRefs": [
+        "narrative.Sussurro.story"
+      ]
+    },
+    {
+      "title": "A dependable medic",
+      "summary": "Sussurro balances clinical rigor with steady compassion, serving both as a field medic and a valued part of Rhodes Island's logistics and medical teams.",
+      "sourceRefs": [
+        "narrative.Sussurro.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Patient care and medical duty",
+      "paraphrase": "Sussurro believes a doctor's duty is to respond to every call for help, even when patients are difficult to persuade to follow medical advice.",
+      "sourceRefs": [
+        "narrative.Sussurro.dialogue"
+      ]
+    },
+    {
+      "context": "Rest and self-care",
+      "paraphrase": "She regularly reminds the Doctor and other operators that rest is necessary, and is quick to notice when someone is overworking.",
+      "sourceRefs": [
+        "narrative.Sussurro.dialogue"
+      ]
+    },
+    {
+      "context": "Learning and perseverance",
+      "paraphrase": "Sussurro knows she still has much to learn from experienced medics, but is determined to meet the confidence others place in her.",
+      "sourceRefs": [
+        "narrative.Sussurro.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and companionship",
+      "paraphrase": "She has grown attentive to the Doctor's habits and offers a patient ear when the Doctor is tired or troubled.",
+      "sourceRefs": [
+        "narrative.Sussurro.dialogue"
+      ]
+    }
+  ]
+}

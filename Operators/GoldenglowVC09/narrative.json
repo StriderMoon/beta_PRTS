@@ -1,0 +1,35 @@
+{
+  "operator": "Goldenglow",
+  "story": [
+    {
+      "title": "Susie Glitter",
+      "summary": "Susie worked in Caladon to support her poor family and eventually owned the Green Spark pub. A deliberate fire destroyed the shop and left her vulnerable to an anti-Infected scheme.",
+      "sourceRefs": [
+        "narrative.Goldenglow.story"
+      ]
+    },
+    {
+      "title": "Goldenglow: A Complete Surprise",
+      "summary": "Susie wins a lottery and tries to rebuild the Green Spark, but the prize is later denied because of a printing error. Her friends refuse wages and continue working with her anyway.",
+      "sourceRefs": [
+        "narrative.Goldenglow.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A nervous helper",
+      "paraphrase": "Goldenglow doubts whether she will be useful but agrees to help the Doctor.",
+      "sourceRefs": [
+        "narrative.Goldenglow.dialogue"
+      ]
+    },
+    {
+      "context": "Static electricity",
+      "paraphrase": "She warns that her uncontrolled Arts can interfere with equipment and compasses.",
+      "sourceRefs": [
+        "narrative.Goldenglow.dialogue"
+      ]
+    }
+  ]
+}

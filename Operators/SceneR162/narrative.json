@@ -1,0 +1,56 @@
+{
+  "operator": "Scene",
+  "story": [
+    {
+      "title": "A photographer of war-torn places",
+      "summary": "Scene became a photographer after experiencing loneliness and bullying during childhood. With Lens, her robotic camera buggy, she documented ruined battlefields to show others the cost of war. After contracting Oripathy in a Catastrophe, she joined Rhodes Island as a battlefield photographer and intelligence-support operator.",
+      "sourceRefs": [
+        "narrative.Scene.story"
+      ]
+    },
+    {
+      "title": "Kroos: Apples",
+      "summary": "When Kroos is avoiding Fang, Scene lets Lens camouflage her and gives her a quiet place to relax. Through Lens, Scene shares that she enjoys photographing scenery and would like a slower, less demanding life.",
+      "sourceRefs": [
+        "narrative.Scene.story"
+      ]
+    },
+    {
+      "title": "A voice through Lens",
+      "summary": "Scene speaks sparingly and often relies on Lens to communicate for her. Her camera buggy is both an essential work partner and a familiar companion.",
+      "sourceRefs": [
+        "narrative.Scene.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Lens offers assistance",
+      "paraphrase": "Lens introduces itself as ready to handle tasks for Miss Scene and often speaks on her behalf.",
+      "sourceRefs": [
+        "narrative.Scene.dialogue"
+      ]
+    },
+    {
+      "context": "Photography achievements",
+      "paraphrase": "Lens proudly recounts Scene's awards for nature and still-life photography and suggests that portraits could be another strength.",
+      "sourceRefs": [
+        "narrative.Scene.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet working style",
+      "paraphrase": "Scene prefers to communicate slowly and only when needed, relying on Lens to make her thoughts easier for others to hear.",
+      "sourceRefs": [
+        "narrative.Scene.dialogue"
+      ]
+    },
+    {
+      "context": "Capturing the world",
+      "paraphrase": "Her interest is in patient observation and preserving the places and scenes she encounters through photography.",
+      "sourceRefs": [
+        "narrative.Scene.dialogue"
+      ]
+    }
+  ]
+}

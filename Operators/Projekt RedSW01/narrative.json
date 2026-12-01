@@ -1,0 +1,63 @@
+{
+  "operator": "Projekt Red",
+  "story": [
+    {
+      "title": "The Wolf Fang",
+      "summary": "Raised by Caesar in the Siracusan wilderness, Red was trained as a Wolf Fang and became a feared hunter. Kal'tsit later brought her to Rhodes Island, where she works in covert operations while slowly learning how to live among people outside the world that shaped her.",
+      "sourceRefs": [
+        "narrative.Projekt Red.story"
+      ]
+    },
+    {
+      "title": "A hunter in Siracusa",
+      "summary": "Red's encounters with Crownslayer and other Lupus draw her back into the old conflicts surrounding Caesar and the Wolf Fangs. Her instincts and loyalty pull her toward the hunt, even as she begins to question what it means to be a wolf and what she wants for herself.",
+      "sourceRefs": [
+        "narrative.Projekt Red.story"
+      ]
+    },
+    {
+      "title": "Choosing a path of her own",
+      "summary": "Red eventually learns that Caesar had manipulated her and treated her as a tool. The revelation leaves her deeply shaken; Crownslayer stays with her and helps her return to Rhodes Island, where Red can seek support and begin deciding who she is apart from her training.",
+      "sourceRefs": [
+        "narrative.Projekt Red.story"
+      ]
+    },
+    {
+      "title": "Life among Rhodes Island operators",
+      "summary": "Other stories show Red adjusting to ordinary conversation and teamwork, despite her preference for working alone. Her growing concern for fellow operators suggests that she is forming attachments even when she struggles to name them.",
+      "sourceRefs": [
+        "narrative.Projekt Red.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The hunt and her training",
+      "paraphrase": "Red speaks in direct, practical terms about missions and prefers to work alone. Her language reflects the hunting role and strict training that defined her early life.",
+      "sourceRefs": [
+        "narrative.Projekt Red.dialogue"
+      ]
+    },
+    {
+      "context": "Caesar and family",
+      "paraphrase": "She still hears the influence of the person she calls Grandma and initially describes herself as having no family. Her questions show uncertainty about whether she can belong to anyone.",
+      "sourceRefs": [
+        "narrative.Projekt Red.dialogue"
+      ]
+    },
+    {
+      "context": "Scent and other Lupus",
+      "paraphrase": "Red notices people through scent and is drawn to some Lupo operators, though her blunt attempts to approach them can make them uneasy.",
+      "sourceRefs": [
+        "narrative.Projekt Red.dialogue"
+      ]
+    },
+    {
+      "context": "Belonging at Rhodes Island",
+      "paraphrase": "She gradually admits that she likes the landship and wonders whether her life could have been different. Her exchanges with the Doctor hint that she is beginning to consider her own wishes.",
+      "sourceRefs": [
+        "narrative.Projekt Red.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "operator": "Carnelian",
+  "story": [
+    {
+      "title": "An elder sister's responsibility",
+      "summary": "Carnelian is a Sargonian Caprinae and the elder sister of Beeswax. She left her tribe to travel, but became the caretaker of Count Hohenlohe in Leithanien and later followed him to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Carnelian.story"
+      ]
+    },
+    {
+      "title": "Preluding Lights",
+      "summary": "Carnelian discovers abuse and enslavement of Infected people in Leithanien. She helps a frightened girl escape and arranges for Rhodes Island to protect her while confronting a dangerous political system.",
+      "sourceRefs": [
+        "narrative.Carnelian.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A weary caretaker",
+      "paraphrase": "Carnelian helps with the Doctor's paperwork and worries about exhaustion, showing more practical care than she admits.",
+      "sourceRefs": [
+        "narrative.Carnelian.dialogue"
+      ]
+    },
+    {
+      "context": "Beeswax",
+      "paraphrase": "She watches over her little sister and worries about Beeswax's clumsiness and ability to handle her new life.",
+      "sourceRefs": [
+        "narrative.Carnelian.dialogue"
+      ]
+    },
+    {
+      "context": "Count Hohenlohe",
+      "paraphrase": "Carnelian serves as the Infected Leithanian noble's huscarl and finds his personality difficult to manage.",
+      "sourceRefs": [
+        "narrative.Carnelian.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_4088_hodrer",
+    "fileNo": "B216",
+    "codeName": "Hoederer",
+    "realName": null,
+    "DateofBirth": "April 22nd",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Crusher",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Sarkaz",
+    "Height": "185 cm",
+    "combatExperience": "21 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Babel"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Babel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Whirlpool that is Passion",
+        "date": "2024-04-16"
+      },
+      "China": {
+        "event": "The Whirlpool that is Passion",
+        "date": "2023-10-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 5988,
+    "ATK": 1576,
+    "DEF": 0,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 2,
+    "attackInterval": 2.5,
+    "trustBonus": {
+      "HP": 500,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +250"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +45"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Cloak of Lingering Flame"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Do or Die",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK increases to 105% when attacking an enemy; If the target is Stun|stunned or Bind|bound, ATK further increases to 125%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK increases to 110% when attacking an enemy; If the target is Stun|stunned|nolink=true or Bind|bound|nolink=true, ATK further increases to 140%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloak of Lingering Flame",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Provides a 18% Sanctuary effect to self and the allied unit directly behind this unit",
+            "Provides a 21% (+3%) Sanctuary|nolink=true effect to self and the allied unit directly behind this unit"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Unquenchable Front",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals 200% of ATK as Physical damage, and restores 20% HP"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals 260% of ATK as Physical damage, and restores 25% HP"
+        }
+      ]
+    },
+    {
+      "name": "Burden of Cinder and Ash",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Effect values: ATK +28%; Attack interval change 0.5 s; Block cnt 1; Attack stun 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: ATK +40%; Attack interval change 0.5 s; Block cnt 1; Attack stun 1"
+        }
+      ]
+    },
+    {
+      "name": "Fog of War Upon Death's Door",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "70",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,60",
+          "duration": "70",
+          "effect": "Effect values: Max HP +45%; ATK +90%; Attack hp ratio 5%; Attack buff prob 25%; Attack stun 4; Ability range forward extend 1; Attack value 100; Attack damage 200"
+        },
+        {
+          "level": "M3",
+          "sp": "40,50",
+          "duration": "70",
+          "effect": "Effect values: Max HP +60%; ATK +120%; Attack hp ratio 5%; Attack buff prob 25%; Attack stun 5; Ability range forward extend 1; Attack value 100; Attack damage 200"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Starting From Scratch α",
+      "condition": "Base",
+      "effect": "Trading Post: effect parameters +25%, +5%.",
+      "buffId": "trade_ord_par&per[000]"
+    },
+    {
+      "name": "Starting From Scratch β",
+      "condition": "Elite 2",
+      "effect": "Trading Post: effect parameters +30%, +5%.",
+      "buffId": "trade_ord_par&per[001]"
+    }
+  ]
+}

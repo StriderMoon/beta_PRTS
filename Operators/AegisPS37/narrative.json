@@ -1,0 +1,28 @@
+{
+  "operator": "Aegis",
+  "story": [
+    {
+      "title": "S.E.E.S crossover",
+      "summary": "Aegis is a Persona-series android and S.E.E.S member who joins the Rhodes Island school crossover.",
+      "sourceRefs": [
+        "narrative.Aegis.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Student life",
+      "paraphrase": "Aegis calculates school tasks precisely and studies Lateran gunsmithing and combat theory.",
+      "sourceRefs": [
+        "narrative.Aegis.dialogue"
+      ]
+    },
+    {
+      "context": "Infected classmates",
+      "paraphrase": "She admires classmates living with Oripathy for continuing to study and enjoy their lives.",
+      "sourceRefs": [
+        "narrative.Aegis.dialogue"
+      ]
+    }
+  ]
+}

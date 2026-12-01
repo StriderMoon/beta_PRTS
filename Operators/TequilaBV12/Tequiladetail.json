@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_486_takila",
+    "fileNo": "BV12",
+    "codeName": "Tequila",
+    "realName": "Ernesto Salas",
+    "DateofBirth": "May 15th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Liberator",
+    "Trait": "Normally does not attack and has 0 Block; When skill is inactive, ATK gradually increases up to +200% over 40 seconds. ATK is reset when the skill ends",
+    "position": "Melee",
+    "tag": [
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "182 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dossoles Holiday",
+        "date": "2022-01-14"
+      },
+      "China": {
+        "event": "Dossoles Holiday",
+        "date": "2021-08-02"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3757,
+    "ATK": 302,
+    "DEF": 501,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 13,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 230,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Waiting Game"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Waiting Game",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When skill is inactive, deal 10% of Tequila's ATK as Arts damage to the attacker when Tequila is attacked",
+            "When skill is inactive, deal 13% (+3%) of Tequila's ATK as Arts damage to the attacker when Tequila is attacked"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When skill is inactive, deal 20% of Tequila's ATK as Arts damage to the attacker when Tequila is attacked",
+            "When skill is inactive, deal 23% (+3%) of Tequila's ATK as Arts damage to the attacker when Tequila is attacked"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Decisive Action",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "duration": "20",
+          "effect": "ASPD +38 and every attack deals 150% of ATK as Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "20",
+          "effect": "ASPD +50 and every attack deals 170% of ATK as Physical damage"
+        }
+      ]
+    },
+    {
+      "name": "Esoteric Bladework",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 200%; Enhance duration 30; Attack plus max target 3; Attack plus atk scale 2; Duration plus 15"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 230%; Enhance duration 30; Attack plus max target 3; Attack plus atk scale 2.3; Duration plus 15"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Investment α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, if the amount of Pure Gold traded is higher than 3 (Defaulted trades do not count), increase the LMD gained by +250, and Morale consumed per hour is reduced by -0.25",
+      "buffId": "trade_ord_long[000]"
+    },
+    {
+      "name": "Investment β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, if the amount of Pure Gold traded is higher than 3 (Defaulted trades do not count), increase the LMD gained by +500, and Morale consumed per hour is reduced by -0.25",
+      "buffId": "trade_ord_long[010]"
+    }
+  ]
+}

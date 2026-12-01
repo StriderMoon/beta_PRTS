@@ -1,0 +1,35 @@
+{
+  "operator": "Ines",
+  "story": [
+    {
+      "title": "A mercenary among shadows",
+      "summary": "Ines is a Caprinae mercenary who hides her race and reads impressions through others' shadows. She served Babel, Reunion, and the Kazdel military before reappearing in support of Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Ines.story"
+      ]
+    },
+    {
+      "title": "Darknights Memoir",
+      "summary": "Ines fights alongside W and Hoederer after Babel's dissolution and later becomes entangled in Reunion and the Victorian Crisis.",
+      "sourceRefs": [
+        "narrative.Ines.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A hidden mercenary",
+      "paraphrase": "Ines asks to remain in the shadows and warns the Doctor not to reveal her presence.",
+      "sourceRefs": [
+        "narrative.Ines.dialogue"
+      ]
+    },
+    {
+      "context": "Mercenary discipline",
+      "paraphrase": "She compares living through war to choosing death or killing the way of life that created the conflict.",
+      "sourceRefs": [
+        "narrative.Ines.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "InternalName": "char_362_saga",
+    "fileNo": "HK13",
+    "codeName": "Saga",
+    "realName": null,
+    "DateofBirth": "December 31st",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "164 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Who is Real",
+        "date": "2021-07-30"
+      },
+      "China": {
+        "event": "Who is Real",
+        "date": "2021-02-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2205,
+    "ATK": 530,
+    "DEF": 372,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Clear Mind"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Preaching",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Movement speed -80%; SP gained 1; Interval 10 s"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Movement speed -80%; SP gained 2; Interval 10 s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clear Mind",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When HP falls below 40%, gains 70% Physical Dodge and restores 5% of Max HP per second, lasting for 15 seconds. Can only activate once",
+            "When HP falls below 40%, gains 70% Physical Dodge and restores 6% (+1%) of Max HP per second, lasting for 17 (+2) seconds. Can only activate once"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Cleansing Evil",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,16",
+          "effect": "Effect values: ATK damage scale 320%; DP gained 4; Cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "10,13",
+          "effect": "Effect values: ATK damage scale 400%; DP gained 4; Cnt 3"
+        }
+      ]
+    },
+    {
+      "name": "Fierce Glare",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "27,44",
+          "duration": "20",
+          "effect": "Effect values: ATK +100%; DP gained 1; Interval 1 s; Attack interval change 0.5 s; Ability range forward extend 1; Value 20; Attack hp ratio 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "28,40",
+          "duration": "20",
+          "effect": "Effect values: ATK +130%; DP gained 1; Interval 1 s; Attack interval change 0.5 s; Ability range forward extend 1; Value 20; Attack hp ratio 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Vanguard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[010]"
+    },
+    {
+      "name": "Secularization",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +60%",
+      "buffId": "train_spd&profession[110]"
+    }
+  ]
+}

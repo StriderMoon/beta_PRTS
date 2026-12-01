@@ -1,0 +1,199 @@
+{
+  "profile": {
+    "InternalName": "char_4042_lumen",
+    "fileNo": "II09",
+    "codeName": "Lumen",
+    "realName": "Jordi Fontanarossa",
+    "DateofBirth": "June 12th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Therapist",
+    "Trait": "Has a large healing range, but the healing amount on farther targets is reduced to 80%",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Aegir",
+    "Height": "177 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stultifera Navis",
+        "date": "2022-11-03"
+      },
+      "China": {
+        "event": "Stultifera Navis",
+        "date": "2022-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1825,
+    "ATK": 540,
+    "DEF": 111,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Quick Fix"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "An Everyman's Wish",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Status resistance[limit] 2; Lumen t 1[special].status resistance[limit] 4; One minus status resistance -0.5; Lumen t 1[special].one minus status resistance -0.5; HP restored 75%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Status resistance[limit] 4; Lumen t 1[special].status resistance[limit] 6; One minus status resistance -0.5; Lumen t 1[special].one minus status resistance -0.5; HP restored 75%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quick Fix",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When an ally within range receives a negative status, heal them for 80% of Lumen's ATK. 12 seconds cooldown.",
+            "When an ally within range receives a negative status, heal them for 80% of Lumen's ATK. 10 (-2) seconds cooldown."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "In Drizzle, Privation",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,11",
+          "effect": "The next attack causes the target and nearby allies to receive healing equal to 40% of Lumen's ATK every second for 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,10",
+          "effect": "The next attack causes the target and nearby allies to receive healing equal to 55% of Lumen's ATK every second for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "In Downpour, Grace",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,16",
+          "effect": "Restore HP equal to 200% ATK to 2 allies within range; Charged|nolink=true effect: Remove Negative Status|negative statuses|nolink=true from targets"
+        },
+        {
+          "level": "M3",
+          "sp": "5,13",
+          "effect": "Restore HP equal to 260% ATK to 3 allies within range; Charged|nolink=true effect: Remove Negative Status|negative statuses|nolink=true from targets"
+        }
+      ]
+    },
+    {
+      "name": "This Lantern Undying",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,57",
+          "effect": "Effect values: ASPD 20; Healing bonus 150%; Attack trigger time 6; ATK +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,50",
+          "effect": "Effect values: ASPD 30; Healing bonus 200%; Attack trigger time 8; ATK +55%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Glimmering Glow α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators assigned to that Dormitory, and every 1 Power Plant increases restoration by another +0.05 (Only the strongest stacked effect of this type takes place)",
+      "buffId": "dorm_powToRecAll[000]"
+    },
+    {
+      "name": "Glimmering Glow β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory, and every 1 Power Plant increases restoration by another +0.05 (Only the strongest stacked effect of this type takes place)",
+      "buffId": "dorm_powToRecAll[010]"
+    }
+  ]
+}

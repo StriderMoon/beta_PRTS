@@ -1,0 +1,56 @@
+{
+  "operator": "Glaucus",
+  "story": [
+    {
+      "title": "Aegir engineer and weapon tester",
+      "summary": "Glaucus left her homeland while young and became a Rhodes Island operator and Raythean weapon tester. A hereditary condition weakens her legs, so she relies on an exoskeleton; her interest in technology and skill with electricity grew from adapting to that limitation.",
+      "sourceRefs": [
+        "narrative.Glaucus.story"
+      ]
+    },
+    {
+      "title": "Preluding Lights: Forgotten Lighthouse",
+      "summary": "Glaucus and Blue Poison investigate a ruined coastal tower and discover the remains of a lighthouse. They meet Indigo, learn about her connection to the site, and find a damaged energy core that does not primarily rely on Originium, which they report to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Glaucus.story"
+      ]
+    },
+    {
+      "title": "Making room for connection",
+      "summary": "Although Glaucus is reserved and unused to speaking up, her work with Blue Poison and other operators shows her forming friendships and becoming more comfortable at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Glaucus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Technology and the Raythean Franker",
+      "paraphrase": "Glaucus likes to work quietly on her EMP device and explains that her weapons-testing work grew from a fascination with technology.",
+      "sourceRefs": [
+        "narrative.Glaucus.dialogue"
+      ]
+    },
+    {
+      "context": "Her mobility and homeland",
+      "paraphrase": "She reflects that she would not have left home if her legs had allowed her to move freely. Remembering the first time her exoskeleton let her run remains deeply meaningful.",
+      "sourceRefs": [
+        "narrative.Glaucus.dialogue"
+      ]
+    },
+    {
+      "context": "Friendship and finding her voice",
+      "paraphrase": "Glaucus worries that she is hard to read and is not accustomed to speaking up, but values the Doctor's willingness to talk and the friendships she has made with Blue Poison and others.",
+      "sourceRefs": [
+        "narrative.Glaucus.dialogue"
+      ]
+    },
+    {
+      "context": "Life aboard Rhodes Island",
+      "paraphrase": "She treats the landship as a place where she has found a new sense of belonging, and associates some of her most important memories with being there.",
+      "sourceRefs": [
+        "narrative.Glaucus.dialogue"
+      ]
+    }
+  ]
+}

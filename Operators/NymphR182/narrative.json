@@ -1,0 +1,35 @@
+{
+  "operator": "Nymph",
+  "story": [
+    {
+      "title": "A Djall of Kazdel",
+      "summary": "Nymph is a young Djall who works odd jobs for the Sarkaz and has a sister in Rhodes Island's HR Department.",
+      "sourceRefs": [
+        "narrative.Nymph.story"
+      ]
+    },
+    {
+      "title": "A Kazdelian Rescue",
+      "summary": "Nymph helps release and gather Revenants after the Soul Furnace explosion and joins Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Nymph.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Djall abilities",
+      "paraphrase": "Nymph denies mind-reading and emotion-eating and becomes frustrated by those myths.",
+      "sourceRefs": [
+        "narrative.Nymph.dialogue"
+      ]
+    },
+    {
+      "context": "A careful assistant",
+      "paraphrase": "She sorts other departments' work, waters plants, and prepares the Doctor's snack with help from other operators.",
+      "sourceRefs": [
+        "narrative.Nymph.dialogue"
+      ]
+    }
+  ]
+}

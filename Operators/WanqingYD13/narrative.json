@@ -1,0 +1,35 @@
+{
+  "operator": "Wanqing",
+  "story": [
+    {
+      "title": "He Sheng",
+      "summary": "Wanqing is He Sheng, a Yanese Forte student and agricultural Tianshi who studies under Shu.",
+      "sourceRefs": [
+        "narrative.Wanqing.story"
+      ]
+    },
+    {
+      "title": "Wanqing: Seeking Secrets",
+      "summary": "He Sheng searches for an elusive Tianshi in the snowy woods to resolve a difficult problem in crop breeding.",
+      "sourceRefs": [
+        "narrative.Wanqing.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Documents",
+      "paraphrase": "Wanqing organizes the Doctor's incoming documents and labels them for efficient use.",
+      "sourceRefs": [
+        "narrative.Wanqing.dialogue"
+      ]
+    },
+    {
+      "context": "Weather lore",
+      "paraphrase": "He explains clouds and old weather proverbs, while admitting that professional predictions can still be uncertain.",
+      "sourceRefs": [
+        "narrative.Wanqing.dialogue"
+      ]
+    }
+  ]
+}

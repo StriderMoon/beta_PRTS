@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_195_glassb",
+    "fileNo": "USS2",
+    "codeName": "Istina",
+    "realName": "Anna Morozova",
+    "DateofBirth": "September 22nd",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "156 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1280,
+    "ATK": 518,
+    "DEF": 104,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Explorer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Explorer",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF -35%; ASPD +18",
+            "DEF -35%; ASPD +21 (+3)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Concentration",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,44",
+          "duration": "26",
+          "effect": "Significant Attack Interval reduction"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "30",
+          "effect": "Very Significant Attack Interval reduction"
+        }
+      ]
+    },
+    {
+      "name": "Literature Storm",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,50",
+          "duration": "25",
+          "effect": "ATK +30%; Range expands; Attacks 2 extra targets"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "duration": "25",
+          "effect": "ATK +75%; Range expands; Attacks 2 extra targets"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Supporter Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Supporter Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[060]"
+    },
+    {
+      "name": "Military Advisor",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Ursus Student Self-Governing Group",
+      "buffId": "meet_spd&team[050]"
+    }
+  ]
+}

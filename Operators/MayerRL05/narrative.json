@@ -1,0 +1,49 @@
+{
+  "operator": "Mayer",
+  "story": [
+    {
+      "title": "Rhine Lab and the Meeboos",
+      "summary": "Mayer joined Rhine Lab to develop useful technology and became a robotics engineer. She built the remote-controlled Meeboos and helped prepare equipment for Silence's research; when Silence disappeared and the project ended, Mayer regretted not knowing its true purpose. She later followed Silence to Rhodes Island, opened the Lutra Workshop, and continued developing her robots with collaborators such as Closure.",
+      "sourceRefs": [
+        "narrative.Mayer.story"
+      ]
+    },
+    {
+      "title": "Archive Files and Promotion Record",
+      "summary": "Mayer combines careful research with practical engineering and rarely leaves herself idle. She treats each Meeboo as an individual creation, maintaining and naming the robots she builds. As their numbers grow, she fills even her unusually large workshop and receives additional work space to continue production.",
+      "sourceRefs": [
+        "narrative.Mayer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Engineering and Meeboo inventions",
+      "paraphrase": "Mayer offers a wide range of technical help, promotes her ideas, and proudly explains the Meeboos, which she treats as valued companions as well as machines.",
+      "sourceRefs": [
+        "narrative.Mayer.dialogue"
+      ]
+    },
+    {
+      "context": "Silence and Rhine Lab",
+      "paraphrase": "She remembers working with Silence and hints that an old project still troubles her, but avoids discussing confidential details.",
+      "sourceRefs": [
+        "narrative.Mayer.dialogue"
+      ]
+    },
+    {
+      "context": "Work habits and workshop space",
+      "paraphrase": "Mayer admits that constant work is part of her nature, though she also needs sleep and coffee. She repeatedly negotiates for more room and equipment so her research and robot production can continue.",
+      "sourceRefs": [
+        "narrative.Mayer.dialogue"
+      ]
+    },
+    {
+      "context": "Field tests and celebrations",
+      "paraphrase": "She brings her robots into operations as experimental partners, carefully handles their equipment, and treats research results and repairs as part of a successful mission. Her holiday greetings reflect her wish to advance technology and share food with the team.",
+      "sourceRefs": [
+        "narrative.Mayer.dialogue"
+      ]
+    }
+  ]
+}

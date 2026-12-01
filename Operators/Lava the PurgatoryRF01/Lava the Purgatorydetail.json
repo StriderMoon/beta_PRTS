@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_1011_lava2",
+    "fileNo": "RF01",
+    "codeName": "Lava the Purgatory",
+    "realName": null,
+    "DateofBirth": "June 22nd",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "158 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Originium crystals distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_121_lava",
+    "release": {
+      "global": {
+        "event": "Who is Real",
+        "date": "2021-07-30"
+      },
+      "China": {
+        "event": "Who is Real",
+        "date": "2021-02-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1543,
+    "ATK": 798,
+    "DEF": 115,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 35,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Spell Formation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Spell Formation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Lava2 t 1[ally].sp 2; Lava2 t 1[self].sp 15",
+            "Effect values: Lava2 t 1[ally].sp 3; Lava2 t 1[self].sp 20"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Lava2 t 1[ally].sp 4; Lava2 t 1[self].sp 30",
+            "Effect values: Lava2 t 1[ally].sp 5; Lava2 t 1[self].sp 35"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flame Quenched Dagger",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,54",
+          "duration": "31",
+          "effect": "Attack Range +1 tile, ATK +14%, and attack up to 2 targets simultaneously"
+        },
+        {
+          "level": "M3",
+          "sp": "10,50",
+          "duration": "35",
+          "effect": "Attack Range +1 tile, ATK +20%, and attack up to 2 targets simultaneously"
+        }
+      ]
+    },
+    {
+      "name": "Ring of Hellfire",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,74",
+          "duration": "36",
+          "effect": "Effect values: ATK damage scale 40%; Interval 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "30,70",
+          "duration": "40",
+          "effect": "Effect values: ATK damage scale 50%; Interval 1 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Alternate Operator",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Alternate Operator increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[900]"
+    },
+    {
+      "name": "Heat Charge γ",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +20%",
+      "buffId": "power_rec_spd[022]"
+    }
+  ]
+}

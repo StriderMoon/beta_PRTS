@@ -1,0 +1,21 @@
+{
+  "operator": "Estelle",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Estelle sought medical refuge at Rhodes Island after Oripathy caused unusual horns and other mutations, experiences that had led her to withdraw from people. Though normally anxious about her appearance, she is a capable close-range fighter whose courage and instinct become clear in battle. She gradually finds companionship among other operators.",
+      "sourceRefs": [
+        "narrative.Estelle.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Appearance, friendship, and trust conversations",
+      "paraphrase": "Estelle worries that her horns and appearance make others uncomfortable, but she wants to protect her friends and build connections. She speaks shyly about her hopes and gradually becomes more open to companionship at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Estelle.dialogue"
+      ]
+    }
+  ]
+}

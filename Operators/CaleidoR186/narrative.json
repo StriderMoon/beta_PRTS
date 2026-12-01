@@ -1,0 +1,28 @@
+{
+  "operator": "Caleido",
+  "story": [
+    {
+      "title": "Kazdel's glazier",
+      "summary": "Caleido is a Kazdel glazier who renovates Rhodes Island mirrors and helps forge practical tools.",
+      "sourceRefs": [
+        "narrative.Caleido.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Craft and memory",
+      "paraphrase": "Caleido recreates clothing and mirrors from memory and treasures the people and life that came after war.",
+      "sourceRefs": [
+        "narrative.Caleido.dialogue"
+      ]
+    },
+    {
+      "context": "A new life",
+      "paraphrase": "Her hand mirror means \"new life\" in Sarkaz, and she uses kaleidoscopes to give children colorful sights.",
+      "sourceRefs": [
+        "narrative.Caleido.dialogue"
+      ]
+    }
+  ]
+}

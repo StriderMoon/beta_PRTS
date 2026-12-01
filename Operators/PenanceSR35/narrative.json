@@ -1,0 +1,35 @@
+{
+  "operator": "Penance",
+  "story": [
+    {
+      "title": "Lavinia Falcone",
+      "summary": "Penance is Lavinia Falcone, a Siracusan judge who despises the mafia-controlled legal system and seeks true justice for both commonfolk and mafiosi.",
+      "sourceRefs": [
+        "narrative.Penance.story"
+      ]
+    },
+    {
+      "title": "Nuova Volsinii",
+      "summary": "After the Bellone famiglia disbands, Lavinia builds a new legal system in Nuova Volsinii and studies at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Penance.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Meaningful work",
+      "paraphrase": "Penance says she prefers thorny files to political show trials because she has regained a sense of purpose.",
+      "sourceRefs": [
+        "narrative.Penance.dialogue"
+      ]
+    },
+    {
+      "context": "Law and morality",
+      "paraphrase": "She argues that law emerges from public consensus and can become a fantasy when violence is accepted as order.",
+      "sourceRefs": [
+        "narrative.Penance.dialogue"
+      ]
+    }
+  ]
+}

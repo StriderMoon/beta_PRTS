@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_2012_typhon",
+    "fileNo": "SI07",
+    "codeName": "Typhon",
+    "realName": null,
+    "DateofBirth": "February 1st",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Besieger",
+    "Trait": "Attacks the heaviest enemy first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "155 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Black Forest Wills A Dream",
+        "date": "2024-02-27"
+      },
+      "China": {
+        "event": "The Black Forest Wills A Dream",
+        "date": "2023-07-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1702,
+    "ATK": 1045,
+    "DEF": 113,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2.4,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Heavy as the Swamp's Mire"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sharp as a Beast's Fang",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Max stack cnt 8; Def penetrate 0.05; Duration 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Max stack cnt 5; Def penetrate 0.1; Duration 8"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavy as the Swamp's Mire",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When damaging an enemy for the first time while a skill is active, ATK increases to 160% and Slow|Slows targets for 3 seconds",
+            "When damaging an enemy for the first time while a skill is active, ATK increases to 170% (+10%) and Slow|Slows|nolink=true targets for 3 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Order of the Icefield",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20, unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,51",
+          "duration": "20/∞",
+          "effect": "Effect values: ATK +35%; Attack prob 40%; Attack stun 1; First duration 20"
+        },
+        {
+          "level": "M3",
+          "sp": "42,50",
+          "duration": "20/∞",
+          "effect": "Effect values: ATK +50%; Attack prob 40%; Attack stun 1; First duration 20"
+        }
+      ]
+    },
+    {
+      "name": "\"Eternal Hunt\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,43",
+          "effect": "Effect values: Attack interval change 3.1 s; Attack s3 stun 0.4; Attack s3 atk scale 160%; Attack s3 trigger time 8; Attack s3 max hit num 4"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "effect": "Effect values: Attack interval change 3.1 s; Attack s3 stun 0.4; Attack s3 atk scale 175%; Attack s3 trigger time 10; Attack s3 max hit num 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Icefield Navigation",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&sami[000]"
+    },
+    {
+      "name": "Combat Techniques: Besieger",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[170]"
+    }
+  ]
+}

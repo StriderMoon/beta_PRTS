@@ -1,0 +1,35 @@
+{
+  "operator": "Czerny",
+  "story": [
+    {
+      "title": "William Fichte Czerny",
+      "summary": "Czerny is a renowned Leithanian pianist and composer who published anonymously while Infected. He sacrificed his career and wealth to protect victims of a Witch King ritual.",
+      "sourceRefs": [
+        "narrative.Czerny.story"
+      ]
+    },
+    {
+      "title": "Lingering Echoes",
+      "summary": "Czerny's farewell concert becomes a plot involving Ebenholz and Kreide. He later joins Rhodes Island as an Arts instructor.",
+      "sourceRefs": [
+        "narrative.Czerny.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Teaching music",
+      "paraphrase": "Czerny offers strict piano lessons and refuses to release students halfway through their training.",
+      "sourceRefs": [
+        "narrative.Czerny.dialogue"
+      ]
+    },
+    {
+      "context": "Leithanian Infected",
+      "paraphrase": "He criticizes the limits of freedom offered to Infected people in Leithanien.",
+      "sourceRefs": [
+        "narrative.Czerny.dialogue"
+      ]
+    }
+  ]
+}

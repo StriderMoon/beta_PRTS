@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_226_hmau",
+    "fileNo": "LM19",
+    "codeName": "Hung",
+    "realName": "Ko Hei-sing",
+    "DateofBirth": "July 1st",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "183 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [
+      "Lee's Detective Agency"
+    ],
+    "faction": [
+      "Lee's Detective Agency"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ancient Forge",
+        "date": "2020-07-29"
+      },
+      "China": {
+        "event": "Ancient Forge",
+        "date": "2020-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2823,
+    "ATK": 442,
+    "DEF": 585,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Gatekeeper"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Gatekeeper",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +6%",
+            "DEF +8%(+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +6%, if the tile behind this unit is an elevated tile, the unit deployed on the elevated tile receives +75% healing",
+            "DEF +8%(+2%), if the tile behind this unit is an elevated tile, the unit deployed on the elevated tile receives +85%(+10%) healing"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Treatment Countermeasure",
+      "activation": "auto",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,5",
+          "effect": "The next attack instead heals an allied unit within range equal to 140% of ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "4,4",
+          "effect": "The next attack instead heals an allied unit within range equal to 170% of ATK"
+        }
+      ]
+    },
+    {
+      "name": "Medical Mode Countermeasure",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,23",
+          "duration": "24",
+          "effect": "ATK and DEF +60%, stops attacking to focus on healing allied units within range, and restores 1 skill point to each healed target."
+        },
+        {
+          "level": "M3",
+          "sp": "18,20",
+          "duration": "30",
+          "effect": "ATK and DEF +80%, stops attacking to focus on healing allied units within range, and restores 1 skill point to each healed target."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Skillful Craftsman",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 50%",
+      "buffId": "workshop_proc_probability[010]"
+    },
+    {
+      "name": "Adamantly Easygoing",
+      "condition": "Elite 2",
+      "effect": "Control Center: Morale recovery +0.2/hour.",
+      "buffId": "control_mp_cost&faction2[000]"
+    }
+  ]
+}

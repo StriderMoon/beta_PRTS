@@ -1,0 +1,35 @@
+{
+  "operator": "Figurino",
+  "story": [
+    {
+      "title": "Luchino de Montano",
+      "summary": "Figurino is a Lupo tailor and proprietor of Montano's Tailor in Siracusa.",
+      "sourceRefs": [
+        "narrative.Figurino.story"
+      ]
+    },
+    {
+      "title": "I Portatori dei Velluti",
+      "summary": "Figurino works through Siracusan conflicts surrounding cloth, family, and the new Nuova Volsinii.",
+      "sourceRefs": [
+        "narrative.Figurino.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Tailor records",
+      "paraphrase": "Figurino says his former shop assistant work taught him to track hundreds of customer preferences.",
+      "sourceRefs": [
+        "narrative.Figurino.dialogue"
+      ]
+    },
+    {
+      "context": "Lemuen",
+      "paraphrase": "He asks to be warned before Lemuen arrives because he maintains Exusiai's gun.",
+      "sourceRefs": [
+        "narrative.Figurino.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4140_lasher",
+    "fileNo": "SG23",
+    "codeName": "Sand Reckoner",
+    "realName": "Lazvar",
+    "DateofBirth": "June 15th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Slow"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "170 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2025-01-16"
+      },
+      "China": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2024-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1031,
+    "ATK": 450,
+    "DEF": 160,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Teachings of the Dead Craftsman",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon 3 Clockwork Fowlbeasts. Clockwork Fowlbeasts and Sand Reckoner deals 10% more damage to Machine enemies"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon 4 Clockwork Fowlbeasts. Clockwork Fowlbeasts and Sand Reckoner deals 20% more damage to Machine enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon 5 Clockwork Fowlbeasts. Clockwork Fowlbeasts and Sand Reckoner deals 20% more damage to Machine enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Winding Up",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "10",
+          "effect": "Sand Reckoner and all of his Clockwork Fowlbeasts gain +45 ASPD"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "10",
+          "effect": "Sand Reckoner and all of his Clockwork Fowlbeasts gain +60 ASPD"
+        }
+      ]
+    },
+    {
+      "name": "Weighing the Scales",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,44",
+          "duration": "17",
+          "effect": "Effect values: Slow duration 1 s; ATK +34%; Cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "20",
+          "effect": "Effect values: Slow duration 1 s; ATK +40%; Cnt 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd&limit[034]"
+    },
+    {
+      "name": "Grand Bazaar Management",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[035]"
+    }
+  ]
+}

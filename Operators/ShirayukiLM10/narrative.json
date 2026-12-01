@@ -1,0 +1,56 @@
+{
+  "operator": "Shirayuki",
+  "story": [
+    {
+      "title": "From shinobi to Fumizuki's guard",
+      "summary": "Shirayuki served the Mitsumoto clan of Higashi and was sent on a mission against Princess Fumizuki. Seeing the princess's resolve changed her allegiance; Shirayuki chose to protect her and later became her bodyguard.",
+      "sourceRefs": [
+        "narrative.Shirayuki.story"
+      ]
+    },
+    {
+      "title": "Service in Lungmen",
+      "summary": "At Fumizuki's recommendation, Shirayuki joins Rhodes Island's cooperation with Lungmen to support and watch over Ch'en. Her calm reports show her keeping track of the crew while continuing to serve the princess.",
+      "sourceRefs": [
+        "narrative.Shirayuki.story"
+      ]
+    },
+    {
+      "title": "The Way of Shinobi",
+      "summary": "Shirayuki carries the discipline of a shinobi into her work aboard Rhodes Island. Beyond her duties, she quietly observes her companions and shares small gestures of kindness, such as offering Hoshiguma a comic.",
+      "sourceRefs": [
+        "narrative.Shirayuki.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Duty to Fumizuki and Ch'en",
+      "paraphrase": "Shirayuki treats Fumizuki as her true master and follows the assignment to assist Ch'en and the Doctor with complete seriousness.",
+      "sourceRefs": [
+        "narrative.Shirayuki.dialogue"
+      ]
+    },
+    {
+      "context": "A guarded personal history",
+      "paraphrase": "She answers questions about herself sparingly, keeping details such as her age and affiliations private while remaining polite and composed.",
+      "sourceRefs": [
+        "narrative.Shirayuki.dialogue"
+      ]
+    },
+    {
+      "context": "The Silver Wind",
+      "paraphrase": "She takes pride in her large shuriken and the skill required to wield it, treating her weapon as part of her shinobi craft.",
+      "sourceRefs": [
+        "narrative.Shirayuki.dialogue"
+      ]
+    },
+    {
+      "context": "Quiet companionship",
+      "paraphrase": "Shirayuki enjoys peaceful moments and shows appreciation through understated gestures and dependable watchfulness.",
+      "sourceRefs": [
+        "narrative.Shirayuki.dialogue"
+      ]
+    }
+  ]
+}

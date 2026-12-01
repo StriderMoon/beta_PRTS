@@ -1,0 +1,35 @@
+{
+  "operator": "GALLUS²",
+  "story": [
+    {
+      "title": "GALLUS²",
+      "summary": "GALLUS² is an ancient chicken whose consciousness was transferred into a synthetic body.",
+      "sourceRefs": [
+        "narrative.GALLUS².story"
+      ]
+    },
+    {
+      "title": "Episode 17",
+      "summary": "GALLUS² appears in the Ursus crisis as a Predecessor-linked operator.",
+      "sourceRefs": [
+        "narrative.GALLUS².story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Specimens",
+      "paraphrase": "GALLUS² offers to fetch organisms of any kind for the Doctor.",
+      "sourceRefs": [
+        "narrative.GALLUS².dialogue"
+      ]
+    },
+    {
+      "context": "Kal'tsit",
+      "paraphrase": "She compares Kal'tsit to her younger self and complains that Kal'tsit no longer smiles.",
+      "sourceRefs": [
+        "narrative.GALLUS².dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Nian",
+  "story": [
+    {
+      "title": "A proxy of Sui",
+      "summary": "Nian is one of the fragments of the ancient Feranmut Sui and is searching for her scattered siblings before they can be reunited into a force that threatens Yan and the rest of Terra. She stays aboard Rhodes Island as a visitor and occasionally lends her unusual metalworking skill to its projects.",
+      "sourceRefs": [
+        "narrative.Nian.story"
+      ]
+    },
+    {
+      "title": "Ancient Forge",
+      "summary": "For a Lunar New Year film, Nian transforms a district of Lungmen with terracotta soldiers and challenges Lava to a battle. The mock production grows dangerous as Nian treats the city as a forge, but the story reveals her respect for human ingenuity, inherited legends, and the people willing to confront her.",
+      "sourceRefs": [
+        "narrative.Nian.story"
+      ]
+    },
+    {
+      "title": "Nian and her siblings",
+      "summary": "Nian's travels repeatedly bring her into contact with the other Sui fragments, especially Dusk and Ling. Beneath her carefree filmmaking and love of games, she is involved in a long effort to find her family and prevent Sui's return.",
+      "sourceRefs": [
+        "narrative.Nian.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A restless visitor",
+      "paraphrase": "Nian hates being idle and tries to pull the Doctor into shopping, games, or other diversions rather than let work consume the day.",
+      "sourceRefs": [
+        "narrative.Nian.dialogue"
+      ]
+    },
+    {
+      "context": "Food and family",
+      "paraphrase": "She boasts about her brother Yu's cooking and insists that spicy food is part of a satisfying life.",
+      "sourceRefs": [
+        "narrative.Nian.dialogue"
+      ]
+    },
+    {
+      "context": "Tradition and performance",
+      "paraphrase": "Nian believes traditions gain meaning because people continue to invest in them, and she eagerly takes part when a favorite story or festival is involved.",
+      "sourceRefs": [
+        "narrative.Nian.dialogue"
+      ]
+    },
+    {
+      "context": "Weapons and reality",
+      "paraphrase": "She treats weapons and conflict as familiar parts of life, while warning that ignoring reality can have consequences even for her siblings.",
+      "sourceRefs": [
+        "narrative.Nian.dialogue"
+      ]
+    }
+  ]
+}

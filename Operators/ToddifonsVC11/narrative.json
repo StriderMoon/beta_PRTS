@@ -1,0 +1,42 @@
+{
+  "operator": "Toddifons",
+  "story": [
+    {
+      "title": "Arianrot Blodeuwedd",
+      "summary": "Arianrot Blodeuwedd is a short-sighted Victorian Vouivre from an industrial family with a talent for modifying weapons. She dropped out of Cyr Military Academy because she disliked the siege-artillery course and later developed Oripathy while obsessively building a weapon in her relatives' warehouse.",
+      "sourceRefs": [
+        "narrative.Toddifons.story"
+      ]
+    },
+    {
+      "title": "A junior craftsman at Rhodes Island",
+      "summary": "Her relatives brought her to Rhodes Island for treatment. Under the codename Toddifons, she works as a junior craftsman and uses a custom siege crossbow with bunker-buster ammunition.",
+      "sourceRefs": [
+        "narrative.Toddifons.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An improvised workspace",
+      "paraphrase": "Toddifons suggests tearing up the floor to improve defenses and is far more interested in practical construction than paperwork.",
+      "sourceRefs": [
+        "narrative.Toddifons.dialogue"
+      ]
+    },
+    {
+      "context": "Royal Guard equipment",
+      "paraphrase": "She reacts with interest when she sees equipment from the Royal Guard and wants to examine it for useful parts.",
+      "sourceRefs": [
+        "narrative.Toddifons.dialogue"
+      ]
+    },
+    {
+      "context": "Weapon maintenance",
+      "paraphrase": "Toddifons is impatient about others distracting her while she calibrates and assembles components for her siege crossbow.",
+      "sourceRefs": [
+        "narrative.Toddifons.dialogue"
+      ]
+    }
+  ]
+}

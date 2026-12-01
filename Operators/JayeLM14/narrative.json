@@ -1,0 +1,56 @@
+{
+  "operator": "Jaye",
+  "story": [
+    {
+      "title": "The finball vendor of Lungmen",
+      "summary": "Jaye is the adopted son of Uncle Tung, a well-known Lungmen fishmonger who taught him cooking and combat. After he used his wits to settle a dispute between two gangs, he became known in the slums as a peacemaker. Hoshiguma later recommended him to Rhodes Island, where he works as a finball vendor and operator.",
+      "sourceRefs": [
+        "narrative.Jaye.story"
+      ]
+    },
+    {
+      "title": "A peacemaker by instinct",
+      "summary": "Although Jaye is rumored to have connections to both the Rat King and the Lungmen Guard Department, he prefers practical solutions that keep conflicts from escalating. He applies the same calm, helpful approach to his work aboard Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Jaye.story"
+      ]
+    },
+    {
+      "title": "Boundless Wilds",
+      "summary": "Jaye continues to balance his food stall, operator duties, and the skills he learned from Uncle Tung, offering assistance wherever it is needed.",
+      "sourceRefs": [
+        "narrative.Jaye.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Late-night food",
+      "paraphrase": "Jaye offers to make the Doctor a midnight snack and is attentive to what they might like to eat.",
+      "sourceRefs": [
+        "narrative.Jaye.dialogue"
+      ]
+    },
+    {
+      "context": "Remembering small details",
+      "paraphrase": "He remembers things the Doctor mentioned before and brings them up without making a show of his good memory.",
+      "sourceRefs": [
+        "narrative.Jaye.dialogue"
+      ]
+    },
+    {
+      "context": "Practicing as a cook",
+      "paraphrase": "Jaye keeps practicing recipes in his free time and asks what kinds of food the Doctor enjoys.",
+      "sourceRefs": [
+        "narrative.Jaye.dialogue"
+      ]
+    },
+    {
+      "context": "A reserved manner",
+      "paraphrase": "He is friendly and helpful but sometimes has trouble finding a topic of conversation, preferring to show care through practical gestures.",
+      "sourceRefs": [
+        "narrative.Jaye.dialogue"
+      ]
+    }
+  ]
+}

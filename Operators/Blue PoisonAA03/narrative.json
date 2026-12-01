@@ -1,0 +1,21 @@
+{
+  "operator": "Blue Poison",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Blue Poison's origins are largely unknown, and her toxic abilities have made it difficult for others to approach her. At Rhodes Island she contributes both as a sniper and as a toxicology specialist, including helping treat poison exposure. Her records emphasize the contrast between her dangerous expertise and her gentle disposition.",
+      "sourceRefs": [
+        "narrative.Blue Poison.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Toxicology, promotion, and trust conversations",
+      "paraphrase": "She discusses antidotes and her work with medical researchers, while revealing concern that others keep their distance because of her abilities. Trust with the Doctor helps her accept her role and feel more included.",
+      "sourceRefs": [
+        "narrative.Blue Poison.dialogue"
+      ]
+    }
+  ]
+}

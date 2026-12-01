@@ -1,0 +1,35 @@
+{
+  "operator": "Greyy the Lightningbearer",
+  "story": [
+    {
+      "title": "Greyy the Lightningbearer",
+      "summary": "Greyy is a Bolívarian Perro electronics engineer whose Lightningbearer form reflects his growth in engineering and combat. He seeks a power source that can support poor communities and Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Greyy the Lightningbearer.story"
+      ]
+    },
+    {
+      "title": "Dorothy's Vision",
+      "summary": "Greyy participates in Rhine Lab operations and learns of Dorothy and Ferdinand's Arts conductor project. The experience affects him and Mechanist deeply.",
+      "sourceRefs": [
+        "narrative.Greyy the Lightningbearer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Learning and growth",
+      "paraphrase": "Greyy wants to lead his own engineering project and studies across fields despite limited time.",
+      "sourceRefs": [
+        "narrative.Greyy the Lightningbearer.dialogue"
+      ]
+    },
+    {
+      "context": "His parents",
+      "paraphrase": "He hopes to earn money and use his work to help his missing family and the people of Bolívar.",
+      "sourceRefs": [
+        "narrative.Greyy the Lightningbearer.dialogue"
+      ]
+    }
+  ]
+}

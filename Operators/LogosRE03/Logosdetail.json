@@ -1,0 +1,209 @@
+{
+  "profile": {
+    "InternalName": "char_4133_logos",
+    "fileNo": "RE03",
+    "codeName": "Logos",
+    "realName": "Aefanyl",
+    "DateofBirth": "September 5th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Sarkaz",
+    "Height": "178 cm",
+    "combatExperience": "12 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [
+      "Elite Operators",
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Elite Op"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-10-31"
+      },
+      "China": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1663,
+    "ATK": 671,
+    "DEF": 119,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Requiem Aeternam"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lexical Evolution"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lexical Evolution",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking a target, there is a 40% chance to deal 40% ATK as Arts damage to a random target in attack range.",
+            "When attacking a target, there is a 40% chance to deal 45% (+5%) ATK as Arts damage to a random target in attack range."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking a target, there is a 40% chance to deal 60% ATK as Arts damage to a random target in attack range and Slow it for 0.8s.",
+            "When attacking a target, there is a 40% chance to deal 65% (+5%) ATK as Arts damage to a random target in attack range and Slow|nolink=true it for 0.8s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Requiem Aeternam",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks inflict -10 RES and Arts damage taken +150 on targets for 5s.",
+            "Attacks inflict -10 RES and Arts damage taken +165 (+15) on targets for 5s."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Perish",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,68",
+          "duration": "∞",
+          "effect": "Effect values: ATK +70%; Attack kill atk scale 120%; Attack kill damage 9999999"
+        },
+        {
+          "level": "M3",
+          "sp": "0,60",
+          "duration": "∞",
+          "effect": "Effect values: ATK +100%; Attack kill atk scale 150%; Attack kill damage 9999999"
+        }
+      ]
+    },
+    {
+      "name": "Synecdoche",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,36",
+          "duration": "20",
+          "effect": "Effect values: Magic resistance 50; Attack cooldown 0.5; Attack atk scale base 50%; Attack atk scale delta 0.1; Attack move speed -0.06; Attack max stack cnt 10"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "Effect values: Magic resistance 70; Attack cooldown 0.5; Attack atk scale base 75%; Attack atk scale delta 0.15; Attack move speed -0.06; Attack max stack cnt 10"
+        }
+      ]
+    },
+    {
+      "name": "Extended Acuity",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "18,45",
+          "duration": "30",
+          "effect": "Effect values: ATK +220%; Attack max target 3; Projectile move scale 0.05"
+        },
+        {
+          "level": "M3",
+          "sp": "30,45",
+          "duration": "30",
+          "effect": "Effect values: ATK +300%; Attack max target 4; Projectile move scale 0.05"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "The Power of a Banshee",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster and Supporter Operators' Specialization training speed +30%.",
+      "buffId": "train_spd_doubleProf[200]"
+    },
+    {
+      "name": "The Meaning of Words",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Training Room to train an Operator for 5 hours, that Operator's next training time -50% (effect expires if either Operator leaves the Training Room)",
+      "buffId": "train_spd_reduceTime[001]"
+    }
+  ]
+}

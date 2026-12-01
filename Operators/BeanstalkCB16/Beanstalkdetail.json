@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_452_bstalk",
+    "fileNo": "CB16",
+    "codeName": "Beanstalk",
+    "realName": null,
+    "DateofBirth": "March 10th",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Summon"
+    ],
+    "gender": "Female",
+    "race": "Reproba",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Beyond Here",
+        "date": "2021-07-06"
+      },
+      "China": {
+        "event": "Beyond Here",
+        "date": "2021-01-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1569,
+    "ATK": 405,
+    "DEF": 125,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Professional Breeder",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon Metal Crabs to assist in combat from a Tactical Point; Metal Crabs will automatically respawn 20s after being defeated"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon Metal Crabs to assist in combat from a Tactical Point; Metal Crabs will automatically respawn 17s after being defeated"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon Metal Crabs to assist in combat from a Tactical Point; Metal Crabs will automatically respawn 15s after being defeated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Sentinel Command",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "11,34",
+          "effect": "Immediately generates 8 DP, and refreshes all Reinforcements (Restores all Reinforcements to max HP if they are already deployed)"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "effect": "Immediately generates 8 DP, and refreshes all Reinforcements (Restores all Reinforcements to max HP if they are already deployed)"
+        }
+      ]
+    },
+    {
+      "name": "\"Everyone Together!\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,44",
+          "duration": "15",
+          "effect": "Effect values: Value 12; Attack def 50%; Attack atk 0; Interval 1.25 s; DP gained 1"
+        },
+        {
+          "level": "M3",
+          "sp": "18,40",
+          "duration": "15",
+          "effect": "Effect values: Value 12; Attack def 70%; Attack atk 0; Interval 1.25 s; DP gained 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Metal Crab - Peacake",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[003]"
+    },
+    {
+      "name": "Metal Crab - Trey",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[001]"
+    }
+  ]
+}

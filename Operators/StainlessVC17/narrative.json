@@ -1,0 +1,35 @@
+{
+  "operator": "Stainless",
+  "story": [
+    {
+      "title": "Feist",
+      "summary": "Feist is a Londinium engineer descended from a blacksmith family and grandson of factory supervisor Catherine. He rebels against his grandmother to join the Londinium Self-Salvation Corps.",
+      "sourceRefs": [
+        "narrative.Stainless.story"
+      ]
+    },
+    {
+      "title": "Stainless",
+      "summary": "Feist builds robots and drones for the Corps and becomes Rhodes Island's mechanist under the codename Stainless.",
+      "sourceRefs": [
+        "narrative.Stainless.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Mechanical curiosity",
+      "paraphrase": "Stainless asks to read unusual books and become curious about subjects outside engineering.",
+      "sourceRefs": [
+        "narrative.Stainless.dialogue"
+      ]
+    },
+    {
+      "context": "Peace in Londinium",
+      "paraphrase": "He hopes every displaced person can build a homeland and believes Rhodes Island shares that goal.",
+      "sourceRefs": [
+        "narrative.Stainless.dialogue"
+      ]
+    }
+  ]
+}

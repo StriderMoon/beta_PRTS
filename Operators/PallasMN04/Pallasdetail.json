@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_485_pallas",
+    "fileNo": "MN04",
+    "codeName": "Pallas",
+    "realName": null,
+    "DateofBirth": "February 8th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Forte",
+    "Height": "162 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Originium crystals are present on the body's surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Interlocking Competition Hymnoi Wisdom",
+        "date": "2021-12-29"
+      },
+      "China": {
+        "event": "Interlocking Competition Hymnoi Wisdom",
+        "date": "2021-07-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1963,
+    "ATK": 687,
+    "DEF": 455,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Goddess' Inspiration"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Birth of a Hero",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all \"Minoan\" Operators gain Vigor effect of +15% ATK when HP is higher than 80%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all \"Minoan\" Operators gain Vigor|nolink=true effect of +25% ATK when HP is higher than 80%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goddess' Inspiration",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Every hit against an enemy restores 40 HP to Pallas and the Operator on the tile ahead",
+            "Every hit against an enemy restores 45 (+5) HP to Pallas and the Operator on the tile ahead"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Strikes of Victory",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals 145% of ATK as Physical damage and attacks twice consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals 175% of ATK as Physical damage and attacks twice consecutively"
+        }
+      ]
+    },
+    {
+      "name": "Whip of Conviction",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,29",
+          "duration": "22",
+          "effect": "Attack Range +1 tile, ATK +50% and every attack has 70% chance to Stun|nolink=true the target for 0.2 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "Attack Range +1 tile, ATK +80% and every attack has 85% chance to Stun|nolink=true the target for 0.2 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Blessing of Heroism",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,50",
+          "duration": "30",
+          "effect": "Effect values: ATK +70%; Attack max target 3; Attack peak performance.atk 40%; Attack def 25%; Attack peak performance.hp ratio 80%; Attack block cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "30",
+          "effect": "Effect values: ATK +100%; Attack max target 3; Attack peak performance.atk 50%; Attack def 35%; Attack peak performance.hp ratio 80%; Attack block cnt 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Domain of Wisdom",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[003]"
+    },
+    {
+      "name": "Plan to Victory",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +25%",
+      "buffId": "manu_formula_spd[000]"
+    }
+  ]
+}

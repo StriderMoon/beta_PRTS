@@ -1,0 +1,35 @@
+{
+  "operator": "Tragodia",
+  "story": [
+    {
+      "title": "Tragodia",
+      "summary": "Tragodia is a former Crimson Troupe actor whose physical voice was suppressed to avoid damaging other minds.",
+      "sourceRefs": [
+        "narrative.Tragodia.story"
+      ]
+    },
+    {
+      "title": "Blood Diamond",
+      "summary": "Tragodia reconnects with Miss.Christine and returns to performing without repeating the troupe's mediocrity.",
+      "sourceRefs": [
+        "narrative.Tragodia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A better voice",
+      "paraphrase": "Tragodia says Miss.Christine trains his voice so it can reach minds without harming them.",
+      "sourceRefs": [
+        "narrative.Tragodia.dialogue"
+      ]
+    },
+    {
+      "context": "The Crimson Troupe",
+      "paraphrase": "He rejects the troupe's scorn for critique and considers accepting a new invitation to the cinema.",
+      "sourceRefs": [
+        "narrative.Tragodia.dialogue"
+      ]
+    }
+  ]
+}

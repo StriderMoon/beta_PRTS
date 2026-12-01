@@ -1,0 +1,35 @@
+{
+  "operator": "Titi",
+  "story": [
+    {
+      "title": "Medjehtiqedti",
+      "summary": "Titi is Medjehtiqedti Nasutu Mashayer, the curator of Varjavandabad Museum and Sargonian ambassador.",
+      "sourceRefs": [
+        "narrative.Titi.story"
+      ]
+    },
+    {
+      "title": "Adventure That Cannot Wait for the Sun",
+      "summary": "Titi joins archaeological work and helps protect Mio and the local community from forgotten relics.",
+      "sourceRefs": [
+        "narrative.Titi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A detour",
+      "paraphrase": "Titi asks to set a course for a local ceremony and worries that it will be denied.",
+      "sourceRefs": [
+        "narrative.Titi.dialogue"
+      ]
+    },
+    {
+      "context": "Ancient relics",
+      "paraphrase": "She explains that even an old buckle can become fashion when pinned to her hair.",
+      "sourceRefs": [
+        "narrative.Titi.dialogue"
+      ]
+    }
+  ]
+}

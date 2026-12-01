@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_158_milu",
+    "fileNo": "ST01",
+    "codeName": "Firewatch",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "158 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1450,
+    "ATK": 1085,
+    "DEF": 131,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Assassin"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Assassin",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK increases to 120% when attacking ranged enemies",
+            "ATK increases to 125% (+5%) when attacking ranged enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK increases to 140% when attacking ranged enemies",
+            "ATK increases to 145% (+5%) when attacking ranged enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Camouflage",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–50",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,26",
+          "duration": "35",
+          "effect": "ATK +40% and gain Invisible|Invisibility|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "50",
+          "effect": "ATK +70% and gain Invisible|Invisibility|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Tactical Transceiver",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,50",
+          "effect": "Randomly drops 2 bombs within range (especially to enemy's position); Every bomb deals 240% of ATK Physical damage to all nearby enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "effect": "Randomly drops 3 bombs within range (especially to enemy's position); Every bomb deals 300% of ATK Physical damage to all nearby enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd[000]"
+    },
+    {
+      "name": "Clue Search β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[020]"
+    }
+  ]
+}

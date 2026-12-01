@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_115_headbr",
+    "fileNo": "USS1",
+    "codeName": "Zima",
+    "realName": "Sonya Mikhailivna",
+    "DateofBirth": "July 29th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "162 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2150,
+    "ATK": 470,
+    "DEF": 350,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 70
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Spearheader",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DP Cost -1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All [Vanguard] Operators' DP Cost -1 when Zima is in the squad"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Ursus's Roar",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,39",
+          "duration": "10",
+          "effect": "Gradually gains 11 DP over the skill duration All Vanguard Operators' ATK and DEF +45%; Gains 1 extra DP when killing an enemy"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "10",
+          "effect": "Gradually gains 12 DP over the skill duration All Vanguard Operators' ATK and DEF +60%; Gains 1 extra DP when killing an enemy"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Leader",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[013]"
+    },
+    {
+      "name": "General Z",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[020]"
+    }
+  ]
+}

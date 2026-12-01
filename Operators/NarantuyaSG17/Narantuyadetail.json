@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_4138_narant",
+    "fileNo": "SG17",
+    "codeName": "Narantuya",
+    "realName": "Narantuya Kapudan",
+    "DateofBirth": "May 26th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Loopshooter",
+    "Trait": "Can only attack while holding a boomerang projectile (projectile takes time to return)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "177 cm",
+    "combatExperience": "12 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2025-01-16"
+      },
+      "China": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2024-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2500,
+    "ATK": 675,
+    "DEF": 170,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Graceful Shadow"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves \"I See, I Take\""
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "\"I See, I Take\"",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, each attack Steal|Steals 15 ATK (Caps at 150) and 10 DEF (Caps at 100) from the target",
+            "When deployed, each attack Steal|Steals|nolink=true 17 (+2) ATK (Caps at 170 (+20)) and 11 (+1) DEF (Caps at 110 (+10)) from the target"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, each attack Steal|Steals|nolink=true 25 ATK (Caps at 250) and 20 DEF (Caps at 200) from the target",
+            "When deployed, each attack Steal|Steals|nolink=true 27 (+2) ATK (Caps at 270 (+20)) and 21 (+1) DEF (Caps at 210 (+10)) from the target"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Graceful Shadow",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains 35% Physical and Arts Dodge and reduces the hit rate of Physical and Arts attacks from enemies in the surrounding 8 tiles by 20%",
+            "Gains 38% (+3%) Physical and Arts Dodge and reduces the hit rate of Physical and Arts attacks from enemies in the surrounding 8 tiles by 20%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Whirling Blade",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Effect values: Attack times 3; ATK damage scale 160%; Ability range forward extend -1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: Attack times 3; ATK damage scale 190%; Ability range forward extend -1"
+        }
+      ]
+    },
+    {
+      "name": "Nightmare",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,18",
+          "duration": "30",
+          "effect": "Effect values: Attack move ahead time 0.5; Attack projectile range 1; ATK damage scale 225%; Attack atk scale comeback 170%; Slow duration 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "8,15",
+          "duration": "30",
+          "effect": "Effect values: Attack move ahead time 0.5; Attack projectile range 1; ATK damage scale 250%; Attack atk scale comeback 200%; Slow duration 1 s"
+        }
+      ]
+    },
+    {
+      "name": "Sunswallower",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,36",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 160%; Atk scale aoe 1.4; Slow duration 1 s; Attack aoe.max target 3; Cnt 3"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 175%; Atk scale aoe 1.6; Slow duration 1 s; Attack aoe.max target 3; Cnt 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Fearless Valor",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[011]"
+    },
+    {
+      "name": "Union of Desert Bandits",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal productivity +1% for every level of each Dormitory",
+      "buffId": "manu_formula_spd&dorm&lv[000]"
+    }
+  ]
+}

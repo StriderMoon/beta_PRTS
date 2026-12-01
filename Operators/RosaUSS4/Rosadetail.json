@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_197_poca",
+    "fileNo": "USS4",
+    "codeName": "Rosa",
+    "realName": "Natalya Andreyevna Rostova",
+    "DateofBirth": "October 31st",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Besieger",
+    "Trait": "Attacks the heaviest enemy first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "174 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Children of Ursus",
+        "date": "2020-09-29"
+      },
+      "China": {
+        "event": "Children of Ursus",
+        "date": "2020-06-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1755,
+    "ATK": 1032,
+    "DEF": 122,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2.4,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Ideal Student"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bone Piercer",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking a heavy enemy, ignore 40% of its DEF (enemies with 3 weight or higher count for this effect)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking a heavy enemy, ignore 60% of its DEF (enemies with 3 weight or higher count for this effect)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ideal Student",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all [Ursus Student Self-Governing Group] Operators gain +8% ATK",
+            "When this unit is in the squad, all [Ursus Student Self-Governing Group] Operators gain +10% ATK (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Split Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "45,80",
+          "duration": "60",
+          "effect": "ATK +60%, and attacks hit one additional enemy"
+        },
+        {
+          "level": "M3",
+          "sp": "45,65",
+          "duration": "60",
+          "effect": "ATK +90%, and attacks hit one additional enemy"
+        }
+      ]
+    },
+    {
+      "name": "Avalanche Breaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "6–8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,34",
+          "duration": "7",
+          "effect": "ATK +10%; Immediately fires harpoons at the 3 heaviest enemies within range, Bind|Binding|nolink=true them and attacking them once each second during the duration of this skill"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "8",
+          "effect": "ATK +25%; Immediately fires harpoons at the 4 heaviest enemies within range, Bind|Binding|nolink=true them and attacking them once each second during the duration of this skill"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Student Council President",
+      "condition": "Base",
+      "effect": "Control Center: effect parameters +0.05.",
+      "buffId": "control_mp_cost&faction[020]"
+    },
+    {
+      "name": "Prestige",
+      "condition": "Elite 2",
+      "effect": "Reception Room: recruitment efficiency modifier +20%.",
+      "buffId": "hire_spd&clue2[250]"
+    }
+  ]
+}

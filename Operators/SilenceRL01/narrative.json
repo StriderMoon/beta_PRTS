@@ -1,0 +1,56 @@
+{
+  "operator": "Silence",
+  "story": [
+    {
+      "title": "Project Diabolical",
+      "summary": "Olivia Silence was a Rhine Lab researcher who worked on Originium applications and became involved in Project Diabolical. After learning how Ifrit was being treated, she tried to protect the child; the ensuing crisis left Silence blaming herself and distrustful of the people responsible.",
+      "sourceRefs": [
+        "narrative.Silence.story"
+      ]
+    },
+    {
+      "title": "Protecting Ifrit at Rhodes Island",
+      "summary": "Silence arranged to work with Rhodes Island so she could secure treatment and safety for Ifrit. She serves as the girl's caretaker and a medical researcher, though fear for Ifrit initially fuels her hostility toward Saria.",
+      "sourceRefs": [
+        "narrative.Silence.story"
+      ]
+    },
+    {
+      "title": "From grievance to cooperation",
+      "summary": "Over time, Silence returns to scientific work with Rhine Lab and takes on an ethics role. After the later events in Trimounts, she sets aside her old grievances and entrusts Ifrit's guardianship to Saria.",
+      "sourceRefs": [
+        "narrative.Silence.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Research and Oripathy",
+      "paraphrase": "Silence is focused on medical research and hopes to contribute to a cure for Oripathy. Her scientific work is inseparable from the ethical questions she encountered at Rhine Lab.",
+      "sourceRefs": [
+        "narrative.Silence.dialogue"
+      ]
+    },
+    {
+      "context": "Ifrit's care",
+      "paraphrase": "She is protective of Ifrit and apologizes for the child's disruptive behavior, while making clear that her priority is the girl's safety and well-being.",
+      "sourceRefs": [
+        "narrative.Silence.dialogue"
+      ]
+    },
+    {
+      "context": "Saria and the past",
+      "paraphrase": "Silence struggles to discuss why she left Rhine Lab and initially fears Saria's presence at Rhodes Island. Her words reflect unresolved blame over the crisis and the experiment that harmed Ifrit.",
+      "sourceRefs": [
+        "narrative.Silence.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and collaboration",
+      "paraphrase": "She is willing to work with the Doctor on medical problems and sees Rhodes Island's research as a path toward helping infected people.",
+      "sourceRefs": [
+        "narrative.Silence.dialogue"
+      ]
+    }
+  ]
+}

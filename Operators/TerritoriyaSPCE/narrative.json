@@ -1,0 +1,28 @@
+{
+  "operator": "Territoriya",
+  "story": [
+    {
+      "title": "The being called Rankin",
+      "summary": "Territoriya is a rare subspace Emperor's Blade created outside the usual Ursus ritual and less hostile than its peers.",
+      "sourceRefs": [
+        "narrative.Territoriya.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Identity",
+      "paraphrase": "Territoriya says that names and titles belong to people and prefers to be known only as a phenomenon called Territory.",
+      "sourceRefs": [
+        "narrative.Territoriya.dialogue"
+      ]
+    },
+    {
+      "context": "Memory",
+      "paraphrase": "He sees through a darkened container and remembers snow, people, and the short sounds of broken branches.",
+      "sourceRefs": [
+        "narrative.Territoriya.dialogue"
+      ]
+    }
+  ]
+}

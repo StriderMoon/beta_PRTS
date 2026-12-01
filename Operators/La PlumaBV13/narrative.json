@@ -1,0 +1,42 @@
+{
+  "operator": "La Pluma",
+  "story": [
+    {
+      "title": "Rafaela Silva",
+      "summary": "Rafaela is the daughter of a True Bolívarian lieutenant who was adopted by Pancho Salas after her father's death. She becomes a quiet but capable warrior and cares for her adoptive father and brother.",
+      "sourceRefs": [
+        "narrative.La Pluma.story"
+      ]
+    },
+    {
+      "title": "Dossoles Holiday",
+      "summary": "Rafaela and Ernesto Salas secretly plant bombs during the Warrior Championship. Lin Yühsia finds and defuses them, and Mayor Candela pardons the siblings before Ch'en brings them to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.La Pluma.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bodyguard duty",
+      "paraphrase": "La Pluma quietly agrees to protect the Doctor.",
+      "sourceRefs": [
+        "narrative.La Pluma.dialogue"
+      ]
+    },
+    {
+      "context": "Pancho and Dossoles",
+      "paraphrase": "She worries about her father while trusting the mayor to keep her family safe and hopes to show the Doctor around Dossoles.",
+      "sourceRefs": [
+        "narrative.La Pluma.dialogue"
+      ]
+    },
+    {
+      "context": "Fighting",
+      "paraphrase": "La Pluma dislikes killing but has grown used to it after so much conflict.",
+      "sourceRefs": [
+        "narrative.La Pluma.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Asbestos",
+  "story": [
+    {
+      "title": "An explorer recommended by Magallan",
+      "summary": "Asbestos is a Rim Billiton explorer who contracted Oripathy during an expedition. Her friend Magallan recommended Rhodes Island for treatment, and Asbestos now lends her field experience to the organization, using a shield that also serves as an Arts catalyst.",
+      "sourceRefs": [
+        "narrative.Asbestos.story"
+      ]
+    },
+    {
+      "title": "Asbestos: Strange Sights",
+      "summary": "Her operator story draws on her life as an explorer, accustomed to investigating unusual sights and places despite the risks. She approaches danger with a blunt, practical attitude rather than treating exploration as a formal assignment.",
+      "sourceRefs": [
+        "narrative.Asbestos.story"
+      ]
+    },
+    {
+      "title": "Ray: Fins on the Night Desert",
+      "summary": "Ray visits Asbestos to request a map of caves where large sandbeasts live. After examining Ray's credentials and seeing her ability to handle a sandbeast, Asbestos agrees to provide the map and asks to stay in contact for future expeditions.",
+      "sourceRefs": [
+        "narrative.Asbestos.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Blunt conversation",
+      "paraphrase": "Asbestos has little patience for small talk and tells the Doctor to get to the point.",
+      "sourceRefs": [
+        "narrative.Asbestos.dialogue"
+      ]
+    },
+    {
+      "context": "Personal boundaries",
+      "paraphrase": "She reacts sharply when someone touches her tail and warns them not to repeat it.",
+      "sourceRefs": [
+        "narrative.Asbestos.dialogue"
+      ]
+    },
+    {
+      "context": "Field-built equipment",
+      "paraphrase": "Asbestos is proud of the multifunctional door she built herself and cautions others not to handle unfamiliar gear carelessly.",
+      "sourceRefs": [
+        "narrative.Asbestos.dialogue"
+      ]
+    },
+    {
+      "context": "Exploration with Magallan",
+      "paraphrase": "She recognizes Magallan as a trusted expedition partner and is more willing to cooperate when the subject is fieldwork or exploration.",
+      "sourceRefs": [
+        "narrative.Asbestos.dialogue"
+      ]
+    }
+  ]
+}

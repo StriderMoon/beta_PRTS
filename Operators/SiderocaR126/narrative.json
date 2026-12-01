@@ -1,0 +1,56 @@
+{
+  "operator": "Sideroca",
+  "story": [
+    {
+      "title": "A Minos mercenary",
+      "summary": "Sideroca is a Minoan mercenary swordswoman from Corinnia who served rival city-states before signing a permanent contract with Rhodes Island. Her experience and practical approach make her a capable combat operator.",
+      "sourceRefs": [
+        "narrative.Sideroca.story"
+      ]
+    },
+    {
+      "title": "Sideroca: Diligent",
+      "summary": "Sideroca's operator record shows her applying the discipline and persistence of a mercenary to her work aboard Rhodes Island, where she takes her duties and training seriously.",
+      "sourceRefs": [
+        "narrative.Sideroca.story"
+      ]
+    },
+    {
+      "title": "Cutter: Meals, Ready-to-Eat",
+      "summary": "After learning that Cutter has been kept out of the kitchen because of an earlier accident, Sideroca offers to teach her. She trains Cutter patiently, praises her progress after a month, and encourages her to see the first dish she can make as a new beginning.",
+      "sourceRefs": [
+        "narrative.Sideroca.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bodyguard duties",
+      "paraphrase": "Sideroca checks the Doctor's surroundings for security risks and offers to stand guard so they can work without interruption.",
+      "sourceRefs": [
+        "narrative.Sideroca.dialogue"
+      ]
+    },
+    {
+      "context": "Minoan culture",
+      "paraphrase": "She is eager to prepare a detailed report about Minos rather than reduce her homeland's culture to a few brief remarks.",
+      "sourceRefs": [
+        "narrative.Sideroca.dialogue"
+      ]
+    },
+    {
+      "context": "A mercenary's discipline",
+      "paraphrase": "Sideroca believes mercenaries must keep their knowledge current so they are not caught unprepared by new tactics.",
+      "sourceRefs": [
+        "narrative.Sideroca.dialogue"
+      ]
+    },
+    {
+      "context": "Learning to relax",
+      "paraphrase": "She is accustomed to remaining alert and finds it strange when the Doctor encourages her to rest.",
+      "sourceRefs": [
+        "narrative.Sideroca.dialogue"
+      ]
+    }
+  ]
+}

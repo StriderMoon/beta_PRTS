@@ -1,0 +1,28 @@
+{
+  "operator": "De Toledo",
+  "story": [
+    {
+      "title": "Estefanía Colón de Toledo",
+      "summary": "De Toledo is a charismatic self-proclaimed descendant of a fallen Iberian noble house who seeks followers.",
+      "sourceRefs": [
+        "narrative.De Toledo.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A noble impostor",
+      "paraphrase": "Estefanía dramatizes her invented noble identity while admitting that she wants honest company and a good meal.",
+      "sourceRefs": [
+        "narrative.De Toledo.dialogue"
+      ]
+    },
+    {
+      "context": "Trust",
+      "paraphrase": "She hides hardship behind bravado but reveals that Rhodes Island's kindness is difficult to accept.",
+      "sourceRefs": [
+        "narrative.De Toledo.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Platinum",
+  "story": [
+    {
+      "title": "Centaurea and the Armorless Union",
+      "summary": "Centaurea once hoped to become a knight, but work as a low-ranking competitor left her disillusioned. The previous Platinum recruited her into the Armorless Union, and after his death she inherited his rank and its dangerous obligations. She became skilled at the role while remaining caught in the Union's political schemes.",
+      "sourceRefs": [
+        "narrative.Platinum.story"
+      ]
+    },
+    {
+      "title": "Leaving Kazimierz",
+      "summary": "During the Kazimierz Major, Platinum's assignments bring her into conflict with the Nearl sisters and expose her growing unwillingness to remain an assassin. She eventually abandons the Armorless Union and accepts Rhodes Island's protection, relieved to step away from the life imposed on her.",
+      "sourceRefs": [
+        "narrative.Platinum.story"
+      ]
+    },
+    {
+      "title": "A life beyond the title",
+      "summary": "Although Platinum holds a powerful rank, her personal records are deliberately unreliable and she guards her privacy. Her relationship with Rhodes Island depends largely on trust in the Doctor, while she gradually discovers that life aboard the landship may be more interesting than returning to Kazimierz.",
+      "sourceRefs": [
+        "narrative.Platinum.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Armorless Union and her codename",
+      "paraphrase": "Platinum shares fragments of her former assassin role while keeping her personal history and official records deliberately vague. She treats her rank as something she earned but does not want others prying into her private life.",
+      "sourceRefs": [
+        "narrative.Platinum.dialogue"
+      ]
+    },
+    {
+      "context": "Kazimierz and the Nearls",
+      "paraphrase": "She is bored by the spectacle surrounding Kazimierz's knights and remains wary of Nearl's strength. Her comments suggest she wants distance from the system and people who controlled her former work.",
+      "sourceRefs": [
+        "narrative.Platinum.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island and the Doctor",
+      "paraphrase": "Platinum is surprised to find Rhodes Island more engaging than expected and considers making friends there. She also warns the Doctor that relationships can be vulnerable if neglected, showing that she pays close attention to trust and personal ties.",
+      "sourceRefs": [
+        "narrative.Platinum.dialogue"
+      ]
+    },
+    {
+      "context": "Missions and personal time",
+      "paraphrase": "She handles assignments with the precision of a trained archer but prefers to avoid tedious work and crowded gatherings. Her holiday remarks reflect relief at being away from Kazimierz and a desire for quiet moments on her own terms.",
+      "sourceRefs": [
+        "narrative.Platinum.dialogue"
+      ]
+    }
+  ]
+}

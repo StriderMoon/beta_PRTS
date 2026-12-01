@@ -1,0 +1,35 @@
+{
+  "operator": "Aphrissa",
+  "story": [
+    {
+      "title": "Toni Lórenz",
+      "summary": "Aphrissa is Toni Lórenz, a Columbian Originium researcher forced to inherit a Bolívarian plantation.",
+      "sourceRefs": [
+        "narrative.Aphrissa.story"
+      ]
+    },
+    {
+      "title": "Black Flow",
+      "summary": "Aphrissa investigates experimental technology and is altered into a Beast Lord-like form.",
+      "sourceRefs": [
+        "narrative.Aphrissa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A strict scientist",
+      "paraphrase": "Aphrissa presents an optimized work sequence and asks the Doctor to verify it.",
+      "sourceRefs": [
+        "narrative.Aphrissa.dialogue"
+      ]
+    },
+    {
+      "context": "Originium and weapons",
+      "paraphrase": "She explains that her drone translates matter and energy into data.",
+      "sourceRefs": [
+        "narrative.Aphrissa.dialogue"
+      ]
+    }
+  ]
+}

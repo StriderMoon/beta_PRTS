@@ -1,0 +1,35 @@
+{
+  "operator": "Senshi",
+  "story": [
+    {
+      "title": "Senshi of Izganda",
+      "summary": "Senshi is a dwarf cook and miner who loves preparing monster dishes and has lived for over a century.",
+      "sourceRefs": [
+        "narrative.Senshi.story"
+      ]
+    },
+    {
+      "title": "Delicious on Terra",
+      "summary": "Senshi teaches Laios and Marcille how to cook the creatures of Terra and helps the party survive.",
+      "sourceRefs": [
+        "narrative.Senshi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A practical cook",
+      "paraphrase": "Senshi offers rice omelettes, vegetable stew, and barbecue instead of relying on complex office dishes.",
+      "sourceRefs": [
+        "narrative.Senshi.dialogue"
+      ]
+    },
+    {
+      "context": "The kitchen",
+      "paraphrase": "He considers modern ovens and cookers too convenient and insists on traditional cooking work.",
+      "sourceRefs": [
+        "narrative.Senshi.dialogue"
+      ]
+    }
+  ]
+}

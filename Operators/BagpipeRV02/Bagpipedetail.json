@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_222_bpipe",
+    "fileNo": "RV02",
+    "codeName": "Bagpipe",
+    "realName": "Fiona Young",
+    "DateofBirth": "July 17th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vouivre",
+    "Height": "167 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-09-10"
+      },
+      "China": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-03-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2484,
+    "ATK": 586,
+    "DEF": 382,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Precise Reloading"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Martial Tradition"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Precise Reloading",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 25% chance to increase ATK to 110% and strike an additional target",
+            "When attacking, has a 28%(+3%) chance to increase ATK to 110% and strike an additional target"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 25% chance to increase ATK to 130% and strike an additional target",
+            "When attacking, has a 28%(+3%) chance to increase ATK to 130% and strike an additional target"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Martial Tradition",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all Vanguards gain +6 Initial SP",
+            "When this unit is in the squad, all Vanguards gain +8(+2) Initial SP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "High-Impact Assault",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Increases the ATK of the next attack to 160%, and strikes an additional time Can store up to 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Increases the ATK of the next attack to 200%, and strikes an additional time Can store up to 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Locked Breech Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,40",
+          "duration": "20",
+          "effect": "ATK Interval increases, Block +1, ATK and DEF +90%, and attacks hit 3 times in a row"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "20",
+          "effect": "ATK Interval increases, Block +1, ATK and DEF +120%, and attacks hit 3 times in a row"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Madrigal",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.55, +0.1/hour.",
+      "buffId": "dorm_rec_all&oneself[021]"
+    },
+    {
+      "name": "Well-Trained",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Chips, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[310]"
+    }
+  ]
+}

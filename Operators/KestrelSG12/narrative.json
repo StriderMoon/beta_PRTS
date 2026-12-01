@@ -1,0 +1,35 @@
+{
+  "operator": "Kestrel",
+  "story": [
+    {
+      "title": "A Sargonian warrior",
+      "summary": "Kestrel is a Liberi warrior from Szubat-Arsalan who led her people against the Lord Ameer.",
+      "sourceRefs": [
+        "narrative.Kestrel.story"
+      ]
+    },
+    {
+      "title": "Tales Within the Sand",
+      "summary": "Rhodes Island helps Kestrel escape the quarries and rescue or relocate her siblings.",
+      "sourceRefs": [
+        "narrative.Kestrel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A warrior not an operator",
+      "paraphrase": "Kestrel insists on being called a Rhodes Island warrior because she wants to defend the present.",
+      "sourceRefs": [
+        "narrative.Kestrel.dialogue"
+      ]
+    },
+    {
+      "context": "Training orphans",
+      "paraphrase": "She regrets training war orphans for revenge and remembers that some lost their lives.",
+      "sourceRefs": [
+        "narrative.Kestrel.dialogue"
+      ]
+    }
+  ]
+}

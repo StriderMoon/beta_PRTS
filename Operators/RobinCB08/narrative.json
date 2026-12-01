@@ -1,0 +1,56 @@
+{
+  "operator": "Robin",
+  "story": [
+    {
+      "title": "A daughter supporting her father",
+      "summary": "Robin's childhood changed when her father's company, BlackCloud Trade, went bankrupt after losing to Simon Co. She took every job she could find to support herself and pay for her father's medical care.",
+      "sourceRefs": [
+        "narrative.Robin.story"
+      ]
+    },
+    {
+      "title": "Mansfield Break",
+      "summary": "Robin entered Mansfield State Prison under contract to assassinate Anthony Simon, whose family's company she blamed for her hardship. After two failed attempts, Anthony's character changed her mind, and she helped him escape instead.",
+      "sourceRefs": [
+        "narrative.Robin.story"
+      ]
+    },
+    {
+      "title": "A new agreement with Rhodes Island",
+      "summary": "Anthony recommended Robin to Rhodes Island, which agreed to provide medical treatment for her father in exchange for her service. She works as a combat engineer, using homemade traps and the fighting skills she learned from action movies.",
+      "sourceRefs": [
+        "narrative.Robin.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping the Doctor",
+      "paraphrase": "Robin is considerate and offers to help with whatever the Doctor needs.",
+      "sourceRefs": [
+        "narrative.Robin.dialogue"
+      ]
+    },
+    {
+      "context": "Movies and hobbies",
+      "paraphrase": "She likes obscure old movies and encourages the Doctor to make time for hobbies outside work.",
+      "sourceRefs": [
+        "narrative.Robin.dialogue"
+      ]
+    },
+    {
+      "context": "Learning to fight",
+      "paraphrase": "Robin explains that an action movie inspired her to learn knife fighting and make her own traps.",
+      "sourceRefs": [
+        "narrative.Robin.dialogue"
+      ]
+    },
+    {
+      "context": "Independence and family",
+      "paraphrase": "Her conversations reveal how hard she works to support her father and build a more stable life for them both.",
+      "sourceRefs": [
+        "narrative.Robin.dialogue"
+      ]
+    }
+  ]
+}

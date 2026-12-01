@@ -1,0 +1,28 @@
+{
+  "operator": "Rhodes Island Recon",
+  "story": [
+    {
+      "title": "Monster Hunter crossover",
+      "summary": "Rhodes Island Recon is a Monster Hunter crossover escort group with Yoshitsune and companion Felynes.",
+      "sourceRefs": [
+        "narrative.Rhodes Island Recon.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Paperwork",
+      "paraphrase": "Rhodes Island Recon treats paperwork like hunting monsters and asks Orchid for help.",
+      "sourceRefs": [
+        "narrative.Rhodes Island Recon.dialogue"
+      ]
+    },
+    {
+      "context": "Wirebugs",
+      "paraphrase": "The group offers to teach the Doctor the ways of Monster Hunter's Wirebug.",
+      "sourceRefs": [
+        "narrative.Rhodes Island Recon.dialogue"
+      ]
+    }
+  ]
+}

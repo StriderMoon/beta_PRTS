@@ -1,0 +1,56 @@
+{
+  "operator": "Sesa",
+  "story": [
+    {
+      "title": "A gunsmith pursuing the truth",
+      "summary": "Sesa was born into a wealthy Sargon family and became involved in illegal weapons work after his older brother died in an industrial accident in Columbia. Seeking vengeance and answers, he disguised himself as a gunsmith who modifies black-market weapons. He later joined Rhodes Island, where he contributes his firearms expertise and works with Passenger to investigate the circumstances of his brother's death.",
+      "sourceRefs": [
+        "narrative.Sesa.story"
+      ]
+    },
+    {
+      "title": "Durin: Lunchtime Nap",
+      "summary": "Sesa struggles to shut down a weaponized autonomous robot that has gone rogue in Rhodes Island's corridors. Durin interrupts his efforts and demonstrates an unexpected ability to control the machine, leaving Sesa surprised by her skill.",
+      "sourceRefs": [
+        "narrative.Sesa.story"
+      ]
+    },
+    {
+      "title": "A Walk in the Dust",
+      "summary": "Sesa's connection to Passenger and the investigation into the industrial accident behind his brother's death tie his personal search for vengeance to Rhodes Island's wider work on Originium-based weapons.",
+      "sourceRefs": [
+        "narrative.Sesa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Doctor and shared potential",
+      "paraphrase": "Sesa feels an odd kinship with the Doctor and wonders whether their unknown potential and the Doctor's lost past are connected to a greater truth.",
+      "sourceRefs": [
+        "narrative.Sesa.dialogue"
+      ]
+    },
+    {
+      "context": "Bridge and hidden knowledge",
+      "paraphrase": "He speaks cryptically about an old code phrase involving a bridge between two sides and says that the connection can transfer knowledge and power.",
+      "sourceRefs": [
+        "narrative.Sesa.dialogue"
+      ]
+    },
+    {
+      "context": "Inventiveness and expertise",
+      "paraphrase": "Sesa takes pride in practical intuition over formal instruction and wants to apply his engineering knowledge to Originium weapons.",
+      "sourceRefs": [
+        "narrative.Sesa.dialogue"
+      ]
+    },
+    {
+      "context": "A theatrical personality",
+      "paraphrase": "He often speaks dramatically and tries to draw the Doctor into his theories, even when others are not sure what he is getting at.",
+      "sourceRefs": [
+        "narrative.Sesa.dialogue"
+      ]
+    }
+  ]
+}

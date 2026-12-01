@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "InternalName": "char_457_blitz",
+    "fileNo": "RS02",
+    "codeName": "Blitz",
+    "realName": null,
+    "DateofBirth": "April 2nd",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Sentry Protector",
+    "Trait": "Blocks 3 enemies and attacks from long range.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Unknown",
+    "Height": "175 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Originium Dust",
+        "date": "2021-08-18"
+      },
+      "China": {
+        "event": "Operation Originium Dust",
+        "date": "2021-03-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3213,
+    "ATK": 445,
+    "DEF": 676,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Shielded Shooting"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Shielded Shooting",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Prioritize Stun|Stunned enemies; Increase ATK to 130% when attacking Stun|Stunned|nolink=true enemies",
+            "Prioritize Stun|Stunned|nolink=true enemies; Increase ATK to 135% (+5%) when attacking Stun|Stunned|nolink=true enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Prioritize Stun|Stunned|nolink=true enemies; Increase ATK to 160% when attacking Stun|Stunned|nolink=true enemies",
+            "Prioritize Stun|Stunned|nolink=true enemies; Increase ATK to 165% (+5%) when attacking Stun|Stunned|nolink=true enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bunker Defense",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there is a High Ground tile beside or behind this operator, gain 25% chance to shrug off physical damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flash Shield",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,18",
+          "effect": "Stun|nolink=true all enemies ahead and disable their special abilities for 3.5 seconds; Can only be used 4 times every deployment"
+        },
+        {
+          "level": "M3",
+          "sp": "15,15",
+          "effect": "Stun|nolink=true all enemies ahead and disable their special abilities for 4.5 seconds; Can only be used 4 times every deployment"
+        }
+      ]
+    },
+    {
+      "name": "Shield Bash",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "5–7",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,40",
+          "duration": "6",
+          "effect": "Attacks all blocked enemies once, dealing 170% ATK as Physical damage and Stun|Stunning|nolink=true them for 6 seconds. ASPD +200 and Talent 1 effect increases to 1.4 times"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "7",
+          "effect": "Attacks all blocked enemies once, dealing 200% ATK as Physical damage and Stun|Stunning|nolink=true them for 7 seconds. ASPD +200 and Talent 1 effect increases to 1.5 times"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Team Rainbow",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Operator from Team Rainbow increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[990]"
+    },
+    {
+      "name": "Linguistics",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed+20%; every 1 points of Intelligence Reserve adds extra contacting speed +5%; every 1 bottles of Ursus Specialty Beverage, adds extra contacting speed +5%",
+      "buffId": "hire_spd_blitz[000]"
+    }
+  ]
+}

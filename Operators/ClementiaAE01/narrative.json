@@ -1,0 +1,35 @@
+{
+  "operator": "Clementia",
+  "story": [
+    {
+      "title": "Technology consul of Milliarium",
+      "summary": "Clementia is Aegir's technology consul, the Waterway Program's chief warfare designer, and a former Legion commander.",
+      "sourceRefs": [
+        "narrative.Clementia.story"
+      ]
+    },
+    {
+      "title": "Path of Life",
+      "summary": "She welcomes Iberian envoys and Abyssal Hunters to Milliarium, while confronting sabotage and a Seaborn invasion.",
+      "sourceRefs": [
+        "narrative.Clementia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Leadership",
+      "paraphrase": "Clementia seeks a clear reason before deciding when the use of force is necessary.",
+      "sourceRefs": [
+        "narrative.Clementia.dialogue"
+      ]
+    },
+    {
+      "context": "Human connection",
+      "paraphrase": "She treats the Doctor like a person beyond office rank and permits quiet companionship.",
+      "sourceRefs": [
+        "narrative.Clementia.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "operator": "Violet Mizutsune Orchid",
+  "story": [
+    {
+      "title": "A Monster Hunter crossover",
+      "summary": "Violet Mizutsune Orchid is Orchid in the Monster Hunter crossover, with a new focus on the Mizutsune and team work.",
+      "sourceRefs": [
+        "narrative.Violet Mizutsune Orchid.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Team care",
+      "paraphrase": "Orchid tries to sort the Doctor's files and reflect on the noisy team that makes her appreciate quiet.",
+      "sourceRefs": [
+        "narrative.Violet Mizutsune Orchid.dialogue"
+      ]
+    },
+    {
+      "context": "A new outfit",
+      "paraphrase": "She believes a new outfit can change how a person sees themselves and offers to design clothes.",
+      "sourceRefs": [
+        "narrative.Violet Mizutsune Orchid.dialogue"
+      ]
+    }
+  ]
+}

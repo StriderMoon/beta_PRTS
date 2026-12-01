@@ -1,0 +1,35 @@
+{
+  "operator": "Vina Victoria",
+  "story": [
+    {
+      "title": "Alexandrina Victoria",
+      "summary": "Vina is the Aslan heir to Victoria who leads the Glasgow gang and becomes the re-established Exemplars' chosen figure.",
+      "sourceRefs": [
+        "narrative.Vina Victoria.story"
+      ]
+    },
+    {
+      "title": "Ending a Grand Overture",
+      "summary": "Vina fights to reclaim Londinium and end the Victorian Crisis with Rhodes Island and Glasgow.",
+      "sourceRefs": [
+        "narrative.Vina Victoria.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A reunion",
+      "paraphrase": "Vina recalls Dublinn spies, Caster's agents, and other London allies while letting the Doctor handle her affairs.",
+      "sourceRefs": [
+        "narrative.Vina Victoria.dialogue"
+      ]
+    },
+    {
+      "context": "Sighs of Kings",
+      "paraphrase": "She insists on preserving stories of ordinary workers and unsung heroes alongside legends of her sword.",
+      "sourceRefs": [
+        "narrative.Vina Victoria.dialogue"
+      ]
+    }
+  ]
+}

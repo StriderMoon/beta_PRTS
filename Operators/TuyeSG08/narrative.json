@@ -1,0 +1,42 @@
+{
+  "operator": "Tuye",
+  "story": [
+    {
+      "title": "A field medic from Sargon",
+      "summary": "Tuye is a Sargonian Forte who formerly worked in logistics research. After contracting Oripathy during a sandstorm, she joined Rhodes Island for treatment and serves as a medic suited to travel through arid regions.",
+      "sourceRefs": [
+        "narrative.Tuye.story"
+      ]
+    },
+    {
+      "title": "Tuye: Desert Rainbow",
+      "summary": "On a return journey, Tuye and Nazir meet a woman whose town has suffered a long drought. After discovering that the mayor is hoarding access to the last well, Tuye tricks him into exposing a hidden spring, restoring water to the townspeople.",
+      "sourceRefs": [
+        "narrative.Tuye.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping on her own terms",
+      "paraphrase": "Tuye is reluctant to do tedious work but will accompany the Doctor when she finds the situation entertaining.",
+      "sourceRefs": [
+        "narrative.Tuye.dialogue"
+      ]
+    },
+    {
+      "context": "Mischief and equipment",
+      "paraphrase": "She likes surprising others with the water gear she carries and keeps its more unusual contents a secret.",
+      "sourceRefs": [
+        "narrative.Tuye.dialogue"
+      ]
+    },
+    {
+      "context": "Rain in the desert",
+      "paraphrase": "Tuye offers to keep the Doctor close during a storm, drawing on her experience with harsh desert weather.",
+      "sourceRefs": [
+        "narrative.Tuye.dialogue"
+      ]
+    }
+  ]
+}

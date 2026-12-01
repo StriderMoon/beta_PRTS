@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4122_grabds",
+    "fileNo": "YD14",
+    "codeName": "Grain Buds",
+    "realName": "Xiamoan",
+    "DateofBirth": "May 21st",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "153 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Here A People Sows",
+        "date": "2024-07-31"
+      },
+      "China": {
+        "event": "Here A People Sows",
+        "date": "2024-01-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1260,
+    "ATK": 525,
+    "DEF": 100,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Please Behave"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Please Behave",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6; When the target is a [Wild Beast], slightly increases the duration of Slow from Trait",
+            "ASPD +8 (+2); When the target is a [Wild Beast], slightly increases the duration of Slow|nolink=true from Trait"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +10; When the target is a [Wild Beast], increases the duration of Slow|nolink=true from Trait",
+            "ASPD +12 (+2); When the target is a [Wild Beast], increases the duration of Slow|nolink=true from Trait"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flute Flutter",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack deals 170% ATK as Arts damage, and attacks an additional enemy Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack deals 210% ATK as Arts damage, and attacks an additional enemy Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Hometown Lullaby",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "13–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "14",
+          "effect": "Stops attacking and puts 3 enemies within Attack Range to Sleep|nolink=true for 4 seconds. Afterwards, ASPD +90, and attacks 3 enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "15",
+          "effect": "Stops attacking and puts 3 enemies within Attack Range to Sleep|nolink=true for 5 seconds. Afterwards, ASPD +130, and attacks 3 enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Thoughtfulness",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[1010]"
+    },
+    {
+      "name": "Rural Flute",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[025]"
+    }
+  ]
+}

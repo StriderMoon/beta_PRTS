@@ -1,0 +1,49 @@
+{
+  "operator": "Saga",
+  "story": [
+    {
+      "title": "A wandering nun from Higashi",
+      "summary": "Saga grew up at a Higashi monastery but left before formally becoming a nun, choosing to travel and see the world. In Yan, she became trapped in one of Dusk's painted worlds and eventually met Kroos, Lava, and Mr. Nothing.",
+      "sourceRefs": [
+        "narrative.Saga.story"
+      ]
+    },
+    {
+      "title": "Finding a place at Rhodes Island",
+      "summary": "After the events on Mount Hui-ch'i, Saga unexpectedly reunites with her companions at Rhodes Island and offers her skill with a naginata to help the organization.",
+      "sourceRefs": [
+        "narrative.Saga.story"
+      ]
+    },
+    {
+      "title": "A Death in Chunfen",
+      "summary": "During heavy rain at Yishan Temple, Saga volunteers to guide Mulberry while she investigates a landslide. Saga uses her observations and local knowledge to help uncover evidence related to the incident.",
+      "sourceRefs": [
+        "narrative.Saga.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A monastery education",
+      "paraphrase": "Saga recalls memorizing scriptures as a child without understanding their meaning and asks the Doctor to help her learn.",
+      "sourceRefs": [
+        "narrative.Saga.dialogue"
+      ]
+    },
+    {
+      "context": "Adapting to new technology",
+      "paraphrase": "Though unfamiliar with modern devices at first, she is confident she can learn to use them and enjoys listening to Sora's music.",
+      "sourceRefs": [
+        "narrative.Saga.dialogue"
+      ]
+    },
+    {
+      "context": "A lively traveling companion",
+      "paraphrase": "Saga approaches work and travel with energetic confidence, offering help and sharing her curiosity about the wider world.",
+      "sourceRefs": [
+        "narrative.Saga.dialogue"
+      ]
+    }
+  ]
+}

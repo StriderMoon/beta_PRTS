@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_133_mm",
+    "fileNo": "VC01",
+    "codeName": "May",
+    "realName": null,
+    "DateofBirth": "May 1st",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "151 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Code of Brawl",
+        "date": "2020-05-27"
+      },
+      "China": {
+        "event": "Code of Brawl",
+        "date": "2019-11-18"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1632,
+    "ATK": 478,
+    "DEF": 105,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Victorian Agent"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Victorian Agent",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%, ASPD +4",
+            "ATK +5% (+1%), ASPD +5 (+1)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +7%, ASPD +7",
+            "ATK +8% (+1%), ASPD +8 (+1)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Paralyzing Shell",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of the next attack to 170%, and Slow|Slows|nolink=true the target for 2 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of the next attack to 200%, and Slow|Slows|nolink=true the target for 2.5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Binding Shock",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "duration": "27",
+          "effect": "Attack Interval increases a bit, ATK +90%, attacks Slow|nolink=true the target for 0.9 seconds and have 30% chance to Stun|nolink=true them for 1 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "30",
+          "effect": "Attack Interval increases a bit, ATK +120%, attacks Slow|nolink=true the target for 1 seconds and have 30% chance to Stun|nolink=true them for 1.2 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[0020]"
+    },
+    {
+      "name": "Royal Detective (Self Proclaimed)",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, the likelihood of obtaining Penguin Logistics clues is increased (working time improves the likelihood).",
+      "buffId": "meet_team[020]"
+    }
+  ]
+}

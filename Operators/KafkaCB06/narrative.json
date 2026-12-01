@@ -1,0 +1,56 @@
+{
+  "operator": "Kafka",
+  "story": [
+    {
+      "title": "A gardener with an underground past",
+      "summary": "Kafka is a Columbian orphan who worked as a gardener by day and moved among criminal groups at night. Her experience with the underground made her a useful candidate for Silence's plan to infiltrate Mansfield State Prison and free Anthony Simon.",
+      "sourceRefs": [
+        "narrative.Kafka.story"
+      ]
+    },
+    {
+      "title": "Mansfield Break",
+      "summary": "Kafka infiltrates Mansfield and helps carry out the jailbreak for Anthony, using her quick thinking and familiarity with the prison's gray areas. Afterward, Silence discovers that Kafka has Oripathy and persuades her to accept Rhodes Island's care.",
+      "sourceRefs": [
+        "narrative.Kafka.story"
+      ]
+    },
+    {
+      "title": "A covert specialist at Rhodes Island",
+      "summary": "Kafka joins Rhodes Island as a covert-operations specialist, using misdirection and her street experience to catch opponents off guard.",
+      "sourceRefs": [
+        "narrative.Kafka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Passing work along",
+      "paraphrase": "Kafka jokes that she can pass the Doctor's work to someone else, comparing the task to errands in the underground.",
+      "sourceRefs": [
+        "narrative.Kafka.dialogue"
+      ]
+    },
+    {
+      "context": "Friendship and favors",
+      "paraphrase": "She calls the Doctor a friend and offers to help with almost anything, while drawing a playful line at lending her gardening shears.",
+      "sourceRefs": [
+        "narrative.Kafka.dialogue"
+      ]
+    },
+    {
+      "context": "A new world of people",
+      "paraphrase": "Kafka is curious about the many kinds of people at Rhodes Island and enjoys exploring places she has never seen before.",
+      "sourceRefs": [
+        "narrative.Kafka.dialogue"
+      ]
+    },
+    {
+      "context": "Gardening and secrecy",
+      "paraphrase": "Her gentle gardening habits contrast with her past underground work, which she prefers not to discuss in detail.",
+      "sourceRefs": [
+        "narrative.Kafka.dialogue"
+      ]
+    }
+  ]
+}

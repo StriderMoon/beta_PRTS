@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_249_mlyss",
+    "fileNo": "RL09",
+    "codeName": "Muelsyse",
+    "realName": null,
+    "DateofBirth": "November 3rd",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Elf",
+    "Height": "169 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Lone Trail",
+        "date": "2023-11-07"
+      },
+      "China": {
+        "event": "Lone Trail",
+        "date": "2023-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1813,
+    "ATK": 497,
+    "DEF": 117,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Expenditure Economization"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Pure Water is Life",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Expenditure Economization",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When in the squad, all [Rhine Lab] Operators have DP cost -2, and the first [Rhine Lab] Operator deployed has an additional -1 DP Cost",
+            "When in the squad, all [Rhine Lab] Operators have DP cost -2, and the first [Rhine Lab] Operator deployed has an additional -2 (+1) DP Cost"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Progressive Moisturization",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,32",
+          "duration": "15",
+          "effect": "Gradually recovers 12 DP while skill is active, Muelsyse and her Flowing Shapes gain +35% ATK and +35 ASPD"
+        },
+        {
+          "level": "M3",
+          "sp": "8,28",
+          "duration": "15",
+          "effect": "Gradually recovers 13 DP while skill is active, Muelsyse and her Flowing Shapes gain +50% ATK and +50 ASPD"
+        }
+      ]
+    },
+    {
+      "name": "Ecological Interaction",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,39",
+          "duration": "15",
+          "effect": "Effect values: DP gained 14; ATK +35%; Damage resistance 20%; Hp recovery per sec by max hp ratio 3%"
+        },
+        {
+          "level": "M3",
+          "sp": "18,35",
+          "duration": "15",
+          "effect": "Effect values: DP gained 15; ATK +50%; Damage resistance 25%; Hp recovery per sec by max hp ratio 5%"
+        }
+      ]
+    },
+    {
+      "name": "Superficial Regulation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,39",
+          "duration": "15",
+          "effect": "Effect values: DP gained 14; ATK +35%; Mlyss s 3[token melee trigger].interval 2; Mlyss s 3[unmoveable].duration 1.5"
+        },
+        {
+          "level": "M3",
+          "sp": "18,35",
+          "duration": "15",
+          "effect": "Effect values: DP gained 15; ATK +50%; Mlyss s 3[token melee trigger].interval 2; Mlyss s 3[unmoveable].duration 1.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Natural Beauty",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.55, +0.1/hour.",
+      "buffId": "dorm_rec_all&oneself[022]"
+    },
+    {
+      "name": "Ecological Section Director",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, drone charging speed +10%; for every other Rhine Lab Operator in base (excluding Assistants and Activity Room users, caps at 5), additional charging speed +3%",
+      "buffId": "power_rec_rhine[000]"
+    }
+  ]
+}

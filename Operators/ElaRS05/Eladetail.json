@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_4123_ela",
+    "fileNo": "RS05",
+    "codeName": "Ela",
+    "realName": null,
+    "DateofBirth": "November 8th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Trapmaster",
+    "Trait": "Can use traps to assist in combat, but traps cannot be placed on tiles already occupied by an enemy",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Crowd-Control",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "173 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-09-05"
+      },
+      "China": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1468,
+    "ATK": 588,
+    "DEF": 173,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 0.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves GRZMOT Mine"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves \"Bullseye\""
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "GRZMOT Mine",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1",
+            "Effect values: Cnt 2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 2",
+            "Effect values: Cnt 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 3",
+            "Effect values: Cnt 4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "\"Bullseye\"",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks have a 30% chance to deal 150% of ATK as Physical damage; The chance is increased to 100% when attacking a target that's affected by a GRZMOT Mine",
+            "Attacks have a 30% chance to deal 160% (+10%) of ATK as Physical damage; The chance is increased to 100% when attacking a target that's affected by a GRZMOT Mine"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Optical Interference",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,21",
+          "effect": "Effect values: Duration 9; Slow duration 9 s; Projectile range 1.7; Damage hitrate physical -30%; Damage hitrate magical -0.3"
+        },
+        {
+          "level": "M3",
+          "sp": "0,18",
+          "effect": "Effect values: Duration 10; Slow duration 10 s; Projectile range 1.7; Damage hitrate physical -40%; Damage hitrate magical -0.4"
+        }
+      ]
+    },
+    {
+      "name": "Shock Defense",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,19",
+          "duration": "20",
+          "effect": "Effect values: Stun duration 4 s; Projectile range 1.7; DEF +250%; Def penetrate fixed 500; Attack projectile range 1.1"
+        },
+        {
+          "level": "M3",
+          "sp": "12,16",
+          "duration": "20",
+          "effect": "Effect values: Stun duration 5 s; Projectile range 1.7; DEF +300%; Def penetrate fixed 800; Attack projectile range 1.1"
+        }
+      ]
+    },
+    {
+      "name": "\"The Bosak Tempest\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,40",
+          "effect": "Effect values: Slow duration 6 s; Weak[limit] 6; Damage scale 125%; Fake damage scale 25%; Projectile range 1.7; ATK +60%; Attack interval change -0.35 s; Attack trigger time 40; Cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "16,34",
+          "effect": "Effect values: Slow duration 7 s; Weak[limit] 7; Damage scale 135%; Fake damage scale 35%; Projectile range 1.7; ATK +90%; Attack interval change -0.35 s; Attack trigger time 40; Cnt 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tactic Guidance: Defense",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +10% for each Operator in the Base (excluding Assistants and Activity Room users, caps at 4 Operators)",
+      "buffId": "train_spd_tag[020]"
+    },
+    {
+      "name": "Resister",
+      "condition": "Elite 2",
+      "effect": "Control Center: improves faction-clue acquisition odds; Morale consumption +0.25/hour.",
+      "buffId": "control_clue_cost&faction[990]"
+    }
+  ]
+}

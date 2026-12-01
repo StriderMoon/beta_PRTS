@@ -1,0 +1,35 @@
+{
+  "operator": "Bassline",
+  "story": [
+    {
+      "title": "Michael Wolfgang",
+      "summary": "Michael is a Leithanian Lupo from a noble house distrusted after his father's failed uprising. He gains favor by becoming an Empress's Voice.",
+      "sourceRefs": [
+        "narrative.Bassline.story"
+      ]
+    },
+    {
+      "title": "Bassline: Aufführung im Abendrot",
+      "summary": "Michael performs for the Twin Empresses to secure chances for Lupukarn and proves his ability to speak uncomfortable truths.",
+      "sourceRefs": [
+        "narrative.Bassline.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Representing Hildegard",
+      "paraphrase": "Bassline speaks for the Empress in unofficial settings and knows her preferences after long service.",
+      "sourceRefs": [
+        "narrative.Bassline.dialogue"
+      ]
+    },
+    {
+      "context": "Awkward silence",
+      "paraphrase": "He advises the Doctor to become used to silence when dealing with people like Federico.",
+      "sourceRefs": [
+        "narrative.Bassline.dialogue"
+      ]
+    }
+  ]
+}

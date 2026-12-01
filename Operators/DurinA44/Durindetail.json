@@ -1,0 +1,129 @@
+{
+  "profile": {
+    "InternalName": "char_501_durin",
+    "fileNo": "A44",
+    "codeName": "Durin",
+    "realName": null,
+    "DateofBirth": "December 15th",
+    "rarity": 2,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Starter"
+    ],
+    "gender": "Female",
+    "race": "Durin",
+    "Height": "131 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical examination confirms she is uninfected.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Feeble",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 952,
+    "ATK": 340,
+    "DEF": 62,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +50"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -5 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +50"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lucky Lass",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "50% Arts Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Laziness",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery -0.1, +0.2/hour.",
+      "buffId": "dorm_rec_all&oneself[000]"
+    },
+    {
+      "name": "Sleepiness",
+      "condition": "Level 30",
+      "effect": "Dormitory: Morale recovery -0.1, +0.25/hour.",
+      "buffId": "dorm_rec_all&oneself[001]"
+    }
+  ]
+}

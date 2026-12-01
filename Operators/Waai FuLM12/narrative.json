@@ -1,0 +1,56 @@
+{
+  "operator": "Waai Fu",
+  "story": [
+    {
+      "title": "A student and martial artist",
+      "summary": "Waai Fu is a Lungmen university student and the daughter of martial artist Huai Tianpei, who left her behind while pursuing his own journey. Raised with help from Mr. Lee, she trained diligently and became a formidable fighter while maintaining an ordinary student life.",
+      "sourceRefs": [
+        "narrative.Waai Fu.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "Through an agreement between Rhodes Island and Lee's Detective Agency, Waai Fu began serving as an operator part-time. Her strength and discipline make her a valuable combatant, but she continues to prioritize her studies and her future outside the landship.",
+      "sourceRefs": [
+        "narrative.Waai Fu.story"
+      ]
+    },
+    {
+      "title": "Ancient Forge",
+      "summary": "During the incident with the terracotta soldiers, Waai Fu faces the strange attackers alongside Aak and Hung. Though she is unsettled by the possibility of ghosts, she remains ready to fight and is motivated by the hope of seeing her father again.",
+      "sourceRefs": [
+        "narrative.Waai Fu.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Part-time service and university",
+      "paraphrase": "Waai Fu reminds the Doctor that Rhodes Island is not her only responsibility and that she intends to keep studying for a stable, ordinary future.",
+      "sourceRefs": [
+        "narrative.Waai Fu.dialogue"
+      ]
+    },
+    {
+      "context": "Martial arts and justice",
+      "paraphrase": "She credits her father with teaching her kung fu and sees martial arts as a way to oppose wrongdoing and protect people.",
+      "sourceRefs": [
+        "narrative.Waai Fu.dialogue"
+      ]
+    },
+    {
+      "context": "A second job at Lee's agency",
+      "paraphrase": "Waai Fu keeps details about her detective-agency work private, but jokes that its work habits cannot match Rhodes Island's.",
+      "sourceRefs": [
+        "narrative.Waai Fu.dialogue"
+      ]
+    },
+    {
+      "context": "Practical care",
+      "paraphrase": "She is attentive to the Doctor's schedule, food, and office needs, often turning routine errands into an opportunity to help.",
+      "sourceRefs": [
+        "narrative.Waai Fu.dialogue"
+      ]
+    }
+  ]
+}

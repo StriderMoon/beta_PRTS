@@ -1,0 +1,56 @@
+{
+  "operator": "Shamare",
+  "story": [
+    {
+      "title": "A child called cursed",
+      "summary": "Rhodes Island operators found Shamare during an investigation in her Siracusan hometown, where people had ostracized her as a cursed child. Her Arts were affected by unusually active Originium in the area, causing strange phenomena around her. She joined Rhodes Island for care and carries the doll Morte, through which she often expresses herself.",
+      "sourceRefs": [
+        "narrative.Shamare.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Shamare joins Suzuran, Mousse, and Popukar in sharing folktales from their homelands. She tells the Siracusan story of the She-wolf and its six tribes, while quietly mending Morte and reflecting on why Terra's fairy tales often end sadly.",
+      "sourceRefs": [
+        "narrative.Shamare.story"
+      ]
+    },
+    {
+      "title": "Popukar: Funtime",
+      "summary": "While Shamare sleeps through a show with Bubble and Popukar, the younger operators describe her as caring despite her reserved appearance. When Popukar's eye begins to act strangely, Shamare wakes and quickly helps her regain control.",
+      "sourceRefs": [
+        "narrative.Shamare.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Fate and spirits",
+      "paraphrase": "Shamare warns the Doctor that she can still see traces of spirits around them and urges them not to dismiss her warnings.",
+      "sourceRefs": [
+        "narrative.Shamare.dialogue"
+      ]
+    },
+    {
+      "context": "Morte as a confidant",
+      "paraphrase": "She encourages the Doctor to tell Morte about their troubles and treats the doll as a companion able to help.",
+      "sourceRefs": [
+        "narrative.Shamare.dialogue"
+      ]
+    },
+    {
+      "context": "Emotions and tears",
+      "paraphrase": "Shamare says that Morte feeds on the feelings that make people cry, and wonders whether her own difficulty crying is a bad thing.",
+      "sourceRefs": [
+        "narrative.Shamare.dialogue"
+      ]
+    },
+    {
+      "context": "An unusual, guarded child",
+      "paraphrase": "She speaks in eerie, old-fashioned terms and often acts indifferent, but her concern for the Doctor and the other children shows through.",
+      "sourceRefs": [
+        "narrative.Shamare.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "CONFESS-47",
+  "story": [
+    {
+      "title": "Laterano Automated Confessional",
+      "summary": "CONFESS-47 is a Lateran automated confessional UGV used by the Church.",
+      "sourceRefs": [
+        "narrative.CONFESS-47.story"
+      ]
+    },
+    {
+      "title": "The Masses' Travels",
+      "summary": "CONFESS-47 appears during the story of traveling Sankta and Lateran public life.",
+      "sourceRefs": [
+        "narrative.CONFESS-47.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant menu",
+      "paraphrase": "CONFESS-47 offers confession, gun rental, dessert ordering, scripture, and firearm training.",
+      "sourceRefs": [
+        "narrative.CONFESS-47.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island",
+      "paraphrase": "It redirects operator calls to Closure when the unit is onboard Rhodes Island.",
+      "sourceRefs": [
+        "narrative.CONFESS-47.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Bagpipe",
+  "story": [
+    {
+      "title": "From a farm to the Victorian Army",
+      "summary": "Fiona Young grew up on her family's ranch in rural Victoria and joined the army, where she became a decorated soldier and a member of Tempest Platoon. Her agricultural knowledge and practical skills remained valuable even during military service.",
+      "sourceRefs": [
+        "narrative.Bagpipe.story"
+      ]
+    },
+    {
+      "title": "The County Hillock atrocity",
+      "summary": "While investigating missing Originium products and Dublinn activity with her regiment, Bagpipe discovers that local soldiers plan to attack Taran residents. The regiment is destroyed in the resulting massacre, and Horn orders Bagpipe to survive and bear witness.",
+      "sourceRefs": [
+        "narrative.Bagpipe.story"
+      ]
+    },
+    {
+      "title": "A new role at Rhodes Island",
+      "summary": "After retiring from the army, Bagpipe joins Rhodes Island on Ch'en's recommendation. She supports logistics with her farming experience and continues investigating the Hillock atrocity and Dublinn alongside her former classmate.",
+      "sourceRefs": [
+        "narrative.Bagpipe.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Ch'en and old classmates",
+      "paraphrase": "Bagpipe remembers looking after Ch'en during their school years and remains loyal to her friend despite their different temperaments.",
+      "sourceRefs": [
+        "narrative.Bagpipe.dialogue"
+      ]
+    },
+    {
+      "context": "Farming and machinery",
+      "paraphrase": "She is confident with tractors and agricultural equipment but less comfortable with digital devices and office systems.",
+      "sourceRefs": [
+        "narrative.Bagpipe.dialogue"
+      ]
+    },
+    {
+      "context": "Food and care",
+      "paraphrase": "Bagpipe offers to cook for the Doctor and reminds them not to skip meals, preferring simple, hearty food.",
+      "sourceRefs": [
+        "narrative.Bagpipe.dialogue"
+      ]
+    },
+    {
+      "context": "War and home",
+      "paraphrase": "After years of conflict, she sometimes struggles to picture what her hometown looked like before the war, and wonders where a person's true home begins and ends.",
+      "sourceRefs": [
+        "narrative.Bagpipe.dialogue"
+      ]
+    }
+  ]
+}

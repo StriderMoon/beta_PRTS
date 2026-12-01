@@ -1,0 +1,42 @@
+{
+  "operator": "Ashlock",
+  "story": [
+    {
+      "title": "The Ashlock Knight",
+      "summary": "Greynuty Kaliska is a noble Kazimierzian Zalak who contracted Oripathy and was banished by her family. She founded Pinus Sylvestris with Flametail to create a knightclub for Infected competitors.",
+      "sourceRefs": [
+        "narrative.Ashlock.story"
+      ]
+    },
+    {
+      "title": "Ashlock: Duel",
+      "summary": "Greynuty confronts Kazimierz's politics and the desperation of its noble knights. When a friend asks to die in their final match, she refuses and chooses to fight for his future instead.",
+      "sourceRefs": [
+        "narrative.Ashlock.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Infected and opportunity",
+      "paraphrase": "Ashlock observes that healthy knights can recover after defeat, but the Infected are denied such mercy by Kazimierz society.",
+      "sourceRefs": [
+        "narrative.Ashlock.dialogue"
+      ]
+    },
+    {
+      "context": "A mysterious company",
+      "paraphrase": "She is surprised that the Radiant Knight has taken work at Rhodes Island and finds the organization unusual.",
+      "sourceRefs": [
+        "narrative.Ashlock.dialogue"
+      ]
+    },
+    {
+      "context": "Old enemies",
+      "paraphrase": "Ashlock remains suspicious of Kazimierz's corporations and nobles, but is willing to work with former opponents when they serve the Infected.",
+      "sourceRefs": [
+        "narrative.Ashlock.dialogue"
+      ]
+    }
+  ]
+}

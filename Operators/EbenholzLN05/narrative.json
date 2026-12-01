@@ -1,0 +1,35 @@
+{
+  "operator": "Ebenholz",
+  "story": [
+    {
+      "title": "Franz von Urtica",
+      "summary": "Ebenholz is the surviving descendant of Leithanien's Witch King and carried the Voice of Mundane in his mind. The Empresses' supporters tried to use him as a puppet.",
+      "sourceRefs": [
+        "narrative.Ebenholz.story"
+      ]
+    },
+    {
+      "title": "Lingering Echoes",
+      "summary": "Ebenholz participates in Czerny's concert as a cover for a Witch King loyalist ritual. Kreide sacrifices himself to protect him and stop the Voice.",
+      "sourceRefs": [
+        "narrative.Ebenholz.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Leithanian hypocrisy",
+      "paraphrase": "Ebenholz describes how Leithanien presents its Empresses and Infected policy as ideal even when the reality is oppressive.",
+      "sourceRefs": [
+        "narrative.Ebenholz.dialogue"
+      ]
+    },
+    {
+      "context": "A careful assistant",
+      "paraphrase": "He admits he has no secretarial experience and would rather avoid hindering the Doctor.",
+      "sourceRefs": [
+        "narrative.Ebenholz.dialogue"
+      ]
+    }
+  ]
+}

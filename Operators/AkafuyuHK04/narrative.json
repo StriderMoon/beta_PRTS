@@ -1,0 +1,49 @@
+{
+  "operator": "Akafuyu",
+  "story": [
+    {
+      "title": "An exiled Higashinese swordswoman",
+      "summary": "Akafuyu is an illegitimate Aegir noble raised to become a skilled leader and swordswoman in Higashi. She rose to prominence in the civil war, but an ambush led to her exile by the Northern Court.",
+      "sourceRefs": [
+        "narrative.Akafuyu.story"
+      ]
+    },
+    {
+      "title": "Akafuyu: Swordswoman from a Distant Land",
+      "summary": "Akafuyu joins Rhodes Island after leaving Higashi and continues to pursue swordsmanship and leadership while confronting a reputation shaped by her exile.",
+      "sourceRefs": [
+        "narrative.Akafuyu.story"
+      ]
+    },
+    {
+      "title": "A dangerous rival",
+      "summary": "Her relationship with Kirara shifts between suspicion and competition, with Akafuyu interpreting her rival's schemes and responding with strict vigilance.",
+      "sourceRefs": [
+        "narrative.Akafuyu.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A samurai at work",
+      "paraphrase": "Akafuyu treats swordsmanship as a practice felt through the heart and remains dismissive of routine paperwork.",
+      "sourceRefs": [
+        "narrative.Akafuyu.dialogue"
+      ]
+    },
+    {
+      "context": "Distrust of Shirayuki",
+      "paraphrase": "She warns that she can sense Shirayuki even when the ninja conceals herself and would attack if a master were threatened.",
+      "sourceRefs": [
+        "narrative.Akafuyu.dialogue"
+      ]
+    },
+    {
+      "context": "Confidence in combat",
+      "paraphrase": "Akafuyu rejects concern about her eyesight and boasts that she could withstand multiple elite attackers at once.",
+      "sourceRefs": [
+        "narrative.Akafuyu.dialogue"
+      ]
+    }
+  ]
+}

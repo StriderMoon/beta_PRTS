@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "InternalName": "char_4045_heidi",
+    "fileNo": "VC19",
+    "codeName": "Heidi",
+    "realName": "Heidi Thompson",
+    "DateofBirth": "March 26th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Bard",
+    "Trait": "Does not attack but continuously restores the HP of all allies within range (the HP restored per second is equal to 10% of self ATK). Self is unaffected by Inspiration",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Shatterpoint",
+        "date": "2022-10-19"
+      },
+      "China": {
+        "event": "Shatterpoint",
+        "date": "2022-04-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1260,
+    "ATK": 320,
+    "DEF": 268,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 250,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Crafty Rebel"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Crafty Rebel",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When Skill 1 is equipped, allies within range gains +2% ATK; When Skill 2 is equipped, allies within range gains +2% DEF",
+            "When Skill 1 is equipped, allies within range gains +3% (+1%) ATK; When Skill 2 is equipped, allies within range gains +3% (+1%) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Skill 1 is equipped, allies within range gains +5% ATK; When Skill 2 is equipped, allies within range gains +5% DEF",
+            "When Skill 1 is equipped, allies within range gains +6% (+1%) ATK; When Skill 2 is equipped, allies within range gains +6% (+1%) DEF"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Private Messenger",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases SP recovery of all allies in range by +0.5/sec while in [Shatterpoint] (only the strongest effect of this type applies)Not stated in the in-game description"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tale of Fiction: A Warrior's Anger",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,23",
+          "duration": "10",
+          "effect": "All ally units within range have -3 Block and Inspiration|nolink=true equal to 90% of Heidi's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "duration": "10",
+          "effect": "All ally units within range have -3 Block and Inspiration|nolink=true equal to 110% of Heidi's ATK"
+        }
+      ]
+    },
+    {
+      "name": "Tale of Fiction: Rust",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "All ally units within range gain +1 Block, and Inspiration|nolink=true equal to 50% of Heidi's DEF and 20% of Heidi's Max HP. This unit's Trait effect is increased to 23%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "All ally units within range gain +1 Block, and Inspiration|nolink=true equal to 70% of Heidi's DEF and 30% of Heidi's Max HP. This unit's Trait effect is increased to 30%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    },
+    {
+      "name": "High Society",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +35%",
+      "buffId": "trade_ord_spd[021]"
+    }
+  ]
+}

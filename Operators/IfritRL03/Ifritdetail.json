@@ -1,0 +1,214 @@
+{
+  "profile": {
+    "InternalName": "char_134_ifrit",
+    "fileNo": "RL03",
+    "codeName": "Ifrit",
+    "realName": null,
+    "DateofBirth": "July 22nd",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Blast",
+    "Trait": "Deals AOE Arts damage in a long line",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "159 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "See Trivia",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Flawed",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1680,
+    "ATK": 870,
+    "DEF": 130,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Spiritual Dissolution"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Rhine Loop"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Spiritual Dissolution",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "RES of enemies within range -15%",
+            "RES of enemies within range -19% (+4%)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES of enemies within range -27%",
+            "RES of enemies within range -31% (+4%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES of enemies within range -40%",
+            "RES of enemies within range -44% (+4%)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rhine Loop",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores 2 extra Skill Points every 6 seconds",
+            "Restores 2 extra Skill Points every 5.5 seconds (-0.5)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fanaticism",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,44",
+          "duration": "20",
+          "effect": "ATK +20%; ASPD +67"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "20",
+          "effect": "ATK +20%; ASPD +80"
+        }
+      ]
+    },
+    {
+      "name": "Pyroclasm",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Deals 190% of ATK Arts damage in the next attack; Targets' DEF -200 for 3 seconds; Causes them to take Immolation damage Can store 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Deals 250% of ATK Arts damage in the next attack; Targets' DEF -300 for 3 seconds; Causes them to take Immolation damage Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Scorched Earth",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,31",
+          "duration": "20",
+          "effect": "Deals 110% of ATK Arts damage per second to ground enemies within range and reduces targets' RES by -10 This unit loses 2% of Max HP per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,28",
+          "duration": "20",
+          "effect": "Deals 140% of ATK Arts damage per second to ground enemies within range and reduces targets' RES by -20 This unit loses 2% of Max HP per second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Heat Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[001]"
+    },
+    {
+      "name": "Superheat Charge",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[013]"
+    }
+  ]
+}

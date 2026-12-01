@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_252_bibeak",
+    "fileNo": "R138",
+    "codeName": "Bibeak",
+    "realName": null,
+    "DateofBirth": "December 12th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Swordmaster",
+    "Trait": "Normal attacks deal damage twice",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "161 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals are distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-09-10"
+      },
+      "China": {
+        "event": "Contingency Contract Barrenland",
+        "date": "2020-03-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2550,
+    "ATK": 602,
+    "DEF": 332,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Soul Drinker"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Soul Drinker",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +4 after defeating an enemy (stacks up to 5 times)",
+            "ASPD +4 after defeating an enemy (stacks up to 6 (+1) times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +6 after defeating an enemy (stacks up to 5 times)",
+            "ASPD +6 after defeating an enemy (stacks up to 6 (+1) times)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Plumage Pins",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals 150% damage, and deals 150% Arts damage to an additional target within range"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals 180% damage, and deals 180% Arts damage to an additional target within range"
+        }
+      ]
+    },
+    {
+      "name": "Blade Swap",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,10",
+          "effect": "Deals 170% ATK as Arts damage to up to 6 targets within range, and Stun|Stuns|nolink=true them for 1.2 second(s) Can store up to 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "5,7",
+          "effect": "Deals 200% ATK as Arts damage to up to 6 targets within range, and Stun|Stuns|nolink=true them for 1.8 second(s) Can store up to 3 charges"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tailoring α",
+      "condition": "Base",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[000]"
+    },
+    {
+      "name": "Tailoring β",
+      "condition": "Elite 2",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[010]"
+    }
+  ]
+}

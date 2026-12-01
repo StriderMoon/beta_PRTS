@@ -1,0 +1,35 @@
+{
+  "operator": "Entelechia",
+  "story": [
+    {
+      "title": "Rose Riverside",
+      "summary": "Entelechia is a Kazdelian Vampire intelligence officer of the Rose Riverside network.",
+      "sourceRefs": [
+        "narrative.Entelechia.story"
+      ]
+    },
+    {
+      "title": "Ending a Grand Overture",
+      "summary": "Entelechia helps destroy hidden Bloodcalling Altars in Londinium and tracks down a former Babel traitor.",
+      "sourceRefs": [
+        "narrative.Entelechia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Using her skill",
+      "paraphrase": "Entelechia prefers reorganizing charts and tables to wasting her talents on simple paperwork.",
+      "sourceRefs": [
+        "narrative.Entelechia.dialogue"
+      ]
+    },
+    {
+      "context": "Garnet",
+      "paraphrase": "She carries a blood-crystal Arts creation called Garnet and offers to let the Doctor handle it.",
+      "sourceRefs": [
+        "narrative.Entelechia.dialogue"
+      ]
+    }
+  ]
+}

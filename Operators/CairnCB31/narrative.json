@@ -1,0 +1,35 @@
+{
+  "operator": "Cairn",
+  "story": [
+    {
+      "title": "Ferne Barn",
+      "summary": "Cairn is Ferne Barn, a Columbian Feline tour operator who posts free-lodging travel guides.",
+      "sourceRefs": [
+        "narrative.Cairn.story"
+      ]
+    },
+    {
+      "title": "Unrealized Realities",
+      "summary": "Ferne travels dangerous Terra regions and ends up offering her knowledge to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Cairn.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A tour of the office",
+      "paraphrase": "Cairn refuses to guide the Doctor through their own office and instead demands to leave it.",
+      "sourceRefs": [
+        "narrative.Cairn.dialogue"
+      ]
+    },
+    {
+      "context": "Restricted zones",
+      "paraphrase": "She says restricted-area photography costs extra and considers herself a rulebreaker.",
+      "sourceRefs": [
+        "narrative.Cairn.dialogue"
+      ]
+    }
+  ]
+}

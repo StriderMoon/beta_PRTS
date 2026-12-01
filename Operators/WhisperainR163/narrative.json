@@ -1,0 +1,56 @@
+{
+  "operator": "Whisperain",
+  "story": [
+    {
+      "title": "A wandering Iberian medic",
+      "summary": "Whisperain is an Iberian-born Aegir with a frail constitution and a rare ability to rejuvenate after dying, at the cost of her previous memories. Although this cycle makes her wary of forming attachments, she is a capable traveling doctor who works with Rhodes Island's Medical Department.",
+      "sourceRefs": [
+        "narrative.Whisperain.story"
+      ]
+    },
+    {
+      "title": "Phantom: Cooperation",
+      "summary": "Whisperain treats Phantom's wounds and advises him to receive a full medical examination. They discuss rest and watching a movie, and she explains how imagining another life while watching films helps her relax.",
+      "sourceRefs": [
+        "narrative.Whisperain.story"
+      ]
+    },
+    {
+      "title": "A record of every film",
+      "summary": "Whisperain spends much of her free time watching movies and writing personal impressions. Her sentimental notes have become valued by other operators as a guide to films.",
+      "sourceRefs": [
+        "narrative.Whisperain.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Records and documents",
+      "paraphrase": "She is happy to handle reports and records, finding comfort in sorting and documenting information.",
+      "sourceRefs": [
+        "narrative.Whisperain.dialogue"
+      ]
+    },
+    {
+      "context": "Social invitations",
+      "paraphrase": "Whisperain worries that she may have been too harsh in declining Suzuran's invitation, while admitting that socializing is difficult for her.",
+      "sourceRefs": [
+        "narrative.Whisperain.dialogue"
+      ]
+    },
+    {
+      "context": "Rejuvenation and memory",
+      "paraphrase": "She describes her frail body and the painful cycle of dying, returning to a younger state, and losing the memories of her previous life.",
+      "sourceRefs": [
+        "narrative.Whisperain.dialogue"
+      ]
+    },
+    {
+      "context": "Movies as an escape",
+      "paraphrase": "Films let her imagine another life and offer a way to relax outside the burdens of her own memories.",
+      "sourceRefs": [
+        "narrative.Whisperain.dialogue"
+      ]
+    }
+  ]
+}

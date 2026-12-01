@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_469_indigo",
+    "fileNo": "II05",
+    "codeName": "Indigo",
+    "realName": null,
+    "DateofBirth": "September 30th",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Mystic",
+    "Trait": "Attacks deal Arts damage; When unable to find a target, attacks can be stored up and fired all at once (Up to 3 charges)",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Phidia",
+    "Height": "167 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Preluding Lights",
+        "date": "2021-12-09"
+      },
+      "China": {
+        "event": "Preluding Lights",
+        "date": "2021-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1435,
+    "ATK": 1116,
+    "DEF": 117,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +36"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Gentle Binding Gaze"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Gentle Binding Gaze",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 12% chance to Bind the target for 4 seconds. Will not target Bind|Bound|nolink=true enemies",
+            "When attacking, has a 14% (+2%) chance to Bind|nolink=true the target for 4 seconds. Will not target Bind|Bound|nolink=true enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 18% chance to Bind|nolink=true the target for 4 seconds. Will not target Bind|Bound|nolink=true enemies",
+            "When attacking, has a 20% (+2%) chance to Bind|nolink=true the target for 4 seconds. Will not target Bind|Bound|nolink=true enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lighthouse Guardian",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,19",
+          "duration": "4",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 40% of ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "5,15",
+          "duration": "4",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 50% of ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Labyrinth of Light",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,44",
+          "duration": "20",
+          "effect": "Effect values: Attack interval change 0.65 s; Talent scale 2.5; Indigo s 2[damage].atk scale 15%; Indigo s 2[damage].interval 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "20",
+          "effect": "Effect values: Attack interval change 0.6 s; Talent scale 3; Indigo s 2[damage].atk scale 20%; Indigo s 2[damage].interval 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Poisoner's Friend",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place); if the target is Blue Poison, further increases Morale restored by +0.45",
+      "buffId": "dorm_rec_single_P[002]"
+    },
+    {
+      "name": "Light Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[002]"
+    }
+  ]
+}

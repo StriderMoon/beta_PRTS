@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_135_halo",
+    "fileNo": "RL08",
+    "codeName": "Astgenne",
+    "realName": "Elena Urbica",
+    "DateofBirth": "July 10th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Chain",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "166 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dorothy's Vision",
+        "date": "2023-03-14"
+      },
+      "China": {
+        "event": "Dorothy's Vision",
+        "date": "2022-07-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1440,
+    "ATK": 630,
+    "DEF": 122,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Passion for Research",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains +3 ASPD for every 15 seconds this unit remains on the battlefield, stacking up to 5 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains +4 ASPD for every 15 seconds this unit remains on the battlefield, stacking up to 5 times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Double Diversion",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Increases ATK of the next attack to 110%; The attack will target 2 targets, and each attack will jump between at most 4 enemies Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Increases ATK of the next attack to 125%; The attack will target 2 targets, and each attack will jump between at most 4 enemies Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Starlight Intersection",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,40",
+          "duration": "25",
+          "effect": "Attack Range expands, ATK +25%, and attack up to 2 targets simultaneously"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "Attack Range expands, ATK +40%, and attack up to 2 targets simultaneously"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rhine Tech α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[001]"
+    },
+    {
+      "name": "Rhine Tech β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[011]"
+    }
+  ]
+}

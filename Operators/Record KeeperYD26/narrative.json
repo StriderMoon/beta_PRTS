@@ -1,0 +1,35 @@
+{
+  "operator": "Record Keeper",
+  "story": [
+    {
+      "title": "Yun Qingping",
+      "summary": "Record Keeper is Yun Qingping, Chongyue's student and a military archivist.",
+      "sourceRefs": [
+        "narrative.Record Keeper.story"
+      ]
+    },
+    {
+      "title": "Where Vernal Winds Will Never Blow",
+      "summary": "Qingping records martial arts and helps Zuo Le and Leizi during Yan's northern crisis.",
+      "sourceRefs": [
+        "narrative.Record Keeper.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Taking notes",
+      "paraphrase": "Record Keeper offers to hold a pen and dictate the Doctor's needs as quickly as possible.",
+      "sourceRefs": [
+        "narrative.Record Keeper.dialogue"
+      ]
+    },
+    {
+      "context": "Chongyue",
+      "paraphrase": "He explains that he was a record keeper, not an aide, and describes the Grandmaster's private concerns.",
+      "sourceRefs": [
+        "narrative.Record Keeper.dialogue"
+      ]
+    }
+  ]
+}

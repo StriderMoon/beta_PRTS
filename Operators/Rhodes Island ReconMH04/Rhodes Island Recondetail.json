@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_4215_buddy",
+    "fileNo": "MH04",
+    "codeName": "Rhodes Island Recon",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 1,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements; ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Crowd-Control"
+    ],
+    "gender": "Unknown",
+    "race": "Undisclosed",
+    "Height": "Unknown",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-11-16"
+      },
+      "China": {
+        "event": "Thunder in the Azure Dream",
+        "date": "2026-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 590,
+    "ATK": 107,
+    "DEF": 45,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 15,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Felyne Wyvernblast 1 becomes Felyne Wyvernblast 2"
+    },
+    {
+      "rank": 3,
+      "effect": "Felyne Wyvernblast 2 becomes Felyne Wyvernblast 3"
+    },
+    {
+      "rank": 4,
+      "effect": "Felyne Wyvernblast 3 becomes Felyne Wyvernblast 4"
+    },
+    {
+      "rank": 5,
+      "effect": "Felyne Wyvernblast 4 becomes Felyne Wyvernblast 5"
+    },
+    {
+      "rank": 6,
+      "effect": "Felyne Wyvernblast 5 becomes Felyne Wyvernblast 6"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Felyne Wyvernblast 1",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 150% ATK damage, 2s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Wyvernblast 2",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 230% ATK damage, 2.2s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Wyvernblast 3",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 280% ATK damage, 2.4s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Wyvernblast 4",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 350% ATK damage, 2.6s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Wyvernblast 5",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 420% ATK damage, 2.8s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Wyvernblast 6",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Allied hits detonate marks on up to 3 enemies: 500% ATK damage, 3s stun, and +1 DP; marks expire on detonation or after 30s."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Hunting Companion",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery for assigned operators +0.55, +0.45 per hour.",
+      "buffId": "dorm_rec_single&tag[000]"
+    },
+    {
+      "name": "Stealth Expert",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are not on the Clue Board; if Violet Mizutsune Orchid is assigned to the Control Center, Clue search speed increases by 10%",
+      "buffId": "meet_spd_notOwned_P[000]"
+    }
+  ]
+}

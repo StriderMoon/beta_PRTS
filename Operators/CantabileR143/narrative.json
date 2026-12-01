@@ -1,0 +1,35 @@
+{
+  "operator": "Cantabile",
+  "story": [
+    {
+      "title": "A former assassin",
+      "summary": "Cantabile is a mysterious Bolívarian Liberi assassin who lost her family and friends through years of killing. Contracted Oripathy and abandoned by her employers, she reaches a refugee camp.",
+      "sourceRefs": [
+        "narrative.Cantabile.story"
+      ]
+    },
+    {
+      "title": "A second life",
+      "summary": "Rhodes Island rescues and treats Cantabile, giving her a chance to redeem her past through field service.",
+      "sourceRefs": [
+        "narrative.Cantabile.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Dangerous weapons",
+      "paraphrase": "Cantabile warns the Doctor to keep their hands away from her weapons.",
+      "sourceRefs": [
+        "narrative.Cantabile.dialogue"
+      ]
+    },
+    {
+      "context": "A lyre with a blade",
+      "paraphrase": "She explains that her favorite lyre hides a knife and describes losing herself in its melody.",
+      "sourceRefs": [
+        "narrative.Cantabile.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "profile": {
+    "InternalName": "char_245_cello",
+    "fileNo": "LT22",
+    "codeName": "Virtuosa",
+    "realName": "Arturia Giallo",
+    "DateofBirth": "September 23rd",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Ritualist",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Injury",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Sankta",
+    "Height": "168 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding (see below)"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2024-04-30"
+      },
+      "China": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2023-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1201,
+    "ATK": 485,
+    "DEF": 109,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mental Inversion"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Wordless Elegy",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Enemies within attack range take 6% ATK as Necrosis - Player|Necrosis per second"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Enemies within attack range take 8% ATK as Necrosis - Player|Necrosis|nolink=true per second, and are Slow|Slowed for 0.2s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies within attack range take 10% ATK as Necrosis - Player|Necrosis|nolink=true per second, and are Slow|Slowed|nolink=true for 0.2s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mental Inversion",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies within attack range take 20% more Necrosis - Player|Necrosis",
+            "Enemies within attack range take 22% more Necrosis - Player|Necrosis|nolink=true (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Golden Ecstasy\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,6",
+          "effect": "Effect values: ATK damage scale 240%; Ep damage ratio 95%"
+        },
+        {
+          "level": "M3",
+          "sp": "18,6",
+          "effect": "Effect values: ATK damage scale 300%; Ep damage ratio 110%"
+        }
+      ]
+    },
+    {
+      "name": "\"Requiem Mass\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,30",
+          "duration": "20",
+          "effect": "Effect values: ASPD 45; Ep damage ratio 20%"
+        },
+        {
+          "level": "M3",
+          "sp": "14,24",
+          "duration": "20",
+          "effect": "Effect values: ASPD 60; Ep damage ratio 25%"
+        }
+      ]
+    },
+    {
+      "name": "\"Liberal Tango\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "32,60",
+          "duration": "34",
+          "effect": "Effect values: ATK +140%; Scale delta to one 2.2; Cello s 3[max hp].max hp 25%; Cello s 3[atk].atk 25%; Cello s 3[def].def 25%"
+        },
+        {
+          "level": "M3",
+          "sp": "40,60",
+          "duration": "40",
+          "effect": "Effect values: ATK +180%; Scale delta to one 2.5; Cello s 3[max hp].max hp 30%; Cello s 3[atk].atk 30%; Cello s 3[def].def 30%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Soundless Resonance",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, for every 1 Operators in that Dormitory, Soundless Resonance +1",
+      "buffId": "dorm_bd_num[000]"
+    },
+    {
+      "name": "Wordless Anthem",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.2, +0.01/hour.",
+      "buffId": "dorm_rec_all&bd[000]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Cutter",
+  "story": [
+    {
+      "title": "A mercenary trained by a wandering swordsman",
+      "summary": "Cutter grew up in poverty in Columbia and was orphaned before a wandering swordsman took her in and trained her. After he left once she could support herself, she worked as a mercenary and kept his carved protective charm as a treasured reminder.",
+      "sourceRefs": [
+        "narrative.Cutter.story"
+      ]
+    },
+    {
+      "title": "Learning to cook",
+      "summary": "Cutter joined Rhodes Island to receive Oripathy treatment in exchange for her swordsmanship. After living on field rations as a mercenary, she tried to help in the kitchen but damaged equipment with her blade; Sideroca then taught her to cook more safely.",
+      "sourceRefs": [
+        "narrative.Cutter.story"
+      ]
+    },
+    {
+      "title": "Heart of Surging Flame",
+      "summary": "At the Siesta barbecue stall, Cutter works alongside Ifrit and is caught off guard when Thorns predicts that their stove will explode. The incident showcases her earnestness and her still-developing kitchen skills.",
+      "sourceRefs": [
+        "narrative.Cutter.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Poverty and mercenary work",
+      "paraphrase": "Cutter describes how difficult living conditions at home pushed many people into mercenary work simply to survive.",
+      "sourceRefs": [
+        "narrative.Cutter.dialogue"
+      ]
+    },
+    {
+      "context": "Cooking with a sword",
+      "paraphrase": "She wanted to help prepare food, but her blade proved too dangerous for the kitchen and even damaged a cutting board.",
+      "sourceRefs": [
+        "narrative.Cutter.dialogue"
+      ]
+    },
+    {
+      "context": "Duty and fatigue",
+      "paraphrase": "Cutter tries to reassure the Doctor that she can stay on guard, although the warmth of the sun makes her sleepy.",
+      "sourceRefs": [
+        "narrative.Cutter.dialogue"
+      ]
+    },
+    {
+      "context": "Her mentor's keepsake",
+      "paraphrase": "She holds on to the protective charm left by her mentor and treats it as an important reminder of the person who taught her to fight.",
+      "sourceRefs": [
+        "narrative.Cutter.dialogue"
+      ]
+    }
+  ]
+}

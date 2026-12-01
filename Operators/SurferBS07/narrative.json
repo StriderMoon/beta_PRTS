@@ -1,0 +1,35 @@
+{
+  "operator": "Surfer",
+  "story": [
+    {
+      "title": "Tila",
+      "summary": "Surfer is Tila, a Blacksteel intelligence operative in Davistown and a collaborative Rhodes Island operator.",
+      "sourceRefs": [
+        "narrative.Surfer.story"
+      ]
+    },
+    {
+      "title": "Davistown",
+      "summary": "Tila handles intelligence reports and escorts Helena after the Davistown bank crisis.",
+      "sourceRefs": [
+        "narrative.Surfer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Paperwork",
+      "paraphrase": "Surfer agrees to handle office work and hopes to receive a short vacation afterward.",
+      "sourceRefs": [
+        "narrative.Surfer.dialogue"
+      ]
+    },
+    {
+      "context": "Field wire",
+      "paraphrase": "She warns the Doctor that the wire in the field is dangerously sharp.",
+      "sourceRefs": [
+        "narrative.Surfer.dialogue"
+      ]
+    }
+  ]
+}

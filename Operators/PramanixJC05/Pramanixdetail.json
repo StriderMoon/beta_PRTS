@@ -1,0 +1,188 @@
+{
+  "profile": {
+    "InternalName": "char_174_slbell",
+    "fileNo": "JC05",
+    "codeName": "Pramanix",
+    "realName": null,
+    "DateofBirth": "February 13th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Hexer",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "161 cm",
+    "combatExperience": "6 months",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag",
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1605,
+    "ATK": 430,
+    "DEF": 102,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Weakening"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Weakening",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Apply 15% Fragile effect to enemies within range with less than 40% HP",
+            "Apply 18% (+3%) Fragile|nolink=true effect to enemies within range with less than 40% HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Apply 30% Fragile|nolink=true effect to enemies within range with less than 40% HP",
+            "Apply 33% (+3%) Fragile|nolink=true effect to enemies within range with less than 40% HP"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Bell Tolls Twice",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks 2 enemies simultaneously"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Echolocation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "16",
+          "effect": "Simultaneously attacks 2 targets; ASPD of enemies in range -50"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "20",
+          "effect": "Simultaneously attacks 2 targets; ASPD of enemies in range -60"
+        }
+      ]
+    },
+    {
+      "name": "Natural Deterrent",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,40",
+          "duration": "18",
+          "effect": "For all enemies within range, DEF -45% and RES -26%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "For all enemies within range, DEF -60% and RES -30%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Karlan Saint",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.5, +0.25/hour.",
+      "buffId": "dorm_rec_single&oneself[021]"
+    },
+    {
+      "name": "Supporter Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Supporter Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[061]"
+    }
+  ]
+}

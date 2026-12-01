@@ -1,0 +1,35 @@
+{
+  "operator": "Xingzhu",
+  "story": [
+    {
+      "title": "Ning Yin",
+      "summary": "Xingzhu is Ning Yin, a historian and food critic who is secretly connected to Blaze's family.",
+      "sourceRefs": [
+        "narrative.Xingzhu.story"
+      ]
+    },
+    {
+      "title": "Coming Home",
+      "summary": "Xingzhu travels with Blaze to meet their mother and bridges the gap between her adopted and biological families.",
+      "sourceRefs": [
+        "narrative.Xingzhu.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Tidying",
+      "paraphrase": "Xingzhu offers to arrange the Doctor's desk and books to reduce distractions.",
+      "sourceRefs": [
+        "narrative.Xingzhu.dialogue"
+      ]
+    },
+    {
+      "context": "Baizao cuisine",
+      "paraphrase": "She explains that Baizao food is delicate and teaches the Doctor to choose an appropriate ink and meal.",
+      "sourceRefs": [
+        "narrative.Xingzhu.dialogue"
+      ]
+    }
+  ]
+}

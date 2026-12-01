@@ -1,0 +1,35 @@
+{
+  "operator": "Ripresa",
+  "story": [
+    {
+      "title": "Liesel Memminger",
+      "summary": "Ripresa is Liesel, conductor of the Schwarzervorhang Orchestra in Nuova Volsinii.",
+      "sourceRefs": [
+        "narrative.Ripresa.story"
+      ]
+    },
+    {
+      "title": "Crossing",
+      "summary": "She leads musicians and organizes a cultural future in the new city.",
+      "sourceRefs": [
+        "narrative.Ripresa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A capable assistant",
+      "paraphrase": "Ripresa says she can handle schedules and finances before objecting to the Doctor withholding those tasks.",
+      "sourceRefs": [
+        "narrative.Ripresa.dialogue"
+      ]
+    },
+    {
+      "context": "Family first",
+      "paraphrase": "She says family comes first and wants to understand Bellone from that perspective.",
+      "sourceRefs": [
+        "narrative.Ripresa.dialogue"
+      ]
+    }
+  ]
+}

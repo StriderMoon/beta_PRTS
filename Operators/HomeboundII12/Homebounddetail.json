@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_4232_hbound",
+    "fileNo": "II12",
+    "codeName": "Homebound",
+    "realName": "Nacho",
+    "DateofBirth": "11 December",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Alchemist",
+    "Trait": "Can throw Alchemical Units to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "Debuff",
+      "Slow"
+    ],
+    "gender": "Male",
+    "race": "Aegir",
+    "Height": "176 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Yet Another Wave",
+        "date": "2026-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1160,
+    "ATK": 461,
+    "DEF": 100,
+    "RES": 25,
+    "redeploymentTime": 80,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Diving Operations"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Diving Operations",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Reduces the Physical and Arts hit rate of Melee enemies within the range of alchemical unit by -5%. If an enemy's weight is 3 or more, reduces it by -9% instead.",
+            "Reduces the Physical and Arts hit rate of Melee enemies within the range of alchemical unit by -6%. If an enemy's weight is 3 or more, reduces it by -11% instead."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Reduces the Physical and Arts hit rate of Melee enemies within the range of alchemical unit by -9%. If an enemy's weight is 3 or more, reduces it by -13% instead.",
+            "Reduces the Physical and Arts hit rate of Melee enemies within the range of alchemical unit by -10%. If an enemy's weight is 3 or more, reduces it by -15% instead."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stranding",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,18",
+          "effect": "Effect values: Projectile delay time 9; ATK damage scale 60%; Projectile range 1.5; Interval 1 s; Movement speed -40%"
+        },
+        {
+          "level": "M3",
+          "sp": "6,16",
+          "effect": "Effect values: Projectile delay time 10; ATK damage scale 80%; Projectile range 1.5; Interval 1 s; Movement speed -50%"
+        }
+      ]
+    },
+    {
+      "name": "Running Aground",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "29,54",
+          "effect": "Effect values: Projectile delay time 32; ATK damage scale 17%; Projectile range 2; Interval 1 s; Movement speed -70%; Heavy atk scale 150%; Value 3"
+        },
+        {
+          "level": "M3",
+          "sp": "32,50",
+          "effect": "Effect values: Projectile delay time 35; ATK damage scale 20%; Projectile range 2; Interval 1 s; Movement speed -70%; Heavy atk scale 180%; Value 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Scavenger",
+      "condition": "Base",
+      "effect": "Recycling Room: material conversion efficiency +20%.",
+      "buffId": "recycle_spd&cost[000]"
+    },
+    {
+      "name": "Sea Scavenger",
+      "condition": "Elite 2",
+      "effect": "Recycling Room: material conversion efficiency +30%.",
+      "buffId": "recycle_spd&cost[010]"
+    }
+  ]
+}

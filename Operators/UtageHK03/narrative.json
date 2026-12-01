@@ -1,0 +1,56 @@
+{
+  "operator": "Utage",
+  "story": [
+    {
+      "title": "A student who chose her cover life",
+      "summary": "Utage is an operative from the Nuegiri clan who was trained to become its next leader and sent undercover to Rhodes Island to assassinate a target. After contracting Oripathy in Lungmen, she remained at Rhodes Island for treatment and ultimately chose the student life she had been pretending to lead over returning to her clan.",
+      "sourceRefs": [
+        "narrative.Utage.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "While gathering herbs with Beanstalk and Myrrh, Utage treats Myrrh as a friend because she has added her to her contact list. The trio discusses rumors about Iberia, and Utage's curiosity about the region grows despite her skepticism of the stories.",
+      "sourceRefs": [
+        "narrative.Utage.story"
+      ]
+    },
+    {
+      "title": "The Tale of Nuegiri",
+      "summary": "Utage's ties to the Nuegiri clan resurface through a tale about a Nue said to bring good fortune when defeated. Her life aboard Rhodes Island continues to intersect with the clan history she has tried to leave behind.",
+      "sourceRefs": [
+        "narrative.Utage.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Work and confidence",
+      "paraphrase": "Utage energetically pushes the Doctor to start working and speaks with the confidence of someone used to taking charge.",
+      "sourceRefs": [
+        "narrative.Utage.dialogue"
+      ]
+    },
+    {
+      "context": "The meaning of her name",
+      "paraphrase": "She explains that her codename means a party in Higashinese and wants to live in a way that feels lively and enjoyable.",
+      "sourceRefs": [
+        "narrative.Utage.dialogue"
+      ]
+    },
+    {
+      "context": "Appearance and daily life",
+      "paraphrase": "Utage takes pride in her nails and appearance, and shares casual interests that help her fit in with the ordinary student life she enjoys.",
+      "sourceRefs": [
+        "narrative.Utage.dialogue"
+      ]
+    },
+    {
+      "context": "Keeping her past private",
+      "paraphrase": "She presents herself as an easygoing student and avoids revealing the full truth about her training and former clan.",
+      "sourceRefs": [
+        "narrative.Utage.dialogue"
+      ]
+    }
+  ]
+}

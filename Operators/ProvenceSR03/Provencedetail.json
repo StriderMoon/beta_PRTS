@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_145_prove",
+    "fileNo": "SR03",
+    "codeName": "Provence",
+    "realName": null,
+    "DateofBirth": "November 30th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "162 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1680,
+    "ATK": 781,
+    "DEF": 215,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Hunter's Arrow"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hunter's Arrow",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 20% chance to increase the ATK of the current attack to 140% when attacking, and the chance increases to 50% when an enemy is in the frontal tile",
+            "Has a 20% chance to increase the ATK of the current attack to 150% (+10%) when attacking, and the chance increases to 50% when an enemy is in the frontal tile"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 20% chance to increase the ATK of the current attack to 180% when attacking, and the chance increases to 50% when an enemy is in the frontal tile",
+            "Has a 20% chance to increase the ATK of the current attack to 190% (+10%) when attacking, and the chance increases to 50% when an enemy is in the frontal tile"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Wolf's Eye",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "ATK +16% every time the HP of the target falls by 20%"
+        },
+        {
+          "level": "M3",
+          "effect": "ATK +25% every time the HP of the target falls by 20%"
+        }
+      ]
+    },
+    {
+      "name": "Prey Seeker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "30",
+          "effect": "ATK +160%, but Normal Attack will not target enemies with over 80% HP"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "35",
+          "effect": "ATK +220%, but Normal Attack will not target enemies with over 80% HP"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Catastrophe Messenger α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%",
+      "buffId": "hire_spd[010]"
+    },
+    {
+      "name": "Catastrophe Messenger β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +45%",
+      "buffId": "hire_spd[011]"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_1028_texas2",
+    "fileNo": "PL07",
+    "codeName": "Texas the Omertosa",
+    "realName": null,
+    "DateofBirth": "June 1st",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "161 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Penguin Logistics"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Penguin Logistics",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_102_texas",
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1598,
+    "ATK": 569,
+    "DEF": 320,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Texas Swordmanship"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Texas Tradition",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains +10% ATK during the duration of the passive skill; When defeating an enemy for the first time, fully restores HP and reactivates the effects of the passive skill"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains +20% ATK during the duration of the passive skill; When defeating an enemy for the first time, fully restores HP and reactivates the effects of the passive skill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Texas Swordsmanship",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Before defeating an enemy for the first time after each deployment, gains +8 ASPD and reduces all damage taken by 25%",
+            "Before defeating an enemy for the first time after each deployment, gains +10 (+2) ASPD and reduces all damage taken by 30% (+5%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Silent Drizzle",
+      "activation": "passive",
+      "spType": null,
+      "duration": "10–12",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "12",
+          "effect": "After deployment, gains ATK +55%; Attacks Silence the target for 8 seconds and cause them to take 320 Arts damage per second during that duration"
+        },
+        {
+          "level": "M3",
+          "duration": "12",
+          "effect": "After deployment, gains ATK +70%; Attacks Silence the target for 10 seconds and cause them to take 400 Arts damage per second during that duration"
+        }
+      ]
+    },
+    {
+      "name": "Unrelenting Downpour",
+      "activation": "passive",
+      "spType": null,
+      "duration": "8–10",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "10",
+          "effect": "After deployment, immediately deals 180% ATK as Arts damage to all surrounding enemies and inflicts -20% RES for 10 seconds; ATK +40%, attacks hit 2 times and deal Arts damage"
+        },
+        {
+          "level": "M3",
+          "duration": "10",
+          "effect": "After deployment, immediately deals 240% ATK as Arts damage to all surrounding enemies and inflicts -30% RES for 10 seconds; ATK +55%, attacks hit 2 times and deal Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Torrential Sword Rain",
+      "activation": "passive",
+      "spType": null,
+      "duration": "6–8",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "7",
+          "effect": "Effect values: ATK damage scale 100%; Stun duration 0.2 s; Max target 3; Texas2 s 3[sword].interval 1; Appear.atk scale 130%; Appear.stun 1.5"
+        },
+        {
+          "level": "M3",
+          "duration": "8",
+          "effect": "Effect values: ATK damage scale 130%; Stun duration 0.2 s; Max target 4; Texas2 s 3[sword].interval 1; Appear.atk scale 165%; Appear.stun 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Silence as a Sword",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist and Vanguard Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf2[001]"
+    },
+    {
+      "name": "Break the Shackles",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist and Vanguard Operators' Specialization training speed +30%; if training a skill to Specialization Level 2, training speed will be further increased by +50%",
+      "buffId": "train_spd_doubleProf2[000]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "Scavenger",
+  "story": [
+    {
+      "title": "Exile and life as a mercenary",
+      "summary": "Hamelin was exiled from her tribe after contracting Oripathy and became a mercenary, learning to rely on herself and distrust clients. Before that, she had loved a woman in her community, but infection and exile kept them apart until it was too late to reunite.",
+      "sourceRefs": [
+        "narrative.Scavenger.story"
+      ]
+    },
+    {
+      "title": "The Will of a Coin",
+      "summary": "On a Rhodes Island assignment, Scavenger infiltrates a factory where infected workers are trapped in worsening conditions. She encounters Tulio, a former client who betrayed her, but completes the mission to disable the facility and help Rhodes Island extract the workers.",
+      "sourceRefs": [
+        "narrative.Scavenger.story"
+      ]
+    },
+    {
+      "title": "A reason to fight",
+      "summary": "Scavenger's time with Rhodes Island slowly challenges her belief that she must work alone. She remains guarded, but begins to trust her team and finds purpose in helping the infected rather than simply taking paid jobs.",
+      "sourceRefs": [
+        "narrative.Scavenger.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Mercenary work and survival",
+      "paraphrase": "Scavenger treats work as a matter of completing the job and adapting to survive. Her bluntness and self-reliance reflect years spent in harsh conditions.",
+      "sourceRefs": [
+        "narrative.Scavenger.dialogue"
+      ]
+    },
+    {
+      "context": "The coin and the past",
+      "paraphrase": "She uses the two sides of a coin to express how every situation has a hidden cost. Her guarded comments hint at a painful past she still carries.",
+      "sourceRefs": [
+        "narrative.Scavenger.dialogue"
+      ]
+    },
+    {
+      "context": "Working with others",
+      "paraphrase": "Although she once disliked teamwork, Scavenger admits that she has learned to cooperate at Rhodes Island. She is still reserved, but no longer sees every colleague as an obstacle.",
+      "sourceRefs": [
+        "narrative.Scavenger.dialogue"
+      ]
+    },
+    {
+      "context": "Provence and personal attachment",
+      "paraphrase": "Her attention to Provence stands out from her usual detachment. She rarely explains her feelings directly, and her grief over the woman she lost continues to shape how she approaches closeness.",
+      "sourceRefs": [
+        "narrative.Scavenger.dialogue"
+      ]
+    }
+  ]
+}

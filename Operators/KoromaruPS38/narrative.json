@@ -1,0 +1,21 @@
+{
+  "operator": "Koromaru",
+  "story": [
+    {
+      "title": "S.E.E.S companion",
+      "summary": "Koromaru is a loyal S.E.E.S dog companion who serves in the Rhodes Island crossover.",
+      "sourceRefs": [
+        "narrative.Koromaru.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Canine assistance",
+      "paraphrase": "Koromaru communicates through barks and gestures, bringing small gifts and waiting for company.",
+      "sourceRefs": [
+        "narrative.Koromaru.dialogue"
+      ]
+    }
+  ]
+}

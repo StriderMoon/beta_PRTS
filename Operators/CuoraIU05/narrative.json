@@ -1,0 +1,21 @@
+{
+  "operator": "Cuora",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Cuora arrived at Rhodes Island with little memory of her identity or past. She quickly became known for her enthusiasm for baseball, using the sport to teach teamwork and help colleagues understand plans despite her limited combat experience. Her strong defenses and bright outlook make her a valued teammate.",
+      "sourceRefs": [
+        "narrative.Cuora.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Baseball, memory, and trust conversations",
+      "paraphrase": "Cuora treats everyday life like an invitation to play baseball and remains unsure about her past. She grows attached to the Doctor and Rhodes Island, offering protection and companionship in her cheerful, uncomplicated way.",
+      "sourceRefs": [
+        "narrative.Cuora.dialogue"
+      ]
+    }
+  ]
+}

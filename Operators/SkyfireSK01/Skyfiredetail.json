@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_166_skfire",
+    "fileNo": "SK01",
+    "codeName": "Skyfire",
+    "realName": "Ethelflaed Julie Mountbelan",
+    "DateofBirth": "June 1st",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "162 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1620,
+    "ATK": 784,
+    "DEF": 122,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Arts Sniper"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Arts Sniper",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases the Arts Damage taken by all blocked enemies by 7% when deployed",
+            "Increases the Arts Damage taken by all blocked enemies by 10% (+3%) when deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the Arts Damage taken by all blocked enemies by 15% when deployed",
+            "Increases the Arts Damage taken by all blocked enemies by 18% (+3%) when deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Fire of Heaven",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,29",
+          "duration": "31",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK damage scale 210%; Attack stun 0.2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "duration": "40",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK damage scale 240%; Attack stun 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Caster Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[050]"
+    },
+    {
+      "name": "Caster Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[051]"
+    }
+  ]
+}

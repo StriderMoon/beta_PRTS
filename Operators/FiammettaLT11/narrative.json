@@ -1,0 +1,35 @@
+{
+  "operator": "Fiammetta",
+  "story": [
+    {
+      "title": "Mostima's overseer",
+      "summary": "Fiammetta is a Lateran Liberi agent assigned to keep track of Mostima after she becomes a fallen Sankta. She carries resentment toward Andoain and many of the choices that led to Lemuen's coma.",
+      "sourceRefs": [
+        "narrative.Fiammetta.story"
+      ]
+    },
+    {
+      "title": "Code of Brawl",
+      "summary": "Fiammetta watches over Mostima in Lungmen and warns her to protect Exusiai from painful secrets. Their tense relationship continues even as they work toward the same goal.",
+      "sourceRefs": [
+        "narrative.Fiammetta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Chasing Mostima",
+      "paraphrase": "Fiammetta is obsessed with finding Mostima and often disguises concern as anger over pranks or secrets.",
+      "sourceRefs": [
+        "narrative.Fiammetta.dialogue"
+      ]
+    },
+    {
+      "context": "Keeping secrets",
+      "paraphrase": "She says that blocking intelligence leaks is part of her work and refuses to reveal information.",
+      "sourceRefs": [
+        "narrative.Fiammetta.dialogue"
+      ]
+    }
+  ]
+}

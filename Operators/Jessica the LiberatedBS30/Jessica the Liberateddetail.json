@@ -1,0 +1,216 @@
+{
+  "profile": {
+    "InternalName": "char_1034_jesca2",
+    "fileNo": "BS30",
+    "codeName": "Jessica the Liberated",
+    "realName": "Jessica Brynley",
+    "DateofBirth": "March 3rd",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Sentry Protector",
+    "Trait": "Blocks 3 enemies and attacks from long range.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "149 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Blacksteel",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_235_jesica",
+    "release": {
+      "global": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2024-03-19"
+      },
+      "China": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2023-09-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3608,
+    "ATK": 522,
+    "DEF": 716,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Adaptable"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Charge and Release"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Adaptable",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +5%",
+            "Effect values: Cnt 1; DEF +8%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +10%",
+            "Effect values: Cnt 1; DEF +13%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +15%",
+            "Effect values: Cnt 1; DEF +18%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Charge and Release",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When the Mobile Riot Shield takes damage, 50% chance to restore 1 SP to Jessica the Liberated",
+            "When the Mobile Riot Shield takes damage, 55% (+5%) chance to restore 1 SP to Jessica the Liberated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Hold the Line",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,90",
+          "duration": "∞",
+          "effect": "ATK +55%, increases DEF of self and of Mobile Riot Shield by +55%, and increases duration of Mobile Riot Shield by +20 seconds Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "duration": "∞",
+          "effect": "ATK +70%, increases DEF of self and of Mobile Riot Shield by +70%, and increases duration of Mobile Riot Shield by +30 seconds Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Covered Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,35",
+          "duration": "15",
+          "effect": "Attack Range expands, ATK +60%, Attack Interval reduces significantly, and gains 75% Physical and Arts dodge"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "15",
+          "effect": "Attack Range expands, ATK +75%, Attack Interval reduces significantly, and gains 75% Physical and Arts dodge"
+        }
+      ]
+    },
+    {
+      "name": "Saturation Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,45",
+          "effect": "Effect values: ATK +270%; Jesca2 s 3 token[def].def 135%; Ability range forward extend 1; Attack interval change 0.6 s; Attack extrabomb.stun 5; Attack extrabomb.atk scale 250%; Attack trigger time 20; Attack extrabomb.projectile range 1.7; Jesca2 s 3[def].def 65%"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "effect": "Effect values: ATK +310%; Jesca2 s 3 token[def].def 170%; Ability range forward extend 1; Attack interval change 0.6 s; Attack extrabomb.stun 6; Attack extrabomb.atk scale 250%; Attack trigger time 20; Attack extrabomb.projectile range 1.7; Jesca2 s 3[def].def 80%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Management β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +10% and the order limit +4",
+      "buffId": "trade_ord_spd&limit[001]"
+    },
+    {
+      "name": "Reunion of Old Friends",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, self Morale loss per hour +0.5; for each Blacksteel Worldwide Operator assigned to Factories, productivity +5%",
+      "buffId": "control_bd_spd[000]"
+    }
+  ]
+}

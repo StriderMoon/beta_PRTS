@@ -1,0 +1,35 @@
+{
+  "operator": "Ela",
+  "story": [
+    {
+      "title": "Elżbieta Bosak",
+      "summary": "Ela is a Polish Team Rainbow operator who joins Rhodes Island and uses Grzmot Mines to disorient enemies.",
+      "sourceRefs": [
+        "narrative.Ela.story"
+      ]
+    },
+    {
+      "title": "Operation Lucent Arrowhead",
+      "summary": "Ela assists Team Rainbow and Rhodes Island while the squad investigates the disappearance of Levi Klitschko's laboratory.",
+      "sourceRefs": [
+        "narrative.Ela.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Supply lines",
+      "paraphrase": "Ela says hitting supply lines can cause more damage than eliminating individual people.",
+      "sourceRefs": [
+        "narrative.Ela.dialogue"
+      ]
+    },
+    {
+      "context": "Leadership",
+      "paraphrase": "She tells the Doctor that proving leadership earns her willingness to follow them into the next mission.",
+      "sourceRefs": [
+        "narrative.Ela.dialogue"
+      ]
+    }
+  ]
+}

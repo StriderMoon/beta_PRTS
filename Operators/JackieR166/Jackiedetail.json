@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_347_jaksel",
+    "fileNo": "R166",
+    "codeName": "Jackie",
+    "realName": null,
+    "DateofBirth": "September 15th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "157 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals are present on the body's surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Fan Appreciation Event",
+        "date": "2021-04-30"
+      },
+      "China": {
+        "event": "Fan Appreciation Event",
+        "date": "2020-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2278,
+    "ATK": 529,
+    "DEF": 308,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Extreme Evasion"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Extreme Evasion",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "15% Physical Dodge. After a successful dodge, gains +6 ASPD (lasts for 5s, does not stack)",
+            "18% (+3%) Physical Dodge. After a successful dodge, gains +6 ASPD (lasts for 5s, does not stack)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "30% Physical Dodge. After a successful dodge, gains +12 ASPD (lasts for 5s, does not stack)",
+            "33% (+3%) Physical Dodge. After a successful dodge, gains +12 ASPD (lasts for 5s, does not stack)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Grit Those Teeth!",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 210%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 250%"
+        }
+      ]
+    },
+    {
+      "name": "Pay Close Attention!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,35",
+          "duration": "15",
+          "effect": "Effect values: Jaksel skill 2[evade].prob 60%; ATK damage scale 150%; Attack interval change 60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "18",
+          "effect": "Effect values: Jaksel skill 2[evade].prob 70%; ATK damage scale 160%; Attack interval change 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Liveliness",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery +0.2, +0.4/hour.",
+      "buffId": "dorm_rec_single&oneself[000]"
+    },
+    {
+      "name": "Clue Search β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[0020]"
+    }
+  ]
+}

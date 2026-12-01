@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_4236_tmslot",
+    "fileNo": "RB21",
+    "codeName": "Timeslot",
+    "realName": null,
+    "DateofBirth": "June 17th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Mech-Accord",
+    "Trait": "Controls a Drone to deal Arts damage to an enemy; When the Drone continuously attacks the same enemy, its damage will increase (up to 110% of the operator's ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Anaty",
+    "Height": "157 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Flawed",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Till the Lands Become an Orange",
+        "date": "2026-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1450,
+    "ATK": 340,
+    "DEF": 125,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 75,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves New Product Review"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "New Product Review",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%, and Drone attacks have a 15% chance to Slow the target for 1.5 seconds",
+            "ATK +7% (+3%), and Drone attacks have a 15% chance to Slow|nolink=true the target for 1.5 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +8%, and Drone attacks have a 15% chance to Slow|nolink=true the target for 1.5 seconds",
+            "ATK +11% (+3%), and Drone attacks have a 15% chance to Slow|nolink=true the target for 1.5 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Technology and Traditional Rituals",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "40",
+          "effect": "Effect values: ATK +35%; ASPD 50; Attack cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "40",
+          "effect": "Effect values: ATK +50%; ASPD 65; Attack cnt 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Overlooked Talent",
+      "condition": "Base",
+      "effect": "Workshop: byproduct production rate 70%.",
+      "buffId": "workshop_formula_probability[301]"
+    },
+    {
+      "name": "Six Minutes Before Being Late",
+      "condition": "Elite 2",
+      "effect": "Power Plant: drone recharge speed +20%.",
+      "buffId": "power_rec_spd[027]"
+    }
+  ]
+}

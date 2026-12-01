@@ -1,0 +1,35 @@
+{
+  "operator": "Underflow",
+  "story": [
+    {
+      "title": "Secunda",
+      "summary": "Underflow is a Milliarium Sea Patrol prefect in Aegir who coordinates with Rhodes Island and the Joint Marine Corps.",
+      "sourceRefs": [
+        "narrative.Underflow.story"
+      ]
+    },
+    {
+      "title": "Episode 15",
+      "summary": "Secunda provides reports and warns Rhodes Island about Priestess while arranging Aegirian medical and Catastrophe detection equipment.",
+      "sourceRefs": [
+        "narrative.Underflow.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Aegean shorthand",
+      "paraphrase": "Underflow says her shorthand helps her think and that she is too busy with Marine Corps affairs to handle paperwork.",
+      "sourceRefs": [
+        "narrative.Underflow.dialogue"
+      ]
+    },
+    {
+      "context": "Stimulating drinks",
+      "paraphrase": "She enjoys land stimulants such as coffee and cocoa and remains alert for Seaborn movement.",
+      "sourceRefs": [
+        "narrative.Underflow.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Qanipalaat",
+  "story": [
+    {
+      "title": "A Samifjod rescuer",
+      "summary": "Qanipalaat is a Samifjod Vulpo who left Sami to bring medical knowledge back to his tribe. He worked in a Columbian SAR outpost helping people stranded in hostile terrain.",
+      "sourceRefs": [
+        "narrative.Qanipalaat.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island",
+      "summary": "Magallan connects Qanipalaat with Rhodes Island, where he serves as a combat and search-and-rescue operator.",
+      "sourceRefs": [
+        "narrative.Qanipalaat.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Learning to print",
+      "paraphrase": "Qanipalaat proudly prints the Doctor's documents after being taught by a Liberi operator, even if he makes a few errors.",
+      "sourceRefs": [
+        "narrative.Qanipalaat.dialogue"
+      ]
+    },
+    {
+      "context": "His mother",
+      "paraphrase": "He wants to bring medical equipment back to his village after explorers helped save his mother's life.",
+      "sourceRefs": [
+        "narrative.Qanipalaat.dialogue"
+      ]
+    }
+  ]
+}

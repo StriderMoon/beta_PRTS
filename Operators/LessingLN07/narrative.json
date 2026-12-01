@@ -1,0 +1,35 @@
+{
+  "operator": "Lessing",
+  "story": [
+    {
+      "title": "Lessing Maeyer",
+      "summary": "Lessing is a Leithanian Caprinae noble's son who becomes Professor Fremont's student and Ermengarde's younger companion.",
+      "sourceRefs": [
+        "narrative.Lessing.story"
+      ]
+    },
+    {
+      "title": "Building Urtica",
+      "summary": "Lessing helps Ebenholz rebuild Grafschaft Urtica and joins Rhodes Island's Leithanian operations.",
+      "sourceRefs": [
+        "narrative.Lessing.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Leithanian horns",
+      "paraphrase": "Lessing jokes that some Leithanians trim their horns with specialized salons or with a sword.",
+      "sourceRefs": [
+        "narrative.Lessing.dialogue"
+      ]
+    },
+    {
+      "context": "Fremont",
+      "paraphrase": "He considers Fremont like a mobile library and tolerates his temper because of everything he can learn.",
+      "sourceRefs": [
+        "narrative.Lessing.dialogue"
+      ]
+    }
+  ]
+}

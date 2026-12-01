@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_194_leto",
+    "fileNo": "USS5",
+    "codeName": "Leto",
+    "realName": "Rosalind Tatyanovna Larina",
+    "DateofBirth": "March 30th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Lord",
+    "Trait": "Can launch Ranged Attacks that deal 80% of normal ATK",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "167 cm",
+    "combatExperience": "1.5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [
+      "Ursus Student Group"
+    ],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Rides to Lake Silberneherze",
+        "date": "2024-06-21"
+      },
+      "China": {
+        "event": "The Rides to Lake Silberneherze",
+        "date": "2023-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2280,
+    "ATK": 680,
+    "DEF": 375,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 210,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Hurry Up Already!"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hurry Up Already!",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When skill is activated, [Ursus Student Self-Governing Group] Operators gain +10 ASPD for the duration",
+            "When skill is activated, [Ursus Student Self-Governing Group] Operators gain +13 ASPD (+3) for the duration"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When skill is activated, [Ursus Student Self-Governing Group] Operators gain +21 ASPD for the duration",
+            "When skill is activated, [Ursus Student Self-Governing Group] Operators gain +24 ASPD (+3) for the duration"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Answer the Call",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,35",
+          "duration": "25",
+          "effect": "Effect values: ATK +80%; Attack max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "16,28",
+          "duration": "25",
+          "effect": "Effect values: ATK +115%; Attack max target 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[020]"
+    },
+    {
+      "name": "Through Thick and Thin",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory and Gummy is in a Trading Post, Battle Record formula productivity +35%",
+      "buffId": "manu_formula_spd_P[000]"
+    }
+  ]
+}

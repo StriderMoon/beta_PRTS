@@ -1,0 +1,21 @@
+{
+  "operator": "Amiya",
+  "story": [
+    {
+      "title": "Background",
+      "summary": "Amiya was orphaned and became Infected as a child; the Doctor rescued and cared for her before bringing her to Babel, where Theresa raised her. Theresa later entrusted her with Civilight Eterna, tying Amiya to the Sarkaz throne and powers of previous kings. As Rhodes Island's leader, she continues to work toward a future for the Infected.",
+      "sourceRefs": [
+        "narrative.Amiya.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Talk, promotion, and trust conversations",
+      "paraphrase": "Amiya relies on the Doctor for guidance as she learns to lead Rhodes Island, while hoping the ship can become a home for its people. She remembers the cost of their journey, recommits to protecting her companions, and shares small signs of personal comfort, such as returning to the violin.",
+      "sourceRefs": [
+        "narrative.Amiya.dialogue"
+      ]
+    }
+  ]
+}

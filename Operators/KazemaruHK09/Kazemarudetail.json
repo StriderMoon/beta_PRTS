@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "InternalName": "char_4016_kazema",
+    "fileNo": "HK09",
+    "codeName": "Kazemaru",
+    "realName": null,
+    "DateofBirth": "December 29th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Dollkeeper",
+    "Trait": "Does not retreat upon receiving lethal damage, instead swaps to a (Substitute has 0 Block). Swaps back to the original after 20 seconds",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "157 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Guide Ahead",
+        "date": "2022-09-16"
+      },
+      "China": {
+        "event": "Guide Ahead",
+        "date": "2022-03-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2372,
+    "ATK": 692,
+    "DEF": 318,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves From Paper Comes Life"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "From Paper Comes Life",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When a Substitute is summoned, it will deal 150% of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles",
+            "When a Substitute is summoned, it will deal 155% (+5%) of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When a Substitute is summoned, it will deal 225% of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles",
+            "When a Substitute is summoned, it will deal 230% (+5%) of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When a Substitute is summoned, it will deal 270% of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles",
+            "When a Substitute is summoned, it will deal 275% (+5%) of its ATK as Arts damage to ground|Not stated in the in-game description enemies in the surrounding 8 tiles"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Origami Art - Swift Strike",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Increases ATK of the next attack to 275%, and sacrifices 10% of this unit's HP"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Increases ATK of the next attack to 350%, and sacrifices 10% of this unit's HP"
+        }
+      ]
+    },
+    {
+      "name": "Origami Art - Twin Shadows",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "duration": "20",
+          "effect": "Immediately sacrifices 50% of this unit's current HP, gaining +90% ATK and summoning a on a surrounding melee tile to assist in combat"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "20",
+          "effect": "Immediately sacrifices 50% of this unit's current HP, gaining +120% ATK and summoning a on a surrounding melee tile to assist in combat"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Avatar",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 15%",
+      "buffId": "meet_spd[010]"
+    },
+    {
+      "name": "Proficient Artistry",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 35%",
+      "buffId": "meet_spd_condChar[000]"
+    }
+  ]
+}

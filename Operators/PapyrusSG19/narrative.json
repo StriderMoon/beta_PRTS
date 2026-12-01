@@ -1,0 +1,35 @@
+{
+  "operator": "Papyrus",
+  "story": [
+    {
+      "title": "Anat El-Aydin",
+      "summary": "Papyrus is a Sargonian Feline and former curator who joins Rhodes Island after meeting Pepe.",
+      "sourceRefs": [
+        "narrative.Papyrus.story"
+      ]
+    },
+    {
+      "title": "Outside the Window",
+      "summary": "Papyrus leaves her museum routine to travel, bringing communities together across a supposedly cursed forest.",
+      "sourceRefs": [
+        "narrative.Papyrus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Archivist skills",
+      "paraphrase": "Papyrus says categorizing and archiving documents is her specialty and promises to place files precisely.",
+      "sourceRefs": [
+        "narrative.Papyrus.dialogue"
+      ]
+    },
+    {
+      "context": "Pepe and Titi",
+      "paraphrase": "She remembers Pepe and Titi playing outside the window and misses seeing them as much after growing up.",
+      "sourceRefs": [
+        "narrative.Papyrus.dialogue"
+      ]
+    }
+  ]
+}

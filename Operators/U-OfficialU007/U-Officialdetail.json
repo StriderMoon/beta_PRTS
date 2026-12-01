@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_4091_ulika",
+    "fileNo": "U007",
+    "codeName": "U-Official",
+    "realName": null,
+    "DateofBirth": "January 4th",
+    "rarity": 1,
+    "class": "Supporter",
+    "branch": "Bard",
+    "Trait": "Does not attack but continuously restores the HP of all allies within range (the HP restored per second is equal to 10% of self ATK). This unit is unaffected by Inspiration, and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Ranged",
+    "tag": [
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "159 cm",
+    "combatExperience": "Less than one year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Flawed",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Flawed",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Ultimate Beautiful Girl",
+        "date": "2024-04-01"
+      },
+      "China": {
+        "event": "The Ultimate Beautiful Girl",
+        "date": "2023-04-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 385,
+    "ATK": 102,
+    "DEF": 28,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 120,
+      "ATK": 20,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Short-Circuiting Genius I becomes Short-Circuiting Genius II"
+    },
+    {
+      "rank": 3,
+      "effect": "Short-Circuiting Genius II becomes Short-Circuiting Genius III"
+    },
+    {
+      "rank": 4,
+      "effect": "Short-Circuiting Genius III becomes Short-Circuiting Genius IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Short-Circuiting Genius IV becomes Short-Circuiting Genius V"
+    },
+    {
+      "rank": 6,
+      "effect": "Short-Circuiting Genius V becomes Short-Circuiting Genius VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Short-Circuiting Genius I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 5 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Short-Circuiting Genius II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 5.5 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Short-Circuiting Genius III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 6 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Short-Circuiting Genius IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 6.5 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Short-Circuiting Genius V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 7 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Short-Circuiting Genius VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Less likely to be attacked; After being deployed for a certain duration, Stun|Stuns other units within range for 7.5 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Naive Negotiator",
+      "condition": "Base",
+      "effect": "Trading Post: effect parameters +10%.",
+      "buffId": "trade_ord_spd&wt[000]"
+    },
+    {
+      "name": "Conspicuous Investigator",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are already on the Clue Board.",
+      "buffId": "meet_spd_Owned[000]"
+    }
+  ]
+}

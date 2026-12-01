@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_265_sophia",
+    "fileNo": "KZ07",
+    "codeName": "Whislash",
+    "realName": "Zofia",
+    "DateofBirth": "June 28th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "165 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Maria Nearl",
+        "date": "2021-04-08"
+      },
+      "China": {
+        "event": "Maria Nearl",
+        "date": "2020-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1932,
+    "ATK": 645,
+    "DEF": 420,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Rebuke"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Rebuke",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When deployed, all Melee allies with 3 or more Block gain +2 ASPD and +4% DEF",
+            "When deployed, all Melee allies with 3 or more Block gain +4 (+2) ASPD and +6% (+2%) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all Melee allies with 3 or more Block gain +4 ASPD and +8% DEF",
+            "When deployed, all Melee allies with 3 or more Block gain +6 (+2) ASPD and +10% (+2%) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all Melee allies with 3 or more Block gain +6 ASPD and +12% DEF",
+            "When deployed, all Melee allies with 3 or more Block gain +8 (+2) ASPD and +14% (+2%) DEF"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Motivational Skills",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,34",
+          "duration": "17",
+          "effect": "The effect of this unit's first Talent increases to 2.7 times and Melee Operators with less than 3 Block gain half the effect"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "20",
+          "effect": "The effect of this unit's first Talent increases to 3 times and Melee Operators with less than 3 Block gain half the effect"
+        }
+      ]
+    },
+    {
+      "name": "Whip Sword",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,64",
+          "duration": "22",
+          "effect": "The effect of this unit's first Talent increases to 1.7 times; ATK +35%, Attack Range +1, Block +1 and attacks all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "20,60",
+          "duration": "25",
+          "effect": "The effect of this unit's first Talent increases to 2 times; ATK +60%, Attack Range +1, Block +1 and attacks all blocked enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[020]"
+    },
+    {
+      "name": "Drillmaster",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +25%",
+      "buffId": "train_spd[0000]"
+    }
+  ]
+}

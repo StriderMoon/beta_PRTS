@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_4141_marcil",
+    "fileNo": "DD02",
+    "codeName": "Marcille",
+    "realName": null,
+    "DateofBirth": "April 19th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Healing",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Elf",
+    "Height": "160 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Average",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Northern Continent (Self-declared)",
+    "team": [
+      "Team Laios"
+    ],
+    "faction": [
+      "Laios's Party"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Delicious On Terra",
+        "date": "2025-03-10"
+      },
+      "China": {
+        "event": "Delicious On Terra",
+        "date": "2024-09-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1805,
+    "ATK": 914,
+    "DEF": 130,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Top Student In The Magic School's History"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Top Student In The Magic School's History",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Interval 1 s; Mana add 1; Mana max 100; Mana init 0; SP gained 1; ATK +10%",
+            "Effect values: Interval 1 s; Mana add 1; Mana max 100; Mana init 0; SP gained 1; ATK +15%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Interval 1 s; Mana add 1; Mana max 100; Mana init 0; SP gained 1; ATK +20%",
+            "Effect values: Interval 1 s; Mana add 1; Mana max 100; Mana init 0; SP gained 1; ATK +25%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reliable Companion",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Initial Mana +25; when there are 4 Laios's Party|[Laios's Party] Operators in the squad, all Laios's Party|[Laios's Party]|nolink=true Operators gain +25 ASPD and +35% DEF"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "A Top Student's Abilities",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,80",
+          "effect": "Effect values: Chant duration 1.5; Skill cost min sp 2; Mana init 25; ATK +85%; Sp cost 2; Mana max 80"
+        },
+        {
+          "level": "M3",
+          "sp": "25,80",
+          "effect": "Effect values: Chant duration 1.5; Skill cost min sp 2; Mana init 25; ATK +140%; Sp cost 2; Mana max 80"
+        }
+      ]
+    },
+    {
+      "name": "Summon Familiar",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,80",
+          "effect": "Effect values: Chant duration 11; Skill cost min sp 35; Mana init 10; ATK +70%; Slow duration 0.5 s; ASPD 45; Attack stun 0.5; Sp cost 35; Mana max 80"
+        },
+        {
+          "level": "M3",
+          "sp": "10,80",
+          "effect": "Effect values: Chant duration 11; Skill cost min sp 35; Mana init 10; ATK +100%; Slow duration 0.5 s; ASPD 60; Attack stun 0.5; Sp cost 35; Mana max 80"
+        }
+      ]
+    },
+    {
+      "name": "Explosion Magic",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,80",
+          "effect": "Effect values: Chant duration 5; Extra chant duration 10; Skill cost min sp 8; Mana max 80; Mana init 40; Sp cost extra 8; ATK damage scale 340%; Interval 0.45 s; Stun duration 3 s; Trig cnt 49"
+        },
+        {
+          "level": "M3",
+          "sp": "40,80",
+          "effect": "Effect values: Chant duration 5; Extra chant duration 10; Skill cost min sp 8; Mana max 80; Mana init 40; Sp cost extra 8; ATK damage scale 390%; Interval 0.45 s; Stun duration 4 s; Trig cnt 49"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Familiar Dispatch α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +20%",
+      "buffId": "manu_prod_spd[004]"
+    },
+    {
+      "name": "Familiar Dispatch β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +30%",
+      "buffId": "manu_prod_spd[014]"
+    }
+  ]
+}

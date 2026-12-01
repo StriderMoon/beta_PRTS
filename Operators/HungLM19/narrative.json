@@ -1,0 +1,56 @@
+{
+  "operator": "Hung",
+  "story": [
+    {
+      "title": "A new home at Lee's Detective Agency",
+      "summary": "Ko Hei-sing lost his security job because his easygoing honesty did not fit the company. Hungry and without prospects, he met Lee and was taken in by the detective agency, where he became a cook and a protective older-brother figure to Waai Fu and Aak.",
+      "sourceRefs": [
+        "narrative.Hung.story"
+      ]
+    },
+    {
+      "title": "Hung: Conspiracy",
+      "summary": "When a client fears that a coworker is stalking him, Hung investigates the supposed signs and finds ordinary explanations: a cleaning machine, an air purifier, and a stray cloudbeast. He encourages the client to talk directly with his coworker, turning the case into a peaceful resolution.",
+      "sourceRefs": [
+        "narrative.Hung.story"
+      ]
+    },
+    {
+      "title": "A reliable guard and cook",
+      "summary": "Through Lee's agency partnership with Rhodes Island, Hung joins as a frontline defender. He also brings his cooking to the landship and tries to moderate Aak's disruptive behavior while remaining kind to the people around him.",
+      "sourceRefs": [
+        "narrative.Hung.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Care through food",
+      "paraphrase": "Hung checks whether the Doctor has eaten and offers to make something, drawing on recipes he learned from Lee.",
+      "sourceRefs": [
+        "narrative.Hung.dialogue"
+      ]
+    },
+    {
+      "context": "Aak and his chosen family",
+      "paraphrase": "He asks the Doctor to be patient with Aak, believing that the troublemaker is not a bad person. Hung cares deeply that Aak does not return to his former life.",
+      "sourceRefs": [
+        "narrative.Hung.dialogue"
+      ]
+    },
+    {
+      "context": "Lee and the agency",
+      "paraphrase": "Hung was initially wary of Lee but has come to trust him, and is willing to ask Lee for information about people or events in Lungmen.",
+      "sourceRefs": [
+        "narrative.Hung.dialogue"
+      ]
+    },
+    {
+      "context": "Learning and curiosity",
+      "paraphrase": "He is interested in learning about machines and remains open to new skills beyond cooking and security work.",
+      "sourceRefs": [
+        "narrative.Hung.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "profile": {
+    "InternalName": "char_212_ansel",
+    "fileNo": "PA43",
+    "codeName": "Ansel",
+    "realName": null,
+    "DateofBirth": "January 31st",
+    "rarity": 3,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Cautus",
+    "Height": "163 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Originium crystals have not been found on the surface of his body, confirming no infection.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rim Billiton",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op Reserve A4",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1135,
+    "ATK": 362,
+    "DEF": 109,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Additional Healing"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Additional Healing",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "7% chance to heal 1 extra ally",
+            "10% (+3%) chance to heal 1 extra ally"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "15% chance to heal 1 extra ally",
+            "18% (+3%) chance to heal 1 extra ally"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Range Up",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "19–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "Range +2 tiles; ATK +40%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Thoughtfulness",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    },
+    {
+      "name": "Pharmacology·α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[110]"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4187_graceb",
+    "fileNo": "BV27",
+    "codeName": "Gracebearer",
+    "realName": null,
+    "DateofBirth": "February 18th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Primal",
+    "Trait": "Blocks 2 enemies, and can inflict Elemental damage",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "162 cm",
+    "combatExperience": "10 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Bolívar",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Masses' Travels",
+        "date": "2025-10-14"
+      },
+      "China": {
+        "event": "The Masses' Travels",
+        "date": "2025-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2600,
+    "ATK": 820,
+    "DEF": 350,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Opportune Mercy"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Opportune Mercy",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +5%, which becomes +10% ATK after defeating an enemy under the burst effect of Nervous Impairment",
+            "ATK +8% (+3%), which becomes +13% (+3%) ATK after defeating an enemy under the burst effect of Nervous Impairment"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +10%, which becomes +15% ATK after defeating an enemy under the burst effect of Nervous Impairment",
+            "ATK +13% (+3%), which becomes +18% (+3%) ATK after defeating an enemy under the burst effect of Nervous Impairment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Skullcracking Elegy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "Attacks hit twice, every attack deals 130% of ATK as Physical damage, and an additional 10% of damage as Nervous Impairment - Ally|Nervous Impairment|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Attacks hit twice, every attack deals 150% of ATK as Physical damage, and an additional 10% of damage as Nervous Impairment - Ally|Nervous Impairment|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Disemboweling Mass",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,18",
+          "effect": "Effect values: ATK damage scale 220%; Max target 5; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "Effect values: ATK damage scale 250%; Max target 6; Ct 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Canticle of Grace",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.7 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[033]"
+    },
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[1020]"
+    }
+  ]
+}

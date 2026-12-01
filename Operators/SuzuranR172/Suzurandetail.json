@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_358_lisa",
+    "fileNo": "R172",
+    "codeName": "Suzuran",
+    "realName": null,
+    "DateofBirth": "October 9th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "Support",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "137 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-10-28"
+      },
+      "China": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1480,
+    "ATK": 521,
+    "DEF": 128,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Binding Circle"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Skill Aura - Supporter",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, increases the SP recovery rate of all Supporters by +0.2/second (only the highest effect of this type takes place)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, increases the SP recovery rate of all Supporters by +0.4/second (only the highest effect of this type takes place)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Binding Circle",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies in range that are Slow|Slowed are inflicted with 20% Fragile effect for an equivalent duration",
+            "Enemies in range that are Slow|Slowed|nolink=true are inflicted with 23% (+3%) Fragile|nolink=true effect for an equivalent duration"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "I'll Do My Best",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "duration": "26",
+          "effect": "ATK +60%, ASPD +15 Skill activated automatically"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "30",
+          "effect": "ATK +80%, ASPD +30 Skill activated automatically"
+        }
+      ]
+    },
+    {
+      "name": "Childhood Frolic",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,92",
+          "duration": "∞",
+          "effect": "ATK +30%, attacks hit up to 2 enemies Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,80",
+          "duration": "∞",
+          "effect": "ATK +60%, attacks hit up to 3 enemies Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Foxfire Haze",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "46,70",
+          "duration": "29",
+          "effect": "Effect values: Scale delta to one 1.7; Attack atk to hp recovery ratio 11%"
+        },
+        {
+          "level": "M3",
+          "sp": "50,70",
+          "duration": "35",
+          "effect": "Effect values: Scale delta to one 2; Attack atk to hp recovery ratio 20%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Supporter Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Supporter Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[060]"
+    },
+    {
+      "name": "Resonance",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Supporter Operators' Specialization training speed +60%",
+      "buffId": "train_spd&profession[160]"
+    }
+  ]
+}

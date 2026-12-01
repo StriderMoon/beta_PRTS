@@ -1,0 +1,35 @@
+{
+  "operator": "Contrail",
+  "story": [
+    {
+      "title": "Claudia",
+      "summary": "Contrail is Claudia, a Columbian Zalak who contracted Oripathy after a flight test.",
+      "sourceRefs": [
+        "narrative.Contrail.story"
+      ]
+    },
+    {
+      "title": "Contrail: Eve of Migration",
+      "summary": "Claudia builds a flyer and gains her mother's support to seek treatment and study fowlbeast migration at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Contrail.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Flying data",
+      "paraphrase": "Contrail explains that she can synchronize her breathing with monitors attached to fowlbeasts.",
+      "sourceRefs": [
+        "narrative.Contrail.dialogue"
+      ]
+    },
+    {
+      "context": "Land stars",
+      "paraphrase": "She compares Pioneer bonfires across the frontier to stars on the wilderness.",
+      "sourceRefs": [
+        "narrative.Contrail.dialogue"
+      ]
+    }
+  ]
+}

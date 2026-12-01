@@ -1,0 +1,21 @@
+{
+  "operator": "Absinthe",
+  "story": [
+    {
+      "title": "Archive files",
+      "summary": "After Reunion's occupation and the catastrophe shattered Chernobog's remaining order, Absinthe and local officers struggled to protect civilians before being left to fend for themselves. Rhodes Island found her alone among the ruins. Later records describe her as a tenacious trainee whose pessimism and self-neglect persist despite her growing ability to help others.",
+      "sourceRefs": [
+        "narrative.Absinthe.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Talk and trust conversations",
+      "paraphrase": "Absinthe remains haunted by Chernobog and questions whether her father's work as a police officer—and her own ideas of justice—could truly protect people. She is gradually encouraged to trust her own beliefs and accepts support from the Doctor.",
+      "sourceRefs": [
+        "narrative.Absinthe.dialogue"
+      ]
+    }
+  ]
+}

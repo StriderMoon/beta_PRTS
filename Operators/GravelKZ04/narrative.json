@@ -1,0 +1,21 @@
+{
+  "operator": "Gravel",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Gravel is a Kazimierz Rank 4 knight skilled in covert operations and assassination. She stays at Rhodes Island for undisclosed reasons and volunteers to serve as the Doctor's personal bodyguard, combining a seemingly gentle demeanor with serious protective abilities.",
+      "sourceRefs": [
+        "narrative.Gravel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bodyguard, promotion, and trust conversations",
+      "paraphrase": "Gravel is intensely devoted to guarding the Doctor and eagerly offers to become stronger and stay nearby. Her affectionate, easily flustered manner contrasts with her professional focus on preventing ambushes.",
+      "sourceRefs": [
+        "narrative.Gravel.dialogue"
+      ]
+    }
+  ]
+}

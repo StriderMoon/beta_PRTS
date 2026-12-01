@@ -1,0 +1,35 @@
+{
+  "operator": "Ju",
+  "story": [
+    {
+      "title": "Ju",
+      "summary": "Ju is a pacifist Feranmut proxy who seeks to neutralize war through its power to bend principles.",
+      "sourceRefs": [
+        "narrative.Ju.story"
+      ]
+    },
+    {
+      "title": "Sui's Garden",
+      "summary": "Ju supports Shanhaizhong and advises Little Wood through stories and engineering work.",
+      "sourceRefs": [
+        "narrative.Ju.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Engineering",
+      "paraphrase": "Ju warns that its name should not be listed as a pending repair when Rhodes Island is cooperating.",
+      "sourceRefs": [
+        "narrative.Ju.dialogue"
+      ]
+    },
+    {
+      "context": "Peace and strength",
+      "paraphrase": "Ju says those who seek peace may carry weapons because non-aggression requires the capacity for aggression.",
+      "sourceRefs": [
+        "narrative.Ju.dialogue"
+      ]
+    }
+  ]
+}

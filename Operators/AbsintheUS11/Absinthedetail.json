@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_405_absin",
+    "fileNo": "US11",
+    "codeName": "Absinthe",
+    "realName": "Zoya",
+    "DateofBirth": "November 10th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "159 cm",
+    "combatExperience": "1 month",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus Student Self-Governing Group"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Children of Ursus",
+        "date": "2020-09-29"
+      },
+      "China": {
+        "event": "Children of Ursus",
+        "date": "2020-06-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1420,
+    "ATK": 633,
+    "DEF": 124,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Enforcer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Enforcer",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases damage dealt to enemies below 40% HP by 12%",
+            "Increases damage dealt to enemies below 40% HP by 18% (+6%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases damage dealt to enemies below 40% HP by 24%",
+            "Increases damage dealt to enemies below 40% HP by 30% (+6%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Enforcement Mode",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,78",
+          "duration": "∞",
+          "effect": "ATK +60%, and attacks now prioritize enemies with the lowest percentage of remaining HP Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "duration": "∞",
+          "effect": "ATK +90%, and attacks now prioritize enemies with the lowest percentage of remaining HP Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Ultimatum",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "19,54",
+          "duration": "27",
+          "effect": "Each attack turns into bursts of 4 attacks that each deal 75% damage, but no longer attack enemies above 50% HP"
+        },
+        {
+          "level": "M3",
+          "sp": "28,50",
+          "duration": "30",
+          "effect": "Each attack turns into bursts of 4 attacks that each deal 90% damage, but no longer attack enemies above 50% HP"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Secret Inquiry",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, the likelihood of obtaining Ursus Student Self-Governing Group clues is increased (working time improves the likelihood).",
+      "buffId": "meet_team[050]"
+    },
+    {
+      "name": "Screening",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining Ursus Student Self-Governing Group clues for every newly-obtained Clue that is not from Ursus Student Self-Governing Group (working time improves this likelihood).",
+      "buffId": "meet_flag[050]"
+    }
+  ]
+}

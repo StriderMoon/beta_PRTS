@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_140_whitew",
+    "fileNo": "SR01",
+    "codeName": "Lappland",
+    "realName": null,
+    "DateofBirth": "November 11th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Lord",
+    "Trait": "Can launch Ranged Attacks that deal 80% of normal ATK",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "162 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2350,
+    "ATK": 685,
+    "DEF": 365,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Spiritual Destruction"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Spiritual Destruction",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Disables the target's special ability when attacking, lasting 1 second",
+            "Disables the target's special ability when attacking, lasting 2 (+1) seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Disables the target's special ability when attacking, lasting 5 seconds",
+            "Disables the target's special ability when attacking, lasting 6 (+1) seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Sundial",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,33",
+          "duration": "∞",
+          "effect": "ATK +55%; 30% chance to dodge Physical attacksname=s1 Infinite duration."
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "∞",
+          "effect": "ATK +70%; 40% chance to dodge Physical attacksname=s1 Infinite duration."
+        }
+      ]
+    },
+    {
+      "name": "Wolf Spirit",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "duration": "17",
+          "effect": "ATK +90%; Damage dealt turns into Arts Damage; Attacks 1 extra target; The damage reduction of Ranged Attacks is removed Automatically activated"
+        },
+        {
+          "level": "M3",
+          "sp": "0,17",
+          "duration": "20",
+          "effect": "ATK +120%; Damage dealt turns into Arts Damage; Attacks 1 extra target; The damage reduction of Ranged Attacks is removed Automatically activated"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Hidden Purpose α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the same Trading Post as Texas , Morale consumed each hour -0.1 , and order limit +2",
+      "buffId": "trade_ord_limit&cost_P[000]"
+    },
+    {
+      "name": "Hidden Purpose β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the same Trading Post as Texas , Morale consumed each hour -0.1 , and order limit +4",
+      "buffId": "trade_ord_limit&cost_P[001]"
+    }
+  ]
+}

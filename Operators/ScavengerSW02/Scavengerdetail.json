@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_149_scave",
+    "fileNo": "SW02",
+    "codeName": "Scavenger",
+    "realName": "Hamelin",
+    "DateofBirth": "August 22nd",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "164 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "S.W.E.E.P.",
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "S.W.E.E.P."
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1835,
+    "ATK": 470,
+    "DEF": 310,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lone Wolf"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lone Wolf",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK and DEF +5% when there are no allies in the four adjacent tiles",
+            "ATK and DEF +7% (+2%) when there are no allies in the four adjacent tiles"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK and DEF +11% when there are no allies in the four adjacent tiles",
+            "ATK and DEF +13% (+2%) when there are no allies in the four adjacent tiles"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge β",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,33",
+          "effect": "Instantly gains 9 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "13,30",
+          "effect": "Instantly gains 9 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Command - Attack",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "15",
+          "effect": "Immediately gains 11 Deployment Points ATK +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "18,30",
+          "duration": "15",
+          "effect": "Immediately gains 11 Deployment Points ATK +70%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "S.W.E.E.P.",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[001]"
+    },
+    {
+      "name": "Junkman",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[000]"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_264_f12yin",
+    "fileNo": "CB05",
+    "codeName": "Mountain",
+    "realName": "Anthony Simon",
+    "DateofBirth": "July 16th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Fighter",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "195 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Crystals have appeared on his body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Mansfield Break",
+        "date": "2021-06-22"
+      },
+      "China": {
+        "event": "Mansfield Break",
+        "date": "2020-12-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2745,
+    "ATK": 587,
+    "DEF": 357,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 0.78,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Forceful Fist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Forceful Fist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "20% chance for attacks to deal 140% damage and reduce the target's ATK by 10% for 3 seconds (Does not stack)",
+            "20% chance for attacks to deal 145% (+5%) damage and reduce the target's ATK by 10% for 3 seconds (Does not stack)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "20% chance for attacks to deal 160% damage and reduce the target's ATK by 15% for 3 seconds (Does not stack)",
+            "20% chance for attacks to deal 165% (+5%) damage and reduce the target's ATK by 15% for 3 seconds (Does not stack)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sturdy Constitution",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +10%, Physical Dodge +15%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Left Hook",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 200% damage and hits 1 additional target"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack deals 230% damage and hits 1 additional target"
+        }
+      ]
+    },
+    {
+      "name": "Sweeping Stance",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Can switch between the default state and the following state: DEF -25%, Attack Range reduces, ATK +50%, Block +1, attacks all blocked enemies, and restores 5% Max HP per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Can switch between the default state and the following state: DEF -20%, Attack Range reduces, ATK +80%, Block +1, attacks all blocked enemies, and restores 7% Max HP per second"
+        }
+      ]
+    },
+    {
+      "name": "Earth-Shattering Smash",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "27",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK +70%; Talent prob 55%; Attack force 1; Attack max target 3"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "30",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK +100%; Talent prob 75%; Attack force 1; Attack max target 4"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Insider",
+      "condition": "Base",
+      "effect": "Reception Room: recruitment efficiency modifier +20%.",
+      "buffId": "hire_spd&clue2[230]"
+    },
+    {
+      "name": "Columbian History",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, every time that a non-Rhine Lab clue is collected, the likelihood of obtaining Rhine Lab clues is increased (working time improves the likelihood)",
+      "buffId": "meet_flag[010]"
+    }
+  ]
+}

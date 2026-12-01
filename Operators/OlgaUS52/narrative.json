@@ -1,0 +1,35 @@
+{
+  "operator": "Olga",
+  "story": [
+    {
+      "title": "Olga Danilovna Trepleva",
+      "summary": "Olga is an Ursus noble student who disinherited herself and organized the Student Assembly to pursue political reform.",
+      "sourceRefs": [
+        "narrative.Olga.story"
+      ]
+    },
+    {
+      "title": "People, A People",
+      "summary": "She brings student groups together in Deity Grypherburg and struggles to keep ideological factions united.",
+      "sourceRefs": [
+        "narrative.Olga.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Noble responsibility",
+      "paraphrase": "Olga is meticulous in her work and believes she must repay those who trust her with capable service.",
+      "sourceRefs": [
+        "narrative.Olga.dialogue"
+      ]
+    },
+    {
+      "context": "A changed future",
+      "paraphrase": "After donating her family's estates, she sees a future in which Ursus citizens can live safely and freely.",
+      "sourceRefs": [
+        "narrative.Olga.dialogue"
+      ]
+    }
+  ]
+}

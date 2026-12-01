@@ -1,0 +1,35 @@
+{
+  "operator": "Gracebearer",
+  "story": [
+    {
+      "title": "Nueda",
+      "summary": "Gracebearer is Nueda, a K'uk'ulkan nun from Bolívar.",
+      "sourceRefs": [
+        "narrative.Gracebearer.story"
+      ]
+    },
+    {
+      "title": "The Masses' Travels",
+      "summary": "Gracebearer appears among the Sankta and K'uk'ulkan communities during the journey.",
+      "sourceRefs": [
+        "narrative.Gracebearer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Caring for a child",
+      "paraphrase": "Gracebearer brings a sick child to the office and asks the child to offer flowers to the Doctor.",
+      "sourceRefs": [
+        "narrative.Gracebearer.dialogue"
+      ]
+    },
+    {
+      "context": "A folk hymn",
+      "paraphrase": "She explains that a hymn is a Bolívarian folk arrangement that found approval in Laterano.",
+      "sourceRefs": [
+        "narrative.Gracebearer.dialogue"
+      ]
+    }
+  ]
+}

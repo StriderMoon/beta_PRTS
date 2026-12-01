@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_4077_palico",
+    "fileNo": "MH01",
+    "codeName": "Terra Research Commission",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 1,
+    "class": "Sniper",
+    "branch": "Flinger",
+    "Trait": "Attacks deal Physical damage twice to ground enemies in a small radius (second time is an aftershock dealing half ATK in damage), and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Ranged",
+    "tag": [
+      "Crowd-Control"
+    ],
+    "gender": "Unknown",
+    "race": "Undisclosed",
+    "Height": "Unknown",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-09-07"
+      },
+      "China": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 518,
+    "ATK": 276,
+    "DEF": 51,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Felyne Lottery Bomb I becomes Felyne Lottery Bomb II"
+    },
+    {
+      "rank": 3,
+      "effect": "Felyne Lottery Bomb II becomes Felyne Lottery Bomb III"
+    },
+    {
+      "rank": 4,
+      "effect": "Felyne Lottery Bomb III becomes Felyne Lottery Bomb IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Felyne Lottery Bomb IV becomes Felyne Lottery Bomb V"
+    },
+    {
+      "rank": 6,
+      "effect": "Felyne Lottery Bomb V becomes Felyne Lottery Bomb VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Felyne Lottery Bomb I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 200% Physical damage, inflict 1s Sleep, inflict 0.1s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Lottery Bomb II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 250% Physical damage, inflict 1s Sleep, inflict 0.1s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Lottery Bomb III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 300% Physical damage, inflict 1s Sleep, inflict 0.1s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Lottery Bomb IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 350% Physical damage, inflict 1s Sleep, inflict 0.2s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Lottery Bomb V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 400% Physical damage, inflict 1s Sleep, inflict 0.2s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felyne Lottery Bomb VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Delayed attacks randomly deal 450% Physical damage, inflict 1s Sleep, inflict 0.2s Stun, or do nothing; ends after 3 damage outcomes."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Lovable Felynes",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +5% , order limit +2 , plus an additional order acquisition efficiency +3% for every Felvine",
+      "buffId": "trade_ord_spd&limit&bd[000]"
+    },
+    {
+      "name": "Trusty Buddies",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +8 , Productivity +5% , plus an additional Productivity +1% for every Felvine",
+      "buffId": "manu_prod_spd&limit&bd[000]"
+    }
+  ]
+}

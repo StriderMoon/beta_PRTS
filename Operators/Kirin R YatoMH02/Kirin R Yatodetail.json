@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_1029_yato2",
+    "fileNo": "MH02",
+    "codeName": "Kirin R Yato",
+    "realName": null,
+    "DateofBirth": "May 14th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Oni",
+    "Height": "161 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Higashi",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4",
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_502_nblade",
+    "release": {
+      "global": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-09-07"
+      },
+      "China": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1629,
+    "ATK": 565,
+    "DEF": 318,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Archdemon Mode"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Kirin Bolts",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Attacks deal an additional 6% ATK as Arts damage"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks deal an additional 13% ATK as Arts damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks deal an additional 20% ATK as Arts damage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Archdemon Mode",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "While skill is active and for 10 seconds after skill ends, ATK +13%",
+            "While skill is active and for 10 seconds after skill ends, ATK +16% (+3%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Demon Mode",
+      "activation": "passive",
+      "spType": null,
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "20",
+          "effect": "ASPD +70, attacks hit 2 times, and every third attack on the same target while the skill is active becomes a 6-hit combo"
+        },
+        {
+          "level": "M3",
+          "duration": "20",
+          "effect": "ASPD +100, attacks hit 2 times, and every third attack on the same target while the skill is active becomes a 6-hit combo"
+        }
+      ]
+    },
+    {
+      "name": "Blade Dance",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Talent 1 effect increased to 2.1x, ATK increased to 130%, and slashes all enemies in the frontal tile 16 times. More likely to be targeted by attacks for the duration"
+        },
+        {
+          "level": "M3",
+          "effect": "Talent 1 effect increased to 2.5x, ATK increased to 150%, and slashes all enemies in the frontal tile 16 times. More likely to be targeted by attacks for the duration"
+        }
+      ]
+    },
+    {
+      "name": "Midair Spinning Blade Dance",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Effect values: ATK damage scale 260%; Min dist 2; Max dist 5; Dist interval 0.2; Dist unit 0.3"
+        },
+        {
+          "level": "M3",
+          "effect": "Effect values: ATK damage scale 300%; Min dist 2; Max dist 5; Dist interval 0.2; Dist unit 0.3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Endurance Recovery",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, self Morale loss per hour +0.5 , Felvine +8",
+      "buffId": "control_mp_cost&bd2[010]"
+    },
+    {
+      "name": "Leading By Example",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned together with other Soubo Adventurers Operators to the Control Center, all Factories' productivity +2% (Only the strongest effect of this type takes place)",
+      "buffId": "control_token_prod_spd2[000]"
+    }
+  ]
+}

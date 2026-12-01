@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_4102_threye",
+    "fileNo": "SI06",
+    "codeName": "Valarqvin",
+    "realName": null,
+    "DateofBirth": "No exact date provided",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Ritualist",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Injury",
+    "position": "Ranged",
+    "tag": [
+      "Elemental"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "188 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sami",
+    "team": [],
+    "faction": [
+      "Sami"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Expeditioner's Joklumarkar",
+        "date": "2024-03-05"
+      },
+      "China": {
+        "event": "Expeditioner's Joklumarkar",
+        "date": "2023-07-13"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1097,
+    "ATK": 447,
+    "DEF": 101,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 250,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves The Reclusive One"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "The One Who Reveals",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "During [Expeditioner's Jǫklumarkar], attacks deal an additional 15% of ATK as Necrosis - Player|Necrosis"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "During [Expeditioner's Jǫklumarkar], attacks deal an additional 30% of ATK as Necrosis - Player|Necrosis|nolink=true"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Reclusive One",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +6%, ASPD +6",
+            "ATK +7% (+1%), ASPD +7 (+1)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Before All I See Collapses",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "The next attack deals 100% of ATK as Arts damage and 50% of ATK as Necrosis - Player|Necrosis |nolink=true Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "The next attack deals 130% of ATK as Arts damage and 80% of ATK as Necrosis - Player|Necrosis |nolink=true Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "After All I See Has Withered",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "20",
+          "effect": "ASPD +35, attacks hit 1 additional target, and each attack additionally deals 25% of ATK as Necrosis - Player|Necrosis |nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "ASPD +50, attacks hit 1 additional target, and each attack additionally deals 35% of ATK as Necrosis - Player|Necrosis |nolink=true"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Foresight",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&bd[000]"
+    },
+    {
+      "name": "Pilgrimage to the Future",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&bd[010]"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "InternalName": "char_1043_leizi2",
+    "fileNo": "YD25",
+    "codeName": "Leizi the Thunderbringer",
+    "realName": "Lin Qingyan",
+    "DateofBirth": "March 5th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Liberator",
+    "Trait": "Normally does not attack and has 0 Block; When skill is inactive, ATK gradually increases up to +200% over 40 seconds. ATK is reset when the skill ends",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Kylin",
+    "Height": "171 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Exceptional"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_306_leizi",
+    "release": {
+      "global": {
+        "event": "Fantasy in the Mirage",
+        "date": "2025-12-11"
+      },
+      "China": {
+        "event": "Fantasy in the Mirage",
+        "date": "2025-07-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3863,
+    "ATK": 360,
+    "DEF": 491,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 360,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Call to Account"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +29"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Clarity of Judgment"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Clarity of Judgment",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Interval 1 s; Atk scale t 0.5; Atk scale[skill up] 1; Times 1"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Interval 1 s; Atk scale t 0.8; Atk scale[skill up] 1.04; Times 1",
+            "Effect values: Interval 1 s; Atk scale t 0.8; Atk scale[skill up] 1.08; Times 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Interval 1 s; Atk scale t 1; Atk scale[skill up] 1.07; Times 1",
+            "Effect values: Interval 1 s; Atk scale t 1; Atk scale[skill up] 1.11; Times 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Call to Account",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Atk scale t2 1; Not combat 2",
+            "Effect values: Atk scale t2 1; Not combat 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Nobility Enduring",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,13",
+          "effect": "Effect values: Attack atk scale s1 300%"
+        },
+        {
+          "level": "M3",
+          "sp": "17,11",
+          "effect": "Effect values: Attack atk scale s1 355%"
+        }
+      ]
+    },
+    {
+      "name": "Shock and Awe",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "36",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,47",
+          "duration": "36",
+          "effect": "Effect values: Attack atk scale s2 125%; Attack max target s2 3; Thunder atk 10%; Thunder max stack cnt 25"
+        },
+        {
+          "level": "M3",
+          "sp": "22,43",
+          "duration": "36",
+          "effect": "Effect values: Attack atk scale s2 150%; Attack max target s2 4; Thunder atk 10%; Thunder max stack cnt 25"
+        }
+      ]
+    },
+    {
+      "name": "All the Thunderlight",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "24",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,40",
+          "duration": "24",
+          "effect": "Effect values: Attack atk scale s3 240%; Attack interval change 1.7 s; Attack range radius 1.65; Attack atk scale current 56%; Prob 10%; Not combat 3"
+        },
+        {
+          "level": "M3",
+          "sp": "21,36",
+          "duration": "24",
+          "effect": "Effect values: Attack atk scale s3 300%; Attack interval change 1.7 s; Attack range radius 1.65; Attack atk scale current 70%; Prob 15%; Not combat 3"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Lei Fa Specialist",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[007]"
+    },
+    {
+      "name": "Disciplined Study",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[021]"
+    }
+  ]
+}

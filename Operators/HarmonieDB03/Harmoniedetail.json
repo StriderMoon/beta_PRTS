@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_297_hamoni",
+    "fileNo": "DB03",
+    "codeName": "Harmonie",
+    "realName": "Rosalie",
+    "DateofBirth": "May 13th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Mystic",
+    "Trait": "Attacks deal Arts damage; When unable to find a target, attacks can be stored up and fired all at once (Up to 3 charges)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "160 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Tara"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "What the Firelight Casts",
+        "date": "2023-07-13"
+      },
+      "China": {
+        "event": "What the Firelight Casts",
+        "date": "2022-12-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1546,
+    "ATK": 1245,
+    "DEF": 125,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 130,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +45"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Unexpected Arrive"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "A Surprise Visitor",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals 12% more damage when attacking blocked enemies",
+            "Deals 15% (+3%) more damage when attacking blocked enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals 17% more damage when attacking blocked enemies",
+            "Deals 20% (+3%) more damage when attacking blocked enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Lithe Steps",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "5",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,19",
+          "duration": "5",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 40% ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "5,15",
+          "duration": "5",
+          "effect": "Attack range changes, attack interval is significantly reduced, and each attack deals 50% ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "A Disastrous Drowning",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,34",
+          "duration": "30",
+          "effect": "Effect values: Damage value 180; Attack interval change 0.65 s; Movement speed -55%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "Effect values: Damage value 250; Attack interval change 0.6 s; Movement speed -60%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Solitude",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    },
+    {
+      "name": "Double Agent",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, if no other Operators are working in the Reception Room, increases Clue search speed by 50% , and Morale consumed per hour +2",
+      "buffId": "meet_spd&cost_condChar[000]"
+    }
+  ]
+}

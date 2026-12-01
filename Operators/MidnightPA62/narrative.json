@@ -1,0 +1,56 @@
+{
+  "operator": "Midnight",
+  "story": [
+    {
+      "title": "From host to operator",
+      "summary": "Yoru was a celebrated host in Higashi until Oripathy forced him to leave that career. He came to Rhodes Island for treatment and later volunteered to become an operator, joining Reserve Team A6.",
+      "sourceRefs": [
+        "narrative.Midnight.story"
+      ]
+    },
+    {
+      "title": "Midnight: Letter From Home",
+      "summary": "A message from his mother reveals that Midnight's father is seriously ill and still hopes to see him. Midnight initially avoids facing the family he left behind, but conversations with Orchid and Spot help him acknowledge his fear and decide to return home.",
+      "sourceRefs": [
+        "narrative.Midnight.story"
+      ]
+    },
+    {
+      "title": "A6 and its quiet kindness",
+      "summary": "Though he presents himself as a flamboyant charmer, Midnight looks after his teammates and encourages them to speak honestly about their troubles. A6's acceptance gradually gives him people he can trust with his own worries.",
+      "sourceRefs": [
+        "narrative.Midnight.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A former host's charm",
+      "paraphrase": "Midnight keeps up his theatrical, flirtatious persona, but says his real aim is to make people feel happier rather than to dwell on past success.",
+      "sourceRefs": [
+        "narrative.Midnight.dialogue"
+      ]
+    },
+    {
+      "context": "Swordsmanship and work",
+      "paraphrase": "He takes pride in maintaining his sword skills and approaches improvement as a continuing responsibility.",
+      "sourceRefs": [
+        "narrative.Midnight.dialogue"
+      ]
+    },
+    {
+      "context": "A6 as friends",
+      "paraphrase": "Midnight describes his teammates as kind people who help him remember what matters. His loyalty to them is more sincere than his exaggerated boasts suggest.",
+      "sourceRefs": [
+        "narrative.Midnight.dialogue"
+      ]
+    },
+    {
+      "context": "Honesty and emotional support",
+      "paraphrase": "He believes people can share happiness by being sincere with one another, and he tries to listen to his colleagues even when he masks his own feelings.",
+      "sourceRefs": [
+        "narrative.Midnight.dialogue"
+      ]
+    }
+  ]
+}

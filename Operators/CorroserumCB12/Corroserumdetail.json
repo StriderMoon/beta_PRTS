@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_489_serum",
+    "fileNo": "CB12",
+    "codeName": "Corroserum",
+    "realName": null,
+    "DateofBirth": "April 7th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Blast",
+    "Trait": "Deals AOE Arts damage in a long line",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Debuff"
+    ],
+    "gender": "Male",
+    "race": "Phidia",
+    "Height": "172 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1572,
+    "ATK": 760,
+    "DEF": 120,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Tactical Readjustment"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tactical Readjustment",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After not attacking for 4 seconds, own SP recovery rate +0.2/second",
+            "After not attacking for 4 seconds, own SP recovery rate +0.25 (+0.05)/second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After not attacking for 4 seconds, own SP recovery rate +0.45/second",
+            "After not attacking for 4 seconds, own SP recovery rate +0.5 (+0.05)/second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Focus Overload",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "30",
+          "effect": "ATK +100%. Corroserum is Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "30",
+          "effect": "ATK +135%. Corroserum is Stun"
+        }
+      ]
+    },
+    {
+      "name": "Conductive Corrosive Blast",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,40",
+          "duration": "25",
+          "effect": "ATK +70% and attacks silence the targets for 3.5 seconds Can manually deactivate skill (skill can be deactivated at will)"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "25",
+          "effect": "ATK +100% and attacks silence the targets for 5 seconds Can manually deactivate skill (skill can be deactivated at will)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Corrosion Studies α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[113]"
+    },
+    {
+      "name": "Corrosion Studies β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[123]"
+    }
+  ]
+}

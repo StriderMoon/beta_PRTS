@@ -1,0 +1,35 @@
+{
+  "operator": "Almond",
+  "story": [
+    {
+      "title": "Laura Arias",
+      "summary": "Laura is a talkative Bolívarian Perro engineer who contracted Oripathy and joined Blacksteel.",
+      "sourceRefs": [
+        "narrative.Almond.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island exchange",
+      "summary": "Almond becomes a Blacksteel-Rhodes Island engineering consultant after technical cooperation and Davistown operations.",
+      "sourceRefs": [
+        "narrative.Almond.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Heavy equipment",
+      "paraphrase": "Almond offers to tow aside a metal shelf with her engineering tools and warns the Doctor about the noise.",
+      "sourceRefs": [
+        "narrative.Almond.dialogue"
+      ]
+    },
+    {
+      "context": "Funding",
+      "paraphrase": "She complains that engineering projects are constrained by budgets and asks for next month's funding early.",
+      "sourceRefs": [
+        "narrative.Almond.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "profile": {
+    "InternalName": "char_4065_judge",
+    "fileNo": "SR35",
+    "codeName": "Penance",
+    "realName": "Lavinia Falcone",
+    "DateofBirth": "July 9th",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Juggernaut",
+    "Trait": "Cannot be healed by allies",
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "168 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 4055,
+    "ATK": 876,
+    "DEF": 616,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 36,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 600,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Guardian of the Law"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Wreathed in Thorns"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Guardian of the Law",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "After deployment, immediately gains a Barrier equal to 30% Max HP",
+            "After deployment, immediately gains a Barrier|nolink=true equal to 35% (+5%) Max HP"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After deployment, immediately gains a Barrier|nolink=true equal to 30% Max HP; When defeating an enemy, gains a Barrier|nolink=true equal to 6% Max HP (Cannot exceed 300% Max HP)",
+            "Effect values: Max hp ratio 300%; Kill hp ratio 6%; Born hp ratio 35%; Higher effect hp ratio 100%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After deployment, immediately gains a Barrier|nolink=true equal to 50% Max HP; When defeating an enemy, gains a Barrier|nolink=true equal to 10% Max HP (Cannot exceed 300% Max HP)",
+            "Effect values: Max hp ratio 300%; Kill hp ratio 10%; Born hp ratio 55%; Higher effect hp ratio 100%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wreathed in Thorns",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Each time this unit is attacked while under the effect of her own Barrier, deals 50% ATK as Arts damage to the attacker",
+            "Each time this unit is attacked while under the effect of her own Barrier|nolink=true, deals 53% (+3%) ATK as Arts damage to the attacker"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Last Word",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Effect values: Atk scale 2 180%; Judge s 1 enhance checker.atk scale 180%; Stun duration 3 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Effect values: Atk scale 2 200%; Judge s 1 enhance checker.atk scale 200%; Stun duration 5 s"
+        }
+      ]
+    },
+    {
+      "name": "Stoic Atonement",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,34",
+          "duration": "20",
+          "effect": "Effect values: Damage resistance 50%; ATK damage scale 110%; Shield scale 80%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "20",
+          "effect": "Effect values: Damage resistance 60%; ATK damage scale 140%; Shield scale 100%"
+        }
+      ]
+    },
+    {
+      "name": "Trial of Thorns",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "duration": "30",
+          "effect": "Immediately gains a Barrier|nolink=true equal to 100% Max HP; Attack Interval increases, ATK +320%, and makes enemies more likely to attack this unit"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "30",
+          "effect": "Immediately gains a Barrier|nolink=true equal to 130% Max HP; Attack Interval increases, ATK +400%, and makes enemies more likely to attack this unit"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Law Is Order",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +50% and Morale consumed per hour +0.5",
+      "buffId": "hire_spd_cost[210]"
+    },
+    {
+      "name": "Fellow Travelers",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory, and every recruit slot (excluding initial slot), restores another +0.05 (Only the strongest stacked effect of this type takes place)",
+      "buffId": "dorm_hireToRecAll[000]"
+    }
+  ]
+}

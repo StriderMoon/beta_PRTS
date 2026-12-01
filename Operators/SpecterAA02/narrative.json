@@ -1,0 +1,63 @@
+{
+  "operator": "Specter",
+  "story": [
+    {
+      "title": "Laurentina and the Abyssal Hunters",
+      "summary": "Laurentina, an Aegirian architect's daughter, volunteered for the Abyssal Hunters project and was transformed into a hybrid fighter. After a devastating operation, the Church of the Deep captured her and subjected her to experiments that severely affected her health and sense of self.",
+      "sourceRefs": [
+        "narrative.Specter.story"
+      ]
+    },
+    {
+      "title": "Treatment as Specter",
+      "summary": "Rhodes Island took in Laurentina as Specter, but her memory loss and unstable mental state made it difficult for her to recognize her old companions. Skadi and Gladiia continue searching for ways to help her recover.",
+      "sourceRefs": [
+        "narrative.Specter.story"
+      ]
+    },
+    {
+      "title": "The Unchained",
+      "summary": "As Specter nears the sea, her Seaborn nature helps counteract the effects of her illness and she gradually regains her identity. Her recovery allows Laurentina to reunite with the Abyssal Hunters and take a more active role in their struggle.",
+      "sourceRefs": [
+        "narrative.Specter.story"
+      ]
+    },
+    {
+      "title": "A gift from the deep",
+      "summary": "During her treatment, Specter joins a holiday gift exchange and later gives Suzuran a music box. The gesture shows a thoughtful side beneath her disjointed speech and difficult condition.",
+      "sourceRefs": [
+        "narrative.Specter.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Prayer and the deep sea",
+      "paraphrase": "Specter's words blend religious imagery with references to the ocean and strange voices. They reflect the altered state in which she first arrived at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Specter.dialogue"
+      ]
+    },
+    {
+      "context": "Treatment and confusion",
+      "paraphrase": "She questions why she is receiving treatment and who brought her to the landship, conveying fear and disorientation about her circumstances.",
+      "sourceRefs": [
+        "narrative.Specter.dialogue"
+      ]
+    },
+    {
+      "context": "Orders and trust",
+      "paraphrase": "Specter offers her strength to Rhodes Island and follows the Doctor's commands, while her comments leave unclear how much she understands about her own wishes.",
+      "sourceRefs": [
+        "narrative.Specter.dialogue"
+      ]
+    },
+    {
+      "context": "Abyssal Hunters and combat",
+      "paraphrase": "Her battle lines invoke the sea and lost souls, connecting her combat persona to the Abyssal Hunters' dangerous origins.",
+      "sourceRefs": [
+        "narrative.Specter.dialogue"
+      ]
+    }
+  ]
+}

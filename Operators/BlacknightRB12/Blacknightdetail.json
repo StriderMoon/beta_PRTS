@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_476_blkngt",
+    "fileNo": "RB12",
+    "codeName": "Blacknight",
+    "realName": null,
+    "DateofBirth": "November 2nd",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Savra",
+    "Height": "166 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Invitation to Wine",
+        "date": "2022-07-29"
+      },
+      "China": {
+        "event": "Invitation to Wine",
+        "date": "2022-01-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1625,
+    "ATK": 442,
+    "DEF": 133,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Nightwalker",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon a Slumberfoot to assist in combat from a Tactical Point; The Slumberfoot will automatically respawn 20s after being defeated"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon a Slumberfoot to assist in combat from a Tactical Point; The Slumberfoot will automatically respawn 17s after being defeated"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon a Slumberfoot to assist in combat from a Tactical Point; The Slumberfoot will automatically respawn 15s after being defeated"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Drowsy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,28",
+          "duration": "10",
+          "effect": "Effect values: DP gained 11; Hp recovery per sec by max hp ratio 13%; Blkngt hypnos s 1[rage].atk 40%; Blkngt hypnos s 1[rage].attack speed 40%; Blkngt hypnos s 1[rage].duration 10"
+        },
+        {
+          "level": "M3",
+          "sp": "17,25",
+          "duration": "10",
+          "effect": "Effect values: DP gained 11; Hp recovery per sec by max hp ratio 14%; Blkngt hypnos s 1[rage].atk 55%; Blkngt hypnos s 1[rage].attack speed 55%; Blkngt hypnos s 1[rage].duration 10"
+        }
+      ]
+    },
+    {
+      "name": "Peaceful Slumber",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,17",
+          "effect": "Effect values: Blkngt s 2.atk scale 150%; DP gained 4; Blkngt s 2.duration 5"
+        },
+        {
+          "level": "M3",
+          "sp": "10,16",
+          "effect": "Effect values: Blkngt s 2.atk scale 210%; DP gained 4; Blkngt s 2.duration 6"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Vanguard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[010]"
+    },
+    {
+      "name": "Tactics Studies",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[110]"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "profile": {
+    "InternalName": "char_154_morgan",
+    "fileNo": "GG02",
+    "codeName": "Morgan",
+    "realName": "Kate Morrigan",
+    "DateofBirth": "May 14th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "165 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Glasgow Gang"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Glasgow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-10-24"
+      },
+      "China": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-04-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3810,
+    "ATK": 905,
+    "DEF": 243,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": 25
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Hot-Blooded Vanguard"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hot-Blooded Vanguard",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains up to +40% ATK Tenacity (reaches maximum bonus when losing 70% Max HP)",
+            "Gains up to +42% (+2%) ATK Tenacity|nolink=true (reaches maximum bonus when losing 70% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains up to +50% ATK Tenacity|nolink=true (reaches maximum bonus when losing 70% Max HP)",
+            "Gains up to +52% (+2%) ATK Tenacity|nolink=true (reaches maximum bonus when losing 70% Max HP)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Home-Ground Advantage",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deployment does not consume Deployment Slots in \"All Quiet Under the Thunder\""
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Professional Street Fighter",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,24",
+          "duration": "12",
+          "effect": "Attacks deal 160% ATK as Physical damage and drain 12% of current HP"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "15",
+          "effect": "Attacks deal 190% ATK as Physical damage and drain 12% of current HP"
+        }
+      ]
+    },
+    {
+      "name": "Dauntless Resistance",
+      "activation": "passive",
+      "spType": null,
+      "duration": "12–18",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "18",
+          "effect": "Effect values: HP restored 130%; ATK damage scale 160%; Morgan s 2.hp ratio 70%; Shield duration 6"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "18",
+          "effect": "Effect values: HP restored 150%; ATK damage scale 190%; Morgan s 2.hp ratio 70%; Shield duration 6"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "No.1 Practice Partner",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, Siege increases Glasgow Gang Operator recovery in the building by an additional +0.3",
+      "buffId": "dorm_rec_toone[000]"
+    },
+    {
+      "name": "Gang Compass",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, for every Glasgow Gang Operator in the same Trading Post, order acquisition efficiency +20%; when in the same Trading Post as Siege, additional order acquisition efficiency +35%",
+      "buffId": "trade_ord_spd_par[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Lumen",
+  "story": [
+    {
+      "title": "Jordi Fontanarossa",
+      "summary": "Jordi is an Iberian Aegir from Gran Faro who cared for his chapel's sick after his parents disappeared near the Eye of Iberia. His hidden Aegir engineering knowledge proves essential during the Stultifera Navis crisis.",
+      "sourceRefs": [
+        "narrative.Lumen.story"
+      ]
+    },
+    {
+      "title": "Lumen",
+      "summary": "Carmen invites Jordi to join the Inquisition and he becomes the first Aegir among its ranks. At Rhodes Island he works as a bridge between Iberians and Islanders.",
+      "sourceRefs": [
+        "narrative.Lumen.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Attending to others",
+      "paraphrase": "Lumen says he can contribute to the Doctor by attending to their needs and by caring for people.",
+      "sourceRefs": [
+        "narrative.Lumen.dialogue"
+      ]
+    },
+    {
+      "context": "Skadi and Gladiia",
+      "paraphrase": "He remains nervous about fighting beside famous Abyssal Hunters despite now sharing their side.",
+      "sourceRefs": [
+        "narrative.Lumen.dialogue"
+      ]
+    }
+  ]
+}

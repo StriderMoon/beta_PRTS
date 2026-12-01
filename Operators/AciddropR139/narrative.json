@@ -1,0 +1,56 @@
+{
+  "operator": "Aciddrop",
+  "story": [
+    {
+      "title": "A street skater from Columbia",
+      "summary": "Aciddrop is a Gaulish-descended Liberi from Columbia who became interested in street culture and skateboarding after meeting a friend of her father. With his guidance she became a professional skateboarder and street icon. After contracting Oripathy through a conflict with an organized crime syndicate, she sought treatment at Rhodes Island and offered her skills as a skirmisher.",
+      "sourceRefs": [
+        "narrative.Aciddrop.story"
+      ]
+    },
+    {
+      "title": "Pinecone: Yours Sincerely",
+      "summary": "Aciddrop trains with Pinecone and works through the practical challenges of coordinating a skateboard with combat equipment. Their time together highlights her confidence as a skater and her willingness to learn from teammates.",
+      "sourceRefs": [
+        "narrative.Aciddrop.story"
+      ]
+    },
+    {
+      "title": "A skirmisher on wheels",
+      "summary": "At Rhodes Island, Aciddrop uses her board to move rapidly through the battlefield and make quick attacks, bringing the techniques of street skating into her operator work.",
+      "sourceRefs": [
+        "narrative.Aciddrop.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Skating and marksmanship",
+      "paraphrase": "Aciddrop is confident that she can aim while skating and is eager to demonstrate how she combines the two skills.",
+      "sourceRefs": [
+        "narrative.Aciddrop.dialogue"
+      ]
+    },
+    {
+      "context": "Living with Oripathy",
+      "paraphrase": "She recalls that being different once seemed exciting, but contracting Oripathy changed how she saw that identity. She refuses to let the disease decide how she lives.",
+      "sourceRefs": [
+        "narrative.Aciddrop.dialogue"
+      ]
+    },
+    {
+      "context": "Backing up the team",
+      "paraphrase": "Aciddrop assures the Doctor that she will support and protect them in the field.",
+      "sourceRefs": [
+        "narrative.Aciddrop.dialogue"
+      ]
+    },
+    {
+      "context": "Street culture",
+      "paraphrase": "She takes pride in skateboarding and the independent street culture that shaped her before joining Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Aciddrop.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Viy",
+  "story": [
+    {
+      "title": "Scioppa Razin",
+      "summary": "Viy is Scioppa Razin, an Ursine Kuranta-Nightzmoran Ataman who deserted the Fourth Army.",
+      "sourceRefs": [
+        "narrative.Viy.story"
+      ]
+    },
+    {
+      "title": "Episode 17",
+      "summary": "Viy leads the Sechin formation to secure an Ursus superweapon amid a mutiny and state collapse.",
+      "sourceRefs": [
+        "narrative.Viy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Protection",
+      "paraphrase": "Viy offers to stand guard and says sentry duty is a familiar job.",
+      "sourceRefs": [
+        "narrative.Viy.dialogue"
+      ]
+    },
+    {
+      "context": "Nightzmora Arts",
+      "paraphrase": "He demonstrates voice illusions and warns against mistaking them for ordinary play.",
+      "sourceRefs": [
+        "narrative.Viy.dialogue"
+      ]
+    }
+  ]
+}

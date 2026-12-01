@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_141_nights",
+    "fileNo": "VC02",
+    "codeName": "Haze",
+    "realName": null,
+    "DateofBirth": "January 2nd",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "158 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1420,
+    "ATK": 583,
+    "DEF": 110,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +100"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Black Mist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Black Mist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks reduce the target's RES by 10% for 1 second",
+            "Attacks reduce the target's RES by 13% (+3%) for 1 second"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks reduce the target's RES by 20% for 1 second",
+            "Attacks reduce the target's RES by 23% (+3%) for 1 second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Crimson Eyes",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "25",
+          "effect": "Max HP -75%; ATK +45%; ASPD +45"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "duration": "25",
+          "effect": "Max HP -75%; ATK +60%; ASPD +60"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Metalwork α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal formula related productivity +30%",
+      "buffId": "manu_formula_spd[100]"
+    },
+    {
+      "name": "Order Distribution β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_455_nothin",
+    "fileNo": "YD11",
+    "codeName": "Mr. Nothing",
+    "realName": "Ch'u",
+    "DateofBirth": "January 13th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Merchant",
+    "Trait": "Has reduced Redeployment Time, but DP Cost is not refunded upon retreating; While deployed, 3 DP are consumed every 3 seconds (automatically retreats without sufficient DP)",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "187 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Who is Real",
+        "date": "2021-07-30"
+      },
+      "China": {
+        "event": "Who is Real",
+        "date": "2021-02-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2398,
+    "ATK": 725,
+    "DEF": 396,
+    "RES": 0,
+    "redeploymentTime": 25,
+    "DP": 8,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -3"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Unexpected Strike"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Unexpected Strike",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After not attacking for 4 seconds, increase the ATK of the next attack to 125% and Stun the target for 3 seconds",
+            "After not attacking for 4 seconds, increase the ATK of the next attack to 130% (+5%) and Stun|nolink=true the target for 3 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After not attacking for 4 seconds, increase the ATK of the next attack to 150% and Stun|nolink=true the target for 4 seconds",
+            "After not attacking for 4 seconds, increase the ATK of the next attack to 155% (+5%) and Stun|nolink=true the target for 4 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cautious Retreat",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "5",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "duration": "5",
+          "effect": "Effect values: Block cnt 1; Max hp ratio 20%; Taunt level -1; Hp recovery per sec by max hp ratio 12%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "duration": "5",
+          "effect": "Effect values: Block cnt 1; Max hp ratio 20%; Taunt level -1; Hp recovery per sec by max hp ratio 15%"
+        }
+      ]
+    },
+    {
+      "name": "Wax and Wane",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "duration": "∞",
+          "effect": "Effect values: ATK +40%; Nothin s 2[a][attack speed down].attack speed -30; Nothin s 2[a][attack speed down].duration 5; ASPD 25; Prob 40%; Block cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "duration": "∞",
+          "effect": "Effect values: ATK +60%; Nothin s 2[a][attack speed down].attack speed -35; Nothin s 2[a][attack speed down].duration 5; ASPD 28; Prob 50%; Block cnt 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Nosy",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed +35%.",
+      "buffId": "hire_spd&clue[101]"
+    },
+    {
+      "name": "'Obvious Deception'",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, each Operator in the Dormitory grantsWorldly Plight+1, and for every 1pointWorldly Plight, grant +1% order acquisition efficiency",
+      "buffId": "trade_ord_spd_bd_n2[000]"
+    }
+  ]
+}

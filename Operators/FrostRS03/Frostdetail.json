@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "InternalName": "char_458_rfrost",
+    "fileNo": "RS03",
+    "codeName": "Frost",
+    "realName": null,
+    "DateofBirth": "May 4th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Trapmaster",
+    "Trait": "Can use traps to assist in combat, but traps cannot be placed on tiles already occupied by an enemy",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Unknown",
+    "Height": "172 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Originium Dust",
+        "date": "2021-08-18"
+      },
+      "China": {
+        "event": "Operation Originium Dust",
+        "date": "2021-03-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1359,
+    "ATK": 529,
+    "DEF": 157,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 0.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Welcome Mat"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Welcome Mat",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can deploy up to 4 Welcome Mats (Can store up to 6); The first enemy that steps on a Welcome Mat will trigger its effect",
+            "Can deploy up to 6 (+2) Welcome Mats (Can store up to 6); The first enemy that steps on a Welcome Mat will trigger its effect"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can deploy up to 6 Welcome Mats (Can store up to 8); The first enemy that steps on a Welcome Mat will trigger its effect",
+            "Can deploy up to 8 (+2) Welcome Mats (Can store up to 8); The first enemy that steps on a Welcome Mat will trigger its effect"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can deploy up to 8 Welcome Mats (Can store up to 10); The first enemy that steps on a Welcome Mat will trigger its effect",
+            "Can deploy up to 10 (+2) Welcome Mats (Can store up to 10); The first enemy that steps on a Welcome Mat will trigger its effect"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Trap Deployment",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Effect values: Cnt 1; ATK damage scale 280%; Stun duration 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Effect values: Cnt 1; ATK damage scale 350%; Stun duration 1.5 s"
+        }
+      ]
+    },
+    {
+      "name": "Incapacitated Prey",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Effect values: Cnt 1; ATK damage scale 150%; Constraint 1.5; Times 3; Trap atk scale 160%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Effect values: Cnt 1; ATK damage scale 180%; Constraint 1.5; Times 3; Trap atk scale 200%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Team Rainbow",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Operator from Team Rainbow increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[990]"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Workshop to process any material, the production rate of byproduct increases by 50%, and for every1 Intelligence Reserve, increases extra 5%; if the number of Ursus Specialty Beverages reaches 4 bottles, increases extra 15%",
+      "buffId": "workshop_formula_frost[000]"
+    }
+  ]
+}

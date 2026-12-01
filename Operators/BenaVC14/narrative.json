@@ -1,0 +1,49 @@
+{
+  "operator": "Bena",
+  "story": [
+    {
+      "title": "A guardian of the Castle of Dreams",
+      "summary": "Bena is an adopted guardian of the Victorian Castle of Dreams who treats Annie, a semi-autonomous marionette identical to herself, as her best friend. She secretly follows Iris to Rhodes Island because she wants to convince her to return.",
+      "sourceRefs": [
+        "narrative.Bena.story"
+      ]
+    },
+    {
+      "title": "Preluding Lights",
+      "summary": "Bena and Annie explore Rhodes Island, challenge Kirara in a video game, and tell ghost stories. Bena reveals that her past involved the old woman who adopted her and the doll Annie.",
+      "sourceRefs": [
+        "narrative.Bena.story"
+      ]
+    },
+    {
+      "title": "Bena: The Simple Wish",
+      "summary": "Bena uses the innocence of a child to disguise a hard-edged purpose: protecting the Castle, caring for Annie, and keeping Iris close even when Iris wants to search the wider world.",
+      "sourceRefs": [
+        "narrative.Bena.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A guard and a child",
+      "paraphrase": "Bena treats adult language and assumptions with suspicion, insisting that Iris's songs and the Castle's mysteries are for children.",
+      "sourceRefs": [
+        "narrative.Bena.dialogue"
+      ]
+    },
+    {
+      "context": "Annie",
+      "paraphrase": "She introduces Annie as her best friend and another version of herself.",
+      "sourceRefs": [
+        "narrative.Bena.dialogue"
+      ]
+    },
+    {
+      "context": "Castle secrets",
+      "paraphrase": "Bena keeps the Castle's deposit and preservation methods secret, even from the Doctor.",
+      "sourceRefs": [
+        "narrative.Bena.dialogue"
+      ]
+    }
+  ]
+}

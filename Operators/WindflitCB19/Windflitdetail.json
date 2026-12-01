@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "InternalName": "char_433_windft",
+    "fileNo": "CB19",
+    "codeName": "Windflit",
+    "realName": null,
+    "DateofBirth": "February 2nd",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "180 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stultifera Navis",
+        "date": "2022-11-03"
+      },
+      "China": {
+        "event": "Stultifera Navis",
+        "date": "2022-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2600,
+    "ATK": 535,
+    "DEF": 425,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Forward Together"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Forward Together",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Carries 2 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +5% ATK (lasts for 20 seconds)",
+            "Carries 2 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +7% (+2%) ATK (lasts for 20 seconds)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Carries 3 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +10% ATK (lasts for 30 seconds)",
+            "Carries 3 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +12% (+2%) ATK (lasts for 30 seconds)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Carries 3 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +15% ATK (lasts for 30 seconds)",
+            "Carries 3 Reliable Batteries that only take effect on Casters and Supporters (max 2 deployed at once). Equipped units gain +17% (+2%) ATK (lasts for 30 seconds)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Machine Rapport",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,7",
+          "effect": "The next attack deals 190% ATK Physical damage to all ground enemies in the 8 surrounding tiles, and restores 1 SP to anyone equipped with a Reliable Battery Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "effect": "The next attack deals 250% ATK Physical damage to all ground enemies in the 8 surrounding tiles, and restores 1 SP to anyone equipped with a Reliable Battery Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Energy Rapport",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,50",
+          "duration": "15",
+          "effect": "Attack interval increases|+0.5 seconds, ATK +130%; Talent ATK bonus increases to 1.7x; When the skill ends, obtain 1 Reliable Battery"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "15",
+          "effect": "Attack interval increases|+0.5 seconds, ATK +160%; Talent ATK bonus increases to 2x; When the skill ends, obtain 1 Reliable Battery"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Required Course",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[115]"
+    },
+    {
+      "name": "Automation α",
+      "condition": "Elite 2",
+      "effect": "Factory: productivity +5%.",
+      "buffId": "manu_prod_spd&power[000]"
+    }
+  ]
+}

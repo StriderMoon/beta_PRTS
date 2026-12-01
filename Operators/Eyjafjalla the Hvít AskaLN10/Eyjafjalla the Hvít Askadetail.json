@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_1016_agoat2",
+    "fileNo": "LN10",
+    "codeName": "Eyjafjalla the Hvít Aska",
+    "realName": "Adele Naumann",
+    "DateofBirth": "October 18th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Wandering",
+    "Trait": "Restores the HP of allied units and recovers Elemental Injury by 50% of ATK (can recover Elemental Injury of unhurt allied units)",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "153 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_180_amgoat",
+    "release": {
+      "global": {
+        "event": "So Long, Adele",
+        "date": "2024-01-16"
+      },
+      "China": {
+        "event": "So Long, Adele",
+        "date": "2023-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1439,
+    "ATK": 424,
+    "DEF": 109,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Volcanic Ash Remedy"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Replenishing Mist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Normal heals additionally restores HP and Elemental Injury per second equal to 8% of the original amount, lasting for 4 seconds (stacks up to 3 times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Normal heals additionally restores HP and Elemental Injury|nolink=true per second equal to 10% of the original amount, lasting for 6 seconds (stacks up to 3 times)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volcanic Ash Remedy",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the Max HP of friendly units within range by +6%, and reduces the Elemental Injury they take by 12%",
+            "Increases the Max HP of friendly units within range by +8% (+2%), and reduces the Elemental Injury|nolink=true they take by 12%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Soundless Sustenance",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,68",
+          "duration": "∞",
+          "effect": "Effect values: ATK +30%; Agoat2 s 1[aura].ep heal ratio 6%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,60",
+          "duration": "∞",
+          "effect": "Effect values: ATK +40%; Agoat2 s 1[aura].ep heal ratio 8%"
+        }
+      ]
+    },
+    {
+      "name": "Cloudmist Shelter",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "effect": "Effect values: Agoat2 s 2[shield].atk scale 650%; Duration 14"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "effect": "Effect values: Agoat2 s 2[shield].atk scale 900%; Duration 20"
+        }
+      ]
+    },
+    {
+      "name": "Volcanic Echoes",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "50",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,70",
+          "duration": "50",
+          "effect": "Effect values: Attack heal scale 45%; Talent scale 3.8"
+        },
+        {
+          "level": "M3",
+          "sp": "40,60",
+          "duration": "50",
+          "effect": "Effect values: Attack heal scale 60%; Talent scale 5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Medic Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Medic Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession3[180]"
+    },
+    {
+      "name": "Combat Techniques: Wandering Medic",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[181]"
+    }
+  ]
+}

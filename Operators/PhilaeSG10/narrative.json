@@ -1,0 +1,35 @@
+{
+  "operator": "Philae",
+  "story": [
+    {
+      "title": "A temple guard",
+      "summary": "Philae was rescued by a River of Life temple priest and became his student and guard.",
+      "sourceRefs": [
+        "narrative.Philae.story"
+      ]
+    },
+    {
+      "title": "New Life",
+      "summary": "After a flood destroys the temple, Philae learns that life can survive and continues her journey.",
+      "sourceRefs": [
+        "narrative.Philae.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A chrysalis",
+      "paraphrase": "Philae watches an insect chrysalis and asks the Doctor to wait for life to emerge.",
+      "sourceRefs": [
+        "narrative.Philae.dialogue"
+      ]
+    },
+    {
+      "context": "River of Life",
+      "paraphrase": "She believes invisible rivers of wind nourish the world and invites the Doctor to head back before rain.",
+      "sourceRefs": [
+        "narrative.Philae.dialogue"
+      ]
+    }
+  ]
+}

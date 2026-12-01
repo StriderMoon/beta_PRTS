@@ -1,0 +1,35 @@
+{
+  "operator": "Hibiscus the Purifier",
+  "story": [
+    {
+      "title": "Hibiscus the Purifier",
+      "summary": "Hibiscus is Lava's twin and a Rhodes Island medic who investigates strange Oripathy recovery in Vyseheim. Her Purifier form reflects the maturity and professional confidence she gains through that crisis.",
+      "sourceRefs": [
+        "narrative.Hibiscus the Purifier.story"
+      ]
+    },
+    {
+      "title": "Lingering Echoes",
+      "summary": "Hibiscus identifies the false recovery phenomenon and tries to stop Czerny's concert before the Witch King ritual harms the audience.",
+      "sourceRefs": [
+        "narrative.Hibiscus the Purifier.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Ward renovation",
+      "paraphrase": "Hibiscus asks the Doctor to review supplies for improved patient wards and aftercare.",
+      "sourceRefs": [
+        "narrative.Hibiscus the Purifier.dialogue"
+      ]
+    },
+    {
+      "context": "Healthy meals",
+      "paraphrase": "She adjusts her meals after listening to others and recognizes that blindly imposing her preferences will not resolve conflict.",
+      "sourceRefs": [
+        "narrative.Hibiscus the Purifier.dialogue"
+      ]
+    }
+  ]
+}

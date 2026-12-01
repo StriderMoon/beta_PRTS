@@ -1,0 +1,21 @@
+{
+  "operator": "Ifrit",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Ifrit came under Rhine Lab's care with severe Oripathy and unusually high Originium adaptability; her earlier history is not documented. She now receives treatment at Rhodes Island, where Silence looks after her and the medical team manages her condition.",
+      "sourceRefs": [
+        "narrative.Ifrit.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Rhine Lab, Silence, and trust conversations",
+      "paraphrase": "Ifrit is defensive around researchers and resists being treated like an experiment, but she also shows a strong attachment to Silence and interest in her books. Her conversations hint at wanting the people she cares about to get along.",
+      "sourceRefs": [
+        "narrative.Ifrit.dialogue"
+      ]
+    }
+  ]
+}

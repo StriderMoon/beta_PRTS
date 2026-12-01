@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_4178_alanna",
+    "fileNo": "RB17",
+    "codeName": "Alanna",
+    "realName": null,
+    "DateofBirth": "April 17th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Artificer",
+    "Trait": "Blocks 2 enemies; Can use in battles",
+    "position": "Melee",
+    "tag": [
+      "Support",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Savra",
+    "Height": "163 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dissociative Recombination",
+        "date": "2025-09-16"
+      },
+      "China": {
+        "event": "Dissociative Recombination",
+        "date": "2025-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2560,
+    "ATK": 560,
+    "DEF": 437,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Makeshift Modification"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Makeshift Modification",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Carries 2 Support Devices (max 2 deployed at once) that allow an Operator to ignore 40 DEF when attacking enemies (lasts 30s); effects from Devices do not stack",
+            "Carries 2 Support Devices (max 2 deployed at once) that allow an Operator to ignore 50 (+10) DEF when attacking enemies (lasts 30s); effects from Devices do not stack"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Carries 3 Support Devices (max 2 deployed at once) that allow an Operator to ignore 60 DEF when attacking enemies (lasts 30s); effects from Devices do not stack",
+            "Carries 3 Support Devices (max 2 deployed at once) that allow an Operator to ignore 70 (+10) DEF when attacking enemies (lasts 30s); effects from Devices do not stack"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Carries 3 Support Devices (max 2 deployed at once) that allow an Operator to ignore 80 DEF when attacking enemies (lasts 30s); effects from Devices do not stack",
+            "Carries 3 Support Devices (max 2 deployed at once) that allow an Operator to ignore 90 (+10) DEF when attacking enemies (lasts 30s); effects from Devices do not stack"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Pneumatic Power-Up",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "Operators with a Support Device attached have ASPD +17, and Support Devices last for +24s"
+        },
+        {
+          "level": "M3",
+          "effect": "Operators with a Support Device attached have ASPD +23, and Support Devices last for +30s"
+        }
+      ]
+    },
+    {
+      "name": "\"Million-Pound Jack\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "11–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "13,22",
+          "duration": "15",
+          "effect": "ATK +38%, ASPD +38, and increases Talent effect to 2.2x; when the skill ends, obtain 1 Support Device"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "15",
+          "effect": "ATK +50%, ASPD +50, and increases Talent effect to 2.7x; when the skill ends, obtain 1 Support Device"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Master of Machines α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal productivity +5% for every Operation Platform assigned to a Power Plant",
+      "buffId": "manu_token_prod_spd[000]"
+    },
+    {
+      "name": "Master of Machines β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal productivity +10% for every Operation Platform assigned to a Power Plant",
+      "buffId": "manu_token_prod_spd[010]"
+    }
+  ]
+}

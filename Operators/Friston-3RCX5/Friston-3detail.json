@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_4093_frston",
+    "fileNo": "RCX5",
+    "codeName": "Friston-3",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Robot",
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": null,
+    "Height": "145 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rhodes Island",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Pinch-Out Experimental Operation",
+        "date": "2023-12-05"
+      },
+      "China": {
+        "event": "Pinch-Out Experimental Operation",
+        "date": "2023-05-21"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1152,
+    "ATK": 198,
+    "DEF": 253,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 70
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Persevere I becomes Persevere II"
+    },
+    {
+      "rank": 3,
+      "effect": "Persevere II becomes Persevere III"
+    },
+    {
+      "rank": 4,
+      "effect": "Persevere III becomes Persevere IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Persevere IV becomes Persevere V"
+    },
+    {
+      "rank": 6,
+      "effect": "Persevere V becomes Persevere VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Persevere I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 50 Damage Reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Persevere II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 55 Damage Reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Persevere III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 60 Damage Reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Persevere IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 65 Damage Reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Persevere V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 70 Damage Reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Persevere VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 10 seconds after deployment, friendly units on surrounding 8 tiles gain 75 Damage Reduction"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Backup Energy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[000]"
+    },
+    {
+      "name": "'Pleasant Conversation'",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Power Plant, if Kal'tsit is assigned to the Control Center, increases the drone recovery rate by +5%.",
+      "buffId": "power_rec_spd_P[000]"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_440_pinecn",
+    "fileNo": "CB09",
+    "codeName": "Pinecone",
+    "realName": "Mina",
+    "DateofBirth": "March 12th",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Spreadshooter",
+    "Trait": "Attacks all enemies within range, and deals 150% damage to enemies in the row directly in front of this unit.",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "148 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Mansfield Break",
+        "date": "2021-06-22"
+      },
+      "China": {
+        "event": "Mansfield Break",
+        "date": "2020-12-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2200,
+    "ATK": 667,
+    "DEF": 167,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 30,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Portable Energy Source"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Portable Energy Source",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Improves own SP recovery rate by +0.2/second for 60 seconds after deployment",
+            "Improves own SP recovery rate by +0.25 (+0.05)/second for 60 seconds after deployment"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Improves own SP recovery rate by +0.45/second for 60 seconds after deployment",
+            "Improves own SP recovery rate by +0.5 (+0.05)/second for 60 seconds after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "RMA Spikes",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Immediately launches an attack that deals 180% damage, ignoring 210 of the target's DEF Can store 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,9",
+          "effect": "Immediately launches an attack that deals 200% damage, ignoring 250 of the target's DEF Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Electrical Overcharge",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,30",
+          "duration": "20",
+          "effect": "ATK +40%, Attack range decreases; Gains an additional +20% ATK each time this skill is used (Up to a max of 60%)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "duration": "20",
+          "effect": "ATK +60%, Attack range decreases; Gains an additional +20% ATK each time this skill is used (Up to a max of 60%)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Engineering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[200]"
+    },
+    {
+      "name": "Portable Battery",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process Building materials, reduces the Morale consumed by all corresponding formulas that cost 2 Morale by -1",
+      "buffId": "workshop_formula_cost3[200]"
+    }
+  ]
+}

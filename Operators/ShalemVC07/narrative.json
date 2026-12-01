@@ -1,0 +1,35 @@
+{
+  "operator": "Shalem",
+  "story": [
+    {
+      "title": "Abyss of the Crimson Troupe",
+      "summary": "Shalem survived a flood that destroyed his village and was raised by the Crimson Troupe under the name Abyss. He befriends Lucian, later known as Phantom, and learns to perform roles rather than make choices of his own.",
+      "sourceRefs": [
+        "narrative.Shalem.story"
+      ]
+    },
+    {
+      "title": "Fleeing the script",
+      "summary": "After failing to kill a target, Shalem escapes the troupe and takes shelter at Rhodes Island. He is haunted by the scripts imposed on him and uncertain whether his actions ever belonged to him.",
+      "sourceRefs": [
+        "narrative.Shalem.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Similarity to Phantom",
+      "paraphrase": "Shalem acknowledges that his past resembles Phantom's but says he wants to move away from the truth rather than pursue it.",
+      "sourceRefs": [
+        "narrative.Shalem.dialogue"
+      ]
+    },
+    {
+      "context": "Mint's curiosity",
+      "paraphrase": "He warns that excessive curiosity can invite disaster and remains wary of Mint's questions.",
+      "sourceRefs": [
+        "narrative.Shalem.dialogue"
+      ]
+    }
+  ]
+}

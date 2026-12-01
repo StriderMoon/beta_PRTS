@@ -1,0 +1,184 @@
+{
+  "profile": {
+    "InternalName": "char_308_swire",
+    "fileNo": "LM08",
+    "codeName": "Swire",
+    "realName": "Beatrix Schwire",
+    "DateofBirth": "July 1st",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "163 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Lungmen Guard Department"
+    ],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen Guard Department"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Necessary Solutions",
+        "date": "2020-02-26"
+      },
+      "China": {
+        "event": "Necessary Solutions",
+        "date": "2019-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1914,
+    "ATK": 656,
+    "DEF": 413,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Melee Combat Guidance"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Melee Combat Guidance",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "ATK of Melee allies in the 8 surrounding grids +3% when Swire is deployed",
+            "ATK of Melee allies in the 8 surrounding grids +5% (+2%) when Swire is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK of Melee allies in the 8 surrounding grids +6% when Swire is deployed",
+            "ATK of Melee allies in the 8 surrounding grids +8% (+2%) when Swire is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK of Melee allies in the 8 surrounding grids +10% when Swire is deployed",
+            "ATK of Melee allies in the 8 surrounding grids +12% (+2%) when Swire is deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Command and Dispatch",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,50",
+          "duration": "27",
+          "effect": "The effect range of Talent expands significantly and the Talent is 2 times as effective"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "35",
+          "effect": "The effect range of Talent expands significantly and the Talent is 2 times as effective"
+        }
+      ]
+    },
+    {
+      "name": "Cooperative Combat",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "15–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,50",
+          "duration": "21",
+          "effect": "ATK +50%; The Talent is 2.7 times as effective"
+        },
+        {
+          "level": "M3",
+          "sp": "20,45",
+          "duration": "30",
+          "effect": "ATK +80%; The Talent is 3 times as effective"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Princess",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, all Trading Posts' order efficiency +7% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_tra_spd[010]"
+    },
+    {
+      "name": "Drillmaster",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +25%",
+      "buffId": "train_spd[000]"
+    }
+  ]
+}

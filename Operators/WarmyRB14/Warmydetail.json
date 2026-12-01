@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4081_warmy",
+    "fileNo": "RB14",
+    "codeName": "Warmy",
+    "realName": null,
+    "DateofBirth": "December 17th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Primal",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Damage",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "140 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "To the Grinning Valley",
+        "date": "2024-07-09"
+      },
+      "China": {
+        "event": "To the Grinning Valley",
+        "date": "2024-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1358,
+    "ATK": 581,
+    "DEF": 106,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Overflowing Pot"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Overflowing Pot",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Enemies within Attack Range take 200% of ATK as Elemental Damage when they trigger a Burn - Ally|Burn burst",
+            "Enemies within Attack Range take 220% (+20%) of ATK as Elemental Damage when they trigger a Burn - Ally|Burn|nolink=true burst"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies within Attack Range take 300% of ATK as Elemental Damage when they trigger a Burn - Ally|Burn|nolink=true burst",
+            "Enemies within Attack Range take 320% (+20%) of ATK as Elemental Damage when they trigger a Burn - Ally|Burn|nolink=true burst"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Burning Flames",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,23",
+          "duration": "20",
+          "effect": "ASPD +70, attacks inflict 15% of Arts damage as additional Burn - Ally|Burn|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "20",
+          "effect": "ASPD +100, attacks inflict 15% of Arts damage as additional Burn - Ally|Burn|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Scorching Stream",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,20",
+          "duration": "15",
+          "effect": "Effect values: ATK +170%; Attack interval change 0.9 s; Enhanced duration 30; Attack ep damage scale 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "duration": "15",
+          "effect": "Effect values: ATK +200%; Attack interval change 0.9 s; Enhanced duration 30; Attack ep damage scale 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Cookout α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[014]"
+    },
+    {
+      "name": "Cookout β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[024]"
+    }
+  ]
+}

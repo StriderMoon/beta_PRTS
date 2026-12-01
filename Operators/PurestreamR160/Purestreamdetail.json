@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_385_finlpp",
+    "fileNo": "R160",
+    "codeName": "Purestream",
+    "realName": null,
+    "DateofBirth": "October 24th",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Therapist",
+    "Trait": "Has a large healing range, but the healing amount on farther targets is reduced to 80%",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Coexistence",
+        "date": "2021-05-19"
+      },
+      "China": {
+        "event": "Coexistence",
+        "date": "2020-05-02"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1365,
+    "ATK": 454,
+    "DEF": 118,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Rapid Restoration",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Targets healed by this unit gain Status Resistance|status resistance for 2 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Targets healed by this unit gain Status Resistance|status resistance|nolink=true for 4 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Waves",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,24",
+          "effect": "Immediately restores the HP of all allies within range by 260% of ATK."
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "effect": "Immediately restores the HP of all allies within range by 350% of ATK."
+        }
+      ]
+    },
+    {
+      "name": "Lifespring",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,64",
+          "duration": "25",
+          "effect": "Attack Interval is greatly reduced, and each attack restores the HP of an injured allied unit within range by 40% of ATK."
+        },
+        {
+          "level": "M3",
+          "sp": "30,60",
+          "duration": "25",
+          "effect": "Attack Interval is greatly reduced, and each attack restores the HP of an injured allied unit within range by 50% of ATK."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clean Energy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[011]"
+    },
+    {
+      "name": "Renewable Energy",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, every Trading Post makes the Factory's Precious Metal formula related productivity +20%",
+      "buffId": "manu_prod_spd&trade[000]"
+    }
+  ]
+}

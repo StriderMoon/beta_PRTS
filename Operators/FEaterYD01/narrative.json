@@ -1,0 +1,21 @@
+{
+  "operator": "FEater",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "FEater was a well-known Yan action-film performer before Oripathy forced her away from the screen. She had studied traditional martial arts for years and brought those skills to Rhodes Island, where she found new purpose as an operator and combat specialist.",
+      "sourceRefs": [
+        "narrative.FEater.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Martial arts, film, and trust conversations",
+      "paraphrase": "FEater playfully mixes her martial-arts expertise and former acting career into everyday conversation. She enjoys sparring and exploring with friends, while acknowledging the restrictions Oripathy placed on her old life and appreciating her new community.",
+      "sourceRefs": [
+        "narrative.FEater.dialogue"
+      ]
+    }
+  ]
+}

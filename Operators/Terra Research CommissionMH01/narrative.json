@@ -1,0 +1,28 @@
+{
+  "operator": "Terra Research Commission",
+  "story": [
+    {
+      "title": "A trio of Lynians",
+      "summary": "Terra Research Commission is a support team of three Felynes who arrive from Monster Hunter's world to study Terra.",
+      "sourceRefs": [
+        "narrative.Terra Research Commission.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Comparing Terran and Felyne species",
+      "paraphrase": "The trio wonders at the many races in Terra and begins an investigation comparing Felynes with Terran Felines.",
+      "sourceRefs": [
+        "narrative.Terra Research Commission.dialogue"
+      ]
+    },
+    {
+      "context": "Hunting advice",
+      "paraphrase": "They remind the Doctor to eat, prepare stamina, and support the hunt team.",
+      "sourceRefs": [
+        "narrative.Terra Research Commission.dialogue"
+      ]
+    }
+  ]
+}

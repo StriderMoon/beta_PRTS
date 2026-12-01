@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_1030_noirc2",
+    "fileNo": "MH03",
+    "codeName": "Rathalos S Noir Corne",
+    "realName": null,
+    "DateofBirth": "August 30th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Soloblade",
+    "Trait": null,
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Oni",
+    "Height": "180 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Higashi",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op A4",
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_500_noirc",
+    "release": {
+      "global": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-09-07"
+      },
+      "China": {
+        "event": "A Flurry to the Flame",
+        "date": "2023-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3518,
+    "ATK": 726,
+    "DEF": 351,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 1,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Decisive",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Gains up to +30 ASPD and +30% DEF Tenacity (reaches maximum bonus when missing 50% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains up to +40 ASPD and +40% DEF Tenacity|nolink=true (reaches maximum bonus when missing 60% Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains up to +50 ASPD and +50% DEF Tenacity|nolink=true (reaches maximum bonus when missing 70% Max HP)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spirit",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "ATK +3% for every 5 attacks made while skill is inactive (stacks up to 3 times)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +5% for every 5 attacks made while skill is inactive (stacks up to 3 times)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +7% for every 5 attacks made while skill is inactive (stacks up to 3 times)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Iai Spirit Slash",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "6",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,10",
+          "duration": "6",
+          "effect": "Effect values: Multi atk scale 120%; Multi times 4; Multi hit interval 0.2; Nadao duration 5.6; Nadaodonghua duration 0.4"
+        },
+        {
+          "level": "M3",
+          "sp": "5,8",
+          "duration": "6",
+          "effect": "Effect values: Multi atk scale 150%; Multi times 4; Multi hit interval 0.2; Nadao duration 5.6; Nadaodonghua duration 0.4"
+        }
+      ]
+    },
+    {
+      "name": "Spirit Helm Breaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "1.4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "1.4s",
+          "effect": "Deals 150% ATK as Physical damage 7 times to an enemy in front Loses 1 stack of Talent 2 when skill ends. Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "10,22",
+          "duration": "1.4s",
+          "effect": "Deals 180% ATK as Physical damage 7 times to an enemy in front Loses 1 stack of Talent 2 when skill ends. Can store 2 charges"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Teamwork",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, for each Soubo Adventurers Operator, Felvine +2",
+      "buffId": "control_mp_bd2[000]"
+    },
+    {
+      "name": "Esoteric Negotiations",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned together with other Soubo Adventurers Operators to the Control Center, all Trading Posts' order efficiency +7% (Only the strongest effect of this type takes place)",
+      "buffId": "control_token_tra_spd[000]"
+    }
+  ]
+}

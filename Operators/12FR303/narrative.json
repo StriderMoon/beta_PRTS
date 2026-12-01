@@ -1,0 +1,56 @@
+{
+  "operator": "12F",
+  "story": [
+    {
+      "title": "Operator file",
+      "summary": "Nothing is known about 12F's origins. The Savra mercenary joined Rhodes Island alongside Owl and serves as a normal-duty Arts operator. He has little Oriopathic exposure and is considered stern but friendly and dependable.",
+      "sourceRefs": [
+        "narrative.12F.story"
+      ]
+    },
+    {
+      "title": "Certain Choices",
+      "summary": "Formerly designated 46A, 12F was a nameless first-time mercenary who survived a devastating battle with Owl's help. Owl gave him the name 12F, and he later joined Rhodes Island to continue serving beside her.",
+      "sourceRefs": [
+        "narrative.12F.story"
+      ]
+    },
+    {
+      "title": "Episode 08",
+      "summary": "During the Chernobog campaign, 12F speaks with the Doctor about fear, choices, and hope for the future. He understands that the Doctor chose to join Rhodes Island's mission and trusts that they will continue to have choices.",
+      "sourceRefs": [
+        "narrative.12F.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Encouraging the Doctor",
+      "paraphrase": "12F says time heals wounds and reminds the Doctor that the operators chose to follow them because they believe the Doctor can bring positive change.",
+      "sourceRefs": [
+        "narrative.12F.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island and the Infected",
+      "paraphrase": "He observes that many Infected come to Rhodes Island not for fame or goals, but simply to find a place they can call home.",
+      "sourceRefs": [
+        "narrative.12F.dialogue"
+      ]
+    },
+    {
+      "context": "Name and identity",
+      "paraphrase": "12F explains that 12F was the day he came to this world and feels like a birthday. He has never had a name of his own but lets the Doctor choose how to address him.",
+      "sourceRefs": [
+        "narrative.12F.dialogue"
+      ]
+    },
+    {
+      "context": "Devotion and duty",
+      "paraphrase": "12F promises to watch over the Doctor, help with their work, and serve for as long as he can.",
+      "sourceRefs": [
+        "narrative.12F.dialogue"
+      ]
+    }
+  ]
+}

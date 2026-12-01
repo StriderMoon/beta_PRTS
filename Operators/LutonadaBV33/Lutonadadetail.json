@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4130_luton",
+    "fileNo": "BV33",
+    "codeName": "Lutonada",
+    "realName": null,
+    "DateofBirth": "Reported as Unknown",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Juggernaut",
+    "Trait": "Cannot be healed by allies",
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "159 cm",
+    "combatExperience": "10 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Babel (event)",
+        "date": "2024-10-10"
+      },
+      "China": {
+        "event": "Babel (event)",
+        "date": "2024-04-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3550,
+    "ATK": 790,
+    "DEF": 495,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": null,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves From Death's Clutches"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "From Death's Clutches",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Recovers 12% HP when an enemy being blocked by this unit is killed.",
+            "Recovers 14% (+2%) HP when an enemy being blocked by this unit is killed."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Recovers 16% HP when an enemy being blocked by this unit is killed.",
+            "Recovers 18% (+2%) HP when an enemy being blocked by this unit is killed."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike β",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Magnetic Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,35",
+          "duration": "30",
+          "effect": "Effect values: P force 0; Mode 1; DEF +95%; Magic atk scale 70%; Interval 2 s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "30",
+          "effect": "Effect values: P force 0; Mode 1; DEF +130%; Magic atk scale 100%; Interval 2 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Meticulous",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, reduces the Morale consumed by all corresponding formulas that cost 2 Morale by -1",
+      "buffId": "workshop_formula_cost3[100]"
+    },
+    {
+      "name": "High Efficiency Recycling",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[101]"
+    }
+  ]
+}

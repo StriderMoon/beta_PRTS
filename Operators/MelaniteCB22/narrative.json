@@ -1,0 +1,35 @@
+{
+  "operator": "Melanite",
+  "story": [
+    {
+      "title": "Breonna",
+      "summary": "Breonna witnessed her parents' deaths and joined a PMC disguised as a weapons-testing company to cope with trauma.",
+      "sourceRefs": [
+        "narrative.Melanite.story"
+      ]
+    },
+    {
+      "title": "Melanite",
+      "summary": "A defective railgun gives Breonna Oripathy, and she replaces its destructive power with a safer modified form before joining Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Melanite.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An Oripathy tattoo",
+      "paraphrase": "Melanite uses a tattoo resembling a lesion to mislead enemies about her real weaknesses.",
+      "sourceRefs": [
+        "narrative.Melanite.dialogue"
+      ]
+    },
+    {
+      "context": "The railgun",
+      "paraphrase": "She continues using the railgun because it has been made safer and is the weapon she knows best.",
+      "sourceRefs": [
+        "narrative.Melanite.dialogue"
+      ]
+    }
+  ]
+}

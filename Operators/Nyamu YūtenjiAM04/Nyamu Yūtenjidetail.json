@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4185_amoris",
+    "fileNo": "AM04",
+    "codeName": "Nyamu Yūtenji",
+    "realName": null,
+    "DateofBirth": "June 1st",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Earthshaker",
+    "Trait": "Attacks deal 50% ATK as AOE Physical damage to enemies around the target.",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "164 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Average",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "Ave Mujica"
+    ],
+    "faction": [
+      "Ave Mujica"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Somniloquium Serenum",
+        "date": "2026-02-10"
+      },
+      "China": {
+        "event": "Somniloquium Serenum",
+        "date": "2025-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2482,
+    "ATK": 1190,
+    "DEF": 354,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 40,
+      "DEF": 25
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Do Not Fear Love"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ambidextrous",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Nyamu Yūtenji can Continuously Attack|continuously attack; attacks have a 10% chance to inflict 3% Fragile on enemies for 1.2s"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Nyamu Yūtenji can Continuously Attack|continuously attack|nolink=true; attacks have a 10% chance to inflict 6% Fragile|nolink=true on enemies for 1.5s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Nyamu Yūtenji can Continuously Attack|continuously attack|nolink=true; attacks have a 10% chance to inflict 8% Fragile|nolink=true on enemies for 2s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Do Not Fear Love",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When deployed, +3 Fever per second"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, +3 Fever|nolink=true per second; Ave Mujica members gain +3% ATK",
+            "When deployed, +3 Fever|nolink=true per second; Ave Mujica|nolink=true members gain +4% (+1%) ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, +3 Fever|nolink=true per second; Ave Mujica|nolink=true members gain +8% ATK",
+            "When deployed, +3 Fever|nolink=true per second; Ave Mujica|nolink=true members gain +9% (+1%) ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "As Fierce As Flame",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,21",
+          "duration": "15",
+          "effect": "Attacks become special three strikes; the first strike is worth 147% of ATK and has an expanded splash area; the latter two strikes are worth 20% of ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "8,20",
+          "duration": "15",
+          "effect": "Attacks become special three strikes; the first strike is worth 160% of ATK and has an expanded splash area; the latter two strikes are worth 20% of ATK"
+        }
+      ]
+    },
+    {
+      "name": "As Strong As Wheat",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "24",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,36",
+          "duration": "24",
+          "effect": "Effect values: Attack atk scale heavy 115%; Attack atk scale light 10%"
+        },
+        {
+          "level": "M3",
+          "sp": "24,32",
+          "duration": "24",
+          "effect": "Effect values: Attack atk scale heavy 125%; Attack atk scale light 10%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Diligent Practice",
+      "condition": "Base",
+      "effect": "Control Center: effect values +5%, +10, +5.",
+      "buffId": "control_meeting_spd&bd[000]"
+    },
+    {
+      "name": "Results First",
+      "condition": "Elite 2",
+      "effect": "Control Center: effect values +5%, +0.05, +5.",
+      "buffId": "control_mp&meet_spd[000]"
+    }
+  ]
+}

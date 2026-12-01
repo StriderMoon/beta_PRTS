@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4223_botany",
+    "fileNo": "US40",
+    "codeName": "Botani",
+    "realName": "Tishinna Viktorovna Belyaeva",
+    "DateofBirth": "February 13th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Ritualist",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Injury",
+    "position": "Ranged",
+    "tag": [
+      "Elemental"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "174 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "People, A People",
+        "date": "2026-09-16"
+      },
+      "China": {
+        "event": "People, A People",
+        "date": "2026-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1080,
+    "ATK": 461,
+    "DEF": 108,
+    "RES": 10,
+    "redeploymentTime": 80,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 240,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Silent No Longer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Silent No Longer",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When there are enemies in attack range under the burst effect of Corrosion - Player|Corrosion, ASPD +4; stacks up to 3 times",
+            "When there are enemies in attack range under the burst effect of Corrosion - Player|Corrosion|nolink=1, ASPD +5 (+1); stacks up to 3 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there are enemies in attack range under the burst effect of Corrosion - Player|Corrosion|nolink=1, ASPD +6; stacks up to 3 times",
+            "When there are enemies in attack range under the burst effect of Corrosion - Player|Corrosion|nolink=1, ASPD +7 (+1); stacks up to 3 times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Disharmonization",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,8",
+          "effect": "Effect values: ATK damage scale 85%; Ep damage ratio 85%; Botany s1 extra.atk scale 40%; Botany s1 extra.ep damage ratio 30%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Effect values: ATK damage scale 110%; Ep damage ratio 100%; Botany s1 extra.atk scale 50%; Botany s1 extra.ep damage ratio 35%"
+        }
+      ]
+    },
+    {
+      "name": "Echoes Through Quietude",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,49",
+          "duration": "30",
+          "effect": "Effect values: Extra ATK damage scale 120%; Attack ep damage ratio 60%; Attack ep break recover speed 25%; Attack max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,45",
+          "duration": "30",
+          "effect": "Effect values: Extra ATK damage scale 150%; Attack ep damage ratio 65%; Attack ep break recover speed 25%; Attack max target 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Publicity Front",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, reduces the Morale consumed by all corresponding formulas that cost 2 by -1",
+      "buffId": "workshop_formula_cost3[001]"
+    },
+    {
+      "name": "Inspired Modification",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[032]"
+    }
+  ]
+}

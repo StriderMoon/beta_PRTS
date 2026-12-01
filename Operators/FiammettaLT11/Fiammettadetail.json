@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_300_phenxi",
+    "fileNo": "LT11",
+    "codeName": "Fiammetta",
+    "realName": null,
+    "DateofBirth": "April 3rd",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Artilleryman",
+    "Trait": "Deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "171 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Guide Ahead",
+        "date": "2022-09-16"
+      },
+      "China": {
+        "event": "Guide Ahead",
+        "date": "2022-03-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1926,
+    "ATK": 861,
+    "DEF": 156,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 29,
+    "block": 1,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Herald of Revelations"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sufferer of Tribulations",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Interval 0.1 s; HP restored 0.5%; Phenxi t 1[peak 1].peak performance.atk 0.15; Phenxi t 1[peak 1].peak performance.hp ratio 50%; Phenxi t 1[peak 2].peak performance.atk 0.3; Phenxi t 1[peak 2].peak performance.hp ratio 80%"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Interval 0.1 s; HP restored 0.5%; Phenxi t 1[peak 1].peak performance.atk 0.2; Phenxi t 1[peak 1].peak performance.hp ratio 50%; Phenxi t 1[peak 2].peak performance.atk 0.4; Phenxi t 1[peak 2].peak performance.hp ratio 80%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Interval 0.1 s; HP restored 0.5%; Phenxi t 1[peak 1].peak performance.atk 0.25; Phenxi t 1[peak 1].peak performance.hp ratio 50%; Phenxi t 1[peak 2].peak performance.atk 0.5; Phenxi t 1[peak 2].peak performance.hp ratio 80%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Herald of Revelations",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "While this unit has no skill active, ASPD +27",
+            "While this unit has no skill active, ASPD +30 (+3)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Provocate\"",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,14",
+          "duration": "30",
+          "effect": "Attack Range +1 tile, ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "5,10",
+          "duration": "30",
+          "effect": "Attack Range +1 tile, ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "\"Paenitete\"",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Effect values: ATK damage scale 320%; Atk scale 2 160%; Dist 0.66"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Effect values: ATK damage scale 400%; Atk scale 2 200%; Dist 0.66"
+        }
+      ]
+    },
+    {
+      "name": "\"Reponite\"",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "effect": "Effect values: ATK damage scale 185%; Attack interval change 0 s; Attack dist 1.1; Attack atk scale 2 115%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "Effect values: ATK damage scale 220%; Attack interval change 0 s; Attack dist 1.1; Attack atk scale 2 125%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Self-Discipline",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +2 per hour, and cannot gain Morale recovery from any other source.",
+      "buffId": "dorm_recExcludeOther[000]"
+    },
+    {
+      "name": "Communal Suffering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, if this unit has Full Morale, swaps Morale with the previous Operator assigned to that Dormitory.",
+      "buffId": "dorm_exchangeAp[000]"
+    }
+  ]
+}

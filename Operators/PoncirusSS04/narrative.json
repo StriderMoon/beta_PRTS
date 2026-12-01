@@ -1,0 +1,35 @@
+{
+  "operator": "Poncirus",
+  "story": [
+    {
+      "title": "Ann-Maier Andieross",
+      "summary": "Ann-Maier is a Siestan Liberi civil engineer whose life is plagued by bad luck and accidents. She contracted Oripathy during demolition work.",
+      "sourceRefs": [
+        "narrative.Poncirus.story"
+      ]
+    },
+    {
+      "title": "Poncirus: The Fowlbeast That Returned",
+      "summary": "Ann-Maier returns to rebuilt Siesta and finds work in Fashion Street despite constant setbacks.",
+      "sourceRefs": [
+        "narrative.Poncirus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bad luck",
+      "paraphrase": "Poncirus wonders whether the documents scattered by wind are another part of her bad luck.",
+      "sourceRefs": [
+        "narrative.Poncirus.dialogue"
+      ]
+    },
+    {
+      "context": "Her grandfather's hammer",
+      "paraphrase": "She carries his hammer and says Rhodes Island can ask her to help with demolition or construction.",
+      "sourceRefs": [
+        "narrative.Poncirus.dialogue"
+      ]
+    }
+  ]
+}

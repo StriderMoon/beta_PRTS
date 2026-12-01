@@ -1,0 +1,35 @@
+{
+  "operator": "Vendela",
+  "story": [
+    {
+      "title": "Magdelene Shaw",
+      "summary": "Vendela is a Feline florist from Brentwood who served as an informant during the Sarkaz occupation.",
+      "sourceRefs": [
+        "narrative.Vendela.story"
+      ]
+    },
+    {
+      "title": "Vendela: Something New",
+      "summary": "After Brentwood is destroyed, Magdelene helps traumatized families and rebuilds the town hospital and greenhouse.",
+      "sourceRefs": [
+        "narrative.Vendela.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Flowers",
+      "paraphrase": "Vendela remembers stories of wild roses and offers to bring order and color back to the town.",
+      "sourceRefs": [
+        "narrative.Vendela.dialogue"
+      ]
+    },
+    {
+      "context": "A florist's routine",
+      "paraphrase": "She becomes flustered when dirt on her face is noticed and admits she loses track of details while busy.",
+      "sourceRefs": [
+        "narrative.Vendela.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_4117_ray",
+    "fileNo": "RB15",
+    "codeName": "Ray",
+    "realName": null,
+    "DateofBirth": "July 14th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Hunter",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "170 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "To the Grinning Valley",
+        "date": "2024-07-09"
+      },
+      "China": {
+        "event": "To the Grinning Valley",
+        "date": "2024-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1933,
+    "ATK": 1072,
+    "DEF": 228,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 120,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +37"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Extreme Focus"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Patrol Partner",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Damage scale 10%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Damage scale 15%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Extreme Focus",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking the same target, each attack increases ATK by 8%, stacking up to 3 times",
+            "When attacking the same target, each attack increases ATK by 9% (+1%), stacking up to 3 times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Parting Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,12",
+          "effect": "Effect values: ATK damage scale 360%; Cnt 1; Force 1"
+        },
+        {
+          "level": "M3",
+          "sp": "10,10",
+          "effect": "Effect values: ATK damage scale 450%; Cnt 2; Force 2"
+        }
+      ]
+    },
+    {
+      "name": "Area Overwatch",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "duration": "∞",
+          "effect": "Passive: When the sandbeast retreats, recover all bullets that hit in the area Automatic: Attack Range increases, ATK +90%, sandbeast redeployment time -30% Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,16",
+          "duration": "∞",
+          "effect": "Passive: When the sandbeast retreats, recover all bullets that hit in the area Automatic: Attack Range increases, ATK +120%, sandbeast redeployment time -40% Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "\"See the Light\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,33",
+          "duration": "16",
+          "effect": "Effect values: Reload interval -1.2; ATK damage scale 270%; Attack unmove duration 2; SP gained 10"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "16",
+          "effect": "Effect values: Reload interval -1.2; ATK damage scale 330%; Attack unmove duration 2; SP gained 10"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pitsinker α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[116]"
+    },
+    {
+      "name": "Pitsinker β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[126]"
+    }
+  ]
+}

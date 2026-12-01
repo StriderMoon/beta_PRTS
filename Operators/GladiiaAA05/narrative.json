@@ -1,0 +1,49 @@
+{
+  "operator": "Gladiia",
+  "story": [
+    {
+      "title": "Aegir's Abyssal Hunter",
+      "summary": "Gladiia is an Aegir-Seaborn hybrid and a high-ranking consul who became leader of Aegir's second Abyssal Hunter company. Her family troubles and Aegir's isolationist pride shaped her distant, haughty attitude toward surface dwellers.",
+      "sourceRefs": [
+        "narrative.Gladiia.story"
+      ]
+    },
+    {
+      "title": "Under Tides",
+      "summary": "After the disastrous battle against Ishar-mla, Gladiia searches for surviving Hunters and cooperates with Kal'tsit and Rhodes Island. The Sal Viento incident forces her to confront the Church of the Deep and the limits of Aegir's power.",
+      "sourceRefs": [
+        "narrative.Gladiia.story"
+      ]
+    },
+    {
+      "title": "Stultifera Navis and duty",
+      "summary": "Gladiia officially joins Rhodes Island to help locate the lost Stultifera Navis and reconnect Aegir with the wider world. She continues hunting the Seaborn while resisting the forces of We Many.",
+      "sourceRefs": [
+        "narrative.Gladiia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A strict representative",
+      "paraphrase": "Gladiia treats disruption during work as unacceptable and addresses the Doctor with formal, distant politeness.",
+      "sourceRefs": [
+        "narrative.Gladiia.dialogue"
+      ]
+    },
+    {
+      "context": "The threat from the sea",
+      "paraphrase": "She believes the world has not adequately prepared for the Seaborn and warns against meaningless efforts without collective readiness.",
+      "sourceRefs": [
+        "narrative.Gladiia.dialogue"
+      ]
+    },
+    {
+      "context": "A body adapted to the ocean",
+      "paraphrase": "Gladiia explains that surface exercise raises her temperature and can make physical contact dangerous.",
+      "sourceRefs": [
+        "narrative.Gladiia.dialogue"
+      ]
+    }
+  ]
+}

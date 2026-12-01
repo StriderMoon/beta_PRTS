@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_1019_siege2",
+    "fileNo": "VC00",
+    "codeName": "Vina Victoria",
+    "realName": "Alexandrina Vina Victoria",
+    "DateofBirth": "July 10th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts Damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Aslan",
+    "Height": "172 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria",
+      "Glasgow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_112_siege",
+    "release": {
+      "global": {
+        "event": "Ending a Grand Overture",
+        "date": "2025-04-08"
+      },
+      "China": {
+        "event": "Ending a Grand Overture",
+        "date": "2024-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2895,
+    "ATK": 675,
+    "DEF": 420,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Unsheathed Sword"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves The Kings' Sighs"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "The Kings' Sighs",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "This unit and friendly units within the surrounding 8 tiles take 12% less Physical damage, and Vina gains +3% ATK for each friendly unit within this range",
+            "This unit and friendly units within the surrounding 8 tiles take 14% (+2%) less Physical damage, and Vina gains +4% (+1%) ATK for each friendly unit within this range"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "This unit and friendly units within the surrounding 8 tiles take 20% less Physical damage, and Vina gains +5% ATK for each friendly unit within this range",
+            "This unit and friendly units within the surrounding 8 tiles take 22% (+2%) less Physical damage, and Vina gains +6% (+1%) ATK for each friendly unit within this range"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unsheathed Sword",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When damaging an enemy for the first time, inflicts Frighten for 4 seconds",
+            "When damaging an enemy for the first time, inflicts Frighten|nolink=true for 5 (+1) seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Reforged Radiance",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack deals 120% ATK as True damage to all surrounding ground enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack deals 180% ATK as True damage to all surrounding ground enemies"
+        }
+      ]
+    },
+    {
+      "name": "Homeward Bound",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,70",
+          "effect": "Effect values: Sp recovery per sec 0.5; ATK +150%; Attack max target 2; Buff stack cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "effect": "Effect values: Sp recovery per sec 0.5; ATK +180%; Attack max target 2; Buff stack cnt 2"
+        }
+      ]
+    },
+    {
+      "name": "And All Be In My Name",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,60",
+          "duration": "25",
+          "effect": "Effect values: Attack interval change -0.25 s; ATK +160%; Attack max target 3"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "25",
+          "effect": "Effect values: Attack interval change -0.25 s; ATK +190%; Attack max target 4"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Resolution on Foreign Trade α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd&par[000]"
+    },
+    {
+      "name": "Resolution on Foreign Trade β",
+      "condition": "Elite 2",
+      "effect": "Trading Post: effect parameters +30%, +10%.",
+      "buffId": "trade_ord_spd&par[001]"
+    }
+  ]
+}

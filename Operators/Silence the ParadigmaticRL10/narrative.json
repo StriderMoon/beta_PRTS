@@ -1,0 +1,35 @@
+{
+  "operator": "Silence the Paradigmatic",
+  "story": [
+    {
+      "title": "Olivia Silence",
+      "summary": "Silence is a Liberi Rhine Lab scientist who brought Ifrit to Rhodes Island and became her caregiver.",
+      "sourceRefs": [
+        "narrative.Silence the Paradigmatic.story"
+      ]
+    },
+    {
+      "title": "The Paradigmatic",
+      "summary": "Silence's leadership role expands after returning to Rhine Lab's executive structure and the Scientific Ethics Consensus Committee.",
+      "sourceRefs": [
+        "narrative.Silence the Paradigmatic.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Reconciliation",
+      "paraphrase": "Silence admits she has reconsidered her past hostility toward Saria and tries to balance Ifrit's care with work.",
+      "sourceRefs": [
+        "narrative.Silence the Paradigmatic.dialogue"
+      ]
+    },
+    {
+      "context": "Rhine Lab",
+      "paraphrase": "She remains reluctant to return fully to the lab and values meetings and reports less than practical care.",
+      "sourceRefs": [
+        "narrative.Silence the Paradigmatic.dialogue"
+      ]
+    }
+  ]
+}

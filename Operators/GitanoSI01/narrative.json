@@ -1,0 +1,21 @@
+{
+  "operator": "Gitano",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Gitano is a Sami mystic and tarot reader whose past remains undisclosed. Rhodes Island records note that her readings are unusually accurate and that her Originium Arts can produce powerful effects, though using that power carries risks.",
+      "sourceRefs": [
+        "narrative.Gitano.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Tarot, fate, and trust conversations",
+      "paraphrase": "Gitano presents tarot as a way to reflect and choose a direction, not as an infallible prediction. She cautions against depending too heavily on mysterious power and stresses that people's actions can still shape what comes next.",
+      "sourceRefs": [
+        "narrative.Gitano.dialogue"
+      ]
+    }
+  ]
+}

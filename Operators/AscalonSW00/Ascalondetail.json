@@ -1,0 +1,212 @@
+{
+  "profile": {
+    "InternalName": "char_4132_ascln",
+    "fileNo": "SW00",
+    "codeName": "Ascalon",
+    "realName": null,
+    "DateofBirth": "Unknown",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "Slow",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "175 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "S.W.E.E.P.",
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "S.W.E.E.P."
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Babel (event)",
+        "date": "2024-10-10"
+      },
+      "China": {
+        "event": "Babel (event)",
+        "date": "2024-04-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1623,
+    "ATK": 954,
+    "DEF": 333,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Penumbral Image"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mortal Interrogation",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Attacks inflict the following effect on enemies: Movement Speed reduced by 12% and take 6% of Ascalon's current ATK as Arts damage per second for 18s, stacking up to 3 times"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks inflict the following effect on enemies: Movement Speed reduced by 15% and take 8% of Ascalon's current ATK as Arts damage per second for 18s, stacking up to 3 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks inflict the following effect on enemies: Movement Speed reduced by 18% and take 10% of Ascalon's current ATK as Arts damage per second for 25s, stacking up to 3 times"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Penumbral Image",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +8; gain an additional ASPD +6 if there is high ground in the 4 adjacent tiles.",
+            "ASPD +10 (+2); gain an additional ASPD +6 if there is high ground in the 4 adjacent tiles."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Pursuit",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,8",
+          "effect": "The ATK of next attack increases to 170%, attacking twice consecutively. Can store up to 3 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "4,7",
+          "effect": "The ATK of next attack increases to 210%, attacking twice consecutively. Can store up to 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Endowment",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,24",
+          "duration": "35",
+          "effect": "ATK +90%, Movement Speed of ground enemies in attack range -40%, and inflict one stack of Talent 1 effect on nearby enemies when they are defeated."
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "35",
+          "effect": "ATK +130%, Movement Speed of ground enemies in attack range -60%, and inflict one stack of Talent 1 effect on nearby enemies when they are defeated."
+        }
+      ]
+    },
+    {
+      "name": "Descent",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "45",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,49",
+          "duration": "45",
+          "effect": "Effect values: Attack interval change -1.5 s; ATK +20%; Taunt level 2; Attack hp ratio 5%; Attack damage hitrate physical -30%; Attack damage hitrate magical -0.3"
+        },
+        {
+          "level": "M3",
+          "sp": "35,45",
+          "duration": "45",
+          "effect": "Effect values: Attack interval change -1.5 s; ATK +50%; Taunt level 2; Attack hp ratio 8%; Attack damage hitrate physical -50%; Attack damage hitrate magical -0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "S.W.E.E.P. Supervisor",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, if an Operator is conducting Skill Specialization in the Training Room, that Operator's Specialization training speed +5% (Only the strongest effect of this type takes place).",
+      "buffId": "control_train_spd[010]"
+    },
+    {
+      "name": "Intel Mastermind",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Trading Posts' order efficiency +7% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_tra_spd[030]"
+    }
+  ]
+}

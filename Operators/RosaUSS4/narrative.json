@@ -1,0 +1,56 @@
+{
+  "operator": "Rosa",
+  "story": [
+    {
+      "title": "A student leader during the Chernobog crisis",
+      "summary": "Natalya Rostova was the student council president of Peterheim's #4 Secondary School and the eldest daughter of Count Rostov. When Reunion trapped the students during the Chernobog uprising, she used her position to organize the noble students, making choices that later weighed heavily on her.",
+      "sourceRefs": [
+        "narrative.Rosa.story"
+      ]
+    },
+    {
+      "title": "The Ursus Student Self-Governing Group",
+      "summary": "After surviving the crisis with Istina, Gummy, Leto, and Zima, Natalya became the figurehead of the student group. Rhodes Island later rescued them, and she joined under the codename Rosa as a logistics aide and field operator.",
+      "sourceRefs": [
+        "narrative.Rosa.story"
+      ]
+    },
+    {
+      "title": "Rosa's place among the students",
+      "summary": "Rosa continues to carry the responsibility of her decisions at Peterheim while trying to support the other Ursus students. Her story follows her gradual effort to rebuild trust and find a role beyond her former status as a school and family leader.",
+      "sourceRefs": [
+        "narrative.Rosa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Service to the Doctor",
+      "paraphrase": "Rosa speaks with formal courtesy and considers it an honor to assist the Doctor.",
+      "sourceRefs": [
+        "narrative.Rosa.dialogue"
+      ]
+    },
+    {
+      "context": "Limits of ambition",
+      "paraphrase": "She reflects that some things she once believed she could obtain are impossible to reach alone, revealing regret and uncertainty beneath her composure.",
+      "sourceRefs": [
+        "narrative.Rosa.dialogue"
+      ]
+    },
+    {
+      "context": "Responsibility and guilt",
+      "paraphrase": "Rosa remains conscious of the harm caused by her choices during the crisis and struggles to reconcile her former authority with the person she wants to become.",
+      "sourceRefs": [
+        "narrative.Rosa.dialogue"
+      ]
+    },
+    {
+      "context": "The Ursus students",
+      "paraphrase": "She feels responsible for the other students and tries to support them, even as she works to understand their relationships on more equal terms.",
+      "sourceRefs": [
+        "narrative.Rosa.dialogue"
+      ]
+    }
+  ]
+}

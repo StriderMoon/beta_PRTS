@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_017_huang",
+    "fileNo": "RE41",
+    "codeName": "Blaze",
+    "realName": "Gu Zhuhuang",
+    "DateofBirth": "Undisclosed",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "172 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Originium crystals are distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Elite Operators",
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Elite Op",
+      "Yan",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Partial Necrosis",
+        "date": "2020-06-30"
+      },
+      "China": {
+        "event": "Partial Necrosis",
+        "date": "2019-12-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2821,
+    "ATK": 765,
+    "DEF": 370,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Emergency Defibrillation"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Harsh Training"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Emergency Defibrillation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's HP falls beneath 25%, restores 50% HP (one time only) and prevents HP from falling under 50% for 3 seconds",
+            "When this unit's HP falls beneath 25%, restores 50% HP (one time only) and prevents HP from falling under 50% for 4 (+1) seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's HP falls beneath 25%, restores 50% HP (one time only) and prevents HP from falling under 50% for 6 seconds",
+            "When this unit's HP falls beneath 25%, restores 50% HP (one time only) and prevents HP from falling under 50% for 7 (+1) seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Harsh Training",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains Status Resistance|status resistance after being deployed for 15 seconds",
+            "Gains Status Resistance|status resistance|nolink=true after being deployed for 12 (-3) seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike γ",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 225%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Increases the ATK of next attack to 290%"
+        }
+      ]
+    },
+    {
+      "name": "Chainsaw Extension Module",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,80",
+          "duration": "∞",
+          "effect": "ATK +70%, DEF +20%, and Attack Range increases Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "duration": "∞",
+          "effect": "ATK +100%, DEF +35%, and Attack Range increases Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Boiling Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "19,39",
+          "duration": "10",
+          "effect": "Effect values: ATK +60%; DEF +60%; HP restored 25%; Damage by atk scale 340%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "10",
+          "effect": "Effect values: ATK +80%; DEF +80%; HP restored 25%; Damage by atk scale 400%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Heat Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[001]"
+    },
+    {
+      "name": "Slice Iron, Split Steel",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[210]"
+    }
+  ]
+}

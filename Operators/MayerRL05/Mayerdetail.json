@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_242_otter",
+    "fileNo": "RL05",
+    "codeName": "Mayer",
+    "realName": null,
+    "DateofBirth": "November 20th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Summoner",
+    "Trait": "Deals Arts damageCan use Summons in battles",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Anaty",
+    "Height": "159 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1068,
+    "ATK": 443,
+    "DEF": 130,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Robotter",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can summon 3 Robotters; Enemies have -10 ASPD when blocked by Robotters"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Can summon 4 Robotters; Enemies have -25 ASPD when blocked by Robotters"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Can summon 5 Robotters; Enemies have -25 ASPD when blocked by Robotters"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Bionic Device",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "All Robotters gain 25% Physical and Arts Dodge"
+        },
+        {
+          "level": "M3",
+          "effect": "All Robotters gain 35% Physical and Arts Dodge Allies on Robotters' four adjacent tiles also gain the same buff"
+        }
+      ]
+    },
+    {
+      "name": "Detonate and Recycle",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,34",
+          "effect": "Effect values: ATK damage scale 450%; Stun duration 1 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "effect": "Effect values: ATK damage scale 600%; Stun duration 2 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Meeboo: Processing",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 65%",
+      "buffId": "workshop_proc_probability[030]"
+    },
+    {
+      "name": "Meeboo: Manufacturing",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +30%",
+      "buffId": "manu_prod_spd[020]"
+    }
+  ]
+}

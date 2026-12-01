@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4148_philae",
+    "fileNo": "SG10",
+    "codeName": "Philae",
+    "realName": null,
+    "DateofBirth": "May 29th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Primal Protector",
+    "Trait": "Blocks 3 enemies, and can inflict Elemental Injury",
+    "position": "Melee",
+    "tag": [
+      "Elemental",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "168 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Average",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3227,
+    "ATK": 603,
+    "DEF": 544,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Herald of the Divine River"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Herald of the Divine River",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Receives -5% Elemental Injury, and recovers 1 SP when receiving Necrosis",
+            "Receives -7% (+2%) Elemental Injury, and recovers 1 SP when receiving Necrosis"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Receives -10% Elemental Injury, and recovers 2 SP when receiving Necrosis",
+            "Receives -12% (+2%) Elemental Injury, and recovers 2 SP when receiving Necrosis"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Blessing of the River of Life",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,22",
+          "duration": "15",
+          "effect": "Max HP +60%, clears all Elemental Injury|nolink=true on self and gains a Protective Barrier|nolink=true that absorbs 1200 Elemental Injury"
+        },
+        {
+          "level": "M3",
+          "sp": "10,18",
+          "duration": "15",
+          "effect": "Max HP +90%, clears all Elemental Injury|nolink=true on self and gains a Protective Barrier|nolink=true that absorbs 1800 Elemental Injury"
+        }
+      ]
+    },
+    {
+      "name": "Curse of the River of Death",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,50",
+          "duration": "40",
+          "effect": "Effect values: ATK damage scale 140%; Ep damage ratio 25%; ATK +80%; Aoe cd 2; Max HP +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,45",
+          "duration": "40",
+          "effect": "Effect values: ATK damage scale 200%; Ep damage ratio 25%; ATK +100%; Aoe cd 2; Max HP +50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "River Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[005]"
+    },
+    {
+      "name": "River Resonance",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, drone recovery rate +0.5% for every level of each Dormitory",
+      "buffId": "power_rec_spd&dorm&lv[000]"
+    }
+  ]
+}

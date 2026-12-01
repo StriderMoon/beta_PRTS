@@ -1,0 +1,35 @@
+{
+  "operator": "Kazemaru",
+  "story": [
+    {
+      "title": "A Higashinese kunoichi",
+      "summary": "Kazemaru is a Higashinese Feline intelligence agent who previously worked as a mailwoman. Conflicts with her clan chief led to her transfer to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Kazemaru.story"
+      ]
+    },
+    {
+      "title": "Kite the Recorder",
+      "summary": "Kazemaru infiltrates Caladon under the facade of a city council recorder. She uses paper-doll Arts and her disguise skills to protect Infected residents and report anti-Infected activity.",
+      "sourceRefs": [
+        "narrative.Kazemaru.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Intelligence work",
+      "paraphrase": "Kazemaru offers to investigate Higashinese operators and promises that the information she brings will be reliable.",
+      "sourceRefs": [
+        "narrative.Kazemaru.dialogue"
+      ]
+    },
+    {
+      "context": "Clothing and disguise",
+      "paraphrase": "She explains that the right outfit makes intelligence gathering much easier.",
+      "sourceRefs": [
+        "narrative.Kazemaru.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "profile": {
+    "InternalName": "char_332_archet",
+    "fileNo": "LT08",
+    "codeName": "Archetto",
+    "realName": null,
+    "DateofBirth": "November 16th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "152 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Beyond Here",
+        "date": "2021-07-06"
+      },
+      "China": {
+        "event": "Beyond Here",
+        "date": "2021-01-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1705,
+    "ATK": 528,
+    "DEF": 172,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Iron Bowstring"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Landen Tactics",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Every 3 seconds when deployed, restores 1 Skill Point to all deployed Sniper allies that have an Offensive Recovery skill."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Every 2.5 seconds when deployed, restores 1 Skill Point to all deployed Sniper allies that have an Offensive Recovery skill."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iron Bowstring",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, this unit gains 1 Shield. Restores 7 Skill Points after the Shield|nolink=true breaks",
+            "When deployed, this unit gains 1 Shield|nolink=true. Restores 9 (+2) Skill Points after the Shield|nolink=true breaks"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Dispersing Arrows",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 200% ATK as Physical damage to the target and 150% ATK as Physical damage to up to 3 other nearby enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack deals 230% ATK as Physical damage to the target and 180% ATK as Physical damage to up to 3 other nearby enemies"
+        }
+      ]
+    },
+    {
+      "name": "Pursuing Arrows",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,12",
+          "effect": "Effect values: ATK damage scale 120%; Times 5; Cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,9",
+          "effect": "Effect values: ATK damage scale 140%; Times 5; Cnt 3"
+        }
+      ]
+    },
+    {
+      "name": "Thundering Arrows",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "20",
+          "effect": "ATK +15%, attack range +1 tile, attacks hit 3 times in a row and target 2 enemies simultaneously"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "ATK +30%, attack range +1 tile, attacks hit 3 times in a row and target 2 enemies simultaneously"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pious Fundraising α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +1% for every level of each Dormitory",
+      "buffId": "trade_ord_spd&dorm&lv[000]"
+    },
+    {
+      "name": "Pious Fundraising β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +2% for every level of each Dormitory",
+      "buffId": "trade_ord_spd&dorm&lv[010]"
+    }
+  ]
+}

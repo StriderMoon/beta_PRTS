@@ -1,0 +1,42 @@
+{
+  "operator": "Saileach",
+  "story": [
+    {
+      "title": "Jane Willow",
+      "summary": "Jane Willow is a Victorian Vouivre raised under harsh noble discipline. She becomes a ceremonial guard to serve Victoria, but the Hillock atrocity shows her that the army can betray its own ideals.",
+      "sourceRefs": [
+        "narrative.Saileach.story"
+      ]
+    },
+    {
+      "title": "Saileach: understanding the Taran people",
+      "summary": "Outcast counsels Jane to preserve justice during the crisis. Jane leaves with Rhodes Island and adopts the name Saileach, seeking to learn Taran language and protect oppressed people regardless of nation or race.",
+      "sourceRefs": [
+        "narrative.Saileach.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Empathy for the oppressed",
+      "paraphrase": "Saileach realizes that smiling at the Infected without understanding their pain is not enough, and she resolves to learn their suffering first.",
+      "sourceRefs": [
+        "narrative.Saileach.dialogue"
+      ]
+    },
+    {
+      "context": "Outcast's legacy",
+      "paraphrase": "Talking with Amiya and the Doctor helps Saileach understand why Outcast and Rhodes Island made difficult choices.",
+      "sourceRefs": [
+        "narrative.Saileach.dialogue"
+      ]
+    },
+    {
+      "context": "Admiration for Bagpipe",
+      "paraphrase": "Saileach is embarrassed by how much she admires Bagpipe, who remains proud of having served Victoria despite the trauma she endured.",
+      "sourceRefs": [
+        "narrative.Saileach.dialogue"
+      ]
+    }
+  ]
+}

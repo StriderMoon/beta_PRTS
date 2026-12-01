@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_4145_ulpia",
+    "fileNo": "AA00",
+    "codeName": "Ulpianus",
+    "realName": null,
+    "DateofBirth": "April 13th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Crusher",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Ægir",
+    "Height": "189 cm",
+    "combatExperience": "22 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Outstanding",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Abyssal Hunters"
+    ],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Abyssal Hunters"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Path of Life",
+        "date": "2024-12-03"
+      },
+      "China": {
+        "event": "Path of Life",
+        "date": "2024-06-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 6022,
+    "ATK": 1569,
+    "DEF": 0,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 2,
+    "attackInterval": 2.5,
+    "trustBonus": {
+      "HP": 500,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +250"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +45"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Nourish the Blood"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Natural Holdfast",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Restores 80 HP whenever this unit takes damage; if HP is below 50%, restores 120 HP instead"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores 100 HP whenever this unit takes damage; if HP is below 50%, restores 160 HP instead"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nourish the Blood",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases Max HP by 120 and ATK by 30 after defeating an enemy, stacking up to 9 times; other [Abyssal Hunter] Operators gain 50% of this boost effect",
+            "Increases Max HP by 120 and ATK by 30 after defeating an enemy, stacking up to 10 (+1) times; other [Abyssal Hunter] Operators gain 50% of this boost effect"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Contact Must Be Made",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Throws an anchor forward, dragging 2 enemies caught by it towards this unit moderately, dealing 210% of ATK as Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Throws an anchor forward, dragging 2 enemies caught by it towards this unit moderately, dealing 270% of ATK as Physical damage"
+        }
+      ]
+    },
+    {
+      "name": "Boundaries Must Be Kept",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,78",
+          "duration": "∞",
+          "effect": "Talent 1 effect increases to 1.8x, Block +1, Max HP +40%, ATK +130% Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,70",
+          "duration": "∞",
+          "effect": "Talent 1 effect increases to 2x, Block +1, Max HP +60%, ATK +160% Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Paths Must Be Opened",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,28",
+          "duration": "25",
+          "effect": "Effect values: Max HP +60%; ATK +230%; ATK damage scale 140%; Stun duration 6 s; Projectile range 1.8"
+        },
+        {
+          "level": "M3",
+          "sp": "20,25",
+          "duration": "25",
+          "effect": "Effect values: Max HP +80%; ATK +260%; ATK damage scale 160%; Stun duration 6 s; Projectile range 1.8"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Questions Should Be Exact'",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard and Supporter Operators' Specialization training speed +30%",
+      "buffId": "train_spd_doubleProf[201]"
+    },
+    {
+      "name": "'Methods Should Be Effective'",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Morale consumed per hour +1, and Operators' Specialization training speed +10% for each Abyssal Hunter Operator in the Base (excluding Assistants and Activity Room users, caps at 5 Operators)",
+      "buffId": "train_spd_power_down[000]"
+    }
+  ]
+}

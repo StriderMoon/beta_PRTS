@@ -1,0 +1,56 @@
+{
+  "operator": "Snowsant",
+  "story": [
+    {
+      "title": "A self-taught engineer",
+      "summary": "Snowsant grew up in Lungmen with little money and taught herself engineering. She studied and worked in Columbia to develop her skills, then returned home and joined Rhodes Island to contribute to its technology and engineering work.",
+      "sourceRefs": [
+        "narrative.Snowsant.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "While staying in a temporary residence, Snowsant befriends the Lateran visitor Hildegard and shares stories about the places she has lived. Their quiet time together, including watching a concert, reveals a shy engineer who enjoys companionship despite her reserve.",
+      "sourceRefs": [
+        "narrative.Snowsant.story"
+      ]
+    },
+    {
+      "title": "Ancient Forge",
+      "summary": "During the Lungmen incident, Snowsant works with Fumizuki and Ch'en to assess the city's Originium-powered defenses. Although nervous and prone to apologizing, she applies her engineering knowledge to help respond to Nian's terracotta soldiers.",
+      "sourceRefs": [
+        "narrative.Snowsant.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Engineering and recognition",
+      "paraphrase": "Snowsant hopes people will recognize her technical skill, though she is modest and easily flustered when attention turns to her work.",
+      "sourceRefs": [
+        "narrative.Snowsant.dialogue"
+      ]
+    },
+    {
+      "context": "Frugality and money",
+      "paraphrase": "She keeps a careful eye on expenses and worries about the cost of supplies, but is willing to help friends who are struggling financially.",
+      "sourceRefs": [
+        "narrative.Snowsant.dialogue"
+      ]
+    },
+    {
+      "context": "Living and working aboard Rhodes Island",
+      "paraphrase": "Snowsant is surprised by the landship's conveniences and tries to adapt to its systems, while maintaining her practical, thrifty habits.",
+      "sourceRefs": [
+        "narrative.Snowsant.dialogue"
+      ]
+    },
+    {
+      "context": "Careful use of her tools",
+      "paraphrase": "She explains her clawhook cautiously and is quick to warn others about how to handle it safely.",
+      "sourceRefs": [
+        "narrative.Snowsant.dialogue"
+      ]
+    }
+  ]
+}

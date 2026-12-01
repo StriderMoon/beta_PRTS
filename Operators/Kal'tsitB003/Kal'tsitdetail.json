@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_003_kalts",
+    "fileNo": "B003",
+    "codeName": "Kal'tsit",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "169 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "■■",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rhodes Island",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Under Tides",
+        "date": "2021-10-21"
+      },
+      "China": {
+        "event": "Under Tides",
+        "date": "2021-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1633,
+    "ATK": 490,
+    "DEF": 215,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Non-Damaging Restructuring"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mon3tr",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +0%; ASPD 0"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +0%; ASPD 0"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 1; DEF +0%; ASPD 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Non-Damaging Restructuring",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Mon3tr is defeated (excluding retreat), all enemies in the surrounding 8 tiles are Stun|Stunned for 3 seconds and receive 1200 True damage",
+            "When Mon3tr is defeated (excluding retreat), all enemies in the surrounding 8 tiles are Stun|Stunned|nolink=true for 3.5 (+0.5) seconds and receive 1400 (+200) True damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Command: Structural Fortification",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,24",
+          "duration": "36",
+          "effect": "This unit and Mon3tr gains +120% DEF. This unit also gains 40% Physical resist"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "40",
+          "effect": "This unit and Mon3tr gains +150% DEF. This unit also gains 50% Physical resist"
+        }
+      ]
+    },
+    {
+      "name": "Command: Tactical Coordination",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,12",
+          "duration": "17",
+          "effect": "This unit gains +60 ASPD; Mon3tr gains ATK +50% and attacks all blocked enemies This skill is Tied|Tied to Mon3tr"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "duration": "20",
+          "effect": "This unit gains +100 ASPD; Mon3tr gains ATK +90% and attacks all blocked enemies This skill is Tied|Tied to Mon3tr"
+        }
+      ]
+    },
+    {
+      "name": "Command: Meltdown",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "18–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "duration": "18",
+          "effect": "Effect values: Attack atk 190%; Attack def 140%; Attack hp ratio 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "duration": "20",
+          "effect": "Effect values: Attack atk 260%; Attack def 200%; Attack hp ratio 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Unknown Technology",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_proc_probability[040]"
+    },
+    {
+      "name": "Highest Authority",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Factories' productivity +2% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_prod_spd[000]"
+    }
+  ]
+}

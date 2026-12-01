@@ -1,0 +1,63 @@
+{
+  "operator": "Perfumer",
+  "story": [
+    {
+      "title": "From Minos to the Convalescence Garden",
+      "summary": "Lena grew up in a prominent Minoan family and developed a talent for plants and perfume. After contracting Oripathy and losing her place in the family business, she joined Rhodes Island and built the Convalescence Garden, where she combines aromatherapy with medical support for operators.",
+      "sourceRefs": [
+        "narrative.Perfumer.story"
+      ]
+    },
+    {
+      "title": "Aromatherapy and patient care",
+      "summary": "Perfumer's blends can ease distress and assist patients affected by mental conditions. With the medical staff's help, she supports Nightmare and other operators, while continuing to refine remedies and make the Garden a restful place.",
+      "sourceRefs": [
+        "narrative.Perfumer.story"
+      ]
+    },
+    {
+      "title": "How Old Trees Grow",
+      "summary": "On a mission with Pallas, Perfumer confronts complicated feelings about the family and homeland she left behind. When they find a rare Minoan tree in Victoria, she works to protect it and realizes that leaving home did not erase her wish to preserve the beauty of Minos.",
+      "sourceRefs": [
+        "narrative.Perfumer.story"
+      ]
+    },
+    {
+      "title": "Growing the Garden",
+      "summary": "Perfumer plans to expand the Convalescence Garden as demand for its plants rises, drawing in help from Podenco, Beanstalk, and Bagpipe. She encourages other operators to rest, learn, and find comfort among the plants.",
+      "sourceRefs": [
+        "narrative.Perfumer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Fragrance and care",
+      "paraphrase": "Perfumer checks whether her scents help the Doctor relax and treats fragrance as a way to restore energy and emotional balance.",
+      "sourceRefs": [
+        "narrative.Perfumer.dialogue"
+      ]
+    },
+    {
+      "context": "The greenhouse and plants",
+      "paraphrase": "She talks about the seeds and flowers she carries, appreciates the Garden as a place for everyone to recover, and enjoys sharing its calming atmosphere with visitors.",
+      "sourceRefs": [
+        "narrative.Perfumer.dialogue"
+      ]
+    },
+    {
+      "context": "Combat and Rhodes Island",
+      "paraphrase": "Although she dislikes violence, Perfumer is willing to support Rhodes Island and reassures allies through her Arts and aromatherapy. She credits teamwork for successful missions and encourages everyone to rest afterward.",
+      "sourceRefs": [
+        "narrative.Perfumer.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and celebrations",
+      "paraphrase": "Perfumer values the Doctor's company and prepares personal gifts involving flowers, fragrance, and relaxation. She acknowledges missing home but finds meaning in the Garden and the people she can help there.",
+      "sourceRefs": [
+        "narrative.Perfumer.dialogue"
+      ]
+    }
+  ]
+}

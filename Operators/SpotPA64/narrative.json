@@ -1,0 +1,56 @@
+{
+  "operator": "Spot",
+  "story": [
+    {
+      "title": "From Sargonian soldier to A6",
+      "summary": "Bukar Bornu grew up in a strict military family and struggled to fit the expectations placed on him. After deserting and contracting Oripathy in the wilderness, he came to Rhodes Island for treatment and joined Reserve Team A6.",
+      "sourceRefs": [
+        "narrative.Spot.story"
+      ]
+    },
+    {
+      "title": "Spot: Face of the Hero",
+      "summary": "When Popukar discovers a comic-like account of Spot's past, the story prompts him to talk about his failures and the people he trusts. A6's support helps him reconsider what it means to be a hero, even though he remains uncomfortable with praise.",
+      "sourceRefs": [
+        "narrative.Spot.story"
+      ]
+    },
+    {
+      "title": "Finding a home in A6",
+      "summary": "Spot serves as A6's defender and often hides his concern behind blunt remarks and a love of comics. He gradually accepts the squad as a family and uses his experience to protect the teammates he once thought he could not rely on.",
+      "sourceRefs": [
+        "narrative.Spot.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Straight talk and doing the job",
+      "paraphrase": "Spot says little by choice, but takes finishing his work seriously and offers practical help when asked.",
+      "sourceRefs": [
+        "narrative.Spot.dialogue"
+      ]
+    },
+    {
+      "context": "Comics and the idea of a hero",
+      "paraphrase": "He enjoys reading comics and jokes about the dramatic behavior of his teammates. Despite doubting his own heroism, he cares about keeping A6 safe.",
+      "sourceRefs": [
+        "narrative.Spot.dialogue"
+      ]
+    },
+    {
+      "context": "A6 as a trusted family",
+      "paraphrase": "Spot finds Rhodes Island unusual because people openly help one another. He trusts A6 despite their eccentricities and feels more accepted there than in his former home.",
+      "sourceRefs": [
+        "narrative.Spot.dialogue"
+      ]
+    },
+    {
+      "context": "A guarded past",
+      "paraphrase": "His dry humor and bluntness conceal a difficult family history. He rarely explains it directly, but his comments show that he values the independence and belonging he has found.",
+      "sourceRefs": [
+        "narrative.Spot.dialogue"
+      ]
+    }
+  ]
+}

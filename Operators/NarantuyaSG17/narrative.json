@@ -1,0 +1,35 @@
+{
+  "operator": "Narantuya",
+  "story": [
+    {
+      "title": "A Nightzmora bandit",
+      "summary": "Narantuya is a Sargonian Nightzmora and descendant of Kharanduu Khagan who left her tribe for a life of banditry.",
+      "sourceRefs": [
+        "narrative.Narantuya.story"
+      ]
+    },
+    {
+      "title": "Adventure That Cannot Wait for the Sun",
+      "summary": "Narantuya travels with Ajani and Ajazi in search of treasure and a reputation worthy of her ancestry.",
+      "sourceRefs": [
+        "narrative.Narantuya.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A rough assistant",
+      "paraphrase": "Narantuya prefers tournaments, training, and burdenbeasts over the Doctor's paperwork.",
+      "sourceRefs": [
+        "narrative.Narantuya.dialogue"
+      ]
+    },
+    {
+      "context": "A hunter's knife",
+      "paraphrase": "She boasts that her knife cut through bones without dulling and offers Leporibeast meat from the deck.",
+      "sourceRefs": [
+        "narrative.Narantuya.dialogue"
+      ]
+    }
+  ]
+}

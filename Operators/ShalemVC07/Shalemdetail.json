@@ -1,0 +1,191 @@
+{
+  "profile": {
+    "InternalName": "char_4025_aprot2",
+    "fileNo": "VC07",
+    "codeName": "Shalem",
+    "realName": null,
+    "DateofBirth": "December 9th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Arts Protector",
+    "Trait": "Normal attacks deal Arts Damage while the skill is active",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": "Phidia",
+    "Height": "179 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Phantom & Crimson Solitaire",
+        "date": "2022-07-14"
+      },
+      "China": {
+        "event": "Phantom & Crimson Solitaire",
+        "date": "2022-01-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3090,
+    "ATK": 649,
+    "DEF": 550,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Proclamation of Doom"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Land of Memories",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "In [Phantom & Crimson Solitaire], ASPD +10"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "In [Phantom & Crimson Solitaire], ATK +5% and ASPD +20"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "In [Phantom & Crimson Solitaire], ATK +15% and ASPD +30"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Proclamation of Doom",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks have a 20% chance to reduce the target's RES by 25% for 3 seconds",
+            "Attacks have a 25% (+5%) chance to reduce the target's RES by 25% for 3 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Rapid Onslaught",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,36",
+          "duration": "24",
+          "effect": "Attack Interval reduces, Max HP +30% and attack all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Attack interval reduces moderately, Max HP +50% and attack all blocked enemies"
+        }
+      ]
+    },
+    {
+      "name": "Carnival of Self-Immolation",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,26",
+          "duration": "20",
+          "effect": "Loses 5% HP every second, Attack Range expands and attacks change to firing 6 times with 65% ATK at random enemies within Attack Range"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "20",
+          "effect": "Loses 5% HP every second, Attack Range expands and attacks change to firing 6 times with 80% ATK at random enemies within Attack Range"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Defender Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Defender Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession3[130]"
+    },
+    {
+      "name": "Combat Techniques: Arts Protector",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[131]"
+    }
+  ]
+}

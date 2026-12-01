@@ -1,0 +1,56 @@
+{
+  "operator": "Astesia",
+  "story": [
+    {
+      "title": "An astrologer from a displaced family",
+      "summary": "Astesia and her twin sister Astgenne descend from Gaulish astrologers who settled in Columbia after leaving their homeland. Astesia followed her family's tradition and joined a neutral research organization, where she studied the stars and related Arts.",
+      "sourceRefs": [
+        "narrative.Astesia.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "When Astgenne suffered an Originium accident while working with Rhine Lab, Astesia cared for her and contracted Oripathy herself. The sisters came to Rhodes Island for treatment, and Astesia later joined as an operator and astronomy researcher.",
+      "sourceRefs": [
+        "narrative.Astesia.story"
+      ]
+    },
+    {
+      "title": "Astgenne the Lightchaser: Kjerag Holiday",
+      "summary": "Astesia visits her sister at Kjerag's observatory after a Catastrophe and disrupted communications. Their reunion lets the sisters share news, talk about their parents, and reaffirm support for Astgenne's research despite their family's complicated history.",
+      "sourceRefs": [
+        "narrative.Astesia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Astrology and observation",
+      "paraphrase": "Astesia explains how she studies the present and future through celestial patterns and enjoys sharing her knowledge of astronomy.",
+      "sourceRefs": [
+        "narrative.Astesia.dialogue"
+      ]
+    },
+    {
+      "context": "Oripathy and Arts",
+      "paraphrase": "She worries that her infection has weakened her connection to the stars and fears losing her abilities, while asking the Doctor for help understanding the medical implications.",
+      "sourceRefs": [
+        "narrative.Astesia.dialogue"
+      ]
+    },
+    {
+      "context": "Astgenne and family",
+      "paraphrase": "Astesia sometimes envies her sister but recognizes how they complement one another. She remains protective of Astgenne and carefully navigates their family's painful history.",
+      "sourceRefs": [
+        "narrative.Astesia.dialogue"
+      ]
+    },
+    {
+      "context": "Professional boundaries",
+      "paraphrase": "She keeps the details of her research organization confidential, but is willing to discuss her work and consult with the Doctor within those limits.",
+      "sourceRefs": [
+        "narrative.Astesia.dialogue"
+      ]
+    }
+  ]
+}

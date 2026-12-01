@@ -1,0 +1,21 @@
+{
+  "operator": "Cliffheart",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Cliffheart is a Kjerag-born climber and member of the Silverash family. She became Infected when an Originium stone struck her during a landslide on a mountain climb, but continues pursuing her ambition to reach holy Mount Karlan. She also learns from ordinary Kjerag residents and hopes to use their knowledge for her clan.",
+      "sourceRefs": [
+        "narrative.Cliffheart.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Climbing, family, and trust conversations",
+      "paraphrase": "Cliffheart speaks enthusiastically about mountaineering and her climbing equipment. She wants to become strong enough to reach Mount Karlan and bring her sister home, while also expressing frustration with her brother's indirect concern.",
+      "sourceRefs": [
+        "narrative.Cliffheart.dialogue"
+      ]
+    }
+  ]
+}

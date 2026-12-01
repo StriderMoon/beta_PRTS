@@ -1,0 +1,35 @@
+{
+  "operator": "Haruka",
+  "story": [
+    {
+      "title": "Haruka Shino",
+      "summary": "Haruka is a Higashinese Aegir actress and idol who worked under Momoka Hanyuu.",
+      "sourceRefs": [
+        "narrative.Haruka.story"
+      ]
+    },
+    {
+      "title": "Ato",
+      "summary": "Haruka confronts the pressure of idol life and her father's legacy through the events of Ato.",
+      "sourceRefs": [
+        "narrative.Haruka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A rough schedule",
+      "paraphrase": "Haruka says the Doctor's schedule is more severe than an idol's and helps sort it.",
+      "sourceRefs": [
+        "narrative.Haruka.dialogue"
+      ]
+    },
+    {
+      "context": "Horror movies",
+      "paraphrase": "She admits to being scared of ghosts and complains that horror movies exploit her screams.",
+      "sourceRefs": [
+        "narrative.Haruka.dialogue"
+      ]
+    }
+  ]
+}

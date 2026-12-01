@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_150_snakek",
+    "fileNo": "IU05",
+    "codeName": "Cuora",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Petram",
+    "Height": "148 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Showed physical signs of Originium, visible internal blotches, infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3105,
+    "ATK": 365,
+    "DEF": 690,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 75
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Defense Specialist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +6%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +12%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "DEF Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,38",
+          "duration": "35",
+          "effect": "DEF +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "35",
+          "effect": "DEF +80%"
+        }
+      ]
+    },
+    {
+      "name": "Shell Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,40",
+          "duration": "30",
+          "effect": "Stops attacking; Block +1; DEF +95%; Restores HP by 2% of Max HP per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,40",
+          "duration": "30",
+          "effect": "Stops attacking; Block +1; DEF +130%; Restores HP by 3% of Max HP per second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Warehouse Organization β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +10 and productivity +10%",
+      "buffId": "manu_prod_spd&limit[001]"
+    },
+    {
+      "name": "Order Distribution α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    }
+  ]
+}

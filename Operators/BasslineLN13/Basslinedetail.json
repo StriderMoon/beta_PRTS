@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_4109_baslin",
+    "fileNo": "LN13",
+    "codeName": "Bassline",
+    "realName": "Michael Wolfgang",
+    "DateofBirth": "July 16th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Lupo",
+    "Height": "160 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2024-04-30"
+      },
+      "China": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2023-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2770,
+    "ATK": 473,
+    "DEF": 570,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +200"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Authoritarian Teachings",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +6; if there are allied Operators in the 8 surrounding tiles, gain another RES +2"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +12; if there are allied Operators in the 8 surrounding tiles, gain another RES +4"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "First Aid",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Restores the HP of nearby ally with less than 50% HP by 150% of the Operator's ATK in the next attack Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Restores the HP of nearby ally with less than 50% HP by 180% of the Operator's ATK in the next attack Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Calming Bass",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "50,60",
+          "duration": "60",
+          "effect": "ATK +50%; stop attacking and focus on healing nearby allies, each heal giving the target a Barrier|nolink=true that absorbs Arts damage equal to 50% of Bassline's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "53,60",
+          "duration": "60",
+          "effect": "ATK +80%; stop attacking and focus on healing nearby allies, each heal giving the target a Barrier|nolink=true that absorbs Arts damage equal to 60% of Bassline's ATK"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Court Etiquette",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +10%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[101]"
+    },
+    {
+      "name": "Authoritarian Envoy",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%, Morale consumed per hour -0.25",
+      "buffId": "hire_spd_cost[120]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Executor the Ex Foedere",
+  "story": [
+    {
+      "title": "Federico Giallo",
+      "summary": "Federico is a logical Lateran Executor and Saint who vowed to capture Arturia after her emotional Arts caused tragedy.",
+      "sourceRefs": [
+        "narrative.Executor the Ex Foedere.story"
+      ]
+    },
+    {
+      "title": "The Ex Foedere",
+      "summary": "This form is associated with Federico's involvement in the Witch King's remnants and his search for Sankta outside Laterano.",
+      "sourceRefs": [
+        "narrative.Executor the Ex Foedere.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Strict security",
+      "paraphrase": "Executor the Ex Foedere warns that fragmentation mines are forbidden but insists his door fencing is legal.",
+      "sourceRefs": [
+        "narrative.Executor the Ex Foedere.dialogue"
+      ]
+    },
+    {
+      "context": "Lateran recruits",
+      "paraphrase": "He introduces Sankta operatives with special circumstances to Rhodes Island for study.",
+      "sourceRefs": [
+        "narrative.Executor the Ex Foedere.dialogue"
+      ]
+    }
+  ]
+}

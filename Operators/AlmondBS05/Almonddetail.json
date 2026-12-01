@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4105_almond",
+    "fileNo": "BS05",
+    "codeName": "Almond",
+    "realName": "Laura Arias",
+    "DateofBirth": "February 27th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Hookmaster",
+    "Trait": "Can Shift enemies by using skillsCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "140 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Blacksteel Worldwide"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Blacksteel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2024-03-19"
+      },
+      "China": {
+        "event": "Come Catastrophes or Wakes of Vultures",
+        "date": "2023-09-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2130,
+    "ATK": 695,
+    "DEF": 410,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": null,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Engineer's Backpack"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Engineer's Backpack",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Immediately restores 4 SP after activating a skill for the first time each battle",
+            "Immediately restores 6 (+2) SP after activating a skill for the first time each battle"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Immediately restores 8 SP after activating a skill for the first time each battle",
+            "Immediately restores 10 (+2) SP after activating a skill for the first time each battle"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Magnetic Grab",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "3,5",
+          "effect": "The next attack drags the target towards this unit moderately, dealing 140% of ATK as Physical damage Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "4,4",
+          "effect": "The next attack drags the target towards this unit moderately, dealing 170% of ATK as Physical damage Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Power Traction",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "11,29",
+          "duration": "4",
+          "effect": "Effect values: ATK damage scale 150%; Force 1; Hit interval 1.5; Hit duration 4"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "4",
+          "effect": "Effect values: ATK damage scale 180%; Force 2; Hit interval 1.5; Hit duration 4"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Little Whims",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal productivity +25% , and Morale consumed per hour +0.25",
+      "buffId": "manu_formula_spd&cost[000]"
+    },
+    {
+      "name": "Big Responsibilities",
+      "condition": "Elite 2",
+      "effect": "Factory: productivity for Precious Metal +2%; Morale consumption -0.15/hour.",
+      "buffId": "manu_formula_spd&cost_bd[000]"
+    }
+  ]
+}

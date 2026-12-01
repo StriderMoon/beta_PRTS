@@ -1,0 +1,189 @@
+{
+  "profile": {
+    "InternalName": "char_4151_tinman",
+    "fileNo": "CB30",
+    "codeName": "Tin Man",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Alchemist",
+    "Trait": "Can throw Alchemical Units to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "Debuff",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Undisclosed",
+    "Height": "184 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that (REDACTED)",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "■■",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Sarkaz's Furnaceside Fables",
+        "date": "2025-02-14"
+      },
+      "China": {
+        "event": "Sarkaz's Furnaceside Fables",
+        "date": "2024-07-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1114,
+    "ATK": 469,
+    "DEF": 99,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves \"On My Way\""
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Shriveled Soul"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "\"On My Way\"",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "In [Sarkaz's Furnaceside Fables], costs -1 Hope to recruit"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "In [Sarkaz's Furnaceside Fables], costs -2 Hope to recruit and grants +3 Toil Limit when acting as a Loadbearing Operator",
+            "In [Sarkaz's Furnaceside Fables], costs -2 Hope to recruit and grants +4 (+1) Toil Limit when acting as a Loadbearing Operator"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "In [Sarkaz's Furnaceside Fables], costs -2 Hope to recruit and grants +9 Toil Limit when acting as a Loadbearing Operator",
+            "In [Sarkaz's Furnaceside Fables], costs -2 Hope to recruit and grants +10 (+1) Toil Limit when acting as a Loadbearing Operator"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shriveled Soul",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the continuous damage dealt to ground enemies in range of Tin Man's Alchemical Units by 20%",
+            "Increases the continuous damage dealt to ground enemies in range of Tin Man's Alchemical Units by 22% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Ol' Curly\"",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Throws an Alchemical Unit. For 8 seconds, enemies around the landing point suffer from -25% Enfeeble|nolink=true and take 60% ATK as Arts damage per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Throws an Alchemical Unit. For 10 seconds, enemies around the landing point suffer from -30% Enfeeble|nolink=true and take 75% ATK as Arts damage per second"
+        }
+      ]
+    },
+    {
+      "name": "\"Big Larry\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,25",
+          "effect": "Effect values: Projectile delay time 12; Hp recovery per sec ratio 20%; ATK damage scale 80%; Projectile range 2"
+        },
+        {
+          "level": "M3",
+          "sp": "20,25",
+          "effect": "Effect values: Projectile delay time 15; Hp recovery per sec ratio 25%; ATK damage scale 110%; Projectile range 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Maylander Detective·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +5% , with a further increase of +1% for every level of each Dormitory",
+      "buffId": "hire_spd_dorm&lv[000]"
+    },
+    {
+      "name": "Maylander Detective·β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +5% , with a further increase of +2% for every level of each Dormitory",
+      "buffId": "hire_spd_dorm&lv[010]"
+    }
+  ]
+}

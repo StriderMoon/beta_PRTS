@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4166_varkis",
+    "fileNo": "MN08",
+    "codeName": "Varkáris",
+    "realName": "Xanthos",
+    "DateofBirth": "November 17th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Forte",
+    "Height": "195 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Average",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Medjehtiqedti Bound",
+        "date": "2026-06-22"
+      },
+      "China": {
+        "event": "Medjehtiqedti Bound",
+        "date": "2026-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2622,
+    "ATK": 760,
+    "DEF": 333,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Never Forgotten"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Never Forgotten",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all [Minos] Operators have their ATK increased to 107% when attacking enemies with an HP percentage equal to or lower than their own",
+            "When deployed, all [Minos] Operators have their ATK increased to 109% +2% when attacking enemies with an HP percentage equal to or lower than their own"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all [Minos] Operators have their ATK increased to 110% when attacking enemies with an HP percentage equal to or lower than their own",
+            "When deployed, all [Minos] Operators have their ATK increased to 112% +2% when attacking enemies with an HP percentage equal to or lower than their own"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Raging River",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 120% ATK as Physical damage and attacks three times consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack deals 135% ATK as Physical damage and attacks three times consecutively"
+        }
+      ]
+    },
+    {
+      "name": "The Will of His People",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,48",
+          "duration": "30",
+          "effect": "Attacks deal 175% ATK as Physical damage and recovers 7% Max HP; any HP gain exceeding this unit's Max HP is converted into a Barrier|nolink=1 Barrier"
+        },
+        {
+          "level": "M3",
+          "sp": "30,45",
+          "duration": "30",
+          "effect": "Attacks deal 200% ATK as Physical damage and recovers 8% Max HP; any HP gain exceeding this unit's Max HP is converted into a Barrier|nolink=1 Barrier"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "A Hero's Pride alpha",
+      "condition": "Base",
+      "effect": "Control Center: effect values +4%, +20%, +4, +20, +0.02.",
+      "buffId": "control_meeting&mp_cost[000]"
+    },
+    {
+      "name": "A Hero's Pride beta",
+      "condition": "Elite 1",
+      "effect": "Control Center: effect values +5%, +25%, +5, +25, +0.02.",
+      "buffId": "control_meeting&mp_cost[100]"
+    }
+  ]
+}

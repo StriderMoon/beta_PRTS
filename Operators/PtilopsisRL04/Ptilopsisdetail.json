@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_128_plosis",
+    "fileNo": "RL04",
+    "codeName": "Ptilopsis",
+    "realName": "Joyce Moore",
+    "DateofBirth": "October 6th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Multi-target",
+    "Trait": "Restores the HP of 3 allies simultaneously",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "164 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Traces of Originium Crystals have been detected in her body, confirming she is infected.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab",
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1610,
+    "ATK": 335,
+    "DEF": 150,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Skill Aura",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, increases the SP recovery of all allies by 0.15/sec (only the highest effect of this type will be applied)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, increases the SP recovery of all allies by 0.3/sec (only the highest effect of this type will be applied)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ATK +70%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +90%"
+        }
+      ]
+    },
+    {
+      "name": "Enkephalin",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "75,100",
+          "duration": "36",
+          "effect": "Range expands; reduces Attack Interval significantly"
+        },
+        {
+          "level": "M3",
+          "sp": "85,100",
+          "duration": "40",
+          "effect": "Range expands; reduces Attack Interval greatly"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rhine Tech α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[001]"
+    },
+    {
+      "name": "Rhine Tech β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[011]"
+    }
+  ]
+}

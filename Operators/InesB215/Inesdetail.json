@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_4087_ines",
+    "fileNo": "B215",
+    "codeName": "Ines",
+    "realName": null,
+    "DateofBirth": "February 19th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "168 cm",
+    "combatExperience": "19 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Babel"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Babel"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-10-24"
+      },
+      "China": {
+        "event": "All Quiet Under the Thunder",
+        "date": "2023-04-05"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2121,
+    "ATK": 589,
+    "DEF": 281,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Shadow Weaver"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Shadow Weaver",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "The first hit on each enemy Bind|Binds the target for 3 seconds and Steal|Steals 50 ATK (effect expires when enemy is defeated or Ines retreats)",
+            "The first hit on each enemy Bind|Binds|nolink=true the target for 3 seconds and Steal|Steals|nolink=true 60 (+10) ATK (effect expires when enemy is defeated or Ines retreats)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The first hit on each enemy Bind|Binds|nolink=true the target for 5 seconds and Steal|Steals|nolink=true 90 ATK (effect expires when enemy is defeated or Ines retreats)",
+            "The first hit on each enemy Bind|Binds|nolink=true the target for 5 seconds and Steal|Steals|nolink=true 100 (+10) ATK (effect expires when enemy is defeated or Ines retreats)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shadow Sentry",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies within attack range lose Invisible|Invisibility and have -30% Movement Speed; after retreating, Ines leaves behind a Shadow Sentry with the same effect (Max 1)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shadow Raid",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals 55% ATK as Arts damage to the target every second for 3 seconds (does not stack), gains 2 DP"
+        },
+        {
+          "level": "M3",
+          "sp": "3,3",
+          "effect": "The next attack deals 80% ATK as Arts damage to the target every second for 3 seconds (does not stack), gains 2 DP"
+        }
+      ]
+    },
+    {
+      "name": "Murky Night",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,24",
+          "duration": "12",
+          "effect": "Effect values: DP gained 1; ATK +80%; Attack steal atk speed 6; Attack steal atk speed max 60"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "12",
+          "effect": "Effect values: DP gained 1; ATK +110%; Attack steal atk speed 7; Attack steal atk speed max 70"
+        }
+      ]
+    },
+    {
+      "name": "Solitary Return",
+      "activation": "passive",
+      "spType": null,
+      "duration": "9–16",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "13",
+          "effect": "Effect values: DP gained 1; ATK +120%; ATK damage scale 140%; Max target 5; Projectile range 1.4"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "16",
+          "effect": "Effect values: DP gained 1; ATK +160%; ATK damage scale 200%; Max target 6; Projectile range 1.4"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Personnel Management β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +35%",
+      "buffId": "hire_spd[001]"
+    },
+    {
+      "name": "Shadow Gathering",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%, then by another 2% per hour, up to a maximum of 30%",
+      "buffId": "meet_spd_hast[000]"
+    }
+  ]
+}

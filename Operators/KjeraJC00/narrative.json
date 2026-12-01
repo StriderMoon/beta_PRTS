@@ -1,0 +1,35 @@
+{
+  "operator": "Kjera",
+  "story": [
+    {
+      "title": "Kjeragandr and Kjarr",
+      "summary": "Kjeragandr is a Feranmut who led settlers to Kjerag and watched over the land for centuries. Through her proxy Kjarr, who serves as Pramanix's chief maid, she observes modern Kjerag and intervenes when its people face danger.",
+      "sourceRefs": [
+        "narrative.Kjera.story"
+      ]
+    },
+    {
+      "title": "The Snowcap Incident",
+      "summary": "Kjeragandr aids Pramanix through the crisis that threatens to tear Kjerag apart. Kjarr later accompanies Enya to Rhodes Island and presents herself under the operator name Kjera.",
+      "sourceRefs": [
+        "narrative.Kjera.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An unfamiliar Rhodes Island",
+      "paraphrase": "Kjera says her ability to appear anywhere is limited outside Kjerag and asks the Doctor to find Pramanix when needed.",
+      "sourceRefs": [
+        "narrative.Kjera.dialogue"
+      ]
+    },
+    {
+      "context": "Cheese fondue",
+      "paraphrase": "She learns to use Rhodes Island's kitchen and offers Kjerag cuisine, especially cheese fondue.",
+      "sourceRefs": [
+        "narrative.Kjera.dialogue"
+      ]
+    }
+  ]
+}

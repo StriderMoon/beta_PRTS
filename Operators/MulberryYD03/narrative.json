@@ -1,0 +1,49 @@
+{
+  "operator": "Mulberry",
+  "story": [
+    {
+      "title": "A disaster relief worker",
+      "summary": "Gu Ning-Ning is a timid Yanese Liberi and a member of Chun-qian, where she carries out Catastrophe relief work. She was inspired to help others after witnessing a disaster as a child.",
+      "sourceRefs": [
+        "narrative.Mulberry.story"
+      ]
+    },
+    {
+      "title": "Mulberry: A Prayer of Peace",
+      "summary": "During her first mission, Ning-Ning stays with a wounded survivor, relays communications, repairs a failed base station, and gives him the protective talisman she had carried.",
+      "sourceRefs": [
+        "narrative.Mulberry.story"
+      ]
+    },
+    {
+      "title": "A Death in Chunfen",
+      "summary": "Mulberry investigates a mudslide and works with Saga to uncover evidence that it was caused by explosives rather than nature.",
+      "sourceRefs": [
+        "narrative.Mulberry.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A reserved visitor",
+      "paraphrase": "Mulberry is nervous about using languages other than Yanese, but finds Rhodes Island friendly and comforting.",
+      "sourceRefs": [
+        "narrative.Mulberry.dialogue"
+      ]
+    },
+    {
+      "context": "Sharing food",
+      "paraphrase": "She brings food from home to share with other Yanese operators and offers some to the Doctor.",
+      "sourceRefs": [
+        "narrative.Mulberry.dialogue"
+      ]
+    },
+    {
+      "context": "A protective charm",
+      "paraphrase": "Mulberry keeps a small dumpling doll and protective habits close, showing the anxiety beneath her reliable work.",
+      "sourceRefs": [
+        "narrative.Mulberry.dialogue"
+      ]
+    }
+  ]
+}

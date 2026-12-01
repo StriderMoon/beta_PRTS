@@ -1,0 +1,49 @@
+{
+  "operator": "Aurora",
+  "story": [
+    {
+      "title": "Lara of Kjerag",
+      "summary": "Lara is a Kjeragian Ursus explorer sponsored by Karlan Trade who contracted Oripathy during an arctic expedition. She joins Rhodes Island under the codename Aurora.",
+      "sourceRefs": [
+        "narrative.Aurora.story"
+      ]
+    },
+    {
+      "title": "Break the Ice",
+      "summary": "Aurora serves as the Doctor's bodyguard in Kjerag and is drawn into the political crisis known as the Snowcap Incident. She works with Sharp to prevent the conflict from becoming civil war.",
+      "sourceRefs": [
+        "narrative.Aurora.story"
+      ]
+    },
+    {
+      "title": "Aurora: What She Saw",
+      "summary": "During a northern expedition with Magallan, Aurora protects her through an Originium hailstorm. She sees the aurora she had dreamed of witnessing and learns not to blame herself for every risk.",
+      "sourceRefs": [
+        "narrative.Aurora.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Duty despite illness",
+      "paraphrase": "Aurora insists on continuing to work despite her pain because she does not want to disappoint anyone.",
+      "sourceRefs": [
+        "narrative.Aurora.dialogue"
+      ]
+    },
+    {
+      "context": "A snack mistake",
+      "paraphrase": "She apologizes for eating the Doctor's snacks and offers to make cheese fondue instead.",
+      "sourceRefs": [
+        "narrative.Aurora.dialogue"
+      ]
+    },
+    {
+      "context": "A protector",
+      "paraphrase": "Aurora says that she is better suited to protecting others than exploring alone.",
+      "sourceRefs": [
+        "narrative.Aurora.dialogue"
+      ]
+    }
+  ]
+}

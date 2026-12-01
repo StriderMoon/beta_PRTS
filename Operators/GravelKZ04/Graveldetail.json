@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_237_gravel",
+    "fileNo": "KZ04",
+    "codeName": "Gravel",
+    "realName": "Senomy",
+    "DateofBirth": "January 20th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "156 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "No Originium crystals are visible. Medical examinations confirm her status as non-Infected.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1420,
+    "ATK": 452,
+    "DEF": 335,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 8,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Support of the Little"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fast Deployment",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DP Cost -1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Support of the Little",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DP Cost -1; All units that cost 10 or less DP gain +6% DEF while Gravel is deployedname=t1|The last part is not stated in-game.",
+            "DP Cost -1; All units that cost 10 or less DP gain +8%|incorrectly displayed as +6% in-game (+2%) DEF while Gravel is deployedname=t1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shadow Assault",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "DEF +340% after Gravel is deployed; her DEF continually decreases over 8 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "DEF +400% after Gravel is deployed; her DEF continually decreases over 12 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Rat Swarm",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "After deployment, gains a Barrier|nolink=true that can absorb damage equal to 180% of Max HP, decaying over 10 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "After deployment, gains a Barrier|nolink=true that can absorb damage equal to 250% of Max HP, decaying over 10 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Focus α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 40%",
+      "buffId": "workshop_proc_probability[000]"
+    },
+    {
+      "name": "Metalwork β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal formula related productivity +35%",
+      "buffId": "manu_formula_spd[110]"
+    }
+  ]
+}

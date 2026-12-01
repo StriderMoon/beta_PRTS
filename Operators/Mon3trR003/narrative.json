@@ -1,0 +1,35 @@
+{
+  "operator": "Mon3tr",
+  "story": [
+    {
+      "title": "Kal'tsit and Mon3tr",
+      "summary": "Mon3tr is a Predecessor bionic creation who formed a symbiotic bond with Kal'tsit.",
+      "sourceRefs": [
+        "narrative.Mon3tr.story"
+      ]
+    },
+    {
+      "title": "Episode 15",
+      "summary": "After Kal'tsit severs their host bond, Mon3tr develops a human body and becomes a Rhodes Island special consultant.",
+      "sourceRefs": [
+        "narrative.Mon3tr.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Routine work",
+      "paraphrase": "Mon3tr says permission logs and routine work are familiar processes and asks how to edit one correctly.",
+      "sourceRefs": [
+        "narrative.Mon3tr.dialogue"
+      ]
+    },
+    {
+      "context": "Humanity",
+      "paraphrase": "She wonders why she chose a less efficient human form instead of remaining a monster.",
+      "sourceRefs": [
+        "narrative.Mon3tr.dialogue"
+      ]
+    }
+  ]
+}

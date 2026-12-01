@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_117_myrrh",
+    "fileNo": "R104",
+    "codeName": "Myrrh",
+    "realName": "Adelaide",
+    "DateofBirth": "May 5th",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "143 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1420,
+    "ATK": 465,
+    "DEF": 131,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves First Aid Kit"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "First Aid Kit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Immediately restores the HP of all allies by 100% of Myrrh's ATK after deployment",
+            "Immediately restores the HP of all allies by 110% (+10%) of Myrrh's ATK after deployment"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Immediately restores the HP of all allies by 150% of Myrrh's ATK after deployment",
+            "Immediately restores the HP of all allies by 160% (+10%) of Myrrh's ATK after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Dual Healing",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "The next heal is increased to 112% of ATK and can target 1 extra ally Can store 3 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "The next heal is increased to 125% of ATK and can target 1 extra ally Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Medic Field",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,55",
+          "duration": "25",
+          "effect": "ATK +35%; Can heal 1 extra ally"
+        },
+        {
+          "level": "M3",
+          "sp": "20,50",
+          "duration": "25",
+          "effect": "ATK +65%; Can heal 1 extra ally"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pharmacology·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[110]"
+    },
+    {
+      "name": "Thoughtfulness",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    }
+  ]
+}

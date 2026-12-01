@@ -1,0 +1,35 @@
+{
+  "operator": "Toska",
+  "story": [
+    {
+      "title": "Fyodor Vladimirovich Lacitsar",
+      "summary": "Toska is the reigning Tsar of Ursus, a moderate reformer constrained by aristocrats and a failing empire.",
+      "sourceRefs": [
+        "narrative.Toska.story"
+      ]
+    },
+    {
+      "title": "A life beyond the throne",
+      "summary": "He abandons imperial identity to take the codename Toska and seek an ordinary life while supporting his people.",
+      "sourceRefs": [
+        "narrative.Toska.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Identity after abdication",
+      "paraphrase": "Toska asks to be called only by his codename and sets aside memories of imperial rank.",
+      "sourceRefs": [
+        "narrative.Toska.dialogue"
+      ]
+    },
+    {
+      "context": "Friendship",
+      "paraphrase": "He admits that the Doctor is one of the few people outside his family with whom he can speak openly.",
+      "sourceRefs": [
+        "narrative.Toska.dialogue"
+      ]
+    }
+  ]
+}

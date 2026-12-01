@@ -1,0 +1,35 @@
+{
+  "operator": "Proviso",
+  "story": [
+    {
+      "title": "Deszcz",
+      "summary": "Deszcz is a Kazimierzian Kuranta lawyer who once worked for Longrein Law Firm and became known for ruthless efficiency in defense cases.",
+      "sourceRefs": [
+        "narrative.Proviso.story"
+      ]
+    },
+    {
+      "title": "Proviso: Hypothetically Just",
+      "summary": "Deszcz exposes match-fixing in Kazimierz's knight industry and becomes involved in the case of the Razor Knight, Zorn.",
+      "sourceRefs": [
+        "narrative.Proviso.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Legal strategy",
+      "paraphrase": "Proviso tells the Doctor to handle business plans first and legal consequences later, confident that she has never lost a defense case.",
+      "sourceRefs": [
+        "narrative.Proviso.dialogue"
+      ]
+    },
+    {
+      "context": "Kazimierz trials",
+      "paraphrase": "She jokes that evidence was not conclusive enough whenever a client she defended walked free.",
+      "sourceRefs": [
+        "narrative.Proviso.dialogue"
+      ]
+    }
+  ]
+}

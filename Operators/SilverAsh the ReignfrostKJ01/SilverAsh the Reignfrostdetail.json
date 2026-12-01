@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_1045_svash2",
+    "fileNo": "KJ01",
+    "codeName": "SilverAsh the Reignfrost",
+    "realName": "Enciodes Silverash",
+    "DateofBirth": "February 15th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Strategist",
+    "Trait": "Blocks 2 enemies, and can support allies in the Deployment Waiting Zone",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "192 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_172_svrash",
+    "release": {
+      "global": {
+        "event": "Retracing Our Steps",
+        "date": "2026-04-14"
+      },
+      "China": {
+        "event": "Retracing Our Steps",
+        "date": "2025-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2218,
+    "ATK": 618,
+    "DEF": 397,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 35,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 4,
+      "effect": "HP +180"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Snow Realm Trailblazer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Open Game",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Respawn time 0.9; SP gained 2"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Respawn time 0.85; SP gained 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Respawn time 0.8; SP gained 4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Snow Realm Trailblazer",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Hp recovery per sec by max hp ratio 1.5%; Interval 15 s; DEF +6000%",
+            "Effect values: Hp recovery per sec by max hp ratio 2%; Interval 15 s; DEF +8000%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Pawn Break",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,32",
+          "effect": "Effect values: DP gained 10; Svash2 s 1[deck].cost 5; Svash2 s 1[deck].shield 50%; Token cost modify 0"
+        },
+        {
+          "level": "M3",
+          "sp": "19,29",
+          "effect": "Effect values: DP gained 10; Svash2 s 1[deck].cost 5; Svash2 s 1[deck].shield 50%; Token cost modify 0"
+        }
+      ]
+    },
+    {
+      "name": "Countergambit",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,17",
+          "effect": "Effect values: DP gained 11; ATK damage scale 320%; Cold 5; Max target 6; Range id 3-7; Cost scale display 7; Cnt 1; Max stack cnt 2; Token cost modify 0"
+        },
+        {
+          "level": "M3",
+          "sp": "9,17",
+          "effect": "Effect values: DP gained 11; ATK damage scale 380%; Cold 6; Max target 6; Range id 3-7; Cost scale display 7; Cnt 1; Max stack cnt 2; Token cost modify 0"
+        }
+      ]
+    },
+    {
+      "name": "Castled King",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "48",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "42,55",
+          "duration": "48",
+          "effect": "Effect values: Svash2 s 3[start cost].cost 6; Svash2 s 3[cost].cost 1; Svash2 s 3[cost].interval 2; Change cnt 1; Bird atk scale 170%; Damage scale 125%; Cnt 1; Weak[limit] 2; Range id 3-1; Damage scale display 25%; Cost reduce max 0"
+        },
+        {
+          "level": "M3",
+          "sp": "46,55",
+          "duration": "48",
+          "effect": "Effect values: Svash2 s 3[start cost].cost 9; Svash2 s 3[cost].cost 1; Svash2 s 3[cost].interval 2; Change cnt 1; Bird atk scale 200%; Damage scale 130%; Cnt 1; Weak[limit] 2; Range id 3-1; Damage scale display 30%; Cost reduce max 0"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Business Empire",
+      "condition": "Base",
+      "effect": "Control Center: effect values +10%, +10.",
+      "buffId": "control_tra_limit&spd3[000]"
+    },
+    {
+      "name": "Vanguard Specialization alpha",
+      "condition": "Base",
+      "effect": "Training Room: specialization training speed +30%.",
+      "buffId": "train_spd&profession2[111]"
+    }
+  ]
+}

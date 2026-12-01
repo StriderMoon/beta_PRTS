@@ -1,0 +1,35 @@
+{
+  "operator": "Luo Xiaohei",
+  "story": [
+    {
+      "title": "Luo Xiaohei",
+      "summary": "Luo Xiaohei is a young Spirit who can transform between cat and human forms and manipulate metal and space. Wuxian taught him after he was wounded and Xiaobai adopted him.",
+      "sourceRefs": [
+        "narrative.Luo Xiaohei.story"
+      ]
+    },
+    {
+      "title": "It's Been a While",
+      "summary": "Xiaohei, Xiaobai, Ah Gen, and Biu are accidentally transported to Terra. Lee shelters Xiaohei while Rhodes Island helps reunite and protect the group.",
+      "sourceRefs": [
+        "narrative.Luo Xiaohei.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Cat and Spirit forms",
+      "paraphrase": "Xiaohei explains that his Spirit form is better for reaching high places and evading Medical Department researchers.",
+      "sourceRefs": [
+        "narrative.Luo Xiaohei.dialogue"
+      ]
+    },
+    {
+      "context": "Metal manipulation",
+      "paraphrase": "He demonstrates that he can reshape metal into points, circles, plates, and complicated structures.",
+      "sourceRefs": [
+        "narrative.Luo Xiaohei.dialogue"
+      ]
+    }
+  ]
+}

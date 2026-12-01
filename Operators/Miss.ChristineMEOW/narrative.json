@@ -1,0 +1,35 @@
+{
+  "operator": "Miss.Christine",
+  "story": [
+    {
+      "title": "Miss.Christine",
+      "summary": "Miss.Christine is a Beast Lord in cat form who follows Phantom and tastes complex emotions.",
+      "sourceRefs": [
+        "narrative.Miss.Christine.story"
+      ]
+    },
+    {
+      "title": "A long legend",
+      "summary": "She is known as the Black Cat in many stories and appears through centuries of tragedy and joy.",
+      "sourceRefs": [
+        "narrative.Miss.Christine.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A curious cat",
+      "paraphrase": "Miss.Christine suggests staying on with work or lapping at the Doctor's emotions.",
+      "sourceRefs": [
+        "narrative.Miss.Christine.dialogue"
+      ]
+    },
+    {
+      "context": "Lucian",
+      "paraphrase": "She recalls meeting Phantom as a boy and enjoying the complex emotions he displayed.",
+      "sourceRefs": [
+        "narrative.Miss.Christine.dialogue"
+      ]
+    }
+  ]
+}

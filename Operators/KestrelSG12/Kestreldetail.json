@@ -1,0 +1,184 @@
+{
+  "profile": {
+    "InternalName": "char_4023_rfalcn",
+    "fileNo": "SG12",
+    "codeName": "Kestrel",
+    "realName": null,
+    "DateofBirth": "Reported as Unknown",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "170 cm",
+    "combatExperience": "20 years",
+    "InfectionStatus": "Confirmed Infected by medical examination",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Tales Within the Sand",
+        "date": "2024-08-07"
+      },
+      "China": {
+        "event": "Tales Within the Sand",
+        "date": "2024-02-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1960,
+    "ATK": 514,
+    "DEF": 342,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Brutal Blows"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Brutal Blows",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 15% chance to increase ATK to 140%",
+            "Has a 17% (+2%) chance to increase ATK to 140%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 20% chance to increase ATK to 140%",
+            "Has a 22% (+2%) chance to increase ATK to 140%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A Matter of Habit",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "In [Tales Within the Sand], whenever a skill is activated, all resources carried by this unit will be sent to the backpack"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Drunken Bladedance",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,30",
+          "duration": "15",
+          "effect": "Gradually gains 11 DP over the skill duration; ATK +28%, ASPD +30, and Talent 1 activation chance increases to 1.9 times"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "15",
+          "effect": "Gradually gains 12 DP over the skill duration; ATK +40%, ASPD +40, and Talent 1 activation chance increases to 2.5 times"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "War Tattoos",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, all Operators in Dormitories recover +0.05 Morale per hour (strongest effect of the same type applies)",
+      "buffId": "control_dorm_rec[001]"
+    },
+    {
+      "name": "Art of Defense",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[011]"
+    }
+  ]
+}

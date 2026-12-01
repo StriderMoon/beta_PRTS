@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4047_pianst",
+    "fileNo": "LN06",
+    "codeName": "Czerny",
+    "realName": "William Fichte Czerny",
+    "DateofBirth": "September 10th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Arts Protector",
+    "Trait": "Normal attacks deal Arts damage while the skill is active",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Elafia",
+    "Height": "182 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Lingering Echoes",
+        "date": "2022-12-27"
+      },
+      "China": {
+        "event": "Lingering Echoes",
+        "date": "2022-06-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3122,
+    "ATK": 625,
+    "DEF": 577,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 27,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Reverberation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Reverberation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +5. Deals 50% of Czerny's ATK as Arts damage to the attacker whenever Czerny receives Arts attacks",
+            "RES +5. Deals 55% (+5%) of Czerny's ATK as Arts damage to the attacker whenever Czerny receives Arts attacks"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +10. Deals 80% of Czerny's ATK as Arts damage to the attacker whenever Czerny receives Arts attacks",
+            "RES +10. Deals 85% (+5%) of Czerny's ATK as Arts damage to the attacker whenever Czerny receives Arts attacks"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fingerfertigkeit",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,42",
+          "duration": "29",
+          "effect": "ATK +50% and RES +80%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "35",
+          "effect": "ATK +80% and RES +100%"
+        }
+      ]
+    },
+    {
+      "name": "Meisterwerk",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,34",
+          "duration": "20",
+          "effect": "Max HP +70% and becomes more likely to be attacked. For every attack taken, ATK +24% (up to 10 times), then deals 190% ATK as Arts damage to all nearby enemies when the skill ends"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "20",
+          "effect": "Max HP +100% and becomes more likely to be attacked. For every attack taken, ATK +30% (up to 10 times), then deals 250% ATK as Arts damage to all nearby enemies when the skill ends"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Adagio",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.65 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (only the strongest effect of this type applies), and each Dormitory level gives 1 Measure",
+      "buffId": "dorm_rec_bd_n1_n3[000]"
+    },
+    {
+      "name": "Walking the Keyboard",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, convert every 1 Measure to 1 Perception Information",
+      "buffId": "dorm_rec_bd_n1[100]"
+    }
+  ]
+}

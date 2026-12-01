@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "InternalName": "char_1026_gvial2",
+    "fileNo": "RF22",
+    "codeName": "Gavial the Invincible",
+    "realName": null,
+    "DateofBirth": "May 1st",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Archosauria",
+    "Height": "163 cm",
+    "combatExperience": "11 years",
+    "InfectionStatus": "Originium crystals are visible on the skin. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_187_ccheal",
+    "release": {
+      "global": {
+        "event": "Ideal City",
+        "date": "2023-01-13"
+      },
+      "China": {
+        "event": "Ideal City",
+        "date": "2022-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2906,
+    "ATK": 766,
+    "DEF": 391,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Battleaxe"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Medical Background"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Battleaxe",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases ATK and DEF by 5%, increased by a further 3% for each blocked enemy",
+            "Increases ATK and DEF by 7% (+2%), increased by a further 4% (+1%) for each blocked enemy"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases ATK and DEF by 10%, increased by a further 4% for each blocked enemy",
+            "Increases ATK and DEF by 12% (+2%), increased by a further 5% (+1%) for each blocked enemy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Medical Background",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases this unit's healing received by 20%, increased to 40% when under half HP",
+            "Increases this unit's healing received by 25% (+5%), increased to 45% (+5%) when under half HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Precise Thrashing",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "ATK +60%, each attack restores HP to this unit equal to 35% of the damage dealt"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "ATK +80%, each attack restores HP to this unit equal to 40% of the damage dealt"
+        }
+      ]
+    },
+    {
+      "name": "Chainsaw Assault",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,39",
+          "duration": "36",
+          "effect": "Attack Range expands, ATK +140%, DEF +40%; When attacking unblocked enemies, pulls them towards this unit moderately"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "40",
+          "effect": "Attack Range expands, ATK +180%, DEF +50%; When attacking unblocked enemies, pulls them towards this unit moderately"
+        }
+      ]
+    },
+    {
+      "name": "Soul of the Jungle",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,39",
+          "duration": "25",
+          "effect": "Effect values: ATK +100%; ASPD 80; Damage resistance 50%; Final duration 20; Interval 0.1 s; Priority 1000; Block cnt 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "25",
+          "effect": "Effect values: ATK +140%; ASPD 100; Damage resistance 50%; Final duration 20; Interval 0.1 s; Priority 1000; Block cnt 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[020]"
+    },
+    {
+      "name": "Practical Instruction",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +65%.",
+      "buffId": "train_spd&profession2[620]"
+    }
+  ]
+}

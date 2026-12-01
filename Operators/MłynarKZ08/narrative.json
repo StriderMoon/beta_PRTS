@@ -1,0 +1,35 @@
+{
+  "operator": "Młynar",
+  "story": [
+    {
+      "title": "Młynar Nearl",
+      "summary": "Młynar is Margaret and Maria's uncle and a former knight-errant who became disillusioned after his brother's family disappeared and Kazimierz commercialized knights.",
+      "sourceRefs": [
+        "narrative.Młynar.story"
+      ]
+    },
+    {
+      "title": "The Tenebrous Knight",
+      "summary": "Młynar initially opposes his nieces' involvement in Kazimierz's politics, but the dangers forced upon them eventually draw him back into direct action.",
+      "sourceRefs": [
+        "narrative.Młynar.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Kazimierz",
+      "paraphrase": "Młynar refuses to give Rhodes Island confident advice about Kazimierz because he no longer considers himself part of its elite power structure.",
+      "sourceRefs": [
+        "narrative.Młynar.dialogue"
+      ]
+    },
+    {
+      "context": "The Nearl name",
+      "paraphrase": "He says the family name is often in headlines but argues that lived experience matters more than publicity.",
+      "sourceRefs": [
+        "narrative.Młynar.dialogue"
+      ]
+    }
+  ]
+}

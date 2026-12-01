@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_420_flamtl",
+    "fileNo": "KZ11",
+    "codeName": "Flametail",
+    "realName": "Sona",
+    "DateofBirth": "October 8th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "159 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Pinus Sylvestris Knightclub"
+    ],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Pinus Sylvestris"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2138,
+    "ATK": 526,
+    "DEF": 392,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Pinus Sylvestris Leader"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Vanguard Swordsmanship",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After dodging an attack, the next attack deals two hits"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After dodging an attack, the next attack deals two hits and attacks all blocked enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pinus Sylvestris Leader",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all \"Kazimierz\" Operators gain 22% Physical Dodge",
+            "When deployed, all \"Kazimierz\" Operators gain 25% (+3%) Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Quick Intuition",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,19",
+          "effect": "Immediately gains 6 DP and dodge the next Physical attack"
+        },
+        {
+          "level": "M3",
+          "sp": "9,18",
+          "effect": "Immediately gains 6 DP and dodge the next Physical attack"
+        }
+      ]
+    },
+    {
+      "name": "\"Pinus Sylvestris\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "26,40",
+          "effect": "Effect values: DP gained 12; ATK damage scale 210%; Stun duration 0.5 s; Max target 6; Flamtl s 2.prob 45%; Flamtl s 2.duration 10"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "effect": "Effect values: DP gained 13; ATK damage scale 240%; Stun duration 0.5 s; Max target 6; Flamtl s 2.prob 50%; Flamtl s 2.duration 10"
+        }
+      ]
+    },
+    {
+      "name": "Flameheart",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "3,19",
+          "duration": "8",
+          "effect": "Gradually gains 8 DP over the skill duration. Attack Interval reduces, ATK +60%, Block +1 and gain 80% Physical and Arts Dodge"
+        },
+        {
+          "level": "M3",
+          "sp": "6,16",
+          "duration": "8",
+          "effect": "Gradually gains 8 DP over the skill duration. Attack Interval reduces, ATK +90%, Block +1 and gain 80% Physical and Arts Dodge"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tiny Leader",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[007]"
+    },
+    {
+      "name": "Knights of Pinus Sylvestris",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, each Pinus Sylvestris Operator assigned to Factories have +10% productivity towards Battle Records and -10% productivity towards Precious Metals",
+      "buffId": "control_mp_psk[000]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "operator": "W",
+  "story": [
+    {
+      "title": "A Babel loyalist among Reunion",
+      "summary": "W was once a Sarkaz mercenary and loyalist of Babel, especially devoted to Theresa. After Theresa's death, W sought vengeance and later joined Reunion while pursuing Regent Theresis, though she continued to act according to her own judgment rather than fully committing to Reunion.",
+      "sourceRefs": [
+        "narrative.W.story"
+      ]
+    },
+    {
+      "title": "Joining Rhodes Island",
+      "summary": "After the Chernobog-Lungmen crisis, W offered her services to Rhodes Island to settle old debts and loose ends. Her explosives expertise made her valuable, but her past and unpredictable behavior led the organization to keep her under close watch.",
+      "sourceRefs": [
+        "narrative.W.story"
+      ]
+    },
+    {
+      "title": "A new name from Theresa",
+      "summary": "After meeting Theresa again during the events of Episode 14, W takes the name Wiš'adel, meaning 'wish of Kazdel.' The name marks a change in how she understands her connection to Theresa and the future of Kazdel.",
+      "sourceRefs": [
+        "narrative.W.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Theresa and the past",
+      "paraphrase": "W reflects on returning to a place associated with Theresa and admits that standing there with the Doctor was not something she expected.",
+      "sourceRefs": [
+        "narrative.W.dialogue"
+      ]
+    },
+    {
+      "context": "Deflection and mistrust",
+      "paraphrase": "She jokes about secret orders and her relationship with Kal'tsit, using teasing misdirection to avoid giving the Doctor a straightforward answer.",
+      "sourceRefs": [
+        "narrative.W.dialogue"
+      ]
+    },
+    {
+      "context": "Clothes and self-expression",
+      "paraphrase": "W casually talks about buying clothes, revealing a lighter and more ordinary side beneath her mercenary image.",
+      "sourceRefs": [
+        "narrative.W.dialogue"
+      ]
+    },
+    {
+      "context": "A guarded operator",
+      "paraphrase": "Her humor remains sharp and deliberately provocative, while references to the people and places she lost hint at the grief beneath her bravado.",
+      "sourceRefs": [
+        "narrative.W.dialogue"
+      ]
+    }
+  ]
+}

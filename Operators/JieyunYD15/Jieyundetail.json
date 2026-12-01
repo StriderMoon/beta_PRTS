@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4078_bdhkgt",
+    "fileNo": "YD15",
+    "codeName": "Jieyun",
+    "realName": null,
+    "DateofBirth": "July 6th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Artilleryman",
+    "Trait": "Deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Anasa",
+    "Height": "164 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-07-28"
+      },
+      "China": {
+        "event": "Where Vernal Winds Will Never Blow",
+        "date": "2023-01-16"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1650,
+    "ATK": 835,
+    "DEF": 115,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 30,
+    "block": 1,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves First Step Into the Wilds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "First Step Into the Wilds",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed for the first time, ATK +8%, Cost -1",
+            "When deployed for the first time, ATK +10% (+2%), Cost -1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed for the first time, ATK +13%, Cost -3",
+            "When deployed for the first time, ATK +15% (+2%), Cost -3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Seeking a Path",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "30",
+          "effect": "ATK +55%, ASPD +20"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +80%, ASPD +20"
+        }
+      ]
+    },
+    {
+      "name": "Dust of Days Past",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,12",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 120%; Movement speed -50%; Projectile delay time 15; Projectile range 1.3; Interval 1 s; Slow down duration 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 135%; Movement speed -50%; Projectile delay time 15; Projectile range 1.3; Interval 1 s; Slow down duration 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Ancient Witchcraft",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, every 5 Worldly Plight is converted to 1 Witchcraft Crystal",
+      "buffId": "manu_bd_to_bd[000]"
+    },
+    {
+      "name": "Always on the Move",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, for every 1 Witchcraft Crystal, productivity +1%",
+      "buffId": "manu_prod_spd_bd[200]"
+    }
+  ]
+}

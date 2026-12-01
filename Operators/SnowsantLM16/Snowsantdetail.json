@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_383_snsant",
+    "fileNo": "LM16",
+    "codeName": "Snowsant",
+    "realName": null,
+    "DateofBirth": "October 17th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Hookmaster",
+    "Trait": "Can Shift enemies by using skillsCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ancient Forge",
+        "date": "2020-07-29"
+      },
+      "China": {
+        "event": "Ancient Forge",
+        "date": "2020-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1835,
+    "ATK": 745,
+    "DEF": 355,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 15,
+    "block": 2,
+    "attackInterval": 1.8,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Bug Catcher"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bug Catcher",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When dragging an \"Infected Creature,\" silence it for 4 seconds",
+            "When dragging an \"Infected Creature,\" silence it for 8 (+4) seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When dragging an \"Infected Creature,\" the strength of the shift increases by 1 degree, and silences the target for 4 seconds",
+            "When dragging an \"Infected Creature,\" the strength of the shift increases by 1 degree, and silences the target for 8 (+4) seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Barbed Clawhook",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack drags the target towards this unit moderately, dealing 140% ATK as Physical damage and Slow|Slowing|nolink=true it for 1 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack drags the target towards this unit greatly, dealing 170% ATK as Physical damage and Slow|Slowing|nolink=true it for 1.6 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Telescoping Electric Net",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,21",
+          "effect": "Launches a net forward, dragging all enemies caught within it towards this unit moderately, dealing 160% ATK as Arts Damage and Slow|Slowing|nolink=true them for 2.5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "10,17",
+          "effect": "Launches a net forward, dragging all enemies caught within it towards this unit greatly, dealing 200% ATK as Arts Damage and Slow|Slowing|nolink=true them for 3.5 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Heavenly Reward α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, provides an additional 5% order acquisition efficiency for every 5% order acquisition efficiency provided by all other Operators assigned to that Trading Post, up to a maximum of 25% order acquisition efficiency.",
+      "buffId": "trade_ord_spd_variable2[000]"
+    },
+    {
+      "name": "Heavenly Reward β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, provides an additional 5% order acquisition efficiency for every 5% order acquisition efficiency provided by all other Operators assigned to that Trading Post, up to a maximum of 35% order acquisition efficiency.",
+      "buffId": "trade_ord_spd_variable2[001]"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_427_vigil",
+    "fileNo": "SR36",
+    "codeName": "Vigil",
+    "realName": "Leontuzzo Bellone",
+    "DateofBirth": "January 15th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Tactician",
+    "Trait": "This unit can designate one Tactical Point within attack range to call Reinforcements; ATK is increased to 150% when attacking enemies blocked by Reinforcements",
+    "position": "Ranged",
+    "tag": [
+      "DP-Recovery",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Lupo",
+    "Height": "174 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Il Siracusano",
+        "date": "2023-05-23"
+      },
+      "China": {
+        "event": "Il Siracusano",
+        "date": "2022-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1755,
+    "ATK": 462,
+    "DEF": 154,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Wolven Nature"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Leader of the Wolfpack",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wolven Nature",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Vigil and the Wolfpack's attacks ignore 175 DEF when attacking enemies blocked by the Wolfpack",
+            "Vigil and the Wolfpack attacks ignore 200 (+25) DEF when attacking enemies blocked by the Wolfpack"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Packleader's Call",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,24",
+          "effect": "Immediately generates 7 DP and summons 1 \"Wolf Shadow\""
+        },
+        {
+          "level": "M3",
+          "sp": "5,21",
+          "effect": "Immediately generates 7 DP and summons 1 \"Wolf Shadow\""
+        }
+      ]
+    },
+    {
+      "name": "Packleader's Gift",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "1,6",
+          "effect": "Immediately generates 2 DP and causes the Wolfpack's next attack to deal 170% damage and restores 15% of its Max HP; Generates an additional 1 DP if the Wolfpack defeats an enemy"
+        },
+        {
+          "level": "M3",
+          "sp": "4,5",
+          "effect": "Immediately generates 2 DP and causes the Wolfpack's next attack to deal 200% damage and restores 20% of its Max HP; Generates an additional 1 DP if the Wolfpack defeats an enemy"
+        }
+      ]
+    },
+    {
+      "name": "Packleader's Dignity",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,39",
+          "duration": "15",
+          "effect": "Effect values: Attack vigil s 3.atk scale 30%; Value 11; Interval 1.36 s; DP gained 1"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "15",
+          "effect": "Effect values: Attack vigil s 3.atk scale 50%; Value 12; Interval 1.25 s; DP gained 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Don Diplomacy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 25%",
+      "buffId": "meet_spd[032]"
+    },
+    {
+      "name": "New City Trade",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +25% , + 5% per Reception Room level, up to a maximum of 40%",
+      "buffId": "trade_ord_spd&meet[000]"
+    }
+  ]
+}

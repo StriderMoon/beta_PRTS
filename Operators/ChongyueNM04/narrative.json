@@ -1,0 +1,35 @@
+{
+  "operator": "Chongyue",
+  "story": [
+    {
+      "title": "Shuo",
+      "summary": "Chongyue is the eldest of Sui's proxies and took mortal form as a martial grandmaster to understand wu and the meaning of conflict.",
+      "sourceRefs": [
+        "narrative.Chongyue.story"
+      ]
+    },
+    {
+      "title": "Where Vernal Winds Will Never Blow",
+      "summary": "Chongyue guards Yumen and faces Sui's revival, Wang's schemes, and Jieyun's attempt to take his sword.",
+      "sourceRefs": [
+        "narrative.Chongyue.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Intent in kung fu",
+      "paraphrase": "Chongyue says martial arts depend on intent, not rigid forms or techniques.",
+      "sourceRefs": [
+        "narrative.Chongyue.dialogue"
+      ]
+    },
+    {
+      "context": "Friends and loneliness",
+      "paraphrase": "He finds that making more friends has not removed his loneliness and wonders whether the Doctor feels similarly.",
+      "sourceRefs": [
+        "narrative.Chongyue.dialogue"
+      ]
+    }
+  ]
+}

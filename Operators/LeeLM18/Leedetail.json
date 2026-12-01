@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_322_lmlee",
+    "fileNo": "LM18",
+    "codeName": "Lee",
+    "realName": null,
+    "DateofBirth": "October 25th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Merchant",
+    "Trait": "Has reduced Redeployment Time, but DP Cost is not refunded upon retreating; While deployed, 3 DP are consumed every 3 seconds (automatically retreats without sufficient DP)",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Lung",
+    "Height": "193 cm",
+    "combatExperience": "None (self-declared)",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [
+      "Lee's Detective Agency"
+    ],
+    "faction": [
+      "Lee's Detective Agency"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Invitation to Wine",
+        "date": "2022-07-29"
+      },
+      "China": {
+        "event": "Invitation to Wine",
+        "date": "2022-01-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2421,
+    "ATK": 789,
+    "DEF": 465,
+    "RES": 0,
+    "redeploymentTime": 25,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Kindness Begets Prosperity"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Kindness Begets Prosperity",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When Lee is blocking an enemy, the enemy has ASPD -7 and Lee has ASPD +7; If there is only one enemy within the surrounding 8 tiles, this effect is doubled",
+            "When Lee is blocking an enemy, the enemy has ASPD -8 (+1) and Lee has ASPD +8 (+1); If there is only one enemy within the surrounding 8 tiles, this effect is doubled"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Lee is blocking an enemy, the enemy has ASPD -14 and Lee has ASPD +14; If there is only one enemy within the surrounding 8 tiles, this effect is doubled",
+            "When Lee is blocking an enemy, the enemy has ASPD -15 (+1) and Lee has ASPD +15 (+1); If there is only one enemy within the surrounding 8 tiles, this effect is doubled"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Preparedness Averts Peril",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Extra cost -5; Stun duration 3 s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stern Admonishment",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "duration": "∞",
+          "effect": "ATK +40% and gain 25% Arts Dodge Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "duration": "∞",
+          "effect": "ATK +60% and gain 40% Arts Dodge Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Exorcise Evil",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Effect values: Default atk scale 260%; Factor atk scale 15%; Max stack cnt 25; Taunt level 1; Paper duration 5; ASPD 20"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "effect": "Effect values: Default atk scale 300%; Factor atk scale 20%; Max stack cnt 30; Taunt level 1; Paper duration 5; ASPD 30"
+        }
+      ]
+    },
+    {
+      "name": "Honored Guest",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "duration": "∞",
+          "effect": "Effect values: ATK +37%; DEF +37%; Taunt level 1; Prob 60%; Attack prob knockback 1; Attack force 0"
+        },
+        {
+          "level": "M3",
+          "sp": "0,7",
+          "duration": "∞",
+          "effect": "Effect values: ATK +50%; DEF +50%; Taunt level 1; Prob 70%; Attack prob knockback 1; Attack force 0"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Moment of Respite",
+      "condition": "Base",
+      "effect": "When this Operator is assigned together with Aak to the Control Center, increases Morale recovery per hour of all Operators in the Control Center by +0.25",
+      "buffId": "control_allCost_condChar[000]"
+    },
+    {
+      "name": "Worldly Insight",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, clue collection speed +25% (Only the strongest effect of this type takes place).",
+      "buffId": "control_upMeetingSpeed[000]"
+    }
+  ]
+}

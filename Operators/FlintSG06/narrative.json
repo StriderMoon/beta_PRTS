@@ -1,0 +1,56 @@
+{
+  "operator": "Flint",
+  "story": [
+    {
+      "title": "A boxer from Acahualla",
+      "summary": "Kemar is a fast, skilled fistfighter from the Flint tribe of Acahualla. After Gavial returned home, Kemar was defeated by Blaze and came to respect her. She joined Rhodes Island with Zumama and Tomimi, hoping to follow Blaze's example.",
+      "sourceRefs": [
+        "narrative.Flint.story"
+      ]
+    },
+    {
+      "title": "Adapting to Rhodes Island",
+      "summary": "Flint initially has to overcome a language barrier and adjust to an unfamiliar environment. She continues training as a boxer and develops an interest in horticulture while hoping to travel farther across Terra.",
+      "sourceRefs": [
+        "narrative.Flint.story"
+      ]
+    },
+    {
+      "title": "A future Catastrophe Messenger",
+      "summary": "Flint hopes to become a Catastrophe Messenger so she can see more of the world and meet opponents worthy of her skills.",
+      "sourceRefs": [
+        "narrative.Flint.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Learning unfamiliar tasks",
+      "paraphrase": "Flint tries to follow instructions for office work but is not yet comfortable handling delicate paperwork.",
+      "sourceRefs": [
+        "narrative.Flint.dialogue"
+      ]
+    },
+    {
+      "context": "Size and strength",
+      "paraphrase": "She notices that many people at Rhodes Island are taller than she is, but insists that height does not determine strength and wants to challenge them.",
+      "sourceRefs": [
+        "narrative.Flint.dialogue"
+      ]
+    },
+    {
+      "context": "Respect for Blaze",
+      "paraphrase": "Flint admires Blaze and treats her defeat as motivation to improve rather than a reason to give up.",
+      "sourceRefs": [
+        "narrative.Flint.dialogue"
+      ]
+    },
+    {
+      "context": "Training and plants",
+      "paraphrase": "Outside combat, she is curious about plants and continues to develop interests beyond boxing.",
+      "sourceRefs": [
+        "narrative.Flint.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "InternalName": "char_4188_confes",
+    "fileNo": "LT47",
+    "codeName": "CONFESS-47",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies and ignores Deployment Limit, but has a long Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Robot",
+      "Crowd-Control"
+    ],
+    "gender": null,
+    "race": null,
+    "Height": "230 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Masses' Travels",
+        "date": "2025-10-14"
+      },
+      "China": {
+        "event": "The Masses' Travels",
+        "date": "2025-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 770,
+    "ATK": 192,
+    "DEF": 154,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Pay-Per-Confession I becomes Pay-Per-Confession II"
+    },
+    {
+      "rank": 3,
+      "effect": "Pay-Per-Confession II becomes Pay-Per-Confession III"
+    },
+    {
+      "rank": 4,
+      "effect": "Pay-Per-Confession III becomes Pay-Per-Confession IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Pay-Per-Confession IV becomes Pay-Per-Confession V"
+    },
+    {
+      "rank": 6,
+      "effect": "Pay-Per-Confession V becomes Pay-Per-Confession VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Pay-Per-Confession I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 2 DP and puts the blocked enemy to Sleep for 5s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pay-Per-Confession II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 2 DP and puts the blocked enemy to Sleep for 6s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pay-Per-Confession III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 3 DP and puts the blocked enemy to Sleep for 6s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pay-Per-Confession IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 3 DP and puts the blocked enemy to Sleep for 7s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pay-Per-Confession V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 4 DP and puts the blocked enemy to Sleep for 7s"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pay-Per-Confession VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "The first time blocking an enemy, gains 4 DP and puts the blocked enemy to Sleep for 8s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Now Charging",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[006]"
+    },
+    {
+      "name": "Now Under Maintenance",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Power Plant, if another Laterano Operator is assigned to a Power Plant, drone charging speed +5%",
+      "buffId": "power_rec_spd_ext&faction[000]"
+    }
+  ]
+}

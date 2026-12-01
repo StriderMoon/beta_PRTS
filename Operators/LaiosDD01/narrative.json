@@ -1,0 +1,35 @@
+{
+  "operator": "Laios",
+  "story": [
+    {
+      "title": "Laios Touden",
+      "summary": "Laios is the tall-man leader of a dungeon party who loves monsters and wants to save his sister Falin.",
+      "sourceRefs": [
+        "narrative.Laios.story"
+      ]
+    },
+    {
+      "title": "Delicious on Terra",
+      "summary": "Laios's party arrives unexpectedly in Terra and begins learning the local monsters and finding Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Laios.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Office machines",
+      "paraphrase": "Laios is fascinated by printers and photocopiers and wants to learn how everything works.",
+      "sourceRefs": [
+        "narrative.Laios.dialogue"
+      ]
+    },
+    {
+      "context": "Monster cuisine",
+      "paraphrase": "He eagerly asks whether other operators would enjoy monster dishes and keeps trying unusual meals.",
+      "sourceRefs": [
+        "narrative.Laios.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "operator": "Matterhorn",
+  "story": [
+    {
+      "title": "A family guardian who became a cook",
+      "summary": "Matterhorn was raised to protect the Silverash family, following generations of service by his father and grandfather. He also learned cooking, and his skill with Kjerag's limited ingredients brings the family together and makes their home a welcoming place.",
+      "sourceRefs": [
+        "narrative.Matterhorn.story"
+      ]
+    },
+    {
+      "title": "Equipment and friendship with Vulcan",
+      "summary": "The increased demands of Rhodes Island missions leave Matterhorn's shield in need of frequent repair. He and Vulcan build a lasting friendship around equipment maintenance, payment, and exchanging recipes and meals.",
+      "sourceRefs": [
+        "narrative.Matterhorn.story"
+      ]
+    },
+    {
+      "title": "Northern Kjerag traditions",
+      "summary": "Matterhorn's family comes from Kjerag's harsh northern region, where warriors who leave to defend others are traditionally treated as unlikely to return. That history helps explain his steady sense of duty and readiness to put himself between danger and those he protects.",
+      "sourceRefs": [
+        "narrative.Matterhorn.story"
+      ]
+    },
+    {
+      "title": "One day in Kjerag",
+      "summary": "During a visit home, Matterhorn prepares familiar dishes for the Silverash siblings and notices how their changing lives make it harder for them to gather. He also recognizes that younger companions no longer need him in the same way, but continues to offer care through food and dependable support.",
+      "sourceRefs": [
+        "narrative.Matterhorn.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Guarding the Silverash family",
+      "paraphrase": "Matterhorn speaks of his long service to SilverAsh, concern for Cliffheart and Pramanix, and the shield as a symbol of his commitment to protect others.",
+      "sourceRefs": [
+        "narrative.Matterhorn.dialogue"
+      ]
+    },
+    {
+      "context": "Cooking and friendship with Vulcan",
+      "paraphrase": "He offers the Doctor his cooking and discusses having Vulcan maintain his shield, treating their exchange of skilled work and meals as a valued friendship.",
+      "sourceRefs": [
+        "narrative.Matterhorn.dialogue"
+      ]
+    },
+    {
+      "context": "Service and conviction",
+      "paraphrase": "Matterhorn approaches squad and combat duties with calm discipline. He sees protecting the Doctor as a matter of personal conviction, not merely an order from his former master.",
+      "sourceRefs": [
+        "narrative.Matterhorn.dialogue"
+      ]
+    },
+    {
+      "context": "Life beyond the Snow Realm",
+      "paraphrase": "He enjoys the broader experiences available at Rhodes Island and wants to learn more about the world, while staying mindful of his duties during celebrations and offering the Doctor a thoughtful gift.",
+      "sourceRefs": [
+        "narrative.Matterhorn.dialogue"
+      ]
+    }
+  ]
+}

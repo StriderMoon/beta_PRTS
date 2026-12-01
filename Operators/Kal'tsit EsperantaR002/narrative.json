@@ -1,0 +1,35 @@
+{
+  "operator": "Kal'tsit Esperanta",
+  "story": [
+    {
+      "title": "Esperanta",
+      "summary": "Kal'tsit Esperanta is Kal'tsit’s first bionic form, a Feline-inspired identity from the Predecessor era.",
+      "sourceRefs": [
+        "narrative.Kal'tsit Esperanta.story"
+      ]
+    },
+    {
+      "title": "Episode 15",
+      "summary": "Esperanta adapts to a revived human-like body and continues guiding Rhodes Island through the crisis.",
+      "sourceRefs": [
+        "narrative.Kal'tsit Esperanta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Adapting",
+      "paraphrase": "Esperanta says she will continue serving as Doctor and plans to adapt to new physiological changes.",
+      "sourceRefs": [
+        "narrative.Kal'tsit Esperanta.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island",
+      "paraphrase": "She believes the landship will continue moving even after losing a founder.",
+      "sourceRefs": [
+        "narrative.Kal'tsit Esperanta.dialogue"
+      ]
+    }
+  ]
+}

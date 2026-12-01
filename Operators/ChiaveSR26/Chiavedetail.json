@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_349_chiave",
+    "fileNo": "SR26",
+    "codeName": "Chiave",
+    "realName": null,
+    "DateofBirth": "September 9th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Vulpo",
+    "Height": "182 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Crystals are present on the surface of his body. Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [
+      "Chiave's Gang"
+    ],
+    "faction": [
+      "Chiave's Gang"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Grani and the Knights' Treasure/Rerun",
+        "date": "2020-11-26"
+      },
+      "China": {
+        "event": "Grani and the Knights' Treasure/Rerun",
+        "date": "2020-09-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1824,
+    "ATK": 522,
+    "DEF": 342,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Technical Expertise"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Technical Expertise",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all [Robot] Operators have -60% Redeployment Time; For every [Robot] Operator currently deployed, this unit gains +7% ATK and DEF",
+            "When deployed, all [Robot] Operators have -60% Redeployment Time; For every [Robot] Operator currently deployed, this unit gains +9% (+2%) ATK and DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all [Robot] Operators have -75% Redeployment Time; For every [Robot] Operator currently deployed, this unit gains +11% ATK and DEF",
+            "When deployed, all [Robot] Operators have -75% Redeployment Time; For every [Robot] Operator currently deployed, this unit gains +13% (+2%) ATK and DEF"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Blazing Wire Stripper",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "31,45",
+          "effect": "Immediately gains 12 DP; Deals 280% Arts damage to all nearby enemies, and reduces the RES of enemies hit by -10% for 7 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "35,45",
+          "effect": "Immediately gains 13 DP; Deals 350% Arts damage to all nearby enemies, and reduces the RES of enemies hit by -20% for 8 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Inspiration",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, reduces the Morale consumed by all corresponding formulas that cost 4 Morale by -1",
+      "buffId": "workshop_formula_cost3[110]"
+    },
+    {
+      "name": "DIY Installation",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Device-type materials, increases the byproduct production rate by 90%",
+      "buffId": "workshop_formula_device[000]"
+    }
+  ]
+}

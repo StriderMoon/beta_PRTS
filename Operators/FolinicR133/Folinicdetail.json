@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_345_folnic",
+    "fileNo": "R133",
+    "codeName": "Folinic",
+    "realName": "Louisa",
+    "DateofBirth": "August 18th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "164 cm",
+    "combatExperience": "Half-year mock combat training",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-10-28"
+      },
+      "China": {
+        "event": "Twilight of Wolumonde",
+        "date": "2020-07-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1585,
+    "ATK": 479,
+    "DEF": 133,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Drug Inhibition Technique"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Drug Inhibition Technique",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains Status Resistance|status resistance"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains Status Resistance|status resistance|nolink=true and -40% damage taken from environmental effects",
+            "Gains Status Resistance|status resistance|nolink=true and -50%(+10%) damage taken from environmental effects"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Max-Dosage Infusion",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,34",
+          "duration": "40",
+          "effect": "Range +1 tiles; ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "40",
+          "effect": "Range +2 tiles; ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Compound Drug Shell",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,44",
+          "duration": "27",
+          "effect": "Attacks instead fire a Compound Drug Shell (prioritizes enemies); when the shell hits, heal surrounding allies by 120% of this unit's ATK, and deals 160% Arts damage to enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "30",
+          "effect": "Attacks instead fire a Compound Drug Shell (prioritizes enemies); when the shell hits, heal surrounding allies by 150% of this unit's ATK, and deals 200% Arts damage to enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Toxicology α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[111]"
+    },
+    {
+      "name": "Meticulous",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, reduces the Morale consumed by all corresponding formulas that cost 2 Morale by -1",
+      "buffId": "workshop_formula_cost3[100]"
+    }
+  ]
+}

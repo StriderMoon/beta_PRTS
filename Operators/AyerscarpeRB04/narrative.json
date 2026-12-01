@@ -1,0 +1,49 @@
+{
+  "operator": "Ayerscarpe",
+  "story": [
+    {
+      "title": "Leonhardt's bodyguard",
+      "summary": "Ayers is the childhood friend and bodyguard of Leonhardt. He followed him to Rhodes Island and works as a pathfinder, scout, and battlefield escort, using black-market weapons and electrokinetic Arts.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.story"
+      ]
+    },
+    {
+      "title": "A dependable field escort",
+      "summary": "Ayers supports Leonhardt's work in the field and protects him during Catastrophe-related missions. Though quiet and eccentric, he is determined to carry out his responsibilities as a scout and bodyguard.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Protecting the Doctor",
+      "paraphrase": "Ayers treats guarding the Doctor as his assigned responsibility and focuses on their safety before they leave.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.dialogue"
+      ]
+    },
+    {
+      "context": "Electrical Arts",
+      "paraphrase": "He wants to increase the amount of electrical charge his body can hold and is willing to experiment with help from an operator who uses electricity.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.dialogue"
+      ]
+    },
+    {
+      "context": "Leonhardt's expertise",
+      "paraphrase": "Ayers directs the Doctor to Leonhardt when asked about ore identification, recognizing that it is outside his own specialty.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.dialogue"
+      ]
+    },
+    {
+      "context": "Quiet determination",
+      "paraphrase": "He communicates tersely and prefers practical action, though his unusual interests sometimes show through.",
+      "sourceRefs": [
+        "narrative.Ayerscarpe.dialogue"
+      ]
+    }
+  ]
+}

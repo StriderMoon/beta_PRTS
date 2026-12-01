@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4203_kichi",
+    "fileNo": "HK16",
+    "codeName": "Kichisei",
+    "realName": null,
+    "DateofBirth": "March 10th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Spreadshooter",
+    "Trait": "Attacks all enemies within range, and deals 150% damage to enemies in the row directly in front of this unit.",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "166 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ato",
+        "date": "2026-01-16"
+      },
+      "China": {
+        "event": "Ato",
+        "date": "2025-08-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2310,
+    "ATK": 727,
+    "DEF": 190,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 31,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +31"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lucky Combo!"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lucky Combo!",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "For every type of enemy defeated after deployment, damage dealt by Kichisei +6%, stacking up to 2 times",
+            "For every type of enemy defeated after deployment, damage dealt by Kichisei +7% (+1%), stacking up to 2 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "For every type of enemy defeated after deployment, damage dealt by Kichisei +6%, stacking up to 3 times",
+            "For every type of enemy defeated after deployment, damage dealt by Kichisei +7% (+1%), stacking up to 3 times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Irasshaimase!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–42",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,50",
+          "duration": "36",
+          "effect": "Attack Interval increases slightly, ATK +20% after every attack, stacks up to 4 times"
+        },
+        {
+          "level": "M3",
+          "sp": "30,45",
+          "duration": "42",
+          "effect": "Attack Interval increases slightly, ATK +25% after every attack, stacks up to 4 times"
+        }
+      ]
+    },
+    {
+      "name": "Lucky Star, Shining Bright!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "24–36",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,44",
+          "duration": "30",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK +60%; Attack unmoveable 1.3; Slow duration 1.3 s; Attack stun 1.3"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "36",
+          "effect": "Effect values: Attack interval change 0.7 s; ATK +80%; Attack unmoveable 1.5; Slow duration 1.5 s; Attack stun 1.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Frugal Management alpha",
+      "condition": "Base",
+      "effect": "Trading Post: order-acquisition efficiency +10%.",
+      "buffId": "trade_ord_spd&share[001]"
+    },
+    {
+      "name": "Frugal Management beta",
+      "condition": "Elite 2",
+      "effect": "Trading Post: order-acquisition efficiency +20%.",
+      "buffId": "trade_ord_spd&share[002]"
+    }
+  ]
+}

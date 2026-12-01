@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_4231_clemnt",
+    "fileNo": "AE01",
+    "codeName": "Clementia",
+    "realName": null,
+    "DateofBirth": "September 17th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Primal",
+    "Trait": "Blocks 2 enemies, and can inflict Elemental damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Ægir",
+    "Height": "168 cm",
+    "combatExperience": "17 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Aegir"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Yet Another Wave",
+        "date": "2026-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2720,
+    "ATK": 920,
+    "DEF": 371,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Mediator of Life and Death"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Adapted Defense"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mediator of Life and Death",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When dealing Physical Damage, has a 25% chance to increase ATK to 120%. If the target's Defense is lower than its initial value the chance increases to 50%",
+            "When dealing Physical Damage, has a 25% chance to increase ATK to 135% (+15%) damage. If the target's Defense is lower than its initial value the chance increases to 50%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When dealing Physical Damage, has a 25% chance to increase ATK to 135%. If the target's Defense is lower than its initial value this chance increases to 50%",
+            "When dealing Physical Damage, has a 25% chance to increase ATK to 150% (+15%) damage. If the target's Defense is lower than its initial value the chance increases to 50%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Adapted Defense",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Takes 30% Reduced Physical and Arts Damage from enemies in front of this unit; if the enemy is a [Sea Monster], reduces damage taken by 50% instead",
+            "Takes 35% (+5%) Reduced Physical and Arts Damage from enemies in front of this unit; if the enemy is a [Sea Monster], reduces damage taken by 55% (+5%) instead"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Corrosive Strike",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "duration": "0",
+          "effect": "Increases the ATK of next attack to 225%, Deals 30% of Physical Damage as Corrosion - Player|Corrosion|nolink=1 Damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "duration": "0",
+          "effect": "Increases the ATK of next attack to 290%, Deals 35% of Physical Damage as Corrosion - Player|Corrosion|nolink=1 Damage"
+        }
+      ]
+    },
+    {
+      "name": "Maelstrom",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,20",
+          "duration": "16",
+          "effect": "Effect values: ASPD 100; Attack aoe atk scale 230%; Attack max passenger mass 8; Attack max passenger cnt 15; Attack move speed -70%; Attack water element 200; Attack physical atk scale 285%; Attack max target 5"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "duration": "16",
+          "effect": "Effect values: ASPD 100; Attack aoe atk scale 250%; Attack max passenger mass 8; Attack max passenger cnt 15; Attack move speed -70%; Attack water element 200; Attack physical atk scale 300%; Attack max target 5"
+        }
+      ]
+    },
+    {
+      "name": "Enemy of the Sea",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "28,45",
+          "duration": "0",
+          "effect": "Effect values: Attack max target 3; ATK damage scale 200%; Attack ep damage ratio 20%; Attack ep break duration 1; Projectile life time 3.5; S3 atk scale 270%; Ep damage scale 200%; Trigger time 10; Audio trigger cnt 3; Ep break duration 1"
+        },
+        {
+          "level": "M3",
+          "sp": "30,42",
+          "duration": "0",
+          "effect": "Effect values: Attack max target 3; ATK damage scale 235%; Attack ep damage ratio 20%; Attack ep break duration 1; Projectile life time 3.5; S3 atk scale 300%; Ep damage scale 250%; Trigger time 10; Audio trigger cnt 3; Ep break duration 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Negotiation Skills",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 20%.",
+      "buffId": "meet_spd&cost[110]"
+    },
+    {
+      "name": "Principles of Cooperation",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 15%.",
+      "buffId": "meet_spd&cost_char[000]"
+    }
+  ]
+}

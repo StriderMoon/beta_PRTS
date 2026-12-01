@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_113_cqbw",
+    "fileNo": "B214",
+    "codeName": "W",
+    "realName": null,
+    "DateofBirth": "Claims to have forgotten",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Artilleryman",
+    "Trait": "Deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "165 cm",
+    "combatExperience": "11 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Outstanding",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Babel"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Babel",
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-12-30"
+      },
+      "China": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1605,
+    "ATK": 912,
+    "DEF": 133,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 29,
+    "block": 1,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +35"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Insult to Injury"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ambush",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After remaining deployed for 10 seconds, obtains 40% Physical and Arts Dodge, and is less likely to be targeted by enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After remaining deployed for 10 seconds, obtains 60% Physical and Arts Dodge, and is less likely to be targeted by enemies"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Insult to Injury",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies in range take +18% Physical damage when Stun|Stunned",
+            "Enemies in range take +21% (+3%) Physical damage when Stun|Stunned|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "King of Hearts",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "effect": "Immediately launches a grenade, dealing 310% ATK as Physical Damage to all enemies hit and Stun|Stunning|nolink=true them for 2.1 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,16",
+          "effect": "Immediately launches a grenade, dealing 350% ATK as Physical Damage to all enemies hit and Stun|Stunning|nolink=true them for 3 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Jack in the Box",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Effect values: ATK damage scale 250%; Stun duration 1.8 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Effect values: ATK damage scale 280%; Stun duration 2.2 s"
+        }
+      ]
+    },
+    {
+      "name": "D12",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,39",
+          "effect": "Effect values: Max target 3; ATK damage scale 280%; Stun duration 4 s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,33",
+          "effect": "Effect values: Max target 4; ATK damage scale 310%; Stun duration 5 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[040]"
+    },
+    {
+      "name": "Patience",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +65%.",
+      "buffId": "train_spd&profession2[640]"
+    }
+  ]
+}

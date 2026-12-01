@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_497_ctable",
+    "fileNo": "R143",
+    "codeName": "Cantabile",
+    "realName": null,
+    "DateofBirth": "April 7th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "169 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ideal City",
+        "date": "2023-01-13"
+      },
+      "China": {
+        "event": "Ideal City",
+        "date": "2022-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1917,
+    "ATK": 560,
+    "DEF": 267,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Protean"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Protean",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6 when not blocking an enemy, ATK +6% when blocking an enemy",
+            "ASPD +8 (+2) when not blocking an enemy, ATK +8% (+2%) when blocking an enemy"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +12 when not blocking an enemy, ATK +12% when blocking an enemy",
+            "ASPD +14 (+2) when not blocking an enemy, ATK +14% (+2%) when blocking an enemy"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Penetrating Gaze",
+      "activation": "passive",
+      "spType": null,
+      "duration": "13–20",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "17",
+          "effect": "After deployment, ATK +70%. Generates 1 DP after each attack"
+        },
+        {
+          "level": "M3",
+          "duration": "20",
+          "effect": "After deployment, ATK +100%. Generates 1 DP after each attack"
+        }
+      ]
+    },
+    {
+      "name": "Specular Reflection",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,28",
+          "effect": "Effect values: ATK +28%; ASPD 34; DP gained 1; Attack trigger time 15"
+        },
+        {
+          "level": "M3",
+          "sp": "20,25",
+          "effect": "Effect values: ATK +40%; ASPD 50; DP gained 1; Attack trigger time 18"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Overlook Nothing α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are not on the Clue Board.",
+      "buffId": "meet_spd_notOwned[000]"
+    },
+    {
+      "name": "Overlook Nothing β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%, and increases the likelihood of obtaining clues that are not on the Clue Board.",
+      "buffId": "meet_spd_notOwned[010]"
+    }
+  ]
+}

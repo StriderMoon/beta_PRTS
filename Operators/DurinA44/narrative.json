@@ -1,0 +1,49 @@
+{
+  "operator": "Durin",
+  "story": [
+    {
+      "title": "Profile and Archive Files",
+      "summary": "Durin belongs to Rhodes Island's Reserve Team A4 and has an unusual gift for Arts that her physiology limits. Her severe, lifelong sleepiness rarely interferes with her work: she uses her small size for surprise attacks, eats heartily, and then looks for a place to nap.",
+      "sourceRefs": [
+        "narrative.Durin.story"
+      ]
+    },
+    {
+      "title": "Homeland and daily habits",
+      "summary": "Durin comes from an underground homeland and is known for sleeping through much of the day. The available archive material presents her routine as simple and consistent: complete her duties reliably, find a comfortable place to rest, and make up for the rest with an impressive appetite.",
+      "sourceRefs": [
+        "narrative.Durin.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sleep and work routine",
+      "paraphrase": "Durin often asks to rest, treats naps as part of her normal schedule, and jokes about sleeping wherever she can.",
+      "sourceRefs": [
+        "narrative.Durin.dialogue"
+      ]
+    },
+    {
+      "context": "Arts and operations",
+      "paraphrase": "She is proud of her earth-based Arts and supports the team in battle, even while grumbling about difficult assignments and apologizing after setbacks.",
+      "sourceRefs": [
+        "narrative.Durin.dialogue"
+      ]
+    },
+    {
+      "context": "The Doctor and Rhodes Island",
+      "paraphrase": "Durin introduces herself from below the Doctor's line of sight, shares her wish to talk about her homeland, and describes Rhodes Island as a comfortable place where she wants to do her part.",
+      "sourceRefs": [
+        "narrative.Durin.dialogue"
+      ]
+    },
+    {
+      "context": "Food and celebrations",
+      "paraphrase": "Her holiday conversations revolve around enjoying the cafeteria's food and giving the Doctor a practical gift that suits her fondness for sleep.",
+      "sourceRefs": [
+        "narrative.Durin.dialogue"
+      ]
+    }
+  ]
+}

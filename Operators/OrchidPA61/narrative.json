@@ -1,0 +1,56 @@
+{
+  "operator": "Orchid",
+  "story": [
+    {
+      "title": "The founding of Reserve Team A6",
+      "summary": "Orchid joined Rhodes Island's front lines hoping to escape office work, then found herself leading a squad whose members struggled to cooperate. Her first attempts to manage them fail, but an honest conversation about their shared pain helps the team work together and gives her a more genuine bond with A6.",
+      "sourceRefs": [
+        "narrative.Orchid.story"
+      ]
+    },
+    {
+      "title": "Orchid: Incomplete",
+      "summary": "Orchid agrees to design a wedding dress for Penny, whose illness makes the future uncertain. When Penny later asks her to stop because she does not want to bind Jerry to a life of grief, Orchid grieves for the unfinished dress and reflects on how the situation brought back her own fear of Oripathy.",
+      "sourceRefs": [
+        "narrative.Orchid.story"
+      ]
+    },
+    {
+      "title": "A6 and its growing bonds",
+      "summary": "Across other team stories, Orchid guides her younger squadmates, keeps an eye on their health and behavior, and listens when they struggle with their pasts. Though she often complains about A6, she values them and gradually accepts the complicated life she chose.",
+      "sourceRefs": [
+        "narrative.Orchid.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Team A6 and the wish for an ordinary life",
+      "paraphrase": "Orchid admits that she wanted a quiet, conventional job and finds the constant problems of A6 exhausting. Even so, she takes responsibility for the team and calls out each member's needs with practiced familiarity.",
+      "sourceRefs": [
+        "narrative.Orchid.dialogue"
+      ]
+    },
+    {
+      "context": "Leadership and operations",
+      "paraphrase": "She relies on plans and clear instructions, checks on the squad during missions, and praises the Doctor's leadership after difficult operations.",
+      "sourceRefs": [
+        "narrative.Orchid.dialogue"
+      ]
+    },
+    {
+      "context": "Work, health, and personal style",
+      "paraphrase": "Orchid's former fashion career informs her interest in appearance and self-expression. Her remarks also show how Oripathy affects her comfort and energy, even as she tries to keep up with work.",
+      "sourceRefs": [
+        "narrative.Orchid.dialogue"
+      ]
+    },
+    {
+      "context": "Care and celebrations",
+      "paraphrase": "She looks after her teammates with food and practical advice, and treats the Doctor to a thoughtful cosmetic gift. Her holiday comments show pride in how much A6 has grown despite its noisy habits.",
+      "sourceRefs": [
+        "narrative.Orchid.dialogue"
+      ]
+    }
+  ]
+}

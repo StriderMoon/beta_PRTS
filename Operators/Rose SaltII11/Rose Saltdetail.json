@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "InternalName": "char_4163_rosesa",
+    "fileNo": "II11",
+    "codeName": "Rose Salt",
+    "realName": "Pascuala",
+    "DateofBirth": "March 30th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Multi-target",
+    "Trait": "Restores the HP of 3 allies simultaneously.",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Phidia",
+    "Height": "146 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2025-06-05"
+      },
+      "China": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2024-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1675,
+    "ATK": 330,
+    "DEF": 151,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Herbalist Número Uno"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Herbalist Número Uno",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "ATK -5%, but allied Operators within range receive 5% more healing",
+            "ATK -5%, but allied Operators within range receive 7% (+2%) more healing"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK -5%, but allied Operators within range receive 10% more healing",
+            "ATK -5%, but allied Operators within range receive 12% (+2%) more healing"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK -5%, but allied Operators within range receive 15% more healing",
+            "ATK -5%, but allied Operators within range receive 17% (+2%) more healing"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Top-Notch Emergency Meds!",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "The next heal is increased to 165% ATK Can store 1 charge"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "The next heal is increased to 190% ATK Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Super-Fine Slow-Release Meds!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "27",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,40",
+          "duration": "27",
+          "effect": "Attack Interval reduces, 30% of Physical and Arts damage received by allied Operators within range becomes HP loss over 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "27,36",
+          "duration": "27",
+          "effect": "Attack Interval reduces, 50% of Physical and Arts damage received by allied Operators within range becomes HP loss over 5 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Time Is Money",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, +1 order limit for every level of that Trading Post",
+      "buffId": "trade_ord_limit&trade&lv[001]"
+    },
+    {
+      "name": "Order Distribution β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[1001]"
+    }
+  ]
+}

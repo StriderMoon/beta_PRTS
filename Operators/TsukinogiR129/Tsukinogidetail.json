@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_343_tknogi",
+    "fileNo": "R129",
+    "codeName": "Tsukinogi",
+    "realName": null,
+    "DateofBirth": "May 3rd",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Abjurer",
+    "Trait": "Deals Arts damage; When skill is active, attacks instead restore the HP of allies (heal amount is equal to 75% of ATK)",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "165 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Confirmed infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Pyrite",
+        "date": "2020-11-11"
+      },
+      "China": {
+        "event": "Contingency Contract Pyrite",
+        "date": "2020-06-02"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1620,
+    "ATK": 385,
+    "DEF": 175,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Improves Blessing"
+    },
+    {
+      "rank": 5,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Blessing",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Apply 12% Sanctuary effect to allies within range with less than 40% HP",
+            "Apply 14% (+2%) Sanctuary|nolink=true effect to allies within range with less than 40% HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Apply 18% Sanctuary|nolink=true effect to allies within range with less than 40% HP",
+            "Apply 20% (+2%) Sanctuary|nolink=true effect to allies within range with less than 40% HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Without a Trace",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,50",
+          "duration": "31",
+          "effect": "Grants 31% Physical and Arts Dodge to allies within Attack Range, and reveals Invisible|nolink=true enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "25,50",
+          "duration": "35",
+          "effect": "Grants 35% Physical and Arts Dodge to allies within Attack Range, and reveals Invisible|nolink=true enemies"
+        }
+      ]
+    },
+    {
+      "name": "Forest's Embrace",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,51",
+          "duration": "17",
+          "effect": "Effect values: Talent hp ratio 55%; Talent scale 2; Attack atk to hp recovery ratio 10%"
+        },
+        {
+          "level": "M3",
+          "sp": "23,48",
+          "duration": "20",
+          "effect": "Effect values: Talent hp ratio 60%; Talent scale 2.3; Attack atk to hp recovery ratio 12%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Catastrophe Messenger α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +30%",
+      "buffId": "hire_spd&clue[010]"
+    },
+    {
+      "name": "Empath's Insight",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed +35%.",
+      "buffId": "hire_spd&clue[100]"
+    }
+  ]
+}

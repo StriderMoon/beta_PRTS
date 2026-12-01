@@ -1,0 +1,56 @@
+{
+  "operator": "SilverAsh",
+  "story": [
+    {
+      "title": "The Silverash heir's return",
+      "summary": "After his parents' deaths, Enciodes studied abroad and returned to Kjerag determined to open the isolated country to the wider world. He founded Karlan Trade, rebuilt his clan's influence, and pursued modernization despite resistance from the other ruling clans.",
+      "sourceRefs": [
+        "narrative.SilverAsh.story"
+      ]
+    },
+    {
+      "title": "The Snowcap Incident",
+      "summary": "Enciodes's plan to reshape Kjerag's government brings him into conflict with the Browntail and Paleroche clans. Rhodes Island intervenes, and the crisis ends without major bloodshed; Pramanix becomes head of state and Kjerag begins opening to the outside world.",
+      "sourceRefs": [
+        "narrative.SilverAsh.story"
+      ]
+    },
+    {
+      "title": "An ally of Rhodes Island",
+      "summary": "After seeing the Doctor's judgment firsthand, Enciodes joins Rhodes Island as an operator while maintaining his role as Silverash clan patriarch and Karlan Trade leader. His cooperation is strategic, but he recognizes the Doctor as someone worthy of trust.",
+      "sourceRefs": [
+        "narrative.SilverAsh.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Karlan Trade and the Doctor",
+      "paraphrase": "SilverAsh treats the relationship with Rhodes Island as both an alliance and a personal test of judgment. He expects the Doctor to be decisive and considers trust more important than favorable contract terms.",
+      "sourceRefs": [
+        "narrative.SilverAsh.dialogue"
+      ]
+    },
+    {
+      "context": "Amiya and the future",
+      "paraphrase": "He recognizes Amiya's unusual potential and warns the Doctor that the choices made now could shape her future dramatically.",
+      "sourceRefs": [
+        "narrative.SilverAsh.dialogue"
+      ]
+    },
+    {
+      "context": "Ensia and family",
+      "paraphrase": "SilverAsh admits that guiding Ensia was his responsibility and asks the Doctor to help in his place. His restrained request hints at both affection and the distance between them.",
+      "sourceRefs": [
+        "narrative.SilverAsh.dialogue"
+      ]
+    },
+    {
+      "context": "Rivalry and mutual respect",
+      "paraphrase": "He anticipates that their interests may someday conflict, but is intrigued by the possibility of facing the Doctor as an equal and values the time they currently share.",
+      "sourceRefs": [
+        "narrative.SilverAsh.dialogue"
+      ]
+    }
+  ]
+}

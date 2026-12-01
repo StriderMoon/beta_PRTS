@@ -1,0 +1,35 @@
+{
+  "operator": "Astgenne the Lightchaser",
+  "story": [
+    {
+      "title": "Astgenne the Lightchaser",
+      "summary": "Astgenne the Lightchaser is Astgenne's elite form, connected to Kjerag observation and retrieval.",
+      "sourceRefs": [
+        "narrative.Astgenne the Lightchaser.story"
+      ]
+    },
+    {
+      "title": "Retracing Our Steps",
+      "summary": "Astgenne returns to Kjerag with new duties and seeks to guide its technological future.",
+      "sourceRefs": [
+        "narrative.Astgenne the Lightchaser.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An assistant again",
+      "paraphrase": "Astgenne says she is used to assisting the Doctor and can handle any amount of work.",
+      "sourceRefs": [
+        "narrative.Astgenne the Lightchaser.dialogue"
+      ]
+    },
+    {
+      "context": "Kjerag",
+      "paraphrase": "She likes Kjerag and observes that locals prayed to Kjeragandr when they saw her test Originium.",
+      "sourceRefs": [
+        "narrative.Astgenne the Lightchaser.dialogue"
+      ]
+    }
+  ]
+}

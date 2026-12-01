@@ -1,0 +1,35 @@
+{
+  "operator": "Specter the Unchained",
+  "story": [
+    {
+      "title": "Laurentina",
+      "summary": "Laurentina is an Aegir-Seaborn hybrid Abyssal Hunter who became mentally unstable after being injected with liquefied Originium by the Church of the Deep. She later recovers more fully in Iberia.",
+      "sourceRefs": [
+        "narrative.Specter the Unchained.story"
+      ]
+    },
+    {
+      "title": "The Unchained",
+      "summary": "Specter's Unchained form is Laurentina in control of herself rather than the nun-like Specter persona. In Stultifera Navis and Path of Life, she confronts her past and fights alongside the Abyssal Hunters.",
+      "sourceRefs": [
+        "narrative.Specter the Unchained.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A blunt combatant",
+      "paraphrase": "Specter says she did not become an Abyssal Hunter for lofty ideals but because the life suited her.",
+      "sourceRefs": [
+        "narrative.Specter the Unchained.dialogue"
+      ]
+    },
+    {
+      "context": "Madness and combat",
+      "paraphrase": "She rejects being called mad but happily accepts the description of her combat style as commendably mad.",
+      "sourceRefs": [
+        "narrative.Specter the Unchained.dialogue"
+      ]
+    }
+  ]
+}

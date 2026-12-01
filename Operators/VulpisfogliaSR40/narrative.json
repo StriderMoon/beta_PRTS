@@ -1,0 +1,35 @@
+{
+  "operator": "Vulpisfoglia",
+  "story": [
+    {
+      "title": "Ingrid Venezia",
+      "summary": "Vulpisfoglia is Ingrid Venezia, a former Siracusan mafiosa and mother of Suzuran.",
+      "sourceRefs": [
+        "narrative.Vulpisfoglia.story"
+      ]
+    },
+    {
+      "title": "I Portatori dei Velluti",
+      "summary": "Ingrid hunts for the truth behind Suzuran's infection and refuses to rejoin Famiglia Venezia.",
+      "sourceRefs": [
+        "narrative.Vulpisfoglia.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Protection",
+      "paraphrase": "Vulpisfoglia says the Doctor should delegate paperwork and give her names to protect or eliminate.",
+      "sourceRefs": [
+        "narrative.Vulpisfoglia.dialogue"
+      ]
+    },
+    {
+      "context": "Lisa",
+      "paraphrase": "She sends clothes, snacks, and gifts to Lisa and worries that she may meet Lappland.",
+      "sourceRefs": [
+        "narrative.Vulpisfoglia.dialogue"
+      ]
+    }
+  ]
+}

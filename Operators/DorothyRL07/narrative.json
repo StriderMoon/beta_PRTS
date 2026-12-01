@@ -1,0 +1,35 @@
+{
+  "operator": "Dorothy",
+  "story": [
+    {
+      "title": "Dorothy Franks",
+      "summary": "Dorothy is a Columbian Zalak director of Rhine Lab's Originium Arts Section who hopes to eliminate sorrow and conflict. Her vision becomes a dangerous plan to merge Terran minds into one controlled consciousness.",
+      "sourceRefs": [
+        "narrative.Dorothy.story"
+      ]
+    },
+    {
+      "title": "Dorothy's Vision",
+      "summary": "Dorothy's mentor Ferdinand manipulates her research. After the Test Site 359 incident, Dorothy joins colleagues in stopping her flawed creations and becomes a Rhodes Island representative.",
+      "sourceRefs": [
+        "narrative.Dorothy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Scientific obsession",
+      "paraphrase": "Dorothy admits that scientists may ignore social and ethical boundaries while pursuing an obsession.",
+      "sourceRefs": [
+        "narrative.Dorothy.dialogue"
+      ]
+    },
+    {
+      "context": "Saria and Control",
+      "paraphrase": "She sees Saria and Kristen as strong-willed idealists and worries whether she, too, has an unforgiving edge.",
+      "sourceRefs": [
+        "narrative.Dorothy.dialogue"
+      ]
+    }
+  ]
+}

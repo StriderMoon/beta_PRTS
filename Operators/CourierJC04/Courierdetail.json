@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_198_blackd",
+    "fileNo": "JC04",
+    "codeName": "Courier",
+    "realName": "Weiss",
+    "DateofBirth": "March 5th",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": "Itra",
+    "Height": "177 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1985,
+    "ATK": 435,
+    "DEF": 322,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Karlan Patrol"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Karlan Patrol",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "DEF +8% when two or more enemies are blocked",
+            "DEF +11% (+3%) when two or more enemies are blocked"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "DEF +16% when two or more enemies are blocked",
+            "DEF +19% (+3%) when two or more enemies are blocked"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge β",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,33",
+          "effect": "Instantly gains 9 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "13,30",
+          "effect": "Instantly gains 9 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Command - Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,34",
+          "duration": "15",
+          "effect": "Immediately gains 3 Deployment Points Gradually obtains 8 DP during the skill duration; DEF +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "17,30",
+          "duration": "15",
+          "effect": "Immediately gains 3 Deployment Points Gradually obtains 8 DP during the skill duration; DEF +80%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Karlan Trade α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +15% and the order limit +2",
+      "buffId": "trade_ord_spd&limit[020]"
+    },
+    {
+      "name": "Courier",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Karlan Trade",
+      "buffId": "meet_spd&team[040]"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_394_hadiya",
+    "fileNo": "SG28",
+    "codeName": "Hadiya",
+    "realName": null,
+    "DateofBirth": "July 22nd",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Mercenary",
+    "Trait": "Can spend DP to strengthen combat abilities",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "167 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Average"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Retracing Our Steps",
+        "date": "2026-04-14"
+      },
+      "China": {
+        "event": "Retracing Our Steps",
+        "date": "2025-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2895,
+    "ATK": 530,
+    "DEF": 393,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 2,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 55,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Child of the Wilds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Child of the Wilds",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: ATK +2%; Max stack cnt 3; Stun duration 2 s",
+            "Effect values: ATK +3%; Max stack cnt 3; Stun duration 2 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: ATK +4%; Max stack cnt 5; Stun duration 2 s",
+            "Effect values: ATK +5%; Max stack cnt 5; Stun duration 2 s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Enhanced Desert Tactics",
+      "activation": "Manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,24",
+          "duration": "30",
+          "effect": "+70% DEF Equipment Alteration|nolink=true: Consumes 10 DP to gain +70% ATK until skill ends Can use Equipment Alteration"
+        },
+        {
+          "level": "M3",
+          "sp": "13,20",
+          "duration": "30",
+          "effect": "+100% DEF Equipment Alteration|nolink=true: Consumes 10 DP to gain +100% ATK until skill ends Can use Equipment Alteration"
+        }
+      ]
+    },
+    {
+      "name": "Blade of the Qarnsayf",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "11,31",
+          "duration": "20",
+          "effect": "Effect values: ATK +135%; Attack max target 3; DP gained 10; Retrigger cost 15; Extra.duration 15"
+        },
+        {
+          "level": "M3",
+          "sp": "15,26",
+          "duration": "20",
+          "effect": "Effect values: ATK +150%; Attack max target 3; DP gained 10; Retrigger cost 15; Extra.duration 15"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Specialization alpha",
+      "condition": "Base",
+      "effect": "Training Room: specialization training speed +30%.",
+      "buffId": "train_spd&profession2[321]"
+    },
+    {
+      "name": "Legacy of Courage",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%; +45%.",
+      "buffId": "train_spd&profession2[322]"
+    }
+  ]
+}

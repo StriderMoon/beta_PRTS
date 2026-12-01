@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_1046_sbell2",
+    "fileNo": "KJ02",
+    "codeName": "Pramanix the Prerita",
+    "realName": null,
+    "DateofBirth": "February 13th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Phalanx",
+    "Trait": "Normally does not attack, but has greatly increased DEF and RES; When skill is active, attacks deal AoE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "161 cm",
+    "combatExperience": "6 months",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_174_slbell",
+    "release": {
+      "global": {
+        "event": "Retracing Our Steps",
+        "date": "2026-04-14"
+      },
+      "China": {
+        "event": "Retracing Our Steps",
+        "date": "2025-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2058,
+    "ATK": 836,
+    "DEF": 265,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Blessing of Karlan"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Unending Snows"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Unending Snows",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Interval 10 s; Max cast cnt 5; Movement speed -10%; Talent magic scale 0.2; First snow 0",
+            "Effect values: Interval 10 s; Max cast cnt 5; Movement speed -10%; Talent magic scale 0.25; First snow 0"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Interval 7.5 s; Max cast cnt 5; Movement speed -10%; Talent magic scale 0.5; First snow 0",
+            "Effect values: Interval 7.5 s; Max cast cnt 5; Movement speed -10%; Talent magic scale 0.55; First snow 0"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Interval 5.5 s; Max cast cnt 5; Movement speed -12%; Talent magic scale 0.75; First snow 0",
+            "Effect values: Interval 5.5 s; Max cast cnt 5; Movement speed -12%; Talent magic scale 0.8; First snow 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blessing of Karlan",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: HP restored 100%; Cold 1.5; Freeze 4; C2e freeze 8",
+            "Effect values: HP restored 100%; Cold 2; Freeze 4; C2e freeze 8"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Ere Snow, Bells Chime",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,12",
+          "effect": "Effect values: ATK damage scale 480%; Force 1; Cold 3.5; Trig cnt 5"
+        },
+        {
+          "level": "M3",
+          "sp": "12,12",
+          "effect": "Effect values: ATK damage scale 520%; Force 1; Cold 3.5; Trig cnt 5"
+        }
+      ]
+    },
+    {
+      "name": "Peaks, Clad in Frost",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,52",
+          "effect": "Effect values: Attack atk scale s2 350%; Talent s2 magic scale 20%; Talent max cast tile count 20; Talent cold 5; Talent token key token_10058_sbell2_icetgt"
+        },
+        {
+          "level": "M3",
+          "sp": "0,45",
+          "effect": "Effect values: Attack atk scale s2 380%; Talent s2 magic scale 20%; Talent max cast tile count 20; Talent cold 5; Talent token key token_10058_sbell2_icetgt"
+        }
+      ]
+    },
+    {
+      "name": "Towards the Mountains, Bow",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "35,53",
+          "duration": "35",
+          "effect": "Effect values: ATK +70%; ASPD 30; Magic resist penetrate fixed 10; Attract time 10; Interval 1.5 s; Attack atk scale s3 210%"
+        },
+        {
+          "level": "M3",
+          "sp": "42,50",
+          "duration": "35",
+          "effect": "Effect values: ATK +100%; ASPD 30; Magic resist penetrate fixed 10; Attract time 10; Interval 1.5 s; Attack atk scale s3 260%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Saintly Reputation",
+      "condition": "Base",
+      "effect": "Reception Room: recruitment efficiency modifier +20%.",
+      "buffId": "hire_spd_cost&char[000]"
+    },
+    {
+      "name": "Returning to the Snow Realm",
+      "condition": "Elite 2",
+      "effect": "Reception Room: recruitment efficiency modifier +35%; +10%.",
+      "buffId": "hire_spd_cost&char[001]"
+    }
+  ]
+}

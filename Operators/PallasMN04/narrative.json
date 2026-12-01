@@ -1,0 +1,49 @@
+{
+  "operator": "Pallas",
+  "story": [
+    {
+      "title": "Goddess of Victory and Wisdom",
+      "summary": "Pallas is a Minoan Forte priestess from Akroti who became a local hero by helping defend the village. She hides her Oripathy and later seeks treatment and cooperation with Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Pallas.story"
+      ]
+    },
+    {
+      "title": "Preluding Lights",
+      "summary": "Pallas and her Sarkaz bodyguard rescue the wounded Heavyrain, then defend themselves against an assassin sent to kill her.",
+      "sourceRefs": [
+        "narrative.Pallas.story"
+      ]
+    },
+    {
+      "title": "Hymnoi Wisdom",
+      "summary": "Pallas takes part in the Minoan festival and joins Rhodes Island's efforts to help people in Victoria, including conversations with Perfumer about treatment through familiar memories and flavors.",
+      "sourceRefs": [
+        "narrative.Pallas.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A priestess and a drinker",
+      "paraphrase": "Pallas speaks grandly of ceremony and history, then reveals that she often regrets how much wine she has drunk.",
+      "sourceRefs": [
+        "narrative.Pallas.dialogue"
+      ]
+    },
+    {
+      "context": "The festival",
+      "paraphrase": "She remembers performances, wine, and chariot racing, and finds Rhodes Island full of like-minded people.",
+      "sourceRefs": [
+        "narrative.Pallas.dialogue"
+      ]
+    },
+    {
+      "context": "Fate and freedom",
+      "paraphrase": "Pallas sees Rhodes Island as a struggle against fate and celebrates poetry, war, and freedom.",
+      "sourceRefs": [
+        "narrative.Pallas.dialogue"
+      ]
+    }
+  ]
+}

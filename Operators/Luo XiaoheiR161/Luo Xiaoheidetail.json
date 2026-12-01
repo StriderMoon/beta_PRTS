@@ -1,0 +1,150 @@
+{
+  "profile": {
+    "InternalName": "char_4067_lolxh",
+    "fileNo": "R161",
+    "codeName": "Luo Xiaohei",
+    "realName": null,
+    "DateofBirth": "November 1st",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Lord",
+    "Trait": "Can launch Ranged Attacks that deal 80% of normal ATK",
+    "position": "Melee",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "Unknown",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "It's Been A While",
+        "date": "2023-04-07"
+      },
+      "China": {
+        "event": "It's Been A While",
+        "date": "2022-09-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2040,
+    "ATK": 698,
+    "DEF": 325,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 25
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    }
+  ],
+  "talent": [
+    {
+      "name": "Executor-in-Training",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Effect values: Movement speed -80%; SP gained 1; Interval 10 s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Movement speed -80%; SP gained 2; Interval 10 s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tail Afterimage",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Can switch between the original state and the following state: Attack range becomes 4 adjacent tiles, ASPD +25, gains 35% Physical Dodge, and attacks all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "0,10",
+          "effect": "Can switch between the original state and the following state: Attack range becomes 4 adjacent tiles, ASPD +40, gains 45% Physical Dodge, and attacks all blocked enemies"
+        }
+      ]
+    },
+    {
+      "name": "Broken Blade",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,40",
+          "duration": "20",
+          "effect": "ATK +40%, ranged attacks no longer reduce ATK, target 1 more enemy, and add an additional attack that ignores 160 enemy DEF when target HP is below 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "20",
+          "effect": "ATK +70%, ranged attacks no longer reduce ATK, target 1 more enemy, and add an additional attack that ignores 200 enemy DEF when target HP is below 50%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Spiritshaping: Metal",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material with a base Morale cost of 8, byproduct production chance is increased by 50%",
+      "buffId": "workshop_proc_cost[000]"
+    },
+    {
+      "name": "Catform",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process any material, any recipes with Morale cost of 4 or higher have their Morale cost divided by 4",
+      "buffId": "workshop_formula_lolxh[000]"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_199_yak",
+    "fileNo": "JC03",
+    "codeName": "Matterhorn",
+    "realName": null,
+    "DateofBirth": "May 19th",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense"
+    ],
+    "gender": "Male",
+    "race": "Forte",
+    "Height": "182 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3235,
+    "ATK": 375,
+    "DEF": 670,
+    "RES": 5,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 385,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +250"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Snowfield Guard",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +7"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +15"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Stamina Enhancement",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,39",
+          "duration": "27",
+          "effect": "Max HP +40%; Restores HP by 30 per second"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "Max HP +70%; Restores HP by 40 per second"
+        }
+      ]
+    },
+    {
+      "name": "Cold Resistance",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,44",
+          "duration": "27",
+          "effect": "Max HP +40%; DEF +15%; RES +70%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,32",
+          "duration": "30",
+          "effect": "Max HP +50%; DEF +30%; RES +100%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Karlan Trade α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +15% and the order limit +2",
+      "buffId": "trade_ord_spd&limit[020]"
+    },
+    {
+      "name": "Defender Expert β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Defender Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[031]"
+    }
+  ]
+}

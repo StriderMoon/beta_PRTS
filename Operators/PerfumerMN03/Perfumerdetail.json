@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_181_flower",
+    "fileNo": "MN03",
+    "codeName": "Perfumer",
+    "realName": "Lena Athopoulou",
+    "DateofBirth": "January 30th",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Multi-target",
+    "Trait": "Restores the HP of up to 3 allies simultaneously.",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "158 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1560,
+    "ATK": 320,
+    "DEF": 145,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 25,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +19"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lavender/Lavender's Fragrance"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lavender",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Restores the HP of all allies by 3% of Perfumer's ATK per second",
+            "Restores the HP of all allies by 3.5% (+0.5%) of Perfumer's ATK per second"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lavender's Fragrance",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores the HP of all allies by 5% of Perfumer's ATK per second",
+            "Restores the HP of all allies by 5.5% (+0.5%) of Perfumer's ATK per second"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "25",
+          "effect": "ATK +70%"
+        }
+      ]
+    },
+    {
+      "name": "Fine Blending",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,60",
+          "duration": "30",
+          "effect": "ASPD -50; ATK +210%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,60",
+          "duration": "30",
+          "effect": "ASPD -50; ATK +250%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Pharmacology·α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 75%",
+      "buffId": "workshop_formula_probability[110]"
+    },
+    {
+      "name": "Standardization β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    }
+  ]
+}

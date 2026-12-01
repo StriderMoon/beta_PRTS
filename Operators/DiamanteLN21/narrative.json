@@ -1,0 +1,35 @@
+{
+  "operator": "Diamante",
+  "story": [
+    {
+      "title": "Heinz",
+      "summary": "Heinz is a Leithanian gem appraiser who also steals jewelry under the name Diamante.",
+      "sourceRefs": [
+        "narrative.Diamante.story"
+      ]
+    },
+    {
+      "title": "Refracted Starlight",
+      "summary": "Heinz uses refraction Arts to counterfeit and steal a noble's gem, exposing the corruption of Graf Saxon.",
+      "sourceRefs": [
+        "narrative.Diamante.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Poor vision",
+      "paraphrase": "Diamante says his eyesight makes clerical work difficult and asks for limited tasks.",
+      "sourceRefs": [
+        "narrative.Diamante.dialogue"
+      ]
+    },
+    {
+      "context": "Gem crystals",
+      "paraphrase": "He explains that his weapon needs high-purity crystals and that even valuable stones may be cut for scraps.",
+      "sourceRefs": [
+        "narrative.Diamante.dialogue"
+      ]
+    }
+  ]
+}

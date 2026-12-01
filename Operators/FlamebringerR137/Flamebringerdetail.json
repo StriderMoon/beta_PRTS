@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_131_flameb",
+    "fileNo": "R137",
+    "codeName": "Flamebringer",
+    "realName": null,
+    "DateofBirth": "December 25th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Sarkaz",
+    "Height": "190 cm",
+    "combatExperience": "15 years",
+    "InfectionStatus": "Originium crystals present on the body. Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operational Intelligence",
+        "date": "2020-03-25"
+      },
+      "China": {
+        "event": "Operational Intelligence",
+        "date": "2019-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3907,
+    "ATK": 918,
+    "DEF": 195,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": 45,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Bloody Slaughter"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bloody Slaughter",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases Max HP by 20 after defeating an enemy, stacking up to 30 times.",
+            "Increases Max HP by 30 (+10 after defeating an enemy, stacking up to 30 times."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases Max HP by 40 after defeating an enemy, stacking up to 30 times.",
+            "Increases Max HP by 50 (+10 after defeating an enemy, stacking up to 30 times."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Blood Pact",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack's power is increased to 190%, and restores HP by 7%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "The next attack's power is increased to 220%, and restores HP by 8%"
+        }
+      ]
+    },
+    {
+      "name": "Blade Demon",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,48",
+          "duration": "∞",
+          "effect": "ATK +50%; ASPD +30 Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,40",
+          "duration": "∞",
+          "effect": "ATK +70%; ASPD +45 Unlimited duration"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tech Theory",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[000]"
+    },
+    {
+      "name": "Arise",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Skill Summaries, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[020]"
+    }
+  ]
+}

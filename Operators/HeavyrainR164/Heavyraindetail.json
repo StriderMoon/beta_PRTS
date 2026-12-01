@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_304_zebra",
+    "fileNo": "R164",
+    "codeName": "Heavyrain",
+    "realName": null,
+    "DateofBirth": "March 3rd",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "159 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Walk in the Dust",
+        "date": "2021-09-30"
+      },
+      "China": {
+        "event": "A Walk in the Dust",
+        "date": "2021-04-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3380,
+    "ATK": 378,
+    "DEF": 721,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": null,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Striped Camouflage"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Striped Camouflage",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Heavyrain and allies on high ground tiles within the 8 surrounding tiles gain 10% Physical Dodge",
+            "Heavyrain and allies on high ground tiles within the 8 surrounding tiles gain 13% (+3%) Physical Dodge"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Heavyrain and allies on high ground tiles within the 8 surrounding tiles gain 20% Physical Dodge",
+            "Heavyrain and allies on high ground tiles within the 8 surrounding tiles gain 23% (+3%) Physical Dodge"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Emergency Camouflage",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "4",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "duration": "4",
+          "effect": "Effect values: Hp recovery per sec 50; Cnt 1"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "duration": "4",
+          "effect": "Effect values: Hp recovery per sec 70; Cnt 2"
+        }
+      ]
+    },
+    {
+      "name": "Group Camouflage",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,48",
+          "duration": "17",
+          "effect": "Stops attacking; DEF +40% and Max HP +40%. Self and allies in the surrounding 4 tiles gain Camouflage|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "20",
+          "effect": "Stops attacking; DEF +55% and Max HP +55%. Self and allies in the surrounding 4 tiles gain Camouflage|nolink=true"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guarding",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[006]"
+    },
+    {
+      "name": "Defender Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Defender Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[030]"
+    }
+  ]
+}

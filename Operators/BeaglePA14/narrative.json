@@ -1,0 +1,21 @@
+{
+  "operator": "Beagle",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Beagle trained and served with Fang and Kroos in a Columbia garrison. After contracting Oripathy, she struggled with guilt and feared she had become a burden to her friends. The three eventually came to Rhodes Island together, where Beagle found purpose in protecting the people around her and helping with everyday team life.",
+      "sourceRefs": [
+        "narrative.Beagle.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Training, squad, and trust conversations",
+      "paraphrase": "Beagle is an earnest rookie who worries about training and battle, seeks reassurance, and deeply values her friends. Her comments increasingly show pride in being able to guard the Doctor and the Rhodes Island team.",
+      "sourceRefs": [
+        "narrative.Beagle.dialogue"
+      ]
+    }
+  ]
+}

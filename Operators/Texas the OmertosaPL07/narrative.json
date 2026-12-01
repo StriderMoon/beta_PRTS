@@ -1,0 +1,35 @@
+{
+  "operator": "Texas the Omertosa",
+  "story": [
+    {
+      "title": "Texas the Omertosa",
+      "summary": "Texas returns to Siracusa to cut ties with her family's mafia past and fulfill the pact that has followed her since the Texas famiglia's destruction.",
+      "sourceRefs": [
+        "narrative.Texas the Omertosa.story"
+      ]
+    },
+    {
+      "title": "Il Siracusano",
+      "summary": "Texas works alongside Penguin Logistics and Rhodes Island to protect Nuova Volsinii and confront the remnants of Siracusan tradition.",
+      "sourceRefs": [
+        "narrative.Texas the Omertosa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An old reunion",
+      "paraphrase": "Texas says guarding the Doctor again is both a reunion and a renewed responsibility.",
+      "sourceRefs": [
+        "narrative.Texas the Omertosa.dialogue"
+      ]
+    },
+    {
+      "context": "Returning to Lungmen",
+      "paraphrase": "She is determined to return to Lungmen and Penguin Logistics after severing her ties in Siracusa.",
+      "sourceRefs": [
+        "narrative.Texas the Omertosa.dialogue"
+      ]
+    }
+  ]
+}

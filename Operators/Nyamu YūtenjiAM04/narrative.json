@@ -1,0 +1,35 @@
+{
+  "operator": "Nyamu Yūtenji",
+  "story": [
+    {
+      "title": "Nyamu Yūtenji",
+      "summary": "Nyamu Yūtenji is Amoris of Ave Mujica and a drummer, social media influencer, and theater student.",
+      "sourceRefs": [
+        "narrative.Nyamu Yūtenji.story"
+      ]
+    },
+    {
+      "title": "Somniloquium Serenum",
+      "summary": "Nyamu participates in Ave Mujica and tries to establish her public identity in the dreamscape.",
+      "sourceRefs": [
+        "narrative.Nyamu Yūtenji.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A content creator",
+      "paraphrase": "Nyamu considers making a vlog in Rhodes Island and hopes it might attract views.",
+      "sourceRefs": [
+        "narrative.Nyamu Yūtenji.dialogue"
+      ]
+    },
+    {
+      "context": "Ave Mujica",
+      "paraphrase": "She is eager to interview operators and learn how they pursue their own goals.",
+      "sourceRefs": [
+        "narrative.Nyamu Yūtenji.dialogue"
+      ]
+    }
+  ]
+}

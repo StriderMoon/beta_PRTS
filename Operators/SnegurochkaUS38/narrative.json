@@ -1,0 +1,35 @@
+{
+  "operator": "Snegurochka",
+  "story": [
+    {
+      "title": "Ksenia Nelidova",
+      "summary": "Snegurochka is a Liberi scientist and researcher from Ursus who studies central and far-northern mining.",
+      "sourceRefs": [
+        "narrative.Snegurochka.story"
+      ]
+    },
+    {
+      "title": "Episode 16",
+      "summary": "Snegurochka works with new Rhodes Island research efforts and wants to preserve experimental data more reliably.",
+      "sourceRefs": [
+        "narrative.Snegurochka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Organized data",
+      "paraphrase": "Snegurochka gives exact locations for reports and mathematical formulae.",
+      "sourceRefs": [
+        "narrative.Snegurochka.dialogue"
+      ]
+    },
+    {
+      "context": "Physical records",
+      "paraphrase": "She prefers writing data on paper because it feels safer than letting a terminal delete or classify it.",
+      "sourceRefs": [
+        "narrative.Snegurochka.dialogue"
+      ]
+    }
+  ]
+}

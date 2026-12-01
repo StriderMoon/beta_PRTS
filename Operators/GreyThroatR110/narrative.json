@@ -1,0 +1,56 @@
+{
+  "operator": "GreyThroat",
+  "story": [
+    {
+      "title": "A childhood marked by loss",
+      "summary": "GreyThroat was raised by parents who traveled as Originium researchers. They died during a confrontation involving the Infected and the government, leaving her with lasting trauma and resentment toward Originium, which she associates with the suffering she witnessed.",
+      "sourceRefs": [
+        "narrative.GreyThroat.story"
+      ]
+    },
+    {
+      "title": "Choosing to stay with Rhodes Island",
+      "summary": "Rhodes Island gave GreyThroat space to leave if she wished, but witnessing the purge of the Infected in Lungmen and encountering Faust changed her decision. She chose to remain and fight for a future in which the Infected can claim hope on equal terms.",
+      "sourceRefs": [
+        "narrative.GreyThroat.story"
+      ]
+    },
+    {
+      "title": "Finding trust in the team",
+      "summary": "GreyThroat's nightmares and fear do not disappear, but she gradually becomes more at ease among Rhodes Island's operators. Her conversations show her beginning to rely on Amiya, Blaze, and the Doctor while continuing her work as a sharpshooter.",
+      "sourceRefs": [
+        "narrative.GreyThroat.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Equality for the Infected",
+      "paraphrase": "GreyThroat believes infected people should have the same right to hope as everyone else, without being treated as a special case or denied equal standing.",
+      "sourceRefs": [
+        "narrative.GreyThroat.dialogue"
+      ]
+    },
+    {
+      "context": "Trauma and nightmares",
+      "paraphrase": "She admits that Catastrophes, Originium, and Oripathy still frighten her, but says the people around her make her feel less alone.",
+      "sourceRefs": [
+        "narrative.GreyThroat.dialogue"
+      ]
+    },
+    {
+      "context": "Blaze and the team",
+      "paraphrase": "GreyThroat worries about Blaze's recklessness and is sometimes blunt enough to upset others, yet she wants to understand her teammates and remains affected when she hurts them.",
+      "sourceRefs": [
+        "narrative.GreyThroat.dialogue"
+      ]
+    },
+    {
+      "context": "A changing Rhodes Island",
+      "paraphrase": "She recognizes that Rhodes Island is changing under the Doctor's leadership and appreciates its direction, even as she continues to speak frankly.",
+      "sourceRefs": [
+        "narrative.GreyThroat.dialogue"
+      ]
+    }
+  ]
+}

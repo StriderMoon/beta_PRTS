@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_423_blemsh",
+    "fileNo": "KZ09",
+    "codeName": "Blemishine",
+    "realName": "Maria Nearl",
+    "DateofBirth": "July 15th",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "165 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Maria Nearl",
+        "date": "2021-04-08"
+      },
+      "China": {
+        "event": "Maria Nearl",
+        "date": "2020-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3242,
+    "ATK": 491,
+    "DEF": 581,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mercy"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Knight of Sword and Shield",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, allies that have a Defensive Recovery skill also gain 1 SP when attacking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mercy",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Blemishine can attack and will prioritize Sleep|Sleeping enemies; Increase ATK to 120% when attacking Sleep|Sleeping|nolink=true enemies",
+            "Blemishine can attack and will prioritize Sleep|Sleeping|nolink=true enemies; Increase ATK to 124% (+4%) when attacking Sleep|Sleeping|nolink=true enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Blemishine can attack and will prioritize Sleep|Sleeping|nolink=true enemies; Increase ATK to 140% when attacking Sleep|Sleeping|nolink=true enemies",
+            "Blemishine can attack and will prioritize Sleep|Sleeping|nolink=true enemies; Increase ATK to 144% (+4%) when attacking Sleep|Sleeping|nolink=true enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Surging Brilliance",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack deals 220% ATK as Physical damage and restores the HP of a nearby ally for 120% of Blemishine's ATK Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack deals 260% ATK as Physical damage and restores the HP of a nearby ally for 150% of Blemishine's ATK Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Deterring Radiance",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "duration": "10",
+          "effect": "ATK +70% and all ground enemies within the same tile as herself are put to Sleep|nolink=true. Restores the HP of all nearby allies by 17% of Blemishine's ATK every second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "duration": "10",
+          "effect": "ATK +110% and all ground enemies within the same tile as herself are put to Sleep|nolink=true. Restores the HP of all nearby allies by 20% of Blemishine's ATK every second"
+        }
+      ]
+    },
+    {
+      "name": "Divine Avatar",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,28",
+          "duration": "22",
+          "effect": "ATK +80%, DEF +30%; Every attack deals an additional 70% ATK as Arts damage and restores the HP of a nearby ally besides herself for 80% of Blemishine's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "30",
+          "effect": "ATK +110%, DEF +60%; Every attack deals an additional 100% ATK as Arts damage and restores the HP of a nearby ally besides herself for 100% of Blemishine's ATK"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Careful Planning",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, reduces the LMD cost.",
+      "buffId": "workshop_formula_free[000]"
+    },
+    {
+      "name": "Passionate Tinker",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, increases the byproduct production rate by 40%, and decreases the Morale consumption of recipes that cost 8 Morale or more by -4",
+      "buffId": "workshop_formula_cost2[000]"
+    }
+  ]
+}

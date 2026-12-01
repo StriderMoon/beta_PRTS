@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_258_podego",
+    "fileNo": "R157",
+    "codeName": "Podenco",
+    "realName": null,
+    "DateofBirth": "March 25th",
+    "rarity": 4,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Perro",
+    "Height": "145 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Children of Ursus",
+        "date": "2020-09-29"
+      },
+      "China": {
+        "event": "Children of Ursus",
+        "date": "2020-06-17"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1163,
+    "ATK": 492,
+    "DEF": 96,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Gardener"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Gardener",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all Supporter Operators gain +5% ATK",
+            "When deployed, all Supporter Operators gain +7% (+2%) ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all Supporter Operators gain +9% ATK",
+            "When deployed, all Supporter Operators gain +11% (+2%) ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Aromatherapy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,29",
+          "duration": "22",
+          "effect": "ATK +30%, now heals allied units instead of attacking"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "25",
+          "effect": "ATK +60%, now heals allied units instead of attacking"
+        }
+      ]
+    },
+    {
+      "name": "Spread Spores",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,29",
+          "effect": "Effect values: Projectile delay time 5; ATK damage scale 60%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,23",
+          "effect": "Effect values: Projectile delay time 6; ATK damage scale 80%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Thoughtfulness",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    },
+    {
+      "name": "Convalescence",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.65 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[001]"
+    }
+  ]
+}

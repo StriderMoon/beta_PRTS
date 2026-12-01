@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_446_aroma",
+    "fileNo": "SR39",
+    "codeName": "Aroma",
+    "realName": "Aroma Rinaldi",
+    "DateofBirth": "August 1st",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Blast",
+    "Trait": "Deals AOE Arts damage in a long line",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "157 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Babel (event)",
+        "date": "2024-10-10"
+      },
+      "China": {
+        "event": "Babel (event)",
+        "date": "2024-04-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1591,
+    "ATK": 760,
+    "DEF": 115,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": 60,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Let's Get Saponaceous!"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Let's Get Saponaceous!",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "The first hit against each enemy has ATK increased to 105% and Levitates the target for 2.5s",
+            "The first hit against each enemy has ATK increased to 110% (+5%) and Levitates the target for 2.5s"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The first hit against each enemy has ATK increased to 110% and Levitates the target for 2.5s",
+            "The first hit against each enemy has ATK increased to 115% (+5%) and Levitates the target for 2.5s"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Cleaning",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "Next attack deals 180% ATK as Arts damage, plus an additional 70% ATK as Arts damage to aerial enemies Can store up to 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Next attack deals 210% ATK as Arts damage, plus an additional 90% ATK as Arts damage to aerial enemies Can store up to 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Caution! Wet Floor!",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "23",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "21,48",
+          "duration": "23",
+          "effect": "ATK +80%, and deals 80% ATK as Arts damage to Levitated enemies within range when they fall back to the ground."
+        },
+        {
+          "level": "M3",
+          "sp": "27,42",
+          "duration": "23",
+          "effect": "ATK +100%, and deals 110% ATK as Arts damage to Levitated enemies within range when they fall back to the ground."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clean Breeze",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal productivity +25% , and Morale consumed per hour +0.25",
+      "buffId": "manu_formula_spd&cost[001]"
+    },
+    {
+      "name": "Routine Cleaning",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity per hour +2%, up to +20%.",
+      "buffId": "manu_prod_spd_addition[100]"
+    }
+  ]
+}

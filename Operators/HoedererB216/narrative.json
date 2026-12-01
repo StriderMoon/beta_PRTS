@@ -1,0 +1,35 @@
+{
+  "operator": "Hoederer",
+  "story": [
+    {
+      "title": "A Sarkaz mercenary",
+      "summary": "Hoederer served Babel and later the Military Commission and Reunion. He betrays the Commission and sabotages it from within.",
+      "sourceRefs": [
+        "narrative.Hoederer.story"
+      ]
+    },
+    {
+      "title": "Darknights Memoir",
+      "summary": "Hoederer recruits W into the mercenary team and later becomes a Rhodes Island ally before settling in Kazdel.",
+      "sourceRefs": [
+        "narrative.Hoederer.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "History",
+      "paraphrase": "Hoederer compares history to an unfinished book and invites the Doctor to leave a record of the present.",
+      "sourceRefs": [
+        "narrative.Hoederer.dialogue"
+      ]
+    },
+    {
+      "context": "Freedom",
+      "paraphrase": "He says hatred often becomes the only victory offered to the Sarkaz and insists on seeking a real path to freedom.",
+      "sourceRefs": [
+        "narrative.Hoederer.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_277_sqrrel",
+    "fileNo": "LM11",
+    "codeName": "Shaw",
+    "realName": null,
+    "DateofBirth": "January 5th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Push Stroker",
+    "Trait": "Can attack all blocked enemiesCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "135 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Lungmen",
+    "team": [],
+    "faction": [
+      "Lungmen"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1785,
+    "ATK": 580,
+    "DEF": 365,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +140"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fireproof Suit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +7"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +15"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Steam Pump",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Pushes the target towards the attack direction moderately in the next attack, dealing 135% of ATK Physical damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Pushes the target towards the attack direction greatly in the next attack, dealing 150% of ATK Physical damage"
+        }
+      ]
+    },
+    {
+      "name": "High-Pressure Water Cannon",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "effect": "Immediately pushes all enemies in the two frontal grids towards the attack direction greatly, dealing 240% of ATK Physical damage to them"
+        },
+        {
+          "level": "M3",
+          "sp": "0,17",
+          "effect": "Immediately pushes all enemies in the two frontal grids towards the attack direction greatly, dealing 300% of ATK Physical damage to them"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Engineering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Building material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[200]"
+    },
+    {
+      "name": "Equipment Maintenance",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[010]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Civilight Eterna",
+  "story": [
+    {
+      "title": "DWDB-221E",
+      "summary": "Civilight Eterna is the Black Crown program created by the Predecessors to preserve history and knowledge.",
+      "sourceRefs": [
+        "narrative.Civilight Eterna.story"
+      ]
+    },
+    {
+      "title": "Theresa's vestige",
+      "summary": "The Crown's avatar accompanies Amiya as an emotion-shaped program rather than Theresa's true return.",
+      "sourceRefs": [
+        "narrative.Civilight Eterna.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Theresa and Amiya",
+      "paraphrase": "Civilight Eterna explains that it is not Theresa's body or soul but a program formed by Amiya's emotions.",
+      "sourceRefs": [
+        "narrative.Civilight Eterna.dialogue"
+      ]
+    },
+    {
+      "context": "Accompanying Rhodes Island",
+      "paraphrase": "It promises to stay with Amiya and Rhodes Island and help the company return to its intended mission.",
+      "sourceRefs": [
+        "narrative.Civilight Eterna.dialogue"
+      ]
+    }
+  ]
+}

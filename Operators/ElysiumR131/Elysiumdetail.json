@@ -1,0 +1,178 @@
+{
+  "profile": {
+    "InternalName": "char_401_elysm",
+    "fileNo": "R131",
+    "codeName": "Elysium",
+    "realName": null,
+    "DateofBirth": "May 8th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Standard Bearer",
+    "Trait": "Cannot block enemies during the skill duration",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "187 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Crystals have appeared on his body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-12-30"
+      },
+      "China": {
+        "event": "1st Anniversary Celebration",
+        "date": "2020-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1669,
+    "ATK": 533,
+    "DEF": 335,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sniper Support"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sniper Support",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When deployed, all [Sniper] Operators have -1 DP Cost and gain +10 ASPD when Elysium's skill is active",
+            "When deployed, all [Sniper] Operators have -1 DP Cost and gain +13 (+3) ASPD when Elysium's skill is active"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all [Sniper] Operators have -2 DP Cost and gain +20 ASPD when Elysium's skill is active",
+            "When deployed, all [Sniper] Operators have -2 DP Cost and gain +23 (+3) ASPD when Elysium's skill is active"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Support γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,29",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "15,26",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        }
+      ]
+    },
+    {
+      "name": "Monitor",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "15",
+          "effect": "Effect values: Max target 4; Movement speed -60%; DEF -25%; Value 20; Interval 0.75 s; DP gained 1"
+        },
+        {
+          "level": "M3",
+          "sp": "16,30",
+          "duration": "15",
+          "effect": "Effect values: Max target 4; Movement speed -60%; DEF -35%; Value 20; Interval 0.75 s; DP gained 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Correspondent",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining Rhodes Island clues (Rate is influenced by length of work time)",
+      "buffId": "meet_team[060]"
+    },
+    {
+      "name": "Pioneer",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, every time that a non-Rhodes Island clue is collected, increases the likelihood of obtaining Rhodes Island clues (Rate is influenced by length of work time)",
+      "buffId": "meet_flag[060]"
+    }
+  ]
+}

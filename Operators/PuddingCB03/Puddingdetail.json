@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4004_pudd",
+    "fileNo": "CB03",
+    "codeName": "Pudding",
+    "realName": null,
+    "DateofBirth": "December 21st",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Chain",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "156 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirm Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Near Light",
+        "date": "2022-04-28"
+      },
+      "China": {
+        "event": "Near Light",
+        "date": "2021-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1326,
+    "ATK": 542,
+    "DEF": 108,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 31,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Electromagnetic Waves",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +8%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +10%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tactical Chant β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,39",
+          "duration": "25",
+          "effect": "ASPD +45"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ASPD +75"
+        }
+      ]
+    },
+    {
+      "name": "Diffusion Current",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,39",
+          "duration": "20",
+          "effect": "ATK +80%, attacks can jump between enemies up to 4 times"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "20",
+          "effect": "ATK +110%, attacks can jump between enemies up to 4 times"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Equipment Maintenance",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[010]"
+    },
+    {
+      "name": "Overclock",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Control Center, if there are 2 or more Operation Platforms assigned to Power Plants, all Factories' productivity +2% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_token_prod_spd[000]"
+    }
+  ]
+}

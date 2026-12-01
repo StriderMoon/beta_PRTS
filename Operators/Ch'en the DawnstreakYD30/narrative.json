@@ -1,0 +1,35 @@
+{
+  "operator": "Ch'en the Dawnstreak",
+  "story": [
+    {
+      "title": "Ch'en Hui-chieh",
+      "summary": "Ch'en the Dawnstreak is Ch'en in a new phase of her journey after leaving the LGD.",
+      "sourceRefs": [
+        "narrative.Ch'en the Dawnstreak.story"
+      ]
+    },
+    {
+      "title": "Dawnstreak",
+      "summary": "Ch'en carries the Chi Xiao sword and struggles with the family and police responsibilities left behind.",
+      "sourceRefs": [
+        "narrative.Ch'en the Dawnstreak.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bodyguard duty",
+      "paraphrase": "Ch'en jokes that she can act as both a bodyguard and a 24-hour supervisor.",
+      "sourceRefs": [
+        "narrative.Ch'en the Dawnstreak.dialogue"
+      ]
+    },
+    {
+      "context": "Her health",
+      "paraphrase": "She tells the Doctor that time flies and that they should keep checking on each other's health.",
+      "sourceRefs": [
+        "narrative.Ch'en the Dawnstreak.dialogue"
+      ]
+    }
+  ]
+}

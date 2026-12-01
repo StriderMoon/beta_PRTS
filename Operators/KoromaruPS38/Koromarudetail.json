@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "InternalName": "char_4220_kormr",
+    "fileNo": "PS38",
+    "codeName": "Koromaru",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 1,
+    "class": "Guard",
+    "branch": "Swordmaster",
+    "Trait": "Normal attacks deal damage twice",
+    "position": "Melee",
+    "tag": [
+      "Nuker",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Perro Beast Steward (Allegedly）",
+    "Height": "Undisclosed",
+    "combatExperience": "11th Grade",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": null,
+      "PhysicalResilience": null,
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "S.E.E.S"
+    ],
+    "faction": [
+      "S.E.E.S",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Sur le lac lune vivante",
+        "date": "2026-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 904,
+    "ATK": 242,
+    "DEF": 125,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Hound of Hades I becomes Hound of Hades II"
+    },
+    {
+      "rank": 3,
+      "effect": "Hound of Hades II becomes Hound of Hades III"
+    },
+    {
+      "rank": 4,
+      "effect": "Hound of Hades III becomes Hound of Hades IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Hound of Hades IV becomes Hound of Hades V"
+    },
+    {
+      "rank": 6,
+      "effect": "Hound of Hades V becomes Hound of Hades VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Hound of Hades I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 100% ATK each, final slash 200% and 4s Fear."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hound of Hades II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 120% ATK each, final slash 240% and 4s Fear."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hound of Hades III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 140% ATK each, final slash 280% and 4s Fear."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hound of Hades IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 160% ATK each, final slash 320% and 4s Fear."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hound of Hades V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 180% ATK each, final slash 360% and 4s Fear."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hound of Hades VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "On deployment, hits the nearest enemy with six Arts slashes, ignoring dodge: 200% ATK each, final slash 400% and 4s Fear."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Furry Comfort",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery for assigned operators +0.1 per hour.",
+      "buffId": "dorm_rec_all[999]"
+    },
+    {
+      "name": "Koromaru's Gratitude",
+      "condition": "Base",
+      "effect": "Reception Room: clue search speed 30%.",
+      "buffId": "meet_spd&exchange[999]"
+    }
+  ]
+}

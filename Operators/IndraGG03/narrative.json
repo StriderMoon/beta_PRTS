@@ -1,0 +1,21 @@
+{
+  "operator": "Indra",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Indra leads the Glasgow Gang's fighters and fought alongside Vina Victoria and the Exemplars during the Victorian Crisis. After the war she returned to Norport to run a boxing gym, while keeping in contact with Rhodes Island and helping with practical combat training.",
+      "sourceRefs": [
+        "narrative.Indra.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Glasgow, loyalty, and training conversations",
+      "paraphrase": "Indra speaks bluntly about respect, courage, food, and keeping her people safe. Her banter about Glasgow members and Vina reflects loyalty to her crew and a direct, action-first outlook.",
+      "sourceRefs": [
+        "narrative.Indra.dialogue"
+      ]
+    }
+  ]
+}

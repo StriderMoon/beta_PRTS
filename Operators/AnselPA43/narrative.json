@@ -1,0 +1,21 @@
+{
+  "operator": "Ansel",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Ansel grew up in a mining city in Rim Billiton amid family hardship and poor health among local workers. His mother's death from infection and the workers' conditions helped shape his decision to become a medic. At Rhodes Island he is known for calm, disciplined emergency care and a strong sense of professional responsibility.",
+      "sourceRefs": [
+        "narrative.Ansel.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medical advice and trust conversations",
+      "paraphrase": "Ansel reminds the Doctor and teammates to look after their health, and takes particular concern in supporting other operators whose conditions are worsening. He is modest about his own health and wants to contribute as a dependable medic.",
+      "sourceRefs": [
+        "narrative.Ansel.dialogue"
+      ]
+    }
+  ]
+}

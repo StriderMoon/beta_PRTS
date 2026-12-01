@@ -1,0 +1,35 @@
+{
+  "operator": "Skybox",
+  "story": [
+    {
+      "title": "Gordon Tannen",
+      "summary": "Skybox is Gordon Tannen, an ATAO inspector and chief executive of Propeller Paradise.",
+      "sourceRefs": [
+        "narrative.Skybox.story"
+      ]
+    },
+    {
+      "title": "Unrealized Realities",
+      "summary": "Skybox pushes for contraband reform and becomes involved in the Columbian regulations around Originium goods.",
+      "sourceRefs": [
+        "narrative.Skybox.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Project papers",
+      "paraphrase": "Skybox is irritated by filing denied proposals and calls records of dead projects a waste of time.",
+      "sourceRefs": [
+        "narrative.Skybox.dialogue"
+      ]
+    },
+    {
+      "context": "Contraband",
+      "paraphrase": "He argues that contraband rules are arbitrary and he wants to rescue useful goods from warehouses.",
+      "sourceRefs": [
+        "narrative.Skybox.dialogue"
+      ]
+    }
+  ]
+}

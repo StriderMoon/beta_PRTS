@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_1021_kroos2",
+    "fileNo": "RF02",
+    "codeName": "Kroos the Keen Glint",
+    "realName": null,
+    "DateofBirth": "November 22nd",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "161 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_124_kroos",
+    "release": {
+      "global": {
+        "event": "Invitation to Wine",
+        "date": "2022-07-29"
+      },
+      "China": {
+        "event": "Invitation to Wine",
+        "date": "2022-01-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1520,
+    "ATK": 502,
+    "DEF": 176,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Bullseye"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Bullseye",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 10% chance to deal 150% damage and Stun the target for 0.2 seconds",
+            "When attacking, has a 10% chance to deal 160% (+10%) damage and Stun|nolink=true the target for 0.2 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 20% chance to deal 150% damage and Stun|nolink=true the target for 0.2 seconds",
+            "When attacking, has a 20% chance to deal 160% (+10%) damage and Stun|nolink=true the target for 0.2 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Traceless",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "11–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,15",
+          "duration": "13",
+          "effect": "ATK +30%, attacks hit 2 times in a row and gain Camouflage|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "duration": "15",
+          "effect": "ATK +40%, attacks hit 2 times in a row and gain Camouflage|nolink=true"
+        }
+      ]
+    },
+    {
+      "name": "Silencer",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "22–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "26",
+          "effect": "Attack Interval reduces moderately and attacks hit 2 times in a row. After hitting a target 40 times, attacks hit 4 times in a row for the remainder of the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "30",
+          "effect": "Attack Interval reduces greatly and attacks hit 2 times in a row. After hitting a target 32 times, attacks hit 4 times in a row for the remainder of the skill duration"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Alternate Operator",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, each Alternate Operator increases the Morale of all Operators in the Control Center by +0.05 per hour",
+      "buffId": "control_mp_cost&faction[900]"
+    },
+    {
+      "name": "Combat Techniques: Marksman",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[140]"
+    }
+  ]
+}

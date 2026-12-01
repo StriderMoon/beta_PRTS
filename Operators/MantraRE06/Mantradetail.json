@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_4204_mantra",
+    "fileNo": "RE06",
+    "codeName": "Mantra",
+    "realName": null,
+    "DateofBirth": "April 7th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Primal",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental damage.",
+    "position": "Ranged",
+    "tag": [
+      "Elemental",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Phidia",
+    "Height": "191 cm",
+    "combatExperience": "70 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Outstanding",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [
+      "Elite Operators",
+      "Babel"
+    ],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Elite Op",
+      "Babel",
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Abnormal Spectrum",
+        "date": "2026-03-19"
+      },
+      "China": {
+        "event": "Abnormal Spectrum",
+        "date": "2025-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1428,
+    "ATK": 695,
+    "DEF": 130,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 180,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +31"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Quiet Zone"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Quiet Zone",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: ATK damage scale 100%; Prob 0.08",
+            "Effect values: ATK damage scale 110%; Prob 0.11"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: ATK damage scale 135%; Prob 0.1",
+            "Effect values: ATK damage scale 145%; Prob 0.13"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Total Grasp",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Enemies entering the field from the closest Incursion Point to Mantra immediately gain 1 stack of Paralysis"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Resonance Collapse",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "Effect values: ATK damage scale 275%; Ep damage ratio 20%; Element atk scale 160%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "Effect values: ATK damage scale 325%; Ep damage ratio 30%; Element atk scale 200%"
+        }
+      ]
+    },
+    {
+      "name": "Gestalt Consciousness",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,30",
+          "duration": "25",
+          "effect": "Effect values: Attack interval change -0.7 s; ATK damage scale 210%; Attack chain.atk scale 110%; Attack ep damage ratio 15%; Attack times 4; Chain times 3; Attack element atk scale 20%"
+        },
+        {
+          "level": "M3",
+          "sp": "18,25",
+          "duration": "25",
+          "effect": "Effect values: Attack interval change -0.8 s; ATK damage scale 240%; Attack chain.atk scale 120%; Attack ep damage ratio 18%; Attack times 4; Chain times 3; Attack element atk scale 25%"
+        }
+      ]
+    },
+    {
+      "name": "Truth Unchanted",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "26,46",
+          "duration": "40",
+          "effect": "Effect values: ATK +210%; Attack max target 2; ATK damage scale 145%; Max target 2; Chain times 1; Max trigger cnt 3; Interval projectile trigger 1.5; Per active 2"
+        },
+        {
+          "level": "M3",
+          "sp": "31,40",
+          "duration": "40",
+          "effect": "Effect values: ATK +275%; Attack max target 2; ATK damage scale 185%; Max target 2; Chain times 1; Max trigger cnt 3; Interval projectile trigger 1.5; Per active 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution alpha",
+      "condition": "Base",
+      "effect": "Trading Post: order-acquisition efficiency +20%.",
+      "buffId": "trade_ord_spd&tag[000]"
+    },
+    {
+      "name": "Elite Squad",
+      "condition": "Elite 2",
+      "effect": "Trading Post: order-acquisition efficiency +25%; +2%.",
+      "buffId": "trade_ord_spd&tag[010]"
+    }
+  ]
+}

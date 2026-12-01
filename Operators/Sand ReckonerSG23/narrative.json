@@ -1,0 +1,35 @@
+{
+  "operator": "Sand Reckoner",
+  "story": [
+    {
+      "title": "Lazvar",
+      "summary": "Sand Reckoner is Lazvar, a Liberi whose family inherited the duty to guard gemstones that can revive Zubayr.",
+      "sourceRefs": [
+        "narrative.Sand Reckoner.story"
+      ]
+    },
+    {
+      "title": "Adventure That Cannot Wait for the Sun",
+      "summary": "He works from Menat-Ha'mait and encounters the expedition searching for Sargonian relics.",
+      "sourceRefs": [
+        "narrative.Sand Reckoner.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Gemstone trade",
+      "paraphrase": "Sand Reckoner treats the Doctor's extraneous information as part of a careful commercial evaluation.",
+      "sourceRefs": [
+        "narrative.Sand Reckoner.dialogue"
+      ]
+    },
+    {
+      "context": "Counting rods",
+      "paraphrase": "He explains the centuries-old counting tradition used in gemstone markets.",
+      "sourceRefs": [
+        "narrative.Sand Reckoner.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4119_wanqin",
+    "fileNo": "YD13",
+    "codeName": "Wanqing",
+    "realName": "He Sheng",
+    "DateofBirth": "May 6th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Standard Bearer",
+    "Trait": "Cannot block enemies during the skill duration",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Forte",
+    "Height": "170 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Here A People Sows",
+        "date": "2024-07-31"
+      },
+      "China": {
+        "event": "Here A People Sows",
+        "date": "2024-01-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1516,
+    "ATK": 514,
+    "DEF": 380,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 45
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Observe Nature's Way"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Observe Nature's Way",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases the Max HP of Operators in the surrounding 8 tiles by +3%, increased to +5% if they are deployed facing the same direction as Wanqing",
+            "Increases the Max HP of Operators in the surrounding 8 tiles by +4% (+1%), increased to +6% (+1%) if they are deployed facing the same direction as Wanqing"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the Max HP of Operators in the surrounding 8 tiles by +5%, increased to +9% if they are deployed facing the same direction as Wanqing",
+            "Increases the Max HP of Operators in the surrounding 8 tiles by +6% (+1%), increased to +10% (+1%) if they are deployed facing the same direction as Wanqing"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Support γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,29",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "15,26",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 18 DP over the skill duration"
+        }
+      ]
+    },
+    {
+      "name": "Along the Easterlies",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "15",
+          "effect": "Effect values: Attack attack speed 20; Attack heal scale 20%; Value 20; Wanqin s 2[cost].interval 0.75; Wanqin s 2[cost].cost 1"
+        },
+        {
+          "level": "M3",
+          "sp": "16,30",
+          "duration": "15",
+          "effect": "Effect values: Attack attack speed 25; Attack heal scale 25%; Value 20; Wanqin s 2[cost].interval 0.75; Wanqin s 2[cost].cost 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tianshi Bureau Artisanship",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 65%",
+      "buffId": "workshop_proc_probability[032]"
+    },
+    {
+      "name": "Tireless Study",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Workshop to process any material, all formulas that cost 4 Morale now -1 Morale cost",
+      "buffId": "workshop_formula_cost3[400]"
+    }
+  ]
+}

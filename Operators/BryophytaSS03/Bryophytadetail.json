@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_4106_bryota",
+    "fileNo": "SS03",
+    "codeName": "Bryophyta",
+    "realName": null,
+    "DateofBirth": "September 29th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "178 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Siesta"
+    ],
+    "nation": "Siesta",
+    "team": [],
+    "faction": [
+      "Siesta"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "So Long, Adele",
+        "date": "2024-01-16"
+      },
+      "China": {
+        "event": "So Long, Adele",
+        "date": "2023-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1900,
+    "ATK": 650,
+    "DEF": 421,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 35,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Cautious and Calculated"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Cautious and Calculated",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +4%; while blocking enemies, increases this unit's DEF by +4%",
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +6% (+2%); while blocking enemies, increases this unit's DEF by +6% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +8%; while blocking enemies, increases this unit's DEF by +8%",
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +10% (+2%); while blocking enemies, increases this unit's DEF by +10% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +12%; while blocking enemies, increases this unit's DEF by +12%",
+            "When not blocking an enemy, increases the DEF of melee Operators in the surrounding 8 tiles by +14% (+2%); while blocking enemies, increases this unit's DEF by +14% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike β",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of the next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of the next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Earthen Tenacity",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,50",
+          "duration": "30",
+          "effect": "ATK +60%, and grants DEF +60% to the melee Operator in the surrounding 8 tiles with the highest Block (if no applicable Operators, effect is granted to self) After skill ends, Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "30",
+          "effect": "ATK +80%, and grants DEF +80% to the melee Operator in the surrounding 8 tiles with the highest Block (if no applicable Operators, effect is granted to self) After skill ends, Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Metalwork α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal formula related productivity +30%",
+      "buffId": "manu_formula_spd[100]"
+    },
+    {
+      "name": "Occupational Experience",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, gain +5% productivity for each Metalwork-type skill in this Factory",
+      "buffId": "manu_skill_spd1[020]"
+    }
+  ]
+}

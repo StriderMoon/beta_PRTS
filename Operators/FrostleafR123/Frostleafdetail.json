@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_193_frostl",
+    "fileNo": "R123",
+    "codeName": "Frostleaf",
+    "realName": null,
+    "DateofBirth": "May 1st",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Lord",
+    "Trait": "Can launch Ranged Attacks that deal 80% of normal ATK",
+    "position": "Melee",
+    "tag": [
+      "Slow",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "157 cm",
+    "combatExperience": "7 years",
+    "InfectionStatus": "Showed physical signs of Oripathy, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2260,
+    "ATK": 660,
+    "DEF": 323,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 55
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Covered Strike",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Range expands, but Attack Interval increases slightly"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Frost Tomahawk",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "duration": "-",
+          "effect": "Deals 135% of ATK Physical damage in the next attack and the Movement Speed of targets -35% for 2.5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "duration": "-",
+          "effect": "Deals 150% of ATK Physical damage in the next attack and the Movement Speed of targets -50% for 3 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Ice Tomahawk",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,54",
+          "duration": "25",
+          "effect": "ASPD +35; Each attack reduces the Movement Speed of the target by -42%, with a 25% chance to Bind|nolink=true it for 1.5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,50",
+          "duration": "25",
+          "effect": "ASPD +50; Each attack reduces the Movement Speed of the target by -50%, with a 40% chance to Bind|nolink=true it for 2 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Solitude",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    },
+    {
+      "name": "Combat Guidance Video",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +30%",
+      "buffId": "manu_formula_spd[010]"
+    }
+  ]
+}

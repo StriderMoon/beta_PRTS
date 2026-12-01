@@ -1,0 +1,56 @@
+{
+  "operator": "Podenco",
+  "story": [
+    {
+      "title": "A gardener from the Bolivarian steppes",
+      "summary": "Podenco grew up in a small settlement near the Bolívar border, where she made dried flowers and took part in communal farming. Curiosity about the plants in books and photographs led her to travel, join Rhodes Island, and become Perfumer's coworker and apprentice in the Convalescent Garden.",
+      "sourceRefs": [
+        "narrative.Podenco.story"
+      ]
+    },
+    {
+      "title": "Perfumer: Refurbishment Plans",
+      "summary": "Podenco notices that the Convalescent Garden cannot meet demand and is alarmed when Perfumer considers closing it. Once she learns the Garden will expand, Podenco finds Bagpipe to help with the renovation and takes on the work of maintaining the garden.",
+      "sourceRefs": [
+        "narrative.Podenco.story"
+      ]
+    },
+    {
+      "title": "Medicinal flowers",
+      "summary": "As she gains experience, Podenco independently manages the Garden and begins exploring how the flowers she collects can be used for medicine.",
+      "sourceRefs": [
+        "narrative.Podenco.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Floral tea and comfort",
+      "paraphrase": "Podenco offers the Doctor tea made from flowers and hopes it will make their day feel more comfortable.",
+      "sourceRefs": [
+        "narrative.Podenco.dialogue"
+      ]
+    },
+    {
+      "context": "Life in the greenhouse",
+      "paraphrase": "She loves the greenhouse's sunlight and admits that the relaxing atmosphere can make her want to pause and sit down.",
+      "sourceRefs": [
+        "narrative.Podenco.dialogue"
+      ]
+    },
+    {
+      "context": "Growing things for others",
+      "paraphrase": "Podenco believes the results of patient work can help people set aside their worries, and she takes pride in nurturing plants for others.",
+      "sourceRefs": [
+        "narrative.Podenco.dialogue"
+      ]
+    },
+    {
+      "context": "Learning from Perfumer",
+      "paraphrase": "She respects Perfumer as a mentor and continues to learn how to care for the garden and its plants.",
+      "sourceRefs": [
+        "narrative.Podenco.dialogue"
+      ]
+    }
+  ]
+}

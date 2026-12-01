@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "InternalName": "char_4222_taraxa",
+    "fileNo": "YD29",
+    "codeName": "Taraxacum",
+    "realName": null,
+    "DateofBirth": "August 7th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Watchman",
+    "Trait": "Restores the HP of allies, and can Take Off",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Male",
+    "race": "Kuranta",
+    "Height": "166 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Yan",
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-07-16"
+      },
+      "China": {
+        "event": "First of A Thousand Autumns",
+        "date": "2026-02-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1810,
+    "ATK": 460,
+    "DEF": 185,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 45,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Anchor Dandelion"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Anchor Dandelion",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Flying allies within Attack Range gain 3% Sanctuary, Block +1",
+            "Flying allies within Attack Range gain 5% (+2%) Sanctuary|nolink=1, Block +1"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Flying allies within Attack Range gain 7% Sanctuary|nolink=1, Block +1",
+            "Flying allies within Attack Range gain 9% (+2%) Sanctuary|nolink=1, Block +1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Flying allies within Attack Range gain 10% Sanctuary|nolink=1, Block +1",
+            "Flying allies within Attack Range gain 12% (+2%) Sanctuary|nolink=1, Block +1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Where To?",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40-45",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,60",
+          "duration": "45",
+          "effect": "Take Off|Takes Off|nolink=1, Attack Interval reduces significantly, attacks restore HP equal to 50% ATK to random wounded units within Attack Range"
+        },
+        {
+          "level": "M3",
+          "sp": "30,55",
+          "duration": "45",
+          "effect": "Take Off|Takes Off|nolink=1, Attack Interval reduces significantly, attacks restore HP equal to 60% ATK to random wounded units within Attack Range"
+        }
+      ]
+    },
+    {
+      "name": "Upon the Wind",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20-25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "25",
+          "effect": "Effect values: Attack atk 105%; Attack splash num 2; Attack heal scale 1; Attack heal scale 2 50%; Attack fly height 0.4; Attack fly duration 0.5; Attack fly end duration 0.35"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "25",
+          "effect": "Effect values: Attack atk 120%; Attack splash num 2; Attack heal scale 1; Attack heal scale 2 50%; Attack fly height 0.4; Attack fly duration 0.5; Attack fly end duration 0.35"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Distribution α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[000]"
+    },
+    {
+      "name": "“A Promising Student!”",
+      "condition": "Elite 2",
+      "effect": "Trading Post: order-acquisition efficiency +4%.",
+      "buffId": "trade_ord_spd&tag[020]"
+    }
+  ]
+}

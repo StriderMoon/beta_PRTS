@@ -1,0 +1,35 @@
+{
+  "operator": "Astgenne",
+  "story": [
+    {
+      "title": "Elena Urbica",
+      "summary": "Astgenne is the younger twin of Astesia and a Liberi engineer who left her family's astrology tradition to pursue science. She earned two doctorates and joined Rhine Lab's Energy Section.",
+      "sourceRefs": [
+        "narrative.Astgenne.story"
+      ]
+    },
+    {
+      "title": "Dorothy's Vision",
+      "summary": "Astgenne becomes infected after a laboratory leak and later helps stop Dorothy's dangerous collective-consciousness experiments. She then transfers to Rhodes Island to work near her sister.",
+      "sourceRefs": [
+        "narrative.Astgenne.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Research work",
+      "paraphrase": "Astgenne admits that research requires both deep specialization and difficult social coordination.",
+      "sourceRefs": [
+        "narrative.Astgenne.dialogue"
+      ]
+    },
+    {
+      "context": "Astesia",
+      "paraphrase": "She regards her sister as a kind-hearted con artist and worries that Astesia will punish her for sharing the joke.",
+      "sourceRefs": [
+        "narrative.Astgenne.dialogue"
+      ]
+    }
+  ]
+}

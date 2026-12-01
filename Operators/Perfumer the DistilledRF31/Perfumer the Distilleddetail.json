@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_1022_flwr2",
+    "fileNo": "RF31",
+    "codeName": "Perfumer the Distilled",
+    "realName": "Lena Athopoulou",
+    "DateofBirth": "January 30th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Abjurer",
+    "Trait": "Deals Arts damage; When skill is active, attacks instead restore the HP of allies (heal amount is equal to 75% of ATK).",
+    "position": "Ranged",
+    "tag": [
+      "Support",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "158 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_181_flower",
+    "release": {
+      "global": {
+        "event": "Medjehtiqedti Bound",
+        "date": "2026-06-22"
+      },
+      "China": {
+        "event": "Medjehtiqedti Bound",
+        "date": "2026-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1845,
+    "ATK": 420,
+    "DEF": 182,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 250,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +160"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Leaf of Thyme"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Leaf of Thyme",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Other allies within Attack Range with current HP percentage less than or equal to Perfumer the Distilled's gain 8% Sanctuary",
+            "Other allies within Attack Range with current HP percentage less than or equal to Perfumer the Distilled's gain 10% (+2%) Sanctuary|nolink=1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Other allies within Attack Range with current HP percentage less than or equal to Perfumer the Distilled's gain 14% Sanctuary|nolink=1",
+            "Other allies within Attack Range with current HP percentage less than or equal to Perfumer the Distilled's gain 16% (+2%) Sanctuary|nolink=1"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "\"Mountain Delight\"",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,10",
+          "effect": "Heals a target for 350% of Perfumer the Distilled's ATK, and grants the target DEF +20% for 10s (does not stack) Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "9,9",
+          "effect": "Heals a target for 500% of Perfumer the Distilled's ATK, and grants the target DEF +25% for 10s (does not stack) Can store 2 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "\"Temple Embers\"",
+      "activation": "passive",
+      "spType": null,
+      "duration": "18–30",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "24",
+          "effect": "ASPD +38, Talent Sanctuary|nolink=1 effect increases to 1.7x, every heal grants the target ATK +20% for 3s but also causes them to lose 1% Max HP per second (does not stack)"
+        },
+        {
+          "level": "M3",
+          "duration": "30",
+          "effect": "ASPD +50, Talent Sanctuary|nolink=1 effect increases to 2x, every heal grants the target ATK +30% for 3s but also causes them to lose 1% Max HP per second (does not stack)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Gentle Spirit",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[029]"
+    },
+    {
+      "name": "Purifying Breath",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery for assigned operators +0.1 per hour.",
+      "buffId": "dorm_rec_all&tired[100]"
+    }
+  ]
+}

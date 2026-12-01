@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_2015_dusk",
+    "fileNo": "NM02",
+    "codeName": "Dusk",
+    "realName": null,
+    "DateofBirth": "November 11th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "162 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Sui"
+    ],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Sui"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Who is Real",
+        "date": "2021-07-30"
+      },
+      "China": {
+        "event": "Who is Real",
+        "date": "2021-02-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1801,
+    "ATK": 918,
+    "DEF": 127,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 34,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 110,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +34"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sublimity"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sublimity",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +2% after defeating an enemy, stacking up to 10 times",
+            "ATK +2% after defeating an enemy, stacking up to 13 (+3) times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Dusk or a \"Freeling\" defeats an enemy, Dusk gains ATK +2%, stacking up to 15 times",
+            "When Dusk or a \"Freeling\" defeats an enemy, Dusk gains ATK +2%, stacking up to 18 (+3) times"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finishing Touch",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The first attack after deployment will summon a \"Freeling\" (lasts for 25 seconds) at the target's location (only on deployable ground tiles)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Transcendental Stroke",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack has increased splash area and deals 210% ATK as Arts damage Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack has increased splash area and deals 250% ATK as Arts damage Can store 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Flowing Ink",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,44",
+          "duration": "18",
+          "effect": "Range expands, ATK +40%, ASPD +40 and attacks all enemies within range. Increase Arts damage dealt to enemies with less than 50% HP to 125%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,38",
+          "duration": "20",
+          "effect": "Range expands, ATK +55%, ASPD +55 and attacks all enemies within range. Increase Arts damage dealt to enemies with less than 50% HP to 130%"
+        }
+      ]
+    },
+    {
+      "name": "Image Over Form",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "55,104",
+          "duration": "60",
+          "effect": "Effect values: Attack interval change 0.4 s; ATK +100%"
+        },
+        {
+          "level": "M3",
+          "sp": "70,100",
+          "duration": "60",
+          "effect": "Effect values: Attack interval change 0.4 s; ATK +120%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "'Unstirred by Gain'",
+      "condition": "Base",
+      "effect": "Control Center: effect parameters +0.05, +15.",
+      "buffId": "control_mp_cost&bd1[000]"
+    },
+    {
+      "name": "'Unmoved by Loss'",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, decreases own morale consumption by +0.5 ; and when self morale is above 12 , Perception Information +10",
+      "buffId": "control_mp_cost&bd2[000]"
+    }
+  ]
+}

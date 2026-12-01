@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4121_zuole",
+    "fileNo": "YD06",
+    "codeName": "Zuo Le",
+    "realName": null,
+    "DateofBirth": "April 30th",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Soloblade",
+    "Trait": null,
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Phidia",
+    "Height": "175 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Here A People Sows",
+        "date": "2024-07-31"
+      },
+      "China": {
+        "event": "Here A People Sows",
+        "date": "2024-01-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3858,
+    "ATK": 780,
+    "DEF": 315,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 26,
+    "block": 1,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 340,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Self-Evident Virtue"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Candlelight's Shadow",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Gains up to +30 ASPD and SP recovery rate +0.5/s Tenacity (reaches maximum bonus when losing 50% of Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains up to +40 ASPD and SP recovery rate +1/s Tenacity|nolink=true (reaches maximum bonus when losing 60% of Max HP)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains up to +50 ASPD and SP recovery rate +2/s Tenacity|nolink=true (reaches maximum bonus when losing 70% of Max HP)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Self-Evident Virtue",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks have a 20% chance to restore 1 SP, increased to a 70% chance if below 50% HP",
+            "Attacks have a 23% (+3%) chance to restore 1 SP, increased to a 75% (+5%) chance if below 50% HP"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Fiendslayer",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "4,5",
+          "effect": "Effect values: ATK damage scale 160%; Hp ratio double 80%; Hp ratio tripple 50%"
+        },
+        {
+          "level": "M3",
+          "sp": "6,4",
+          "effect": "Effect values: ATK damage scale 200%; Hp ratio double 80%; Hp ratio tripple 50%"
+        }
+      ]
+    },
+    {
+      "name": "Risktaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "12",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,24",
+          "duration": "12",
+          "effect": "Immediately loses 50% of current HP and gains a Barrier|nolink=true equal to 90% Max HP; ATK +140%, Block +1, and attacks all blocked enemies The Barrier"
+        },
+        {
+          "level": "M3",
+          "sp": "13,20",
+          "duration": "12",
+          "effect": "Immediately loses 50% of current HP and gains a Barrier|nolink=true equal to 120% Max HP; ATK +170%, Block +1, and attacks all blocked enemies The Barrier"
+        }
+      ]
+    },
+    {
+      "name": "Blessings Unto Yan",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,28",
+          "effect": "Effect values: ATK damage scale 220%; Times 7; Stun duration 4 s; Last atk bonus 2; Shield scale 3; Shield duration 15; Max scale 2"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "effect": "Effect values: ATK damage scale 245%; Times 7; Stun duration 5 s; Last atk bonus 2; Shield scale 3; Shield duration 15; Max scale 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Master of Everything α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +25%",
+      "buffId": "train_spd[001]"
+    },
+    {
+      "name": "Think Before Acting",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed increased.",
+      "buffId": "train_spd_bd&reduceTime[000]"
+    }
+  ]
+}

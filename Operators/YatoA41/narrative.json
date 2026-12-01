@@ -1,0 +1,63 @@
+{
+  "operator": "Yato",
+  "story": [
+    {
+      "title": "Background and history",
+      "summary": "Yato came from a Higashi village known for producing mercenaries and worked as an assassin before joining the military. After she and Noir Corne spared a target and deserted during the civil war, they were arrested by Babel. Theresa recognized Yato's combat ability and brought her into the organization; after Theresa's death, Yato later joined Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Yato.story"
+      ]
+    },
+    {
+      "title": "Archive Files 1-3",
+      "summary": "Yato is a quiet, dependable member of Op A4 whose unobtrusive manner makes others overlook her presence. Rhodes Island staff regard her as a reliable cornerstone, though few know when she joined. She keeps her past private, including the circumstances of her relationship with Noir Corne, and is rarely seen without her mask.",
+      "sourceRefs": [
+        "narrative.Yato.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, idle, and greeting",
+      "paraphrase": "Yato offers practical help and presents herself as a dependable protector who will stay close to the Doctor.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Talk and trust conversations",
+      "paraphrase": "She says she keeps watch even off duty, explains that sunlight bothers her, and prefers night assignments. She wants to ease the Doctor's workload, while admitting she sometimes envies the other operators and hopes to take part in challenging frontline missions.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Onboard, squad, and deployment",
+      "paraphrase": "Yato identifies herself as a Vanguard and joins the Doctor's team as a guard. Her squad and deployment remarks emphasize readiness, vigilance, and carrying out the Doctor's plan.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Combat, results, and failure",
+      "paraphrase": "Her operational remarks focus on spotting threats and responding quickly. She credits clear orders for successful outcomes and apologizes when a mission fails.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Facility and personal interactions",
+      "paraphrase": "She asks to be stationed away from sunlight, reacts strongly to being touched, and thanks the Doctor for looking after the team.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    },
+    {
+      "context": "Anniversary and celebrations",
+      "paraphrase": "Yato describes Rhodes Island as a safe place to return to and offers the Doctor thoughtful wishes for the new year and birthday.",
+      "sourceRefs": [
+        "narrative.Yato.dialogue"
+      ]
+    }
+  ]
+}

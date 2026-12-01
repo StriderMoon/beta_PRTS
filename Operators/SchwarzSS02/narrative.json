@@ -1,0 +1,56 @@
+{
+  "operator": "Schwarz",
+  "story": [
+    {
+      "title": "From mercenary to Ceylon's guardian",
+      "summary": "Schwarz came from a life of mercenary work and covert operations before becoming Ceylon's bodyguard in Siesta. During the Obsidian Festival crisis she initially opposed Rhodes Island, then helped expose Cronin's crimes in accordance with Ceylon's wishes and later joined Rhodes Island with her.",
+      "sourceRefs": [
+        "narrative.Schwarz.story"
+      ]
+    },
+    {
+      "title": "Schwarz: The Day We Left Home",
+      "summary": "After completing Rhodes Island missions, Schwarz visits Ceylon in Siesta as the city prepares to move. They watch the volcanic eruption together and say goodbye to their old home, with Schwarz quietly supporting Ceylon as she continues caring for its residents.",
+      "sourceRefs": [
+        "narrative.Schwarz.story"
+      ]
+    },
+    {
+      "title": "Protecting Siesta's people",
+      "summary": "While investigating illegal obsidian mining, Schwarz discovers that a young pickpocket has been drawn into the operation after losing his parents. She uses her experience to protect the boy and the new public-security officers, seeking a response that addresses the danger rather than simply punishing the vulnerable.",
+      "sourceRefs": [
+        "narrative.Schwarz.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bodyguard and instructor",
+      "paraphrase": "Schwarz treats protecting the Doctor as a serious responsibility and advises the Doctor to learn self-defense. She prefers action to conversation and is wary of revealing personal information.",
+      "sourceRefs": [
+        "narrative.Schwarz.dialogue"
+      ]
+    },
+    {
+      "context": "Ceylon's safety",
+      "paraphrase": "Her loyalty to Ceylon is unwavering, and she refuses to involve her in dangerous work when Schwarz can take the risk herself.",
+      "sourceRefs": [
+        "narrative.Schwarz.dialogue"
+      ]
+    },
+    {
+      "context": "A violent past",
+      "paraphrase": "Schwarz believes that violence leaves a lasting mark and does not want the Doctor to follow the same path she did. Despite her severity, she shows concern for those in her care.",
+      "sourceRefs": [
+        "narrative.Schwarz.dialogue"
+      ]
+    },
+    {
+      "context": "Small comforts",
+      "paraphrase": "Beyond combat and security, Schwarz takes pride in making tea and quietly looks after the people close to her.",
+      "sourceRefs": [
+        "narrative.Schwarz.dialogue"
+      ]
+    }
+  ]
+}

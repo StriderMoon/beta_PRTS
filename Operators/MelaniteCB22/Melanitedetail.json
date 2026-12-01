@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4006_melnte",
+    "fileNo": "CB22",
+    "codeName": "Melanite",
+    "realName": null,
+    "DateofBirth": "March 15th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Heavyshooter",
+    "Trait": "High-accuracy point-blank shot",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Phidia",
+    "Height": "155 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Lone Trail",
+        "date": "2023-11-07"
+      },
+      "China": {
+        "event": "Lone Trail",
+        "date": "2023-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1664,
+    "ATK": 792,
+    "DEF": 210,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Calibrating Parameters"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Calibrating Parameters",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Damage when skill is active increases by 10% from second skill activation onward",
+            "Damage when skill is active increases by 11% (+1%) from second skill activation onward"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Damage when skill is active increases by 15% from second skill activation onward",
+            "Damage when skill is active increases by 16% (+1%) from second skill activation onward"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Saturated Pulse",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,40",
+          "duration": "30",
+          "effect": "Attack Interval Increases, ATK +160%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "30",
+          "effect": "Attack Interval Increases, ATK +180%"
+        }
+      ]
+    },
+    {
+      "name": "Critical Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,18",
+          "effect": "Effect values: ATK damage scale 450%; Scale 180%"
+        },
+        {
+          "level": "M3",
+          "sp": "6,15",
+          "effect": "Effect values: ATK damage scale 500%; Scale 180%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[040]"
+    },
+    {
+      "name": "Final Test",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[630]"
+    }
+  ]
+}

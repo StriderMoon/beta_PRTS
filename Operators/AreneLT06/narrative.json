@@ -1,0 +1,56 @@
+{
+  "operator": "Arene",
+  "story": [
+    {
+      "title": "Randall Hofstadter of Laterano",
+      "summary": "Arene is a Sankta from a family of Lateran scholars whose work involved firearm research. After contracting Oripathy in an inheritance-related incident, he was exiled and sent to Leithanien for further study. His parents later died in an attempt to protect their research, and he came to Rhodes Island under the care of a Notarial Hall executor.",
+      "sourceRefs": [
+        "narrative.Arene.story"
+      ]
+    },
+    {
+      "title": "A researcher who rejects firearms",
+      "summary": "Arene associates guns with the loss of his parents and the opportunities he lost after infection. At Rhodes Island he relies on corrosive Arts and serves as a combat operator, even though his family history is tied to firearms.",
+      "sourceRefs": [
+        "narrative.Arene.story"
+      ]
+    },
+    {
+      "title": "Expatriates",
+      "summary": "Arene's past as an exiled student and his complicated feelings about Laterano continue to shape his relationships at Rhodes Island. He is capable and observant, but keeps an ironic distance from people around him.",
+      "sourceRefs": [
+        "narrative.Arene.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Learning from the Doctor",
+      "paraphrase": "Arene calls the Doctor Professor because he believes he is learning from their decisions and operational experience.",
+      "sourceRefs": [
+        "narrative.Arene.dialogue"
+      ]
+    },
+    {
+      "context": "Corrosive Arts",
+      "paraphrase": "He warns the Doctor to keep their distance while he uses Arts, though he does not insist if they choose to stay nearby.",
+      "sourceRefs": [
+        "narrative.Arene.dialogue"
+      ]
+    },
+    {
+      "context": "A sharp, skeptical manner",
+      "paraphrase": "Arene is capable and self-assured, often speaking with dry humor and questioning the assumptions of others.",
+      "sourceRefs": [
+        "narrative.Arene.dialogue"
+      ]
+    },
+    {
+      "context": "Firearms and family history",
+      "paraphrase": "His comments reveal his complicated relationship with Laterano's firearms culture and the family history he would rather not romanticize.",
+      "sourceRefs": [
+        "narrative.Arene.dialogue"
+      ]
+    }
+  ]
+}

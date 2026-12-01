@@ -1,0 +1,21 @@
+{
+  "operator": "Beehunter",
+  "story": [
+    {
+      "title": "Operator file and archive",
+      "summary": "Beehunter is Shura Olav, a Ursus fighter raised around boxing and pushed into underground matches to pay for her guardian's medical care. Her Oripathy and the collapse of Chernobog's fight scene ended that life; after confronting Yevgeny, the opponent who caused or worsened her infection, she joined Rhodes Island and became a straightforward Guard who solves problems with direct, forceful fighting.",
+      "sourceRefs": [
+        "narrative.Beehunter.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, training, and trust conversations",
+      "paraphrase": "Beehunter is simple, boisterous, and eager to fight. She loves honey, fish, and a good meal, treats knuckles and punching practice as sources of pride, cares little about status or infection in judging opponents, and is grateful that Rhodes Island gave her stable work and relief from poverty.",
+      "sourceRefs": [
+        "narrative.Beehunter.dialogue"
+      ]
+    }
+  ]
+}

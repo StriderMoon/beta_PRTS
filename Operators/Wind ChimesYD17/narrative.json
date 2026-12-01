@@ -1,0 +1,35 @@
+{
+  "operator": "Wind Chimes",
+  "story": [
+    {
+      "title": "A Messenger of Yan",
+      "summary": "Wind Chimes is an Infected Forte who travels remote Yanese villages and has never missed a delivery.",
+      "sourceRefs": [
+        "narrative.Wind Chimes.story"
+      ]
+    },
+    {
+      "title": "A Death in Chunfen",
+      "summary": "She helps Mulberry investigate Moushan and later carries the nameless boy's camera to complete his documentary.",
+      "sourceRefs": [
+        "narrative.Wind Chimes.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Carrying messages",
+      "paraphrase": "Wind Chimes understands how a few words on an envelope can connect isolated communities.",
+      "sourceRefs": [
+        "narrative.Wind Chimes.dialogue"
+      ]
+    },
+    {
+      "context": "Protecting the village",
+      "paraphrase": "She uses her sword against beasts and bandits and worries about people wandering away from good lives.",
+      "sourceRefs": [
+        "narrative.Wind Chimes.dialogue"
+      ]
+    }
+  ]
+}

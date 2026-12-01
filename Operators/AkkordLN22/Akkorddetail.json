@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4051_akkord",
+    "fileNo": "LN22",
+    "codeName": "Akkord",
+    "realName": null,
+    "DateofBirth": "August 11th",
+    "rarity": 4,
+    "class": "Caster",
+    "branch": "Blast",
+    "Trait": "Deals AOE Arts damage in a long line",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Average",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Retracing Our Steps",
+        "date": "2026-04-14"
+      },
+      "China": {
+        "event": "Retracing Our Steps",
+        "date": "2025-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1528,
+    "ATK": 680,
+    "DEF": 110,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Pulse Isomorphism"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Pulse Isomorphism",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When there is at least 1 other Operator within range, +8% ATK",
+            "When there is at least 1 other Operator within range, +10% (+2%) ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there is at least 1 other Operator within range, +15% ATK",
+            "When there is at least 1 other Operator within range, +17% (+2%) ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Backbeat Stress",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "The next attack deals 170% ATK as Arts damage Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "The next attack deals 200% ATK as Arts damage Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Explosive Tuning",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "32",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "24,52",
+          "duration": "32",
+          "effect": "+45% ATK, every attack triggers a sonic boom at the location of other Operators within attack range, dealing 20% ATK as AoE Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "32,48",
+          "duration": "32",
+          "effect": "+60% ATK, every attack triggers a sonic boom at the location of other Operators within attack range, dealing 25% ATK as AoE Arts damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Surging Tunes",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[008]"
+    },
+    {
+      "name": "Surging Tunes",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[009]"
+    }
+  ]
+}

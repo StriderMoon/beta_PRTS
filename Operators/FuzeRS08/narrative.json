@@ -1,0 +1,28 @@
+{
+  "operator": "Fuze",
+  "story": [
+    {
+      "title": "Shuhrat Kessikbayev",
+      "summary": "Fuze is a Spetsnaz Team Rainbow operator who joins Rhodes Island with his Matryoshka Cluster Charge.",
+      "sourceRefs": [
+        "narrative.Fuze.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Dangerous materials",
+      "paraphrase": "Fuze warns the Doctor to watch for dangerous materials in the workroom.",
+      "sourceRefs": [
+        "narrative.Fuze.dialogue"
+      ]
+    },
+    {
+      "context": "Honest machines",
+      "paraphrase": "He says machines are preferable to conversation because their readings are always honest.",
+      "sourceRefs": [
+        "narrative.Fuze.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "InternalName": "char_180_amgoat",
+    "fileNo": "LN02",
+    "codeName": "Eyjafjalla",
+    "realName": "Adele Naumann",
+    "DateofBirth": "October 18th",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Caprinae",
+    "Height": "145 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1743,
+    "ATK": 645,
+    "DEF": 122,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Wild Fire"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Pyrobreath"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Pyrobreath",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "All [Caster] Operators' ATK +7% when Eyjafjalla is deployed",
+            "All [Caster] Operators' ATK +9% (+2%) when Eyjafjalla is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All [Caster] Operators' ATK +14% when Eyjafjalla is deployed",
+            "All [Caster] Operators' ATK +16% (+2%) when Eyjafjalla is deployed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Fire",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Immediately obtains 7 to 15 SP randomly after deployment",
+            "Immediately obtains 10 (+3) to 18 (+3) SP randomly after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Duetto",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,39",
+          "duration": "25",
+          "effect": "ASPD +45 Starting from the second use of the skill, ATK +45%"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "25",
+          "effect": "ASPD +60 Starting from the second use of the skill, ATK +60%"
+        }
+      ]
+    },
+    {
+      "name": "Ignition",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Deals 310% of ATK Arts damage in the next attack; Deals half damage to enemies around the target and their (main target only) RES -20% for 6 seconds Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Deals 370% of ATK Arts damage in the next attack; Deals half damage to enemies around the target and their (main target only) RES -25% for 6 seconds Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Volcano",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,80",
+          "duration": "15",
+          "effect": "ATK +85%; Range increases; Attack Interval reduces significantly; Attack becomes randomly shooting lava that can hit at most 5 enemies within range"
+        },
+        {
+          "level": "M3",
+          "sp": "55,80",
+          "duration": "15",
+          "effect": "ATK +130%; Range increases; Attack Interval reduces significantly; Attack becomes randomly shooting lava that can hit at most 6 enemies within range"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Volcanologist",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Originium formula related productivity +35%",
+      "buffId": "manu_formula_spd[213]"
+    },
+    {
+      "name": "Catastrophe Messenger β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the HR Office, HR contacting speed +45%",
+      "buffId": "hire_spd[011]"
+    }
+  ]
+}

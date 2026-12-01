@@ -1,0 +1,35 @@
+{
+  "operator": "Lemuen",
+  "story": [
+    {
+      "title": "Exusiai's sister",
+      "summary": "Lemuen is Exusiai's adoptive sister and a Lateran cardinal of the Seventh Tribunal.",
+      "sourceRefs": [
+        "narrative.Lemuen.story"
+      ]
+    },
+    {
+      "title": "Kazdel tragedy",
+      "summary": "Lemuen was wounded and fell into a coma during an Andoain mission, after which Mostima fell.",
+      "sourceRefs": [
+        "narrative.Lemuen.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A sniper's nest",
+      "paraphrase": "Lemuen asks whether the office has a perfect sniper nest overlooking the landship.",
+      "sourceRefs": [
+        "narrative.Lemuen.dialogue"
+      ]
+    },
+    {
+      "context": "Cold humor",
+      "paraphrase": "She pressures the Doctor to finish reports quickly with her sharp smile.",
+      "sourceRefs": [
+        "narrative.Lemuen.dialogue"
+      ]
+    }
+  ]
+}

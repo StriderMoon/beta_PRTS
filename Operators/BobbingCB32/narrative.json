@@ -1,0 +1,35 @@
+{
+  "operator": "Bobbing",
+  "story": [
+    {
+      "title": "Eliseo",
+      "summary": "Bobbing is Eliseo, a Pure Heart Medical worker who came to Rhodes Island for training.",
+      "sourceRefs": [
+        "narrative.Bobbing.story"
+      ]
+    },
+    {
+      "title": "Someone to Walk With",
+      "summary": "Eliseo helps an Infected friend seek treatment and later learns that working with a community can bring more change than isolated charity.",
+      "sourceRefs": [
+        "narrative.Bobbing.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistance",
+      "paraphrase": "Bobbing offers to handle documents and insists that necessary dull work must be done to help the Infected.",
+      "sourceRefs": [
+        "narrative.Bobbing.dialogue"
+      ]
+    },
+    {
+      "context": "Confidential talks",
+      "paraphrase": "He listens to operators privately and keeps their stories confidential.",
+      "sourceRefs": [
+        "narrative.Bobbing.dialogue"
+      ]
+    }
+  ]
+}

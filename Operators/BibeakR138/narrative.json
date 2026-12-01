@@ -1,0 +1,56 @@
+{
+  "operator": "Bibeak",
+  "story": [
+    {
+      "title": "A tailor at Rhodes Island",
+      "summary": "Bibeak is a Sami Liberi whose father worked as a weapons engineer for Raythean. She once hoped to become a fashion designer, but contracted Oripathy during a factory riot in Victoria. While receiving treatment at Rhodes Island, she serves as a field operator and uses her sewing skills to make clothes and teach children.",
+      "sourceRefs": [
+        "narrative.Bibeak.story"
+      ]
+    },
+    {
+      "title": "Mountain: Unexpected Annoyance",
+      "summary": "When Mountain repeatedly damages his clothes during operations, Orchid introduces him to Bibeak, who has been designing and making clothing in her spare time. She takes on the repair work as she does for other operators.",
+      "sourceRefs": [
+        "narrative.Bibeak.story"
+      ]
+    },
+    {
+      "title": "Orchid: Incomplete",
+      "summary": "Bibeak gives Orchid handmade lace that is gentle on the skin and apologizes for being unable to help with a wedding dress after catching a cold. She continues contributing her craft even when she cannot take on the whole project.",
+      "sourceRefs": [
+        "narrative.Bibeak.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Clothing and infection",
+      "paraphrase": "Bibeak worries that being Infected means she should not wear the clothes she makes, but is reassured that Rhodes Island does not discriminate against her.",
+      "sourceRefs": [
+        "narrative.Bibeak.dialogue"
+      ]
+    },
+    {
+      "context": "Design and family",
+      "paraphrase": "She is proud of the outfit she designed herself, while modestly comparing her work to her father's and describing the traditional details she incorporated.",
+      "sourceRefs": [
+        "narrative.Bibeak.dialogue"
+      ]
+    },
+    {
+      "context": "Adjusting to a new life",
+      "paraphrase": "Bibeak is still adapting to being separated from her previous life and learning how to manage everyday tasks on her own.",
+      "sourceRefs": [
+        "narrative.Bibeak.dialogue"
+      ]
+    },
+    {
+      "context": "Sewing and helping others",
+      "paraphrase": "She likes creating clothes and is happy to help other operators with sewing, even though she can become nervous when asked to take on a difficult task.",
+      "sourceRefs": [
+        "narrative.Bibeak.dialogue"
+      ]
+    }
+  ]
+}

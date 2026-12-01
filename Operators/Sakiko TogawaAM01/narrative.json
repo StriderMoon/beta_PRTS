@@ -1,0 +1,35 @@
+{
+  "operator": "Sakiko Togawa",
+  "story": [
+    {
+      "title": "Sakiko Togawa",
+      "summary": "Sakiko Togawa is Oblivionis of Ave Mujica and the band's keyboardist, producer, and composer.",
+      "sourceRefs": [
+        "narrative.Sakiko Togawa.story"
+      ]
+    },
+    {
+      "title": "Somniloquium Serenum",
+      "summary": "Sakiko appears in Morpheus's dreamscape and carries her family's heavy history into Ave Mujica.",
+      "sourceRefs": [
+        "narrative.Sakiko Togawa.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Decision-making",
+      "paraphrase": "Sakiko admires the Doctor's decisions and asks permission to observe their judgment.",
+      "sourceRefs": [
+        "narrative.Sakiko Togawa.dialogue"
+      ]
+    },
+    {
+      "context": "Ave Mujica",
+      "paraphrase": "She says the band's disputes remain in service of making Ave Mujica stronger.",
+      "sourceRefs": [
+        "narrative.Sakiko Togawa.dialogue"
+      ]
+    }
+  ]
+}

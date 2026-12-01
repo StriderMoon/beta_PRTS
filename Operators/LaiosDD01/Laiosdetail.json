@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4142_laios",
+    "fileNo": "DD01",
+    "codeName": "Laios",
+    "realName": null,
+    "DateofBirth": "November 26th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Tall-man (Self-declared)",
+    "Height": "185 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Northern Continent (Self-declared)",
+    "team": [
+      "Team Laios"
+    ],
+    "faction": [
+      "Laios's Party"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Delicious On Terra",
+        "date": "2025-03-10"
+      },
+      "China": {
+        "event": "Delicious On Terra",
+        "date": "2024-09-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3868,
+    "ATK": 900,
+    "DEF": 256,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": 25
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Dungeon Monster Expert",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After defeating an enemy, Laios ignores 20% DEF with every attack against enemies with the same name"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After defeating an enemy, Laios ignores 40% DEF with every attack against enemies with the same name"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cowardly Kensuke",
+      "activation": "passive",
+      "spType": null,
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "15",
+          "effect": "When HP is above 50%, gains Vigor|nolink=true effect of +50% ATK The first time a Leader enemy appears on the field, Laios cannot attack for 15 seconds"
+        },
+        {
+          "level": "M3",
+          "duration": "15",
+          "effect": "When HP is above 50%, gains Vigor|nolink=true effect of +70% ATK The first time a Leader enemy appears on the field, Laios cannot attack for 15 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Intimidation Tactics",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,22",
+          "duration": "10",
+          "effect": "Stops attacking; enemies blocked during skill are Frighten|Frightened|nolink=true. Once skill ends, immediately deals 380% ATK as Physical damage to blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "10,16",
+          "duration": "10",
+          "effect": "Stops attacking; enemies blocked during skill are Frighten|Frightened|nolink=true. Once skill ends, immediately deals 450% ATK as Physical damage to blocked enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Curiosity",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[021]"
+    },
+    {
+      "name": "Gourmand",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases Clue search speed by an additional 2% for every 1 Monster Meal",
+      "buffId": "meet_spd_bd[001]"
+    }
+  ]
+}

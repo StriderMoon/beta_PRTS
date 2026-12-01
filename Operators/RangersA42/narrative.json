@@ -1,0 +1,42 @@
+{
+  "operator": "Rangers",
+  "story": [
+    {
+      "title": "The Scimitar of the Bloody Valley",
+      "summary": "Rangers is the last living member of a Sargonian group that once resisted powerful lords. Years of travel and combat made him a skilled archer and a master of using terrain and surprise to his advantage.",
+      "sourceRefs": [
+        "narrative.Rangers.story"
+      ]
+    },
+    {
+      "title": "Passing on the Rangers' legacy",
+      "summary": "After joining Rhodes Island's Reserve Team A4, Rangers shares his experience and stories with younger operators. His quiet support for 12F and his role as a mentor help preserve the memory of the Rangers.",
+      "sourceRefs": [
+        "narrative.Rangers.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Experience and mentorship",
+      "paraphrase": "Rangers offers the Doctor measured encouragement and trusts that experience can guide good leadership. He enjoys telling stories to younger operators, even when their enthusiasm leaves him short of breath.",
+      "sourceRefs": [
+        "narrative.Rangers.dialogue"
+      ]
+    },
+    {
+      "context": "An experienced archer",
+      "paraphrase": "His remarks show confidence in fieldcraft, patience, and sensing threats through the environment. He remains ready to serve despite his age.",
+      "sourceRefs": [
+        "narrative.Rangers.dialogue"
+      ]
+    },
+    {
+      "context": "Care and camaraderie",
+      "paraphrase": "Rangers appreciates younger colleagues who check on him and offers practical warmth in return, including a scarf he values for its comfort.",
+      "sourceRefs": [
+        "narrative.Rangers.dialogue"
+      ]
+    }
+  ]
+}

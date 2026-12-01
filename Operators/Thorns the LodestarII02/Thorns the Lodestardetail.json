@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_1039_thorn2",
+    "fileNo": "II02",
+    "codeName": "Thorns the Lodestar",
+    "realName": null,
+    "DateofBirth": "March 17th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Alchemist",
+    "Trait": "Can throw Alchemical Units to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Support",
+      "Debuff"
+    ],
+    "gender": "Male",
+    "race": "Aegir",
+    "Height": "177 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Iberia",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_293_thorns",
+    "release": {
+      "global": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2025-06-05"
+      },
+      "China": {
+        "event": "Exodus from the Pale Sea",
+        "date": "2024-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1173,
+    "ATK": 501,
+    "DEF": 106,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +12"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves La Forma del Corazón"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "La Forma del Corazón",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "ATK +3%; when there are other Operator s within range, Alchemical Units thrown by this unit last 1s longer",
+            "ATK +7% (+4%); when there are other Operators within range, Alchemical Units thrown by this unit last 2s (+1s) longer"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +6%; when there are other Operators within range, Alchemical Units thrown by this unit last 2s longer",
+            "ATK +10% (+4%); when there are other Operators within range, Alchemical Units thrown by this unit last 3s (+1s) longer"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +10%; when there are other Operators within range, Alchemical Units thrown by this unit last 3s longer",
+            "ATK +14% (+4%); when there are other Operators within range, Alchemical Units thrown by this unit last 4s (+1s) longer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "El Alcance de la Visión",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all allies have ASPD +5 and all enemies have ASPD -5; effect is doubled for allies and enemies in a straight line of 6 or more consecutive tiles"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Wave Reckoning",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,6",
+          "effect": "Throws an Alchemical Unit at an ally; for 7s, this ally and other allies in the 8 surrounding tiles gain DEF +75 and recover HP equal to 14% ATK per second"
+        },
+        {
+          "level": "M3",
+          "sp": "5,5",
+          "effect": "Throws an Alchemical Unit at an ally; for 8s, this ally and other allies in the 8 surrounding tiles gain DEF +100 and recover HP equal to 20% ATK per second"
+        }
+      ]
+    },
+    {
+      "name": "Surge of Ceration",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "13,24",
+          "effect": "Effect values: Healing bonus 50%; Hp recovery per sec -0.5; Hp recovery per sec by max hp ratio -50%; Projectile delay time 15; ATK damage scale 140%; Value 0.13; Projectile move speed 0.1; Projectile range 1.1; Remaining time 15; Hp recovery per sec ratio chr 15%"
+        },
+        {
+          "level": "M3",
+          "sp": "14,20",
+          "effect": "Effect values: Healing bonus 50%; Hp recovery per sec -0.5; Hp recovery per sec by max hp ratio -50%; Projectile delay time 15; ATK damage scale 180%; Value 0.13; Projectile move speed 0.1; Projectile range 1.1; Remaining time 15; Hp recovery per sec ratio chr 18%"
+        }
+      ]
+    },
+    {
+      "name": "\"Zona Marítima Personal\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "40,64",
+          "effect": "Effect values: Max target token 3; Projectile delay time 20; Max stack cnt 15; Interval 1 s; ATK damage scale 150%; Max atk scale 330%; Atk scale per interval 0.12; ATK -13%; Max atk -0.25; Atk per interval -0.01; DEF -33%; Max def -0.45; Def per interval -0.01; Magic resistance -0.33; Max magic resistance -0.45; Magic resistance per interval -0.01"
+        },
+        {
+          "level": "M3",
+          "sp": "48,60",
+          "effect": "Effect values: Max target token 4; Projectile delay time 23; Max stack cnt 15; Interval 1 s; ATK damage scale 210%; Max atk scale 390%; Atk scale per interval 0.12; ATK -15%; Max atk -0.3; Atk per interval -0.01; DEF -35%; Max def -0.5; Def per interval -0.01; Magic resistance -0.35; Max magic resistance -0.5; Magic resistance per interval -0.01"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Metalwork α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Precious Metal formula related productivity +30%",
+      "buffId": "manu_formula_spd[102]"
+    },
+    {
+      "name": "Essence Transmutation Byproduct",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, every Trading Post makes the Factory's Precious Metal formula related productivity +3%",
+      "buffId": "manu_prod_spd&trade[1000]"
+    }
+  ]
+}

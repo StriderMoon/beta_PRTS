@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_127_estell",
+    "fileNo": "IU04",
+    "codeName": "Estelle",
+    "realName": null,
+    "DateofBirth": "February 14th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Archosauria",
+    "Height": "162 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2500,
+    "ATK": 690,
+    "DEF": 315,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +200"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Self-Healing"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Self-Healing",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Restores HP by 7% of Max HP when there is an enemy killed within the 8 surrounding tiles",
+            "Restores HP by 9% (+2%) of Max HP when there is an enemy killed within the 8 surrounding tiles"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores HP by 12% of Max HP when there is an enemy killed within the 8 surrounding tiles",
+            "Restores HP by 14% (+2%) of Max HP when there is an enemy killed within the 8 surrounding tiles"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Sacrificial Strike",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,23",
+          "duration": "15",
+          "effect": "ATK +115%; Cannot be healed by allies"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "15",
+          "effect": "ATK +150%; Cannot be healed by allies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Focus β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process any material, the production rate of byproduct increases by 60%",
+      "buffId": "workshop_proc_probability[020]"
+    },
+    {
+      "name": "Solitude",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    }
+  ]
+}

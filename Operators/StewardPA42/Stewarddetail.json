@@ -1,0 +1,150 @@
+{
+  "profile": {
+    "InternalName": "char_210_stward",
+    "fileNo": "PA42",
+    "codeName": "Steward",
+    "realName": null,
+    "DateofBirth": "December 24th",
+    "rarity": 3,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Vulpo",
+    "Height": "172 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Kjerag",
+    "team": [
+      "Reserve Team A4"
+    ],
+    "faction": [
+      "Op Reserve A4",
+      "Kjerag"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1100,
+    "ATK": 470,
+    "DEF": 90,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Armor Break",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +3%; Attacks enemies with the highest DEF first"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +6%; Attacks enemies with the highest DEF first"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike α",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 190%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Negotiation",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order limit +5 and Morale consumed per hour -0.25",
+      "buffId": "trade_ord_limit&cost[000]"
+    },
+    {
+      "name": "Standardization β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[010]"
+    }
+  ]
+}

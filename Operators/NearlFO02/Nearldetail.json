@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "InternalName": "char_148_nearl",
+    "fileNo": "FO02",
+    "codeName": "Nearl",
+    "realName": "Margaret Nearl",
+    "DateofBirth": "April 23rd",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Guardian",
+    "Trait": "Can heal allies by using the skill",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "171 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [
+      "Followers"
+    ],
+    "faction": [
+      "Followers",
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2780,
+    "ATK": 462,
+    "DEF": 575,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Healing Boost/Pegasus's Halo"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Healing Boost",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Nearl's healing effect increases by 10%",
+            "Nearl's healing effect increases by 12% (+2%)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pegasus's Halo",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases the healing effect received by all allies in battlefield by 10% when deployed",
+            "Increases the healing effect received by all allies in battlefield by 12% (+2%) when deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "First Aid",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Restores the HP of nearby ally with less than 50% HP by 150% of Nearl's ATK in the next attack Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Restores the HP of nearby ally with less than 50% HP by 180% of Nearl's ATK in the next attack Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "First Aid Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "30,52",
+          "duration": "40",
+          "effect": "ATK +50%; Stops attacking and focuses on healing surrounding allies"
+        },
+        {
+          "level": "M3",
+          "sp": "30,40",
+          "duration": "40",
+          "effect": "ATK +80%; Stops attacking and focuses on healing surrounding allies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Capable Assistance",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[000]"
+    },
+    {
+      "name": "Followers",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.5, +0.25/hour.",
+      "buffId": "dorm_rec_single&oneself[030]"
+    }
+  ]
+}

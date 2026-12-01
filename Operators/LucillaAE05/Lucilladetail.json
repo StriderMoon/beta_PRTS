@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4079_haini",
+    "fileNo": "AE05",
+    "codeName": "Lucilla",
+    "realName": null,
+    "DateofBirth": "November 3rd",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Hexer",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Ægir",
+    "Height": "166 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [],
+    "nation": "Ægir",
+    "team": [],
+    "faction": [
+      "Aegir"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Path of Life",
+        "date": "2024-12-03"
+      },
+      "China": {
+        "event": "Path of Life",
+        "date": "2024-06-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1625,
+    "ATK": 440,
+    "DEF": 103,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Ingenius Usage of Survey Equipment"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Ingenius Usage of Survey Equipment",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Applies 8% Fragile effect to enemies that are not Elites or Leaders within range",
+            "Applies 10% (+2%) Fragile|nolink=true effect to enemies that are not Elites or Leaders within range"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Applies 16% Fragile|nolink=true effect to enemies that are not Elites or Leaders within range",
+            "Applies 18% (+2%) Fragile|nolink=true effect to enemies that are not Elites or Leaders within range"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Camouflaging Current Chart",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of the next attack to 145% and attacks 4 enemies simultaneously"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of the next attack to 200% and attacks 4 enemies simultaneously"
+        }
+      ]
+    },
+    {
+      "name": "Release-retarding Chromogen",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,38",
+          "duration": "27",
+          "effect": "Effect values: ATK +40%; Attack move speed -50%; Attack talent up 0.5; Attack max talent up 3; Attack max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "30",
+          "effect": "Effect values: ATK +50%; Attack move speed -60%; Attack talent up 0.5; Attack max talent up 3; Attack max target 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Dome Logistics α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[025]"
+    },
+    {
+      "name": "Dome Logistics·β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +20%",
+      "buffId": "power_rec_spd[026]"
+    }
+  ]
+}

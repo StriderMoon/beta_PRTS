@@ -1,0 +1,21 @@
+{
+  "operator": "Catapult",
+  "story": [
+    {
+      "title": "Operator file and Kazimierz record",
+      "summary": "Catapult is Arleta, a Kazimierzian Kuranta whose nickname came from friends before she joined Rhodes Island. Fed up with an oppressive noble, she blew open his vault and scattered the money among townspeople, fled with help from her friends and the Candle Knight, contracted Oripathy while wandering, and later joined Operations Reserve Team A6 as a demolitions expert. Although frequently lazy and troublesome, she keeps faith with people she trusts and has a strong sense of justice beneath her slacker manner.",
+      "sourceRefs": [
+        "narrative.Catapult.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, team, and trust conversations",
+      "paraphrase": "Catapult presents herself as playful and work-averse, especially around strict discipline and instructor Dobermann. She enjoys games, food, and her A6 teammates, but her trust remarks reveal a deliberate dislike of authoritarian authority and a belief that people should choose how to spend their own lives.",
+      "sourceRefs": [
+        "narrative.Catapult.dialogue"
+      ]
+    }
+  ]
+}

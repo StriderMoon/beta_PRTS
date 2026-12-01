@@ -1,0 +1,21 @@
+{
+  "operator": "Exusiai",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Exusiai is a Laterano citizen and a key Penguin Logistics operative, handling covert communications, escorts, and liaison work with Rhodes Island. Her records describe a dependable, high-energy partner whose social nature sits alongside serious operational skills.",
+      "sourceRefs": [
+        "narrative.Exusiai.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Penguin Logistics, squad, and trust conversations",
+      "paraphrase": "Exusiai brings a party-loving, upbeat attitude to work while speaking seriously about her missions and the people she protects. Her remarks show close bonds with Texas and Mostima and a strong sense of belonging with Penguin Logistics.",
+      "sourceRefs": [
+        "narrative.Exusiai.dialogue"
+      ]
+    }
+  ]
+}

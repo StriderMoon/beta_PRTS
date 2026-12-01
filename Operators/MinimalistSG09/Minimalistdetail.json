@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_4054_malist",
+    "fileNo": "SG09",
+    "codeName": "Minimalist",
+    "realName": "Stitch Canvas",
+    "DateofBirth": "April 20th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Mech-Accord",
+    "Trait": "Controls a Drone to deal Arts damage to an enemy; When the Drone continuously attacks the same enemy, its damage will increase (up to 110% of the operator's ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Durin",
+    "Height": "130 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Durin",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ideal City",
+        "date": "2023-01-13"
+      },
+      "China": {
+        "event": "Ideal City",
+        "date": "2022-08-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1400,
+    "ATK": 320,
+    "DEF": 120,
+    "RES": 20,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Flash of Insight"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Flash of Insight",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 10% chance to increase that ATK to 150%",
+            "When attacking, has a 15% (+5%) chance to increase that ATK to 150%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 25% chance to increase that ATK to 150%",
+            "When attacking, has a 30% (+5%) chance to increase that ATK to 150%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Prodigious Craftsmanship",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "2,6",
+          "effect": "The next attack deals 160% ATK as Arts damage and attacks twice consecutively Can store 3 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "4,5",
+          "effect": "The next attack deals 200% ATK as Arts damage and attacks twice consecutively Can store 3 charges"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Graphic Design",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, gain +1 Engineering Robot per level per building (excluding Activity Rooms), max 64",
+      "buffId": "manu_constrLv[000]"
+    },
+    {
+      "name": "Machine Assistance α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, for every 16Engineering Robot present, productivity +5%",
+      "buffId": "manu_prod_spd_bd[100]"
+    }
+  ]
+}

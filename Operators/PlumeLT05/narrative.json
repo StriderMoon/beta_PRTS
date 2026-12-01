@@ -1,0 +1,56 @@
+{
+  "operator": "Plume",
+  "story": [
+    {
+      "title": "Learning the Laterano Guard's craft",
+      "summary": "Leia struggled with the Guard's demanding battle-axe training, but improved by relying on speed and technique rather than strength. Her discipline made her a dependable defender, even as she had difficulty separating work from the rest of her life.",
+      "sourceRefs": [
+        "narrative.Plume.story"
+      ]
+    },
+    {
+      "title": "A Grand, Distant Ideal",
+      "summary": "During an escort mission with Firewatch, Plume initially follows the tactics she learned in Laterano. When an ambush puts her teammate at risk, she questions the expected playbook and adapts, trusting both her own judgment and Firewatch's abilities.",
+      "sourceRefs": [
+        "narrative.Plume.story"
+      ]
+    },
+    {
+      "title": "From guard to Rhodes Island operator",
+      "summary": "After disobeying her superiors during an incident involving her infected colleague Backfire, Plume loses her place in the Laterano Guard. She joins Rhodes Island so Backfire can receive treatment, and gradually learns to feel at home among people whose lives and customs differ from those in Laterano.",
+      "sourceRefs": [
+        "narrative.Plume.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Duty and protecting the Doctor",
+      "paraphrase": "Plume approaches her work like a guard: she stays alert, takes responsibility for the team's safety, and offers to protect the Doctor.",
+      "sourceRefs": [
+        "narrative.Plume.dialogue"
+      ]
+    },
+    {
+      "context": "Life beyond Laterano",
+      "paraphrase": "She reflects on how the varied people and less regimented routines aboard Rhodes Island differ from her upbringing. She is curious about that diversity, even when she is unsure how to adjust.",
+      "sourceRefs": [
+        "narrative.Plume.dialogue"
+      ]
+    },
+    {
+      "context": "Training and operations",
+      "paraphrase": "Her comments show a practical, disciplined outlook: she studies tactics, watches for threats, and considers the safety of allies her responsibility.",
+      "sourceRefs": [
+        "narrative.Plume.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and belonging",
+      "paraphrase": "As she grows more comfortable with the Doctor and the crew, Plume admits that leaving Laterano has become an unexpected adventure rather than a regret.",
+      "sourceRefs": [
+        "narrative.Plume.dialogue"
+      ]
+    }
+  ]
+}

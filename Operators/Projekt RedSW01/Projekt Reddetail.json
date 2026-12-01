@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_144_red",
+    "fileNo": "SW01",
+    "codeName": "Projekt Red",
+    "realName": null,
+    "DateofBirth": "August 25th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Executor",
+    "Trait": "Significantly reduced Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Lupo",
+    "Height": "162 cm",
+    "combatExperience": "9 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "S.W.E.E.P.",
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "S.W.E.E.P.",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1505,
+    "ATK": 530,
+    "DEF": 302,
+    "RES": 0,
+    "redeploymentTime": 18,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 0.93,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +20"
+    },
+    {
+      "rank": 4,
+      "effect": "Redeployment time -2 seconds"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Chill"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Chill",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals at least 20% of ATK damage every attack",
+            "Deals at least 23% (+3%) of ATK damage every attack"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals at least 30% of ATK damage every attack",
+            "Deals at least 33% (+3%) of ATK damage every attack"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Execution Mode",
+      "activation": "passive",
+      "spType": null,
+      "duration": "10",
+      "levels": [
+        {
+          "level": "7",
+          "duration": "10",
+          "effect": "After deployment, ATK +65%, and gain 40% Physical and Arts Dodge"
+        },
+        {
+          "level": "M3",
+          "duration": "10",
+          "effect": "After deployment, ATK +80%, and gain 50% Physical and Arts Dodge"
+        }
+      ]
+    },
+    {
+      "name": "Wolfpack",
+      "activation": "passive",
+      "spType": null,
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "effect": "After deployment, immediately deals 200% ATK Physical damage to all nearby enemies and Stun|Stuns|nolink=true them for 2 seconds"
+        },
+        {
+          "level": "M3",
+          "effect": "After deployment, immediately deals 250% ATK Physical damage to all nearby enemies and Stun|Stuns|nolink=true them for 3 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "S.W.E.E.P.",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[001]"
+    },
+    {
+      "name": "Tracker",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 25%",
+      "buffId": "meet_spd[031]"
+    }
+  ]
+}

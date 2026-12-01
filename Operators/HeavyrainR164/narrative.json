@@ -1,0 +1,49 @@
+{
+  "operator": "Heavyrain",
+  "story": [
+    {
+      "title": "A betrayed Sargonian soldier",
+      "summary": "Heavyrain once served a Sargonian Lord Ameer, but a fellow soldier betrayed her and she narrowly escaped a death sentence. Disillusioned and withdrawn, she was eventually rescued by Pallas and brought to Rhodes Island, where Kal'tsit supervised a difficult life-saving operation.",
+      "sourceRefs": [
+        "narrative.Heavyrain.story"
+      ]
+    },
+    {
+      "title": "Heavyrain: Untimeliness",
+      "summary": "During a mutiny among mercenaries, Heavyrain struggles to reconcile loyalty to the soldiers with her oath and concern for her injured comrades. She refuses to treat fellow troops as enemies, even when a friend and her former captain draw her into a dangerous confrontation.",
+      "sourceRefs": [
+        "narrative.Heavyrain.story"
+      ]
+    },
+    {
+      "title": "A protected ally",
+      "summary": "At Rhodes Island, Heavyrain serves as a frontline combatant and bodyguard. Her anxiety makes her rush toward wounded allies, but she is learning to temper caution and instinct in order to protect them effectively.",
+      "sourceRefs": [
+        "narrative.Heavyrain.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Guarding the Doctor",
+      "paraphrase": "Heavyrain treats protection as both a duty and a sign of gratitude, though she worries that standing too close may be a nuisance.",
+      "sourceRefs": [
+        "narrative.Heavyrain.dialogue"
+      ]
+    },
+    {
+      "context": "A reckless rescue",
+      "paraphrase": "She apologizes for charging forward alone when she sees a wounded ally, explaining that fear for her comrades overwhelms her judgment.",
+      "sourceRefs": [
+        "narrative.Heavyrain.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet manner",
+      "paraphrase": "Heavyrain is shy in daily conversation and tries to hide her concern so that others will not be troubled.",
+      "sourceRefs": [
+        "narrative.Heavyrain.dialogue"
+      ]
+    }
+  ]
+}

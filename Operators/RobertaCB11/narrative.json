@@ -1,0 +1,49 @@
+{
+  "operator": "Roberta",
+  "story": [
+    {
+      "title": "From Siracusa to Columbia",
+      "summary": "Roberta Baker is a Columbian Anaty of Siracusan descent who once worked in Wrankwood's film industry. Her family had been forced to serve a Siracusan mafia famiglia when she was young.",
+      "sourceRefs": [
+        "narrative.Roberta.story"
+      ]
+    },
+    {
+      "title": "A make-up artist at Rhodes Island",
+      "summary": "Roberta joined Rhodes Island's Engineering Department after meeting the Doctor. She uses full-auto modelers to provide support and create practical beauty and safety devices.",
+      "sourceRefs": [
+        "narrative.Roberta.story"
+      ]
+    },
+    {
+      "title": "Roberta: Elegy",
+      "summary": "Roberta's operator record reflects on the past that shaped her career and the choice to make useful technology without abandoning human care.",
+      "sourceRefs": [
+        "narrative.Roberta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Make-up and style",
+      "paraphrase": "Roberta assumes the Doctor may want help choosing a style and is disappointed when she is called for an unrelated task.",
+      "sourceRefs": [
+        "narrative.Roberta.dialogue"
+      ]
+    },
+    {
+      "context": "Styling as art and science",
+      "paraphrase": "She compares styling to both anatomy and art, arguing that the goal is to give people a more vivid and hopeful appearance.",
+      "sourceRefs": [
+        "narrative.Roberta.dialogue"
+      ]
+    },
+    {
+      "context": "Autonomous modelers",
+      "paraphrase": "Roberta uses her Engineering work to create devices that reduce burdens for others while avoiding the loss of human judgement.",
+      "sourceRefs": [
+        "narrative.Roberta.dialogue"
+      ]
+    }
+  ]
+}

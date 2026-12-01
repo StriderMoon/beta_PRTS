@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_275_breeze",
+    "fileNo": "R132",
+    "codeName": "Breeze",
+    "realName": "Grace Arizona",
+    "DateofBirth": "June 24th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Multi-target",
+    "Trait": "Restores the HP of 3 allies simultaneously",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "162 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Flawed",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 3",
+        "date": "2020-05-13"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1595,
+    "ATK": 343,
+    "DEF": 153,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +20"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Medic Squad Protection",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's skill is active, all Medic Operators gain Status Resistance|status resistance"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's skill is active, all Medic and Supporter Operators gain Status Resistance|status resistance|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cluster Therapy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,34",
+          "duration": "31",
+          "effect": "ATK +100%, targets healed -1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "35",
+          "effect": "ATK +140%, targets healed -1"
+        }
+      ]
+    },
+    {
+      "name": "Widespread Therapy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35–45",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "48,80",
+          "duration": "41",
+          "effect": "Effect values: ATK +190%; Attack scale 0.5"
+        },
+        {
+          "level": "M3",
+          "sp": "60,80",
+          "duration": "45",
+          "effect": "Effect values: ATK +250%; Attack scale 0.5"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Fallen Noble",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10% and it's easier to obtain the clues of Glasgow",
+      "buffId": "meet_spd&team[071]"
+    }
+  ]
+}

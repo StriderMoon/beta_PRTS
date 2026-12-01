@@ -1,0 +1,195 @@
+{
+  "profile": {
+    "InternalName": "char_4194_rmixer",
+    "fileNo": "LT32",
+    "codeName": "Sankta Miksaparato",
+    "realName": "Patrizion Pozzo",
+    "DateofBirth": "December 26th",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Sentry Protector",
+    "Trait": "Blocks 3 enemies and attacks from long range.",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Sankta",
+    "Height": "210 cm",
+    "combatExperience": "54 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Masses' Travels",
+        "date": "2025-10-14"
+      },
+      "China": {
+        "event": "The Masses' Travels",
+        "date": "2025-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3677,
+    "ATK": 504,
+    "DEF": 703,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Shield-Up Farewell Ceremony"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Machine-Gun Welcome Ceremony",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Whenever Sankta Miksaparato deals damage, he gains DEF +20 and ASPD +2 for 10 seconds, stacking up to 3 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Whenever Sankta Miksaparato deals damage, he gains DEF +30 and ASPD +3 for 10 seconds, stacking up to 3 times"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shield-Up Farewell Ceremony",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Sankta Miksaparato has not attacked for 8 seconds, he gains a Barrier equal to 15% Max HP; this timer restarts once the Barrier is lost",
+            "When Sankta Miksaparato has not attacked for 8 seconds, he gains a Barrier|nolink=1 equal to 18% (+3%) Max HP; this timer restarts once the Barrier is lost"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Gun-Knight Examiner-in-Chief",
+      "activation": "auto",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "Effect values: ATK damage scale 160%; Charge 1"
+        },
+        {
+          "level": "M3",
+          "sp": "3,4",
+          "effect": "Effect values: ATK damage scale 190%; Charge 1"
+        }
+      ]
+    },
+    {
+      "name": "Eight-Armed Chainsaw Guy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "33,55",
+          "effect": "Effect values: ATK +105%; DEF +90%; Ammo cost 25; Attack trigger time 45"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "effect": "Effect values: ATK +150%; DEF +130%; Ammo cost 20; Attack trigger time 50"
+        }
+      ]
+    },
+    {
+      "name": "Pre-Retirement Preaching",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "effect": "Effect values: ATK +220%; DEF +80%; Max HP +80%; Ammo 4; Attack max target 3; Attack trigger time 30; Attack interval change 10%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tea Master",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 15%",
+      "buffId": "meet_spd[011]"
+    },
+    {
+      "name": "Expert Socializer",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[022]"
+    }
+  ]
+}

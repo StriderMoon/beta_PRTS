@@ -1,0 +1,21 @@
+{
+  "operator": "Liskarm",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Liskarm is a Blacksteel security professional with extensive experience in conflict zones, assigned to advise and protect Rhodes Island during a consulting period. Though she once doubted she could meet Blacksteel's standards, she earned her place through discipline and dependable field work, often partnered with Franka.",
+      "sourceRefs": [
+        "narrative.Liskarm.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Security, Blacksteel, and trust conversations",
+      "paraphrase": "Liskarm stresses professionalism and taking every mission seriously. She reflects on her demanding path into Blacksteel, her sometimes difficult partnership with Franka, and her pride in becoming a reliable defender.",
+      "sourceRefs": [
+        "narrative.Liskarm.dialogue"
+      ]
+    }
+  ]
+}

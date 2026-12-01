@@ -1,0 +1,56 @@
+{
+  "operator": "April",
+  "story": [
+    {
+      "title": "A new calling after Oripathy",
+      "summary": "Aerlie was raised by her parents' company after they died in a work accident and trained as a huntress. After contracting Oripathy, she had to leave that job and her hometown. She joined Rhodes Island to find a new purpose, taking the codename April from a song she loves.",
+      "sourceRefs": [
+        "narrative.April.story"
+      ]
+    },
+    {
+      "title": "April: Hunter's Vision",
+      "summary": "April uses the awareness and marksmanship she developed as a huntress in her work as an operator. Her field experience helps her notice when a situation requires a careful approach.",
+      "sourceRefs": [
+        "narrative.April.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "After a mission, April encounters Ansel speaking with a Catastrophe Messenger and becomes involved in the operators' preparations and conversations around a Yanese festival.",
+      "sourceRefs": [
+        "narrative.April.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Finding comfort at Rhodes Island",
+      "paraphrase": "April appreciates having reliable meals and hot showers after a period of moving from place to place following her infection.",
+      "sourceRefs": [
+        "narrative.April.dialogue"
+      ]
+    },
+    {
+      "context": "The song behind her codename",
+      "paraphrase": "She explains that April is a song about spring and enjoys sharing its gentle, daydreaming mood with the Doctor.",
+      "sourceRefs": [
+        "narrative.April.dialogue"
+      ]
+    },
+    {
+      "context": "Fashion and friendship",
+      "paraphrase": "April enjoys fashion and has found friends at Rhodes Island who share her interests.",
+      "sourceRefs": [
+        "narrative.April.dialogue"
+      ]
+    },
+    {
+      "context": "A fresh start",
+      "paraphrase": "She is glad to have left her old circumstances behind and is looking for a new direction in life.",
+      "sourceRefs": [
+        "narrative.April.dialogue"
+      ]
+    }
+  ]
+}

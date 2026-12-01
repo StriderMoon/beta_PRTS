@@ -1,0 +1,208 @@
+{
+  "profile": {
+    "InternalName": "char_2014_nian",
+    "fileNo": "NM01",
+    "codeName": "Nian",
+    "realName": null,
+    "DateofBirth": "September 9th",
+    "rarity": 6,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "165 cm",
+    "combatExperience": "Undisclosed",
+    "InfectionStatus": "Undisclosed",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Flawed"
+    },
+    "organization": [
+      "Sui"
+    ],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Sui"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ancient Forge",
+        "date": "2020-07-29"
+      },
+      "China": {
+        "event": "Ancient Forge",
+        "date": "2020-01-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3699,
+    "ATK": 619,
+    "DEF": 726,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 3,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 400,
+      "ATK": null,
+      "DEF": 70
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Tectonic Armor"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tectonic Armor",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit is in the squad, all Defenders gain +8% Max HP",
+            "When this unit is in the squad, all Defenders gain +12% (+4%) Max HP"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit is in the squad, all Defenders gain +16% Max HP",
+            "When this unit is in the squad, all Defenders gain +20% (+4%) Max HP"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clairvoyance",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After deployment, immediately gains 3 Shield|Shields"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tin Burning",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "26",
+          "effect": "DEF +55%, ATK +30%, and normal attacks now deal Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "30",
+          "effect": "DEF +70%, ATK +45%, and normal attacks now deal Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Copper Seal",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "31,50",
+          "duration": "32",
+          "effect": "Stops attacking; DEF +100%, Block +1, upon receiving an enemy attack, deals Arts damage to the attacker equal to 70% of Nian's ATK and silences them for 3 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "35,50",
+          "duration": "35",
+          "effect": "Stops attacking; DEF +130%, Block +1, upon receiving an enemy attack, deals Arts damage to the attacker equal to 90% of Nian's ATK and silences them for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Iron Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40–45",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "56,85",
+          "duration": "40",
+          "effect": "ATK +80%; Nearby allied Operators gain DEF +50%, Block +1 and Status Resistance|status resistance|nolink=true"
+        },
+        {
+          "level": "M3",
+          "sp": "70,85",
+          "duration": "45",
+          "effect": "ATK +120%; Nearby allied Operators gain DEF +80%, Block +1 and Status Resistance|status resistance|nolink=true"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rare Metal Identification",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 100%",
+      "buffId": "workshop_formula_probability[160]"
+    },
+    {
+      "name": "Reckless",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process Elite materials, increases the Morale consumed by all corresponding formulas by +2",
+      "buffId": "workshop_formula_cost[010]"
+    }
+  ]
+}

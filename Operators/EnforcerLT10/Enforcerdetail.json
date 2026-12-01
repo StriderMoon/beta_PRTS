@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_4036_forcer",
+    "fileNo": "LT10",
+    "codeName": "Enforcer",
+    "realName": "Ezell Pastore",
+    "DateofBirth": "January 30th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Push Stroker",
+    "Trait": "Can attack all blocked enemiesCan be deployed on Ranged Tiles",
+    "position": "Melee",
+    "tag": [
+      "Shift",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Sankta",
+    "Height": "176 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Guide Ahead",
+        "date": "2022-09-16"
+      },
+      "China": {
+        "event": "Guide Ahead",
+        "date": "2022-03-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1937,
+    "ATK": 653,
+    "DEF": 381,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 22,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 350,
+      "ATK": null,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Precise Aim"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Precise Aim",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Ignores 90 DEF when attacking enemies with a weight greater than or equal to 3",
+            "Ignores 110 (+20) DEF when attacking enemies with a weight greater than or equal to 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Ignores 180 DEF when attacking enemies with a weight greater than or equal to 3",
+            "Ignores 200 (+20) DEF when attacking enemies with a weight greater than or equal to 3"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Deterring Shot",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "The next attack pushes the target towards the attack direction moderately, Stun|stunning|nolink=true it for 1.7 seconds if the target collides with High Ground."
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "The next attack pushes the target towards the attack direction greatly, Stun|stunning|nolink=true it for 2 seconds if the target collides with High Ground."
+        }
+      ]
+    },
+    {
+      "name": "Staggering Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "effect": "Effect values: Force 2; Stun duration 3.4 s; Forcer s 2[brush].stun 2.2; Forcer s 2[hit directly].stun 2.2; Projectile range 0.33"
+        },
+        {
+          "level": "M3",
+          "sp": "0,17",
+          "effect": "Effect values: Force 3; Stun duration 4 s; Forcer s 2[brush].stun 2.5; Forcer s 2[hit directly].stun 2.5; Projectile range 0.33"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&cost[000]"
+    },
+    {
+      "name": "Logical Deduction",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases Clue search speed by 35% , and Morale consumed per hour by +2",
+      "buffId": "meet_spd&cost[100]"
+    }
+  ]
+}

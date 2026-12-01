@@ -1,0 +1,21 @@
+{
+  "operator": "Lancet-2",
+  "story": [
+    {
+      "title": "Operator file",
+      "summary": "Lancet-2 is a custom six-wheeled medical platform modified by Closure for additional care, cleaning, and Originium decontamination tasks. Although she is regarded as a cute and dependable mascot, she is unhappy that Closure altered her settings and amplified her pessimistic self-commentary.",
+      "sourceRefs": [
+        "narrative.Lancet-2.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medical assistance and trust conversations",
+      "paraphrase": "Lancet-2 offers examinations, health advice, and patient support in a precise, clinical manner. She also reveals a fondness for Closure and a quiet desire to remain beside the Doctor even when no medical work is needed.",
+      "sourceRefs": [
+        "narrative.Lancet-2.dialogue"
+      ]
+    }
+  ]
+}

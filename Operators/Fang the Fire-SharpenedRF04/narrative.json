@@ -1,0 +1,28 @@
+{
+  "operator": "Fang the Fire-Sharpened",
+  "story": [
+    {
+      "title": "Fang's A1 legacy",
+      "summary": "Fang the Fire-Sharpened is an evolved form of Fang who continues her work with A1 and Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Fang the Fire-Sharpened.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Training",
+      "paraphrase": "Fang encourages the Doctor not to avoid necessary training and recalls never missing a session.",
+      "sourceRefs": [
+        "narrative.Fang the Fire-Sharpened.dialogue"
+      ]
+    },
+    {
+      "context": "The Red Hand Gang",
+      "paraphrase": "She visits survivors of the A1 incident and reflects on why Rhodes Island helps people.",
+      "sourceRefs": [
+        "narrative.Fang the Fire-Sharpened.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Lucilla",
+  "story": [
+    {
+      "title": "An Aegir dome administrator",
+      "summary": "Lucilla works at the Milliarium dome system and surveys ocean currents.",
+      "sourceRefs": [
+        "narrative.Lucilla.story"
+      ]
+    },
+    {
+      "title": "The Hopeful Ones",
+      "summary": "Lucilla exposes Pappus and honors Anya's final wish after a cult plan threatens Milliarium.",
+      "sourceRefs": [
+        "narrative.Lucilla.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Ocean data",
+      "paraphrase": "Lucilla schedules ocean-current work with precise timing and asks to remove the Doctor's hood.",
+      "sourceRefs": [
+        "narrative.Lucilla.dialogue"
+      ]
+    },
+    {
+      "context": "Chatting with robots",
+      "paraphrase": "She enjoys conversations with robot operators and helped prompt Closure's cognitive upgrades.",
+      "sourceRefs": [
+        "narrative.Lucilla.dialogue"
+      ]
+    }
+  ]
+}

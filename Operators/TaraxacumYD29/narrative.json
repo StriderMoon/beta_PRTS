@@ -1,0 +1,35 @@
+{
+  "operator": "Taraxacum",
+  "story": [
+    {
+      "title": "Feng Xu",
+      "summary": "Taraxacum is Feng Xu, a Kuranta medical apprentice of Fāng and sole survivor of a village Catastrophe.",
+      "sourceRefs": [
+        "narrative.Taraxacum.story"
+      ]
+    },
+    {
+      "title": "First of A Thousand Autumns",
+      "summary": "Taraxacum meets Fāng's siblings and carries a steelyard scale and messages between Sui's proxies.",
+      "sourceRefs": [
+        "narrative.Taraxacum.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Meeting minutes",
+      "paraphrase": "Taraxacum offers to take shorthand meeting notes but admits his writing is difficult to read.",
+      "sourceRefs": [
+        "narrative.Taraxacum.dialogue"
+      ]
+    },
+    {
+      "context": "Fāng",
+      "paraphrase": "He says his master wanders so widely that even Medical has difficulty contacting him.",
+      "sourceRefs": [
+        "narrative.Taraxacum.dialogue"
+      ]
+    }
+  ]
+}

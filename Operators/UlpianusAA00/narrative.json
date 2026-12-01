@@ -1,0 +1,35 @@
+{
+  "operator": "Ulpianus",
+  "story": [
+    {
+      "title": "The oldest Abyssal Hunter",
+      "summary": "Ulpianus is the first and oldest Abyssal Hunter, and a former Aegir consul.",
+      "sourceRefs": [
+        "narrative.Ulpianus.story"
+      ]
+    },
+    {
+      "title": "Stultifera Navis",
+      "summary": "Ulpianus uncovers Seaborn secrets and works against the Church of the Deep and Ishar-mla.",
+      "sourceRefs": [
+        "narrative.Ulpianus.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Navigation",
+      "paraphrase": "Ulpianus tells the Doctor that direction is harder than speed in the abyss and considers himself the best navigator.",
+      "sourceRefs": [
+        "narrative.Ulpianus.dialogue"
+      ]
+    },
+    {
+      "context": "Aegir music",
+      "paraphrase": "He composes songs for battle and asks his teammates to memorize and sing them accurately.",
+      "sourceRefs": [
+        "narrative.Ulpianus.dialogue"
+      ]
+    }
+  ]
+}

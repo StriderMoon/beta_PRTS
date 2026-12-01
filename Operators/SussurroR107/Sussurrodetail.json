@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_298_susuro",
+    "fileNo": "R107",
+    "codeName": "Sussurro",
+    "realName": null,
+    "DateofBirth": "September 4th",
+    "rarity": 4,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "142 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Crystals have appeared on her body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2020-04-29"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1345,
+    "ATK": 488,
+    "DEF": 122,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Minimally Invasive Surgery"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Minimally Invasive Surgery",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases healing effects by 10% on all Operators with DP Cost no more than 10 when Sussurro is in the squad",
+            "Increases healing effects by 13% (+3%) on all Operators with DP Cost no more than 10 when Sussurro is in the squad"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases healing effects by 20% on all Operators with DP Cost no more than 10 when Sussurro is in the squad",
+            "Increases healing effects by 23% (+3%) on all Operators with DP Cost no more than 10 when Sussurro is in the squad"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "25",
+          "effect": "ATK +70%"
+        }
+      ]
+    },
+    {
+      "name": "Deep Healing",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,19",
+          "duration": "30",
+          "effect": "ATK +70%, ASPD +70 Can be used up to twice in one battle"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "duration": "30",
+          "effect": "ATK +100%, ASPD +100 Can be used up to twice in one battle"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Medic Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Medic Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[070]"
+    },
+    {
+      "name": "Pharmacology β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 80%",
+      "buffId": "workshop_formula_probability[120]"
+    }
+  ]
+}

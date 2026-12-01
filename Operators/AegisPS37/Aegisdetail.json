@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_4218_aigis",
+    "fileNo": "PS37",
+    "codeName": "Aegis",
+    "realName": null,
+    "DateofBirth": "Undisclosed",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Skybreaker",
+    "Trait": "Takes off on deployment, and only attacks aerial enemies when in mid-air; on skill activation, descends and deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "163 cm",
+    "combatExperience": "11th Grade",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": null,
+      "PhysicalResilience": null,
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "S.E.E.S"
+    ],
+    "faction": [
+      "S.E.E.S",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Sur le lac lune vivante",
+        "date": "2026-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1586,
+    "ATK": 882,
+    "DEF": 219,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Anti-Shadow Suppression Weaponry"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Anti-Shadow Suppression Weaponry",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Physical damage dealt +5%, Physical damage received -5%",
+            "Physical damage dealt +7% (+2%), Physical damage received -7% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Physical damage dealt +10%, Physical damage received -10%",
+            "Physical damage dealt +12% (+2%), Physical damage received -12% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Orgia Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,27",
+          "duration": "20",
+          "effect": "ATK +100%, DEF +50%; randomly attacks targets in range. Aegis is stunned for 10 seconds after the skill ends"
+        },
+        {
+          "level": "M3",
+          "sp": "15,24",
+          "duration": "20",
+          "effect": "ATK +140%, DEF +70%; randomly attacks targets in range. Aegis is stunned for 10 seconds after the skill ends"
+        }
+      ]
+    },
+    {
+      "name": "Maximum Firepower",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,27",
+          "duration": "-",
+          "effect": "Effect values: Times 6; ATK damage scale 130%; Kick atk scale 270%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,24",
+          "duration": "-",
+          "effect": "Effect values: Times 6; ATK damage scale 160%; Kick atk scale 300%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Mechanical Engineering",
+      "condition": "Base",
+      "effect": "Power Plant: drone recharge speed +15%; +5%.",
+      "buffId": "power_rec_spd_P2[999]"
+    },
+    {
+      "name": "Cross-Disciplinary Communication",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 10%.",
+      "buffId": "meet_spd&bd[999]"
+    }
+  ]
+}

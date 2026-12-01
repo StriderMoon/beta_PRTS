@@ -1,0 +1,21 @@
+{
+  "operator": "Courier",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Courier is a Kjerag-born member of Karlan Trade who serves Rhodes Island under a cooperation agreement. As a child he once became lost in a snowstorm and was rescued by SilverAsh; that experience shaped his enduring loyalty. His calm manner and discreet delivery work conceal considerable endurance and skill.",
+      "sourceRefs": [
+        "narrative.Courier.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Guard, courier, and trust conversations",
+      "paraphrase": "Courier discusses dependable message delivery, cooking, and guarding the Doctor. His remarks reveal strong loyalty to SilverAsh and a gradual willingness to set aside his professional persona with people he trusts.",
+      "sourceRefs": [
+        "narrative.Courier.dialogue"
+      ]
+    }
+  ]
+}

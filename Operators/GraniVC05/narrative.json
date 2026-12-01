@@ -1,0 +1,21 @@
+{
+  "operator": "Grani",
+  "story": [
+    {
+      "title": "Operator file and Knights' Treasure story",
+      "summary": "Grani is a Victorian mounted police officer of Kazimierzian descent who joined Rhodes Island as a contract Vanguard. In Dewville, she rescues village chief Carol from bounty hunters, confronts Reunion and rival treasure seekers, and protects both Carol and the village while working through Skadi and Big Bob's intentions. Her steadiness and concern for others help bring the conflict to an end, and she later plans to continue police and humanitarian work while keeping her unlikely friendships.",
+      "sourceRefs": [
+        "narrative.Grani.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, patrol, and trust conversations",
+      "paraphrase": "Grani speaks cheerfully and sincerely about guarding people, catching criminals, and supporting the squad. She accepts being teased for her short stature and small achievements, but insists that ordinary effort and mutual trust are enough to improve the world. Her deepest confidence is a promise to stay beside the Doctor through danger.",
+      "sourceRefs": [
+        "narrative.Grani.dialogue"
+      ]
+    }
+  ]
+}

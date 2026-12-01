@@ -1,0 +1,28 @@
+{
+  "operator": "Blaze the Igniting Spark",
+  "story": [
+    {
+      "title": "Blaze the Igniting Spark",
+      "summary": "Blaze's elite form reflects her recovered enthusiasm and dedication after difficult campaigns.",
+      "sourceRefs": [
+        "narrative.Blaze the Igniting Spark.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Reunion",
+      "paraphrase": "Blaze worries that the Doctor may not recognize her and asks to be sent back into the field.",
+      "sourceRefs": [
+        "narrative.Blaze the Igniting Spark.dialogue"
+      ]
+    },
+    {
+      "context": "Fire Arts",
+      "paraphrase": "She hides her experiments on a furnace flame and panics when Amiya is concerned about fire hazards.",
+      "sourceRefs": [
+        "narrative.Blaze the Igniting Spark.dialogue"
+      ]
+    }
+  ]
+}

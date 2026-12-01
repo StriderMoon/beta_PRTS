@@ -1,0 +1,35 @@
+{
+  "operator": "Perfumer the Distilled",
+  "story": [
+    {
+      "title": "Perfumer",
+      "summary": "Perfumer the Distilled is an evolved version of Perfumer who continues herbal work in Minos and Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Perfumer the Distilled.story"
+      ]
+    },
+    {
+      "title": "Athenius",
+      "summary": "Perfumer returns to the Minoan branch office and handles the guest garden and aromatherapy program.",
+      "sourceRefs": [
+        "narrative.Perfumer the Distilled.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A branch report",
+      "paraphrase": "Perfumer offers to summarize the Athenius branch report and mention major events in Minos.",
+      "sourceRefs": [
+        "narrative.Perfumer the Distilled.dialogue"
+      ]
+    },
+    {
+      "context": "The Convalescent Garden",
+      "paraphrase": "She invites the Doctor to the garden and worries about Podenco working too hard.",
+      "sourceRefs": [
+        "narrative.Perfumer the Distilled.dialogue"
+      ]
+    }
+  ]
+}

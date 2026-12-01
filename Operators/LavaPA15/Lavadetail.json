@@ -1,0 +1,153 @@
+{
+  "profile": {
+    "InternalName": "char_121_lava",
+    "fileNo": "PA15",
+    "codeName": "Lava",
+    "realName": null,
+    "DateofBirth": "June 22nd",
+    "rarity": 3,
+    "class": "Caster",
+    "branch": "Splash",
+    "Trait": "Deals AOE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "154 cm",
+    "combatExperience": "Half a year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Victoria",
+    "team": [
+      "Reserve Team A1"
+    ],
+    "faction": [
+      "Op Reserve A1",
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1141,
+    "ATK": 582,
+    "DEF": 95,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 30,
+    "block": 1,
+    "attackInterval": 2.9,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +8"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Quick Skill Usage"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Quick Skill Usage",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Immediately obtains 15 Skill Points after deployment",
+            "Immediately obtains 20 (+5) Skill Points after deployment"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Immediately obtains 30 Skill Points after deployment",
+            "Immediately obtains 35 (+5) Skill Points after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tactical Chant α",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,40",
+          "duration": "20",
+          "effect": "ASPD +50"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Heat Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[001]"
+    },
+    {
+      "name": "Originium Work β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Originium formula related productivity +35%",
+      "buffId": "manu_formula_spd[210]"
+    }
+  ]
+}

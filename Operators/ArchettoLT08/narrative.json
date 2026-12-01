@@ -1,0 +1,49 @@
+{
+  "operator": "Archetto",
+  "story": [
+    {
+      "title": "Hildegard and Landen Monastery",
+      "summary": "Hildegard, a Lateran nun and member of the Landen Guards, travels across Terra selling the monastery's goods to keep it from closing. She eventually joins Rhodes Island as Archetto, bringing her archery skills and experience defending others.",
+      "sourceRefs": [
+        "narrative.Archetto.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "In Lungmen, Archetto meets Bison and discusses the monastery's financial troubles and possible future. Conversations with Snowsant and Eurill Pides broaden her view of the world, and Emperor's encouragement helps her decide to keep traveling and seek cooperation for the monastery.",
+      "sourceRefs": [
+        "narrative.Archetto.story"
+      ]
+    },
+    {
+      "title": "Archetto: Idol Promotion",
+      "summary": "Archetto briefly tries working as an idol to promote Landen Monastery, but struggles with the expectation to perform a persona. A small act of kindness toward an elderly fan makes her reconsider what she wants her public image to mean.",
+      "sourceRefs": [
+        "narrative.Archetto.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Landen Monastery's mission",
+      "paraphrase": "Archetto explains that the monastery's clerics are trained to defend others, while the institution faces serious financial difficulties.",
+      "sourceRefs": [
+        "narrative.Archetto.dialogue"
+      ]
+    },
+    {
+      "context": "Promoting the monastery",
+      "paraphrase": "She enthusiastically offers the monastery's bread and beer to the Doctor, hoping to build support and income for her home.",
+      "sourceRefs": [
+        "narrative.Archetto.dialogue"
+      ]
+    },
+    {
+      "context": "Purpose beyond the monastery",
+      "paraphrase": "Archetto reflects that her arrows can protect the Infected as well as defend the Curia, and that her responsibility now carries greater weight.",
+      "sourceRefs": [
+        "narrative.Archetto.dialogue"
+      ]
+    }
+  ]
+}

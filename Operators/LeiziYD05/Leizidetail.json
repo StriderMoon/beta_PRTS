@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_306_leizi",
+    "fileNo": "YD05",
+    "codeName": "Leizi",
+    "realName": "Lin Qingyan",
+    "DateofBirth": "March 5th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Chain",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Kylin",
+    "Height": "171 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Exceptional"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Stories of Afternoon",
+        "date": "2020-08-26"
+      },
+      "China": {
+        "event": "Stories of Afternoon",
+        "date": "2020-02-24"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1443,
+    "ATK": 635,
+    "DEF": 119,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 32,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Unobstructed Flow"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Unobstructed Flow",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases ATK by 10% when attacking unblocked enemies",
+            "Increases ATK by 13% (+3%) when attacking unblocked enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases ATK by 20% when attacking unblocked enemies",
+            "Increases ATK by 23% (+3%) when attacking unblocked enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,35",
+          "duration": "30",
+          "effect": "ATK +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ATK +100%"
+        }
+      ]
+    },
+    {
+      "name": "Thunderclap",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "46,80",
+          "duration": "32",
+          "effect": "ATK +100%, and attacks no longer deal reduced damage on subsequent targets"
+        },
+        {
+          "level": "M3",
+          "sp": "50,80",
+          "duration": "35",
+          "effect": "ATK +150%, and attacks no longer deal reduced damage on subsequent targets"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Picky",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, slightly increases the likelihood of obtaining Clues corresponding to the factions of Operators assigned to the Reception Room, but also increases the Morale consumption of Operators assigned to the Control Center by +0.5",
+      "buffId": "control_clue_cost[010]"
+    },
+    {
+      "name": "Discernment",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, slightly increases the likelihood of obtaining Clues corresponding to the factions of Operators assigned to the Reception Room",
+      "buffId": "control_clue_cost[011]"
+    }
+  ]
+}

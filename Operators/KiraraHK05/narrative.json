@@ -1,0 +1,49 @@
+{
+  "operator": "Kirara",
+  "story": [
+    {
+      "title": "A gamer and electronics technician",
+      "summary": "Kirara is a Higashinese Aegir student who left home after contracting Oripathy and came to Rhodes Island through Utage's help. She is an introverted shut-in who excels at gaming, broadcasting, and equipment maintenance.",
+      "sourceRefs": [
+        "narrative.Kirara.story"
+      ]
+    },
+    {
+      "title": "Kirara: Secret Ending",
+      "summary": "Kirara's operator stories place her habit of extreme gaming sessions and reluctance to socialize against the people who gradually draw her into Rhodes Island's community.",
+      "sourceRefs": [
+        "narrative.Kirara.story"
+      ]
+    },
+    {
+      "title": "Preluding Lights",
+      "summary": "Kirara plays Nukenin with Bena and helps the girl discover the true ending. When Bena tells a frightening ghost story, Kirara panics at Annie's appearance.",
+      "sourceRefs": [
+        "narrative.Kirara.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Introversion",
+      "paraphrase": "Kirara prefers making friends online and feels anxious when face-to-face relationships become complicated.",
+      "sourceRefs": [
+        "narrative.Kirara.dialogue"
+      ]
+    },
+    {
+      "context": "Utage",
+      "paraphrase": "She sees Utage as an old classmate and friend, but considers socially confident people frightening.",
+      "sourceRefs": [
+        "narrative.Kirara.dialogue"
+      ]
+    },
+    {
+      "context": "Communication",
+      "paraphrase": "Kirara finds messages easier than direct conversation and would rather read manga than participate in office talk.",
+      "sourceRefs": [
+        "narrative.Kirara.dialogue"
+      ]
+    }
+  ]
+}

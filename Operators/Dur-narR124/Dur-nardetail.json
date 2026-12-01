@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "InternalName": "char_260_durnar",
+    "fileNo": "R124",
+    "codeName": "Dur-nar",
+    "realName": "Makayla Springthunder",
+    "DateofBirth": "August 11th",
+    "rarity": 4,
+    "class": "Defender",
+    "branch": "Arts Protector",
+    "Trait": "Normal attacks deal Arts Damage while the skill is active",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "160 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 3",
+        "date": "2020-05-13"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3007,
+    "ATK": 583,
+    "DEF": 548,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "DEF +20"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sword and Shield",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK +4%, DEF +4%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +7%, DEF +7%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Shielded Counterattack",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,31",
+          "duration": "30",
+          "effect": "ATK +50%, attacks all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "12,25",
+          "duration": "30",
+          "effect": "ATK +80%, attacks all blocked enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Defender Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Defender Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[030]"
+    },
+    {
+      "name": "Snack Network",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[002]"
+    }
+  ]
+}

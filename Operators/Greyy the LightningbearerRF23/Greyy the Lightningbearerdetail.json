@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_1027_greyy2",
+    "fileNo": "RF23",
+    "codeName": "Greyy the Lightningbearer",
+    "realName": null,
+    "DateofBirth": "June 6th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Flinger",
+    "Trait": "Attacks deal two instances of Physical damage to ground enemies in a small area (The second instance is a shockwave that has half the normal ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Slow"
+    ],
+    "gender": "Male",
+    "race": "Perro",
+    "Height": "169 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Bolívar",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Bolívar"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": true,
+    "alterOf": "char_253_greyy",
+    "release": {
+      "global": {
+        "event": "Dorothy's Vision",
+        "date": "2023-03-14"
+      },
+      "China": {
+        "event": "Dorothy's Vision",
+        "date": "2022-07-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1730,
+    "ATK": 628,
+    "DEF": 240,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 24,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Light-Stealing Chain",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks have a 25% chance to Slow the target for 2 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks have a 40% chance to Slow|nolink=true the target for 2 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Swift Strike γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,39",
+          "duration": "35",
+          "effect": "ATK +34%; ASPD +35"
+        },
+        {
+          "level": "M3",
+          "sp": "15,35",
+          "duration": "35",
+          "effect": "ATK +45%; ASPD +45"
+        }
+      ]
+    },
+    {
+      "name": "Beacon of Dawn",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,29",
+          "effect": "Effect values: ATK damage scale 110%; Projectile delay time 10; Ct 2; Interval 1.5 s; Slow duration 1.4 s; Prob 40%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "effect": "Effect values: ATK damage scale 130%; Projectile delay time 12; Ct 2; Interval 1.5 s; Slow duration 1.6 s; Prob 40%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Line Patrol Frame",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, +1% Drone recovery rate for every 10 max Drone capacity (Max +25%)",
+      "buffId": "power_rec_drone[000]"
+    },
+    {
+      "name": "Dawnlight",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, if there are no Operation Platforms in other Power Plants, Power Plant +1(only affects facility quantity)",
+      "buffId": "power_count[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Pozëmka",
+  "story": [
+    {
+      "title": "Avdotya Razorpen",
+      "summary": "Avdotya is an Ursine Lupo and only survivor of a noble family purged in a political conspiracy. She escaped to Zeruertza and became its literature representative.",
+      "sourceRefs": [
+        "narrative.Pozëmka.story"
+      ]
+    },
+    {
+      "title": "Ideal City",
+      "summary": "Pozëmka initially resists evacuating Zeruertza, but realizes that she is not a Durin and that she loves the people enough to convince them to leave after Gavial reveals the danger.",
+      "sourceRefs": [
+        "narrative.Pozëmka.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Personal distance",
+      "paraphrase": "Pozëmka asks the Doctor to keep an appropriate distance and prefers to keep conversation formal.",
+      "sourceRefs": [
+        "narrative.Pozëmka.dialogue"
+      ]
+    },
+    {
+      "context": "Zeruertza",
+      "paraphrase": "She wants Rhodes Island to make its environment more suitable for Durins and distrusts anyone who might trick them.",
+      "sourceRefs": [
+        "narrative.Pozëmka.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_378_asbest",
+    "fileNo": "RB05",
+    "codeName": "Asbestos",
+    "realName": null,
+    "DateofBirth": "July 30th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Arts Protector",
+    "Trait": "Normal attacks deal Arts Damage while the skill is active",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Savra",
+    "Height": "156 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Contingency Contract Pyrite",
+        "date": "2020-11-11"
+      },
+      "China": {
+        "event": "Contingency Contract Pyrite",
+        "date": "2020-06-02"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3135,
+    "ATK": 633,
+    "DEF": 555,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 40,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +210"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Moist Skin",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES +5, restores 1 extra SP when hit by an enemy's normal Arts attack"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES +10, restores 3 extra SP when hit by an enemy's normal Arts attack"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Resilient Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,24",
+          "duration": "20",
+          "effect": "Dodges the next instance of Arts damage, and reduces Arts damage taken by -20% during the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,20",
+          "duration": "20",
+          "effect": "Dodges the next instance of Arts damage, and reduces Arts damage taken by -30% during the skill duration"
+        }
+      ]
+    },
+    {
+      "name": "Thermal Power Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "40–50",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,54",
+          "duration": "46",
+          "effect": "Attack interval increases, ATK +60%, DEF +45%, Attack Range expands, and normal attacks now deal AoE damage"
+        },
+        {
+          "level": "M3",
+          "sp": "30,50",
+          "duration": "50",
+          "effect": "Attack interval increases, ATK +90%, DEF +60%, Attack Range expands, and normal attacks now deal AoE damage"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Maverick",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +25% , capacity limit -12 , and Morale consumed per hour +0.25",
+      "buffId": "manu_prod_spd&limit&cost[011]"
+    },
+    {
+      "name": "Explorer",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, capacity limit +16 and Morale consumed per hour -0.25",
+      "buffId": "manu_prod_limit&cost[020]"
+    }
+  ]
+}

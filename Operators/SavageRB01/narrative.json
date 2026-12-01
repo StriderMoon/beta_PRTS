@@ -1,0 +1,56 @@
+{
+  "operator": "Savage",
+  "story": [
+    {
+      "title": "From Babel to Rhodes Island",
+      "summary": "Charlotte once escorted Babel and grew close to the young Amiya, who came to see her as an aunt. After the contract ended, Savage returned to Rim Billiton; a serious mining incident later sent her looking for medical help, where she learned Amiya was leading Rhodes Island and chose to join her.",
+      "sourceRefs": [
+        "narrative.Savage.story"
+      ]
+    },
+    {
+      "title": "A reliable teammate and cook",
+      "summary": "Savage uses her hammer and Arts to clear obstacles and protect her squad, while bringing the same supportive spirit to life aboard the landship. She often cooks Rim Billitonian dishes and looks after younger operators as a cheerful aunt figure.",
+      "sourceRefs": [
+        "narrative.Savage.story"
+      ]
+    },
+    {
+      "title": "Meals, Ready-to-Eat",
+      "summary": "When Cutter wants to help in the kitchen, Savage gently turns her down because of an earlier mishap and her own responsibility for the galley. The story shows her care for colleagues expressed through food as well as sensible boundaries.",
+      "sourceRefs": [
+        "narrative.Savage.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Rim Billiton and mining",
+      "paraphrase": "Savage recalls her work with mining and geological surveys, describing herself as someone who clears obstacles and keeps moving forward.",
+      "sourceRefs": [
+        "narrative.Savage.dialogue"
+      ]
+    },
+    {
+      "context": "Amiya and the Doctor",
+      "paraphrase": "She wants to share the burden carried by Amiya and the Doctor and hopes to remain by their side. Her loyalty is rooted in their history and the future they can build together.",
+      "sourceRefs": [
+        "narrative.Savage.dialogue"
+      ]
+    },
+    {
+      "context": "Combat and protecting others",
+      "paraphrase": "Savage is proud of using her hammer to make space for her allies and keep them safe. She is happiest when her team comes through a mission unharmed.",
+      "sourceRefs": [
+        "narrative.Savage.dialogue"
+      ]
+    },
+    {
+      "context": "Cooking and companionship",
+      "paraphrase": "She offers homemade food and practical help, and enjoys making new memories with the people she considers family.",
+      "sourceRefs": [
+        "narrative.Savage.dialogue"
+      ]
+    }
+  ]
+}

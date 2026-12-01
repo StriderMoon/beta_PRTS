@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_108_silent",
+    "fileNo": "RL01",
+    "codeName": "Silence",
+    "realName": null,
+    "DateofBirth": "May 18th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Medic",
+    "Trait": "Restores the HP of allies",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "154 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Crystals have appeared on her body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1595,
+    "ATK": 482,
+    "DEF": 142,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Booster Injection"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Booster Injection",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "All Medic Operators' ASPD +6 when Silence is deployed",
+            "All Medic Operators' ASPD +8 (+2) when Silence is deployed"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All Medic Operators' ASPD +12 when Silence is deployed",
+            "All Medic Operators' ASPD +14 (+2) when Silence is deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ATK +70%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +90%"
+        }
+      ]
+    },
+    {
+      "name": "Medical Drone",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,22",
+          "effect": "Obtains a Medical Drone Can store at most 1 drone; The drone heals its surrounding allies when entering the battlefield and self-destructs after 10 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,18",
+          "effect": "Obtains a Medical Drone Can store at most 1 drone; The drone heals its surrounding allies when entering the battlefield and self-destructs after 10 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Rhine Tech α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[001]"
+    },
+    {
+      "name": "Rhine Tech β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[011]"
+    }
+  ]
+}

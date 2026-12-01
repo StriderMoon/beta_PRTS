@@ -1,0 +1,35 @@
+{
+  "operator": "Warmy",
+  "story": [
+    {
+      "title": "A Rim Billiton cook",
+      "summary": "Warmy grew up in a mining settlement after her parents separated and contracted Oripathy while searching for her father.",
+      "sourceRefs": [
+        "narrative.Warmy.story"
+      ]
+    },
+    {
+      "title": "Warmy: Unfinished Ending",
+      "summary": "Warmy returns to her hometown for an outdoor movie showing and prepares to begin a new life elsewhere.",
+      "sourceRefs": [
+        "narrative.Warmy.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Cooking",
+      "paraphrase": "Warmy makes pear and vegetable soup and hopes her meals can help cure Oripathy.",
+      "sourceRefs": [
+        "narrative.Warmy.dialogue"
+      ]
+    },
+    {
+      "context": "Potlid",
+      "paraphrase": "She objects to being called Potlid and explains that she wants to keep negative feelings hidden.",
+      "sourceRefs": [
+        "narrative.Warmy.dialogue"
+      ]
+    }
+  ]
+}

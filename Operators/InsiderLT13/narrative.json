@@ -1,0 +1,35 @@
+{
+  "operator": "Insider",
+  "story": [
+    {
+      "title": "Richele Colombo",
+      "summary": "Richele grew up in a Siracusan church and later became a warmhearted Lateran Executor.",
+      "sourceRefs": [
+        "narrative.Insider.story"
+      ]
+    },
+    {
+      "title": "A Notarial Hall representative",
+      "summary": "Insider serves as a Rhodes Island representative and mentor to young Executors while remaining simple and earnest.",
+      "sourceRefs": [
+        "narrative.Insider.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping with work",
+      "paraphrase": "Insider offers to help the Doctor despite worrying that it might interfere in Rhodes Island affairs.",
+      "sourceRefs": [
+        "narrative.Insider.dialogue"
+      ]
+    },
+    {
+      "context": "Arene",
+      "paraphrase": "He is surprised that Arene has learned manners and wonders whether the Doctor tricked him onto a better path.",
+      "sourceRefs": [
+        "narrative.Insider.dialogue"
+      ]
+    }
+  ]
+}

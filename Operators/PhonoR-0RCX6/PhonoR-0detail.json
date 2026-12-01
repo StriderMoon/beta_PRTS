@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_4136_phonor",
+    "fileNo": "RCX6",
+    "codeName": "PhonoR-0",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Supporter",
+    "branch": "Ritualist",
+    "Trait": "Attacks deal Arts damage, and can inflict Elemental Injury. Not affected by Deployment Limit, but has a long Redeployment Time.",
+    "position": "Ranged",
+    "tag": [
+      "Robot",
+      "Elemental"
+    ],
+    "gender": "Female",
+    "race": null,
+    "Height": "160 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rhodes Island",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-10-31"
+      },
+      "China": {
+        "event": "Absolved Will Be the Seekers",
+        "date": "2024-04-30"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 395,
+    "ATK": 205,
+    "DEF": 30,
+    "RES": 5,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 125,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Chorus of a Distant Valley I becomes Chorus of a Distant Valley II"
+    },
+    {
+      "rank": 3,
+      "effect": "Chorus of a Distant Valley II becomes Chorus of a Distant Valley III"
+    },
+    {
+      "rank": 4,
+      "effect": "Chorus of a Distant Valley III becomes Chorus of a Distant Valley IV"
+    },
+    {
+      "rank": 5,
+      "effect": "Chorus of a Distant Valley IV becomes Chorus of a Distant Valley V"
+    },
+    {
+      "rank": 6,
+      "effect": "Chorus of a Distant Valley V becomes Chorus of a Distant Valley VI"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Chorus of a Distant Valley I",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 45 Necrosis, and inflicts 3% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chorus of a Distant Valley II",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 45 Necrosis, and inflicts 5% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chorus of a Distant Valley III",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 50 Necrosis, and inflicts 5% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chorus of a Distant Valley IV",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 55 Necrosis, and inflicts 8% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chorus of a Distant Valley V",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 60 Necrosis, and inflicts 8% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chorus of a Distant Valley VI",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "For 40s after deployment, attacks also deal 60 Necrosis, and inflicts 10% Arts Fragility and Elemental Fragility on all enemies in attack range."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Elegy Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[004]"
+    },
+    {
+      "name": "Incantation Resonance",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Power Plant, if Logos is assigned to be the Trainer in the Training Room, increases the drone recovery rate by +5%.",
+      "buffId": "power_rec_spd_P[001]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Vetochki",
+  "story": [
+    {
+      "title": "Anya Ivanovna Smirnova",
+      "summary": "Vetochki is an Ursus girl from the Central Far North Mining District who became a bellringer and later a Defender.",
+      "sourceRefs": [
+        "narrative.Vetochki.story"
+      ]
+    },
+    {
+      "title": "Episode 16",
+      "summary": "Vetochki participates in the mining district crisis and seeks treatment for her speech impairment and weakened family.",
+      "sourceRefs": [
+        "narrative.Vetochki.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Slow speech",
+      "paraphrase": "Vetochki apologizes for speaking slowly and says Warfarin believes it can be treated.",
+      "sourceRefs": [
+        "narrative.Vetochki.dialogue"
+      ]
+    },
+    {
+      "context": "Moss and miners",
+      "paraphrase": "She carries tundra moss and explains how mines use bells to protect workers.",
+      "sourceRefs": [
+        "narrative.Vetochki.dialogue"
+      ]
+    }
+  ]
+}

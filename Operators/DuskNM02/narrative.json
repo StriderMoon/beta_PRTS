@@ -1,0 +1,49 @@
+{
+  "operator": "Dusk",
+  "story": [
+    {
+      "title": "The eleventh proxy of Sui",
+      "summary": "Dusk is one of the proxies of the Feranmut Sui and a gifted painter whose works can become living worlds. Reclusive and reluctant to leave her paintings, she came to stay with Nian aboard Rhodes Island after the events of Who is Real.",
+      "sourceRefs": [
+        "narrative.Dusk.story"
+      ]
+    },
+    {
+      "title": "Who is Real",
+      "summary": "Kroos, Lava, and Mr. Nothing become trapped inside one of Dusk's paintings while trying to find her. Dusk initially hides behind a storyteller persona, but their attempts to understand the painted village draw her into the unfolding conflict and reveal her connection to the world.",
+      "sourceRefs": [
+        "narrative.Dusk.story"
+      ]
+    },
+    {
+      "title": "Invitation to Wine",
+      "summary": "Dusk joins Nian and other operators during the crisis in Yan, where the sisters' complicated relationship and shared history as Sui's fragments come into view.",
+      "sourceRefs": [
+        "narrative.Dusk.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A room of her own",
+      "paraphrase": "Dusk insists on privacy and would rather keep painting than be drawn into the landship's daily bustle.",
+      "sourceRefs": [
+        "narrative.Dusk.dialogue"
+      ]
+    },
+    {
+      "context": "Art and the outside world",
+      "paraphrase": "She admires the world's landscapes and people as subjects for art, yet says that her interest fades and she chooses not to go out.",
+      "sourceRefs": [
+        "narrative.Dusk.dialogue"
+      ]
+    },
+    {
+      "context": "Painting and memory",
+      "paraphrase": "Dusk values art that carries its own character and meaning, believing that paintings can outlast the lives of their creators.",
+      "sourceRefs": [
+        "narrative.Dusk.dialogue"
+      ]
+    }
+  ]
+}

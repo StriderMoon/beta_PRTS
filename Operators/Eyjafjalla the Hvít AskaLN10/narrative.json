@@ -1,0 +1,35 @@
+{
+  "operator": "Eyjafjalla the Hvít Aska",
+  "story": [
+    {
+      "title": "Adele Naumann",
+      "summary": "Adele is Eyjafjalla's real name and the daughter of a famous Leithanian volcanologist couple.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla the Hvít Aska.story"
+      ]
+    },
+    {
+      "title": "The Hvít Aska",
+      "summary": "This evolved form reflects Eyjafjalla's growing mastery of volcanic Arts and her effort to fulfill her parents' vision.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla the Hvít Aska.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The little lamb",
+      "paraphrase": "Eyjafjalla tells the Doctor to pet the little lamb near her hand and worries it will trouble others.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla the Hvít Aska.dialogue"
+      ]
+    },
+    {
+      "context": "Her mother",
+      "paraphrase": "She recognizes her old protective coat and explains her strong respect for Professor Keller.",
+      "sourceRefs": [
+        "narrative.Eyjafjalla the Hvít Aska.dialogue"
+      ]
+    }
+  ]
+}

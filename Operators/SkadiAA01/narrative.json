@@ -1,0 +1,56 @@
+{
+  "operator": "Skadi",
+  "story": [
+    {
+      "title": "An Abyssal Hunter",
+      "summary": "After losing her family to the Seaborn, Skadi was recruited into the Abyssal Hunters and trained to fight the creatures threatening Aegir. She survived the disastrous battle against Ishar-mla and reached the shore alone, carrying the fear that her own Seaborn nature could endanger others.",
+      "sourceRefs": [
+        "narrative.Skadi.story"
+      ]
+    },
+    {
+      "title": "Skadi: Endless Journey",
+      "summary": "While wandering Iberia, Skadi helps a village fend off Sea Terrors and discovers that its residents want her to stay. Still afraid that her presence will bring danger, she leaves and eventually becomes a feared bounty hunter before Rhodes Island recruits her.",
+      "sourceRefs": [
+        "narrative.Skadi.story"
+      ]
+    },
+    {
+      "title": "Searching for the other Hunters",
+      "summary": "At Rhodes Island, Skadi seeks information about Aegir and the surviving Abyssal Hunters. She remains distant because she fears losing control, yet repeatedly returns to help Specter and protect the people around her.",
+      "sourceRefs": [
+        "narrative.Skadi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Distance and fear",
+      "paraphrase": "Skadi warns people to keep away because she believes her presence may bring disaster. Her isolation is motivated by concern for others, not a lack of care.",
+      "sourceRefs": [
+        "narrative.Skadi.dialogue"
+      ]
+    },
+    {
+      "context": "Specter and the Abyssal Hunters",
+      "paraphrase": "She is alarmed by Specter's memory loss and urges the Doctor to help her recover her connection to the Abyssal Hunters.",
+      "sourceRefs": [
+        "narrative.Skadi.dialogue"
+      ]
+    },
+    {
+      "context": "Strength and responsibility",
+      "paraphrase": "Skadi accepts difficult missions and offers her strength when others persist in trusting her. She remains uneasy about the danger her power and heritage may pose.",
+      "sourceRefs": [
+        "narrative.Skadi.dialogue"
+      ]
+    },
+    {
+      "context": "Memories of the sea",
+      "paraphrase": "Her descriptions of the ocean show both longing for home and grief for what she lost. She hints that she may one day share that world with the Doctor.",
+      "sourceRefs": [
+        "narrative.Skadi.dialogue"
+      ]
+    }
+  ]
+}

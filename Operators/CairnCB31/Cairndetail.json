@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4214_cairn",
+    "fileNo": "CB31",
+    "codeName": "Cairn",
+    "realName": "Ferne Barn",
+    "DateofBirth": "July 24th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Primal Protector",
+    "Trait": "Blocks 3 enemies, and can inflict Elemental Injury",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Elemental"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "165 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Average",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Average",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Unrealized Realities",
+        "date": "2026-05-21"
+      },
+      "China": {
+        "event": "Unrealized Realities",
+        "date": "2025-12-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3483,
+    "ATK": 546,
+    "DEF": 560,
+    "RES": 10,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 3,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Explanation Saturation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Explanation Saturation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals 4% ATK as Nervous Impairment - Player|Nervous Impairment every second to enemies blocked by herself",
+            "Deals 5% (+1%) ATK as Nervous Impairment - Player|Nervous Impairment|nolink=1 every second to enemies blocked by herself"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals 9% ATK as Nervous Impairment - Player|Nervous Impairment|nolink=1 every second to enemies blocked by herself",
+            "Deals 10% (+1%) ATK as Nervous Impairment - Player|Nervous Impairment|nolink=1 every second to enemies blocked by herself"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Covered Consolidation",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,35",
+          "duration": "30",
+          "effect": "+100% Max HP"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "+130% Max HP"
+        }
+      ]
+    },
+    {
+      "name": "Stunning Directives",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,24",
+          "effect": "Effect values: Buff duration 10; Shield max hp ratio 90%; ATK damage scale 60%; Ep damage ratio 10%; Shield hp ratio 90%"
+        },
+        {
+          "level": "M3",
+          "sp": "14,22",
+          "effect": "Effect values: Buff duration 10; Shield max hp ratio 90%; ATK damage scale 80%; Ep damage ratio 10%; Shield hp ratio 90%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "A Story to Listen to Before Bed",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery for assigned operators +0.15 per hour.",
+      "buffId": "dorm_rec_all&lv[000]"
+    },
+    {
+      "name": "A List of Things to Do Before I Die",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery for assigned operators +0.15, +0.02 per hour.",
+      "buffId": "dorm_rec_all&lv[100]"
+    }
+  ]
+}

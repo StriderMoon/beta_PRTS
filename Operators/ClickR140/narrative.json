@@ -1,0 +1,56 @@
+{
+  "operator": "Click",
+  "story": [
+    {
+      "title": "A wilderness content creator",
+      "summary": "Click is a Zalak content creator who films natural scenery and wilderness survival. When broken equipment and the loss of her technician caused her projects to fail and left her in financial trouble, she joined Rhodes Island to receive support and record battlefield footage.",
+      "sourceRefs": [
+        "narrative.Click.story"
+      ]
+    },
+    {
+      "title": "Click: Unmanned Workshop",
+      "summary": "Click joins a crew filming in an abandoned factory and tries to keep the shoot entertaining as unsettling events occur. The apparent haunting is eventually explained by musbeasts damaging the building and equipment, though the experience leaves Click and the crew badly shaken.",
+      "sourceRefs": [
+        "narrative.Click.story"
+      ]
+    },
+    {
+      "title": "Recording Rhodes Island",
+      "summary": "At Rhodes Island, Click turns her filming skills toward documenting operations and sharing videos. She is energetic about her projects and pays close attention to how an audience responds.",
+      "sourceRefs": [
+        "narrative.Click.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Video projects",
+      "paraphrase": "Click eagerly asks the Doctor to watch her latest video and wants their reaction to her work.",
+      "sourceRefs": [
+        "narrative.Click.dialogue"
+      ]
+    },
+    {
+      "context": "Online engagement",
+      "paraphrase": "She asks the Doctor to interact with her channel and takes an interest in increasing the response to her content.",
+      "sourceRefs": [
+        "narrative.Click.dialogue"
+      ]
+    },
+    {
+      "context": "An experienced assistant",
+      "paraphrase": "Click claims that sorting documents is easy for her, showing the confident, practical side she brings to her work.",
+      "sourceRefs": [
+        "narrative.Click.dialogue"
+      ]
+    },
+    {
+      "context": "Equipment and filming",
+      "paraphrase": "Her interests center on cameras and recording, though equipment problems have repeatedly complicated her projects.",
+      "sourceRefs": [
+        "narrative.Click.dialogue"
+      ]
+    }
+  ]
+}

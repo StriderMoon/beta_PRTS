@@ -1,0 +1,56 @@
+{
+  "operator": "Magallan",
+  "story": [
+    {
+      "title": "A Rhine Lab explorer",
+      "summary": "Venta Magallan is a field scientist who joined Rhine Lab to pursue her childhood dream of exploring Terra's unmapped regions. She developed modular flying drones for research and support and works with Rhodes Island while preparing for expeditions into the north.",
+      "sourceRefs": [
+        "narrative.Magallan.story"
+      ]
+    },
+    {
+      "title": "A blizzard at the northern outpost",
+      "summary": "While snowbound at a scientific outpost, Magallan shelters Santalla, who is searching for her. They discuss exploration and the cooperation between Rhine Lab and Rhodes Island, then work together when the outpost's heating fails and a storm threatens their supplies.",
+      "sourceRefs": [
+        "narrative.Magallan.story"
+      ]
+    },
+    {
+      "title": "Expeditioner's Joklumarkar",
+      "summary": "Magallan continues preparing for the northern expedition through Sami, learning about local customs and building trust with the people who live there. Her field work combines scientific curiosity with respect for the region and its inhabitants.",
+      "sourceRefs": [
+        "narrative.Magallan.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Exploration and the polar north",
+      "paraphrase": "Magallan is eager to return to the north, accepting its dangers because the expedition is central to her lifelong dream.",
+      "sourceRefs": [
+        "narrative.Magallan.dialogue"
+      ]
+    },
+    {
+      "context": "Research and drone design",
+      "paraphrase": "She wants to collaborate with Mayer on new equipment and explains that her modular drones have limits, though she is already developing an improved system.",
+      "sourceRefs": [
+        "narrative.Magallan.dialogue"
+      ]
+    },
+    {
+      "context": "Friends and colleagues",
+      "paraphrase": "Magallan speaks warmly about Mayer, Muelsyse, and Ifrit, and is curious to meet the Doctor after hearing about them from her friends.",
+      "sourceRefs": [
+        "narrative.Magallan.dialogue"
+      ]
+    },
+    {
+      "context": "Life aboard Rhodes Island",
+      "paraphrase": "She enjoys sharing discoveries and small gifts with the Doctor while staying ready to leave on the next field assignment.",
+      "sourceRefs": [
+        "narrative.Magallan.dialogue"
+      ]
+    }
+  ]
+}

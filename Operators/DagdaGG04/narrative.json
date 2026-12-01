@@ -1,0 +1,35 @@
+{
+  "operator": "Dagda",
+  "story": [
+    {
+      "title": "Isabelle Montague",
+      "summary": "Dagda is one of Glasgow's core members and the last survivor of Victoria's Tower Knights. She formerly belonged to House Manchester.",
+      "sourceRefs": [
+        "narrative.Dagda.story"
+      ]
+    },
+    {
+      "title": "Glasgow",
+      "summary": "Dagda is loyal to Siege and suspicious of commoners who might threaten her Aslan master. She proves to be disciplined and trustworthy despite tensions with Indra and Morgan.",
+      "sourceRefs": [
+        "narrative.Dagda.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "An assistant under Siege",
+      "paraphrase": "Dagda says Siege ordered her to assist the Doctor and will act as a strict supervisor.",
+      "sourceRefs": [
+        "narrative.Dagda.dialogue"
+      ]
+    },
+    {
+      "context": "Indra",
+      "paraphrase": "She considers Indra reckless but admits that Indra will fight for her friends and Siege to the end.",
+      "sourceRefs": [
+        "narrative.Dagda.dialogue"
+      ]
+    }
+  ]
+}

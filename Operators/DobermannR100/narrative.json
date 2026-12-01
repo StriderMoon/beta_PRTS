@@ -1,0 +1,21 @@
+{
+  "operator": "Dobermann",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "After a career in the Bolivarian military, Dobermann joined Rhodes Island as a drill instructor and field leader. She built a team of instructors from operators she had trained. Although her standards are strict, her records show that she also pays close attention to recruits' health and emotional wellbeing.",
+      "sourceRefs": [
+        "narrative.Dobermann.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Training, discipline, and trust conversations",
+      "paraphrase": "Dobermann emphasizes physical and mental preparation, sound squad assignments, and consistent discipline. Her stern instructions also reflect concern for recruits' welfare and her determination to remain capable through the hardships ahead.",
+      "sourceRefs": [
+        "narrative.Dobermann.dialogue"
+      ]
+    }
+  ]
+}

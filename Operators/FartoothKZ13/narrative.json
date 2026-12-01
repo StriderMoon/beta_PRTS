@@ -1,0 +1,42 @@
+{
+  "operator": "Fartooth",
+  "story": [
+    {
+      "title": "Justyna Valentine",
+      "summary": "Justyna is a Kazimierzian Liberi village girl who contracted Oripathy on the way to Kawalerielki. She became the Fartooth Knight and rejected sponsorship while striving to become a real knight.",
+      "sourceRefs": [
+        "narrative.Fartooth.story"
+      ]
+    },
+    {
+      "title": "Pinus Sylvestris",
+      "summary": "Fartooth is ambushed before a doubles match but is rescued by Flametail and Ashlock. She joins Pinus Sylvestris and later helps expose Kazimierz's exploitation of Infected knights.",
+      "sourceRefs": [
+        "narrative.Fartooth.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Becoming a knight",
+      "paraphrase": "Fartooth explains that anyone healthy can enter Kazimierz's arena, but earning a true knight's reputation is far more difficult.",
+      "sourceRefs": [
+        "narrative.Fartooth.dialogue"
+      ]
+    },
+    {
+      "context": "Her homeland",
+      "paraphrase": "Watching distant fields being harvested reminds her of the village where she grew up.",
+      "sourceRefs": [
+        "narrative.Fartooth.dialogue"
+      ]
+    },
+    {
+      "context": "Admiration for Nearl",
+      "paraphrase": "She becomes excited whenever the Radiant Knight appears and wants to observe her work up close.",
+      "sourceRefs": [
+        "narrative.Fartooth.dialogue"
+      ]
+    }
+  ]
+}

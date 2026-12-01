@@ -1,0 +1,35 @@
+{
+  "operator": "Typhon",
+  "story": [
+    {
+      "title": "A Sami huntress",
+      "summary": "Typhon is a Sarkaz orphan whose parents were killed by Collapsals. She learns from Sami hunters and Arges to avenge them.",
+      "sourceRefs": [
+        "narrative.Typhon.story"
+      ]
+    },
+    {
+      "title": "A reality-bending bow",
+      "summary": "Typhon carries her parents' Collapsal-tainted greatbow, sealed with Sarkaz witchcraft, and joins Rhodes Island expeditions.",
+      "sourceRefs": [
+        "narrative.Typhon.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A guarded bow",
+      "paraphrase": "Typhon refuses to let anyone touch her bow because it is meant to hunt shadows in Sami.",
+      "sourceRefs": [
+        "narrative.Typhon.dialogue"
+      ]
+    },
+    {
+      "context": "Her appetite",
+      "paraphrase": "She insists she is not a man-eater and is annoyed by tribes that spread the rumor.",
+      "sourceRefs": [
+        "narrative.Typhon.dialogue"
+      ]
+    }
+  ]
+}

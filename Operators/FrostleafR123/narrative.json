@@ -1,0 +1,21 @@
+{
+  "operator": "Frostleaf",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Frostleaf served in a Columbian junior army unit that was later destroyed, then worked as a mercenary before joining Rhodes Island. Her extensive combat experience makes her valuable in the field, while the records and conversations show a quieter person who wants to help others despite painful losses.",
+      "sourceRefs": [
+        "narrative.Frostleaf.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Music, rescue work, and trust conversations",
+      "paraphrase": "Frostleaf shares music and practical care with the Doctor, but initially keeps emotional distance. She reflects on surviving the loss of those around her and on finding a new role that lets her help people rather than only fight.",
+      "sourceRefs": [
+        "narrative.Frostleaf.dialogue"
+      ]
+    }
+  ]
+}

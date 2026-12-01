@@ -1,0 +1,35 @@
+{
+  "operator": "SilverAsh the Reignfrost",
+  "story": [
+    {
+      "title": "Enciodes Silverash",
+      "summary": "SilverAsh the Reignfrost is Enciodes after his observation station and Kjerag reforms.",
+      "sourceRefs": [
+        "narrative.SilverAsh the Reignfrost.story"
+      ]
+    },
+    {
+      "title": "Retracing Our Steps",
+      "summary": "Enciodes brings Karlan Trade and Gnosis through Kjerag's crisis and chooses which bridges to destroy.",
+      "sourceRefs": [
+        "narrative.SilverAsh the Reignfrost.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Delegation",
+      "paraphrase": "SilverAsh says Gnosis and Degenbrecher now handle many Karlan Trade tasks and he is willing to serve the Doctor in trivial work.",
+      "sourceRefs": [
+        "narrative.SilverAsh the Reignfrost.dialogue"
+      ]
+    },
+    {
+      "context": "Reform",
+      "paraphrase": "He insists Kjerag must not be left behind and intends to change conservative and opportunistic institutions.",
+      "sourceRefs": [
+        "narrative.SilverAsh the Reignfrost.dialogue"
+      ]
+    }
+  ]
+}

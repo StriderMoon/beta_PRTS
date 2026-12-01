@@ -1,0 +1,35 @@
+{
+  "operator": "Gavial the Invincible",
+  "story": [
+    {
+      "title": "Gavial the Invincible",
+      "summary": "Gavial's Invincible form reflects the strength she gained after becoming Great Chief of Acahualla. She combines combat ability with compassionate medical work.",
+      "sourceRefs": [
+        "narrative.Gavial the Invincible.story"
+      ]
+    },
+    {
+      "title": "Ideal City",
+      "summary": "Gavial travels to Zeruertza and helps Minimalist confront his arrogance and understand what makes a worthy architect.",
+      "sourceRefs": [
+        "narrative.Gavial the Invincible.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A new axe",
+      "paraphrase": "Gavial admits that Zumama made her a great axe but that she still prefers her medical staff.",
+      "sourceRefs": [
+        "narrative.Gavial the Invincible.dialogue"
+      ]
+    },
+    {
+      "context": "Medical strength",
+      "paraphrase": "She insists she has learned to control her strength and is a professional despite others doubting her.",
+      "sourceRefs": [
+        "narrative.Gavial the Invincible.dialogue"
+      ]
+    }
+  ]
+}

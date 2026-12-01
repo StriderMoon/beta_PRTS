@@ -1,0 +1,35 @@
+{
+  "operator": "Varkáris",
+  "story": [
+    {
+      "title": "Xanthos",
+      "summary": "Varkáris is Xanthos, a Minos Forte who was formerly a ferryman and guerilla fighter.",
+      "sourceRefs": [
+        "narrative.Varkáris.story"
+      ]
+    },
+    {
+      "title": "Medjehtiqedti Bound",
+      "summary": "Varkáris assists the Sargonian archaeological expedition through the Minos waterways.",
+      "sourceRefs": [
+        "narrative.Varkáris.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Steering Rhodes Island",
+      "paraphrase": "Varkáris asks the Doctor to adjust the landship course safely around fragile vegetation.",
+      "sourceRefs": [
+        "narrative.Varkáris.dialogue"
+      ]
+    },
+    {
+      "context": "The gift of life",
+      "paraphrase": "He considers every day he lives to be a gift and refuses to waste time fearing Oripathy.",
+      "sourceRefs": [
+        "narrative.Varkáris.dialogue"
+      ]
+    }
+  ]
+}

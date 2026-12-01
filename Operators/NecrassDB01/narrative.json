@@ -1,0 +1,35 @@
+{
+  "operator": "Necrass",
+  "story": [
+    {
+      "title": "Eblana Dublinn",
+      "summary": "Necrass is Eblana Dublinn, Reed's elder twin, reanimated as an undead by her own Arts.",
+      "sourceRefs": [
+        "narrative.Necrass.story"
+      ]
+    },
+    {
+      "title": "Dublinn",
+      "summary": "Eblana founded Dublinn and fought for Taran independence, becoming increasingly callous toward those sacrificed for her vision.",
+      "sourceRefs": [
+        "narrative.Necrass.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Sweets and wine",
+      "paraphrase": "Necrass offers sweets and wine and treats the Doctor with elegant, unsettling hospitality.",
+      "sourceRefs": [
+        "narrative.Necrass.dialogue"
+      ]
+    },
+    {
+      "context": "Undead life",
+      "paraphrase": "She says her ice-cold body and frozen flames fascinate her because they prove death can be tamed.",
+      "sourceRefs": [
+        "narrative.Necrass.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_290_vigna",
+    "fileNo": "R105",
+    "codeName": "Vigna",
+    "realName": null,
+    "DateofBirth": "December 12th",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Charger",
+    "Trait": "Obtain 1 DP after this unit defeats an enemy; Refunds the original DP Cost when retreated",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "DP-Recovery"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "142 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kazdel",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1845,
+    "ATK": 558,
+    "DEF": 351,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Fierce Stabbing"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fierce Stabbing",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 10% chance to increase the current damage of that attack by 50%. The chance increases to 30% when Vigna's skill is active.",
+            "When attacking, has a 10% chance to increase the current damage of that attack by 60% (+10%). The chance increases to 30% when Vigna's skill is active."
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking, has a 10% chance to increase the current damage of that attack by 100%. The chance increases to 30% when Vigna's skill is active.",
+            "When attacking, has a 10% chance to increase the current damage of that attack by 110% (+10%). The chance increases to 30% when Vigna's skill is active."
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "ATK Up β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,37",
+          "duration": "25",
+          "effect": "ATK +50%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,35",
+          "duration": "25",
+          "effect": "ATK +80%"
+        }
+      ]
+    },
+    {
+      "name": "Hammer-On",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,28",
+          "duration": "25",
+          "effect": "Attack Interval increases a bit; ATK +150%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "30",
+          "effect": "Attack Interval increases a bit; ATK +200%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Combat Guidance Video",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +30%",
+      "buffId": "manu_formula_spd[010]"
+    },
+    {
+      "name": "Vanguard Expert β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Vanguard Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[011]"
+    }
+  ]
+}

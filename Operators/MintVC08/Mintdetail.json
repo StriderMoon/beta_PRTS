@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_388_mint",
+    "fileNo": "VC08",
+    "codeName": "Mint",
+    "realName": null,
+    "DateofBirth": "February 5th",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Phalanx",
+    "Trait": "Normally does not attack, but has greatly increased DEF and RES; When skill is active, attacks deal AoE Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals distributed across the surface of her body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Rewinding Breeze",
+        "date": "2021-03-25"
+      },
+      "China": {
+        "event": "Rewinding Breeze",
+        "date": "2020-09-23"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1945,
+    "ATK": 732,
+    "DEF": 196,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 25,
+    "block": 1,
+    "attackInterval": 2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": 15
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Geologist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Geologist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When this unit's skill is not active, adjacent allies gain +5% DEF",
+            "When this unit's skill is not active, adjacent allies gain +7% (+2%) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When this unit's skill is not active, adjacent allies gain +10% DEF; When this unit's skill is active, become less likely to be targeted by enemies",
+            "When this unit's skill is not active, adjacent allies gain +12% (+2%) DEF; When this unit's skill is active, become less likely to be targeted by enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Wind Whispers",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,26",
+          "duration": "17",
+          "effect": "Range expands; Attacks deal 140% ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "8,20",
+          "duration": "20",
+          "effect": "Range expands; Attacks deal 160% ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Swirling Vortex",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,31",
+          "duration": "20",
+          "effect": "Every attack drags the targets to Mint slightly, dealing 115% ATK as Arts damage. Deal 240% ATK as Arts damage when the skill ends"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "20",
+          "effect": "Every attack drags the targets to Mint moderately, dealing 130% ATK as Arts damage. Deal 300% ATK as Arts damage when the skill ends"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Caster Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Caster Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[050]"
+    },
+    {
+      "name": "Geology α",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Originium formula related productivity +30%",
+      "buffId": "manu_formula_spd[201]"
+    }
+  ]
+}

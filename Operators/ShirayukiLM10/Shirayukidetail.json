@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "InternalName": "char_118_yuki",
+    "fileNo": "LM10",
+    "codeName": "Shirayuki",
+    "realName": null,
+    "DateofBirth": "July 20th",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Artilleryman",
+    "Trait": "Deals AOE Physical damage",
+    "position": "Ranged",
+    "tag": [
+      "AoE",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Anaty",
+    "Height": "154 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed non-infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1630,
+    "ATK": 797,
+    "DEF": 100,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 27,
+    "block": 1,
+    "attackInterval": 2.8,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Heavy Shuriken",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attack Interval increases slightly, but ATK +20%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shuriken",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,22",
+          "duration": "25",
+          "effect": "Range +2 grids"
+        },
+        {
+          "level": "M3",
+          "sp": "10,15",
+          "duration": "25",
+          "effect": "Range +2 grids"
+        }
+      ]
+    },
+    {
+      "name": "Fatal Shuriken",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,29",
+          "duration": "25",
+          "effect": "Throws giant spinning shurikens, the target's Movement Speed reduces by 28% for a short time and dealing 70% of ATK Arts damage to the target per second"
+        },
+        {
+          "level": "M3",
+          "sp": "0,25",
+          "duration": "25",
+          "effect": "Throws giant spinning shurikens, the target's Movement Speed reduces by 35% for a short time and dealing 80% of ATK Arts damage to the target per second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search β",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 20%",
+      "buffId": "meet_spd[020]"
+    },
+    {
+      "name": "Combat Guidance Video",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +30%",
+      "buffId": "manu_formula_spd[010]"
+    }
+  ]
+}

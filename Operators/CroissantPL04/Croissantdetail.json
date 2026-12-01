@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_201_moeshd",
+    "fileNo": "PL04",
+    "codeName": "Croissant",
+    "realName": null,
+    "DateofBirth": "September 29th",
+    "rarity": 5,
+    "class": "Defender",
+    "branch": "Protector",
+    "Trait": "Blocks 3 enemies",
+    "position": "Melee",
+    "tag": [
+      "Defense",
+      "Shift"
+    ],
+    "gender": "Female",
+    "race": "Forte",
+    "Height": "163 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Penguin Logistics"
+    ],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Penguin Logistics"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3520,
+    "ATK": 380,
+    "DEF": 710,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 22,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": null,
+      "DEF": 60
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +26"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Miracle Field"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Miracle Field",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Has a 10% chance to resist Physical and Arts Damage. The allies in the four surrounding grids obtain half of the effect",
+            "Has a 13% (+3%) chance to resist Physical and Arts Damage. The allies in the four surrounding grids obtain half of the effect"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 20% chance to resist Physical and Arts Damage. The allies in the four surrounding grids obtain half of the effect",
+            "Has a 23% (+3%) chance to resist Physical and Arts Damage. The allies in the four surrounding grids obtain half of the effect"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Auto Defense",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "8,24",
+          "duration": "26",
+          "effect": "DEF +40%; Talent effect increases to 170% Automatically activated"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "duration": "30",
+          "effect": "DEF +70%; Talent effect increases to 200% Automatically activated"
+        }
+      ]
+    },
+    {
+      "name": "Magnetic Hammer",
+      "activation": "manual",
+      "spType": "defensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,20",
+          "effect": "Bumps nearby enemies away greatly, Stun|Stunning|nolink=true them for 3.5 seconds and dealing 360% ATK as Physical damage to them"
+        },
+        {
+          "level": "M3",
+          "sp": "0,17",
+          "effect": "Bumps nearby enemies away significantly, Stun|Stunning|nolink=true them for 4 seconds and dealing 480% ATK as Physical damage to them"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Penguin Logistics α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd&limit[030]"
+    },
+    {
+      "name": "Mission Guarantee",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30% and the order limit +1",
+      "buffId": "trade_ord_spd&limit[031]"
+    }
+  ]
+}

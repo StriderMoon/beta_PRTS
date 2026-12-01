@@ -1,0 +1,35 @@
+{
+  "operator": "Minimalist",
+  "story": [
+    {
+      "title": "Stitch Canvas",
+      "summary": "Stitch is a Durin architect and the protégé of Finch Canvas. His arrogance and dependence on his mentor make rebuilding Zeruertza difficult.",
+      "sourceRefs": [
+        "narrative.Minimalist.story"
+      ]
+    },
+    {
+      "title": "Ideal City",
+      "summary": "After the Zeruertzan crisis, Stitch learns that true architecture requires humility, responsibility, and the ability to accept help. He joins Rhodes Island as Minimalist.",
+      "sourceRefs": [
+        "narrative.Minimalist.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Lasting design",
+      "paraphrase": "Minimalist values materials and structures that endure rather than temporary appearances.",
+      "sourceRefs": [
+        "narrative.Minimalist.dialogue"
+      ]
+    },
+    {
+      "context": "Collaboration",
+      "paraphrase": "He insists on reviewing his partners' styles but reluctantly agrees to cooperate.",
+      "sourceRefs": [
+        "narrative.Minimalist.dialogue"
+      ]
+    }
+  ]
+}

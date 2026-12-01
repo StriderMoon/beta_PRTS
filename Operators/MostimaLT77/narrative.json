@@ -1,0 +1,56 @@
+{
+  "operator": "Mostima",
+  "story": [
+    {
+      "title": "Fallen from Laterano",
+      "summary": "Mostima was close to Lemuen and Exusiai from childhood, but an incident in Kazdel led her to shoot Andoain and become a Fallen Sankta. She later traveled widely as a Lateran messenger and cooperated with Penguin Logistics and Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Mostima.story"
+      ]
+    },
+    {
+      "title": "Mostima: Journey's Footnote",
+      "summary": "Mostima returns to Deeproot, a town her team once helped after a Catastrophe, and assists residents arguing over how to rebuild a local statue. Her visit brings her face to face with memories of Andoain and her own choice to turn away from the path he pursued.",
+      "sourceRefs": [
+        "narrative.Mostima.story"
+      ]
+    },
+    {
+      "title": "A traveler who watches from afar",
+      "summary": "Mostima keeps an emotional distance from friends while continuing to look out for Lemuen and Exusiai. Her travels and work with Penguin Logistics let her quietly help people without settling permanently in one place.",
+      "sourceRefs": [
+        "narrative.Mostima.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Travel and the passing of time",
+      "paraphrase": "She encourages the Doctor to slow down and notice the beauty of places across Terra, and wonders whether Rhodes Island will shape the age or be overwhelmed by it.",
+      "sourceRefs": [
+        "narrative.Mostima.dialogue"
+      ]
+    },
+    {
+      "context": "Distance and relationships",
+      "paraphrase": "Mostima claims she does not need friends or family, yet accepts the Doctor's efforts to connect and responds warmly to thoughtful gestures.",
+      "sourceRefs": [
+        "narrative.Mostima.dialogue"
+      ]
+    },
+    {
+      "context": "Life as a messenger",
+      "paraphrase": "She treats each delivery as an opportunity to travel, see new places, and collect stories for the Doctor.",
+      "sourceRefs": [
+        "narrative.Mostima.dialogue"
+      ]
+    },
+    {
+      "context": "Her fallen status",
+      "paraphrase": "Mostima keeps some details about being Fallen private, presenting her changed state as one of the few subjects she will not discuss openly.",
+      "sourceRefs": [
+        "narrative.Mostima.dialogue"
+      ]
+    }
+  ]
+}

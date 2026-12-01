@@ -1,0 +1,152 @@
+{
+  "profile": {
+    "InternalName": "char_124_kroos",
+    "fileNo": "PA12",
+    "codeName": "Kroos",
+    "realName": null,
+    "DateofBirth": "November 22nd",
+    "rarity": 3,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Cautus",
+    "Height": "154 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rim Billiton",
+    "team": [
+      "Reserve Team A1"
+    ],
+    "faction": [
+      "Op Reserve A1",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 1",
+      "level": 55,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1060,
+    "ATK": 375,
+    "DEF": 126,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 11,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +21"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Targeting - Primary"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Targeting - Primary",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 10% chance to increase the current damage of that attack to 150%",
+            "When attacking, has a 10% chance to increase the current damage of that attack to 160% (+10%)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking, has a 20% chance to increase the current damage of that attack to 150%",
+            "When attacking, has a 20% chance to increase the current damage of that attack to 160% (+10%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Double Tap - Auto",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack shoots 2 in a row, dealing 140% of ATK in physical damage with each shot"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Slowcoach",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15% in the first hour and thereafter +2% per hour, up to +25%",
+      "buffId": "manu_prod_spd_addition[040]"
+    },
+    {
+      "name": "Solitude",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    }
+  ]
+}

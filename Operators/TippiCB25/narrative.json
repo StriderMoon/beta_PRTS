@@ -1,0 +1,35 @@
+{
+  "operator": "Tippi",
+  "story": [
+    {
+      "title": "Tippi Booker",
+      "summary": "Tippi is a Columbian Liberi filmmaker who worked in almost every part of production and refused her family's configured path.",
+      "sourceRefs": [
+        "narrative.Tippi.story"
+      ]
+    },
+    {
+      "title": "Act or Die",
+      "summary": "Tippi investigates the serial murders on a horror film set and seeks to protect other Infected crew members.",
+      "sourceRefs": [
+        "narrative.Tippi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Horror stories",
+      "paraphrase": "Tippi offers to tell the Doctor horror stories about a headless burdenbeast or a Sargonian tomb.",
+      "sourceRefs": [
+        "narrative.Tippi.dialogue"
+      ]
+    },
+    {
+      "context": "Wrankwood",
+      "paraphrase": "She recognizes operators from Wrankwood and wonders what brought them to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Tippi.dialogue"
+      ]
+    }
+  ]
+}

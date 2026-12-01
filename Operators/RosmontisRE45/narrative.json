@@ -1,0 +1,56 @@
+{
+  "operator": "Rosmontis",
+  "story": [
+    {
+      "title": "Narcissa and the Loken Watertank experiments",
+      "summary": "Rosmontis was an orphan who could have grown up with her siblings, but the scientist Loken Williams and Columbia's Department of Defense subjected them to extreme Arts experiments. Rosmontis was infected through implanted Originium, and a mind-transplant procedure fragmented her memories and cost her brother his life. Her powers eventually destroyed the laboratory, and Rhodes Island later rescued her from illegal trafficking.",
+      "sourceRefs": [
+        "narrative.Rosmontis.story"
+      ]
+    },
+    {
+      "title": "An Elite Operator at Rhodes Island",
+      "summary": "Rosmontis's immense telekinetic Arts make her an annihilation specialist, deployed when ordinary methods cannot stop a threat. Despite her destructive power and memory problems, she works hard to remember her colleagues and treats them as family.",
+      "sourceRefs": [
+        "narrative.Rosmontis.story"
+      ]
+    },
+    {
+      "title": "Beyond Here",
+      "summary": "Rosmontis's relationships with her squad and fellow operators are central to her life at Rhodes Island. She relies on the people around her as she tries to understand her past and hold onto memories of those she cares about.",
+      "sourceRefs": [
+        "narrative.Rosmontis.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Remembering friends",
+      "paraphrase": "Rosmontis considers her squadmates and the Elite Operators her family, but fears that people she loves may disappear or be lost.",
+      "sourceRefs": [
+        "narrative.Rosmontis.dialogue"
+      ]
+    },
+    {
+      "context": "A difficult assistant role",
+      "paraphrase": "She admits that files and reports are not her strengths and is surprised when the Doctor simply asks her to stay nearby.",
+      "sourceRefs": [
+        "narrative.Rosmontis.dialogue"
+      ]
+    },
+    {
+      "context": "Keeping names close",
+      "paraphrase": "She uses written reminders and small routines to help retain information about the people around her.",
+      "sourceRefs": [
+        "narrative.Rosmontis.dialogue"
+      ]
+    },
+    {
+      "context": "A quiet young operator",
+      "paraphrase": "Rosmontis is gentle and absent-minded in conversation, but deeply attached to the friends who make Rhodes Island feel like home.",
+      "sourceRefs": [
+        "narrative.Rosmontis.dialogue"
+      ]
+    }
+  ]
+}

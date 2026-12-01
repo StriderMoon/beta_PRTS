@@ -1,0 +1,203 @@
+{
+  "profile": {
+    "InternalName": "char_206_gnosis",
+    "fileNo": "JC02",
+    "codeName": "Gnosis",
+    "realName": null,
+    "DateofBirth": "December 11th",
+    "rarity": 6,
+    "class": "Supporter",
+    "branch": "Hexer",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "Debuff"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "188 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Karlan Trade"
+    ],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Karlan Trade"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Break the Ice",
+        "date": "2022-06-30"
+      },
+      "China": {
+        "event": "Break the Ice",
+        "date": "2021-12-20"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2035,
+    "ATK": 455,
+    "DEF": 132,
+    "RES": 25,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Rigid Ice"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Rigid Ice",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cold 1; Damage scale cold 1.15; Damage scale freeze 1.3",
+            "Effect values: Cold 1; Damage scale cold 1.17; Damage scale freeze 1.34"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cold 1; Damage scale cold 1.25; Damage scale freeze 1.5",
+            "Effect values: Cold 1; Damage scale cold 1.27; Damage scale freeze 1.54"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Two Paths, One Goal",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Grants Status Resistance|Resist to all [Kjerag] Operators after Gnosis has been deployed for 10 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "High-Speed Cogitation",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 150% ATK as Arts damage and attacks twice consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack deals 170% ATK as Arts damage and attacks twice consecutively"
+        }
+      ]
+    },
+    {
+      "name": "Zero-Point Burst",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,7",
+          "effect": "Effect values: ATK damage scale 160%; Cold 3"
+        },
+        {
+          "level": "M3",
+          "sp": "0,6",
+          "effect": "Effect values: ATK damage scale 200%; Cold 4"
+        }
+      ]
+    },
+    {
+      "name": "Hypothermia",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "9–13",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,44",
+          "duration": "10",
+          "effect": "Effect values: ATK damage scale 400%; ASPD 122; Max target 2"
+        },
+        {
+          "level": "M3",
+          "sp": "25,40",
+          "duration": "13",
+          "effect": "Effect values: ATK damage scale 600%; ASPD 130; Max target 2"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Hidden Mastermind",
+      "condition": "Base",
+      "effect": "Control Center: Morale recovery +0.05/hour.",
+      "buffId": "control_mp_cost&faction[030]"
+    },
+    {
+      "name": "Precise Calculations",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Karlan Trade Operators assigned to Trading Posts gain order acquisition efficiency -15% and order limit +6",
+      "buffId": "control_tra_limit&spd[000]"
+    }
+  ]
+}

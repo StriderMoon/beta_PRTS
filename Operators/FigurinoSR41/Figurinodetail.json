@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4155_talr",
+    "fileNo": "SR41",
+    "codeName": "Figurino",
+    "realName": "Luchino Demontano",
+    "DateofBirth": "January 21st",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Merchant",
+    "Trait": "Has reduced Redeployment Time, but DP Cost is not refunded upon retreating; While deployed, 3 DP are consumed every 3 seconds (automatically retreats without sufficient DP)",
+    "position": "Melee",
+    "tag": [
+      "Fast-Redeploy",
+      "Crowd-Control"
+    ],
+    "gender": "Male",
+    "race": "Lupo",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2393,
+    "ATK": 741,
+    "DEF": 391,
+    "RES": 0,
+    "redeploymentTime": 25,
+    "DP": 8,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 240,
+      "ATK": 25,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -3 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Select Your Customers!"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Select Your Customers!",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deals +10% damage when attacking enemies that are not blocked by this unit",
+            "Deals +15% (+5%) damage when attacking enemies that are not blocked by this unit"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deals +20% damage when attacking enemies that are not blocked by this unit",
+            "Deals +25% (+5%) damage when attacking enemies that are not blocked by this unit"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tailor's Measure",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "unlimited",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "duration": "∞",
+          "effect": "Attack range +1, ATK +40% Unlimited duration"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "duration": "∞",
+          "effect": "Attack range +1, ATK +60% Unlimited duration"
+        }
+      ]
+    },
+    {
+      "name": "Lockstitch",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "3,8",
+          "duration": "8",
+          "effect": "Stops attacking, binds up to 4 enemies within range, and deals 130% of ATK as Physical damage to bound enemies every second; when skill is active, gradually consumes 25 DP"
+        },
+        {
+          "level": "M3",
+          "sp": "5,8",
+          "duration": "8",
+          "effect": "Stops attacking, binds up to 4 enemies within range, and deals 160% of ATK as Physical damage to bound enemies every second; when skill is active, gradually consumes 25 DP"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tailoring Art",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, Productivity +20% and Morale consumed per hour +0.25",
+      "buffId": "manu_prod_spd&limit&cost[100]"
+    },
+    {
+      "name": "Proficient Artistry",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, Productivity +25% and capacity limit +6",
+      "buffId": "manu_prod_spd&limit&cost[200]"
+    }
+  ]
+}

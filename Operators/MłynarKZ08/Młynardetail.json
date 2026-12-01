@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_4064_mlynar",
+    "fileNo": "KZ08",
+    "codeName": "Młynar",
+    "realName": "Młynar Nearl",
+    "DateofBirth": "December 3rd",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Liberator",
+    "Trait": "Normally does not attack and has 0 Block; When skill is inactive, ATK gradually increases up to +200% over 40 seconds. ATK is reset when the skill ends",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Kuranta",
+    "Height": "191 cm",
+    "combatExperience": "17 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Outstanding",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "An Obscure Wanderer",
+        "date": "2023-03-31"
+      },
+      "China": {
+        "event": "An Obscure Wanderer",
+        "date": "2022-09-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3906,
+    "ATK": 355,
+    "DEF": 502,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 360,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Wanderer"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Unmoved"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Wanderer",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ATK increased to 105% when attacking. If there are 3 or more enemies nearby, ATK increased to 110%, and take 10% less damage",
+            "ATK increased to 108% (+3%) when attacking. If there are 3 or more enemies nearby, ATK increased to 113% (+3%), and take 10% less damage"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK increased to 110% when attacking. If there are 3 or more enemies nearby, ATK increased to 115%, and take 15% less damage",
+            "ATK increased to 113% (+3%) when attacking. If there are 3 or more enemies nearby, ATK increased to 118% (+3%), and take 15% less damage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unmoved",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "More likely to be attacked while deployed. When any Kazimierz Operator is attacked, reflect 15% of Młynar's ATK as True Damage",
+            "More likely to be attacked while deployed. When any Kazimierz Operator is attacked, reflect 18% (+3%) of Młynar's ATK as True Damage"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Unvoiced Anger",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Attacks deal 170% ATK as Physical damage, DEF +40%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "Attacks deal 200% ATK as Physical damage, DEF +60%"
+        }
+      ]
+    },
+    {
+      "name": "Unresolved Sorrow",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 160%; Attack interval change 0.3 s"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "20",
+          "effect": "Effect values: ATK damage scale 190%; Attack interval change 0.3 s"
+        }
+      ]
+    },
+    {
+      "name": "Unbrilliant Glory",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–28",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,45",
+          "duration": "26",
+          "effect": "Effect values: ATK damage scale 150%; ATK damage scale 11%; Attack max target 5; Trait up 2; Per kill reduce -10%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,42",
+          "duration": "28",
+          "effect": "Effect values: ATK damage scale 180%; ATK damage scale 12%; Attack max target 5; Trait up 2; Per kill reduce -10%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Self-Absorbed",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[008]"
+    },
+    {
+      "name": "Business Is Business",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, working Operators in certain facilities will recover +0.1 Morale per hour, and some skills in the Control Center will provide additional Morale recovery for Operators working in other facilities",
+      "buffId": "control_mp_lonely[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Aroma",
+  "story": [
+    {
+      "title": "Aroma Rinaldi",
+      "summary": "Aroma is a Siracusan Lupo from a cleaning and fragrance family who contracted Oripathy and joined Rhodes Island Logistics.",
+      "sourceRefs": [
+        "narrative.Aroma.story"
+      ]
+    },
+    {
+      "title": "Aroma: Come and Join Us",
+      "summary": "Aroma designs solutions for hair loss and cleaning systems, and chooses Logistics after proving herself during evaluation.",
+      "sourceRefs": [
+        "narrative.Aroma.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Bubbles",
+      "paraphrase": "Aroma explains that the bubbles in her Arts are not a joke and she enjoys seeing them fill a room.",
+      "sourceRefs": [
+        "narrative.Aroma.dialogue"
+      ]
+    },
+    {
+      "context": "Cleaning",
+      "paraphrase": "She is meticulous about cleanliness and panics if one of her devices accidentally changes the office fragrance.",
+      "sourceRefs": [
+        "narrative.Aroma.dialogue"
+      ]
+    }
+  ]
+}

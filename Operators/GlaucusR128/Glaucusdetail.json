@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_326_glacus",
+    "fileNo": "R128",
+    "codeName": "Glaucus",
+    "realName": null,
+    "DateofBirth": "July 27th",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Decel Binder",
+    "Trait": "Deals Arts damage and Slows the target for a short time",
+    "position": "Ranged",
+    "tag": [
+      "Slow",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "159 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Ægir Region",
+    "team": [],
+    "faction": [
+      "Iberia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2020-04-29"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 2",
+        "date": "2019-08-26"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1267,
+    "ATK": 505,
+    "DEF": 100,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 15,
+    "block": 1,
+    "attackInterval": 1.9,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 35,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Countermeasure Device"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Countermeasure Device",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks [Drone] units first, and ATK increases to 125% when attacking [Drone] units",
+            "Attacks [Drone] units first, and ATK increases to 135% (+5%) when attacking [Drone] units"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks [Drone] units first, and ATK increases to 150% when attacking [Drone] units",
+            "Attacks [Drone] units first, and ATK increases to 155% (+5%) when attacking [Drone] units"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Binary Reload",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,35",
+          "duration": "22",
+          "effect": "ATK +40%, each attack hits extra target"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "25",
+          "effect": "ATK +50%, each attack hits extra target"
+        }
+      ]
+    },
+    {
+      "name": "Counter EMP",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,34",
+          "effect": "Effect values: Atk scale[drone] 6.4; Atk scale[normal] 320%; Frozen 4.5; Stun duration 4.5 s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "effect": "Effect values: Atk scale[drone] 8; Atk scale[normal] 400%; Frozen 6; Stun duration 6 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Electromagnetic Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[003]"
+    },
+    {
+      "name": "Electromagnetic Charge β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[015]"
+    }
+  ]
+}

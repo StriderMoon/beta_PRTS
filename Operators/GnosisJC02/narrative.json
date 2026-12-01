@@ -1,0 +1,49 @@
+{
+  "operator": "Gnosis",
+  "story": [
+    {
+      "title": "Gnosis Edelweiss",
+      "summary": "Gnosis is a Liberi scientist from Kjerag whose family served the Silverash clan. After being blamed for a train accident, his family left Kjerag, but Enciodes later forgave and partnered with him to create Karlan Trade.",
+      "sourceRefs": [
+        "narrative.Gnosis.story"
+      ]
+    },
+    {
+      "title": "Secret cooperation",
+      "summary": "Gnosis pretends to hold a grudge after being dismissed by Silverash, while secretly helping Enciodes remove hostile clans and the Vine-Bead Court.",
+      "sourceRefs": [
+        "narrative.Gnosis.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island research",
+      "summary": "After the Snowcap Incident, Gnosis joins Rhodes Island under a Karlan Trade agreement and becomes a principal researcher, though many distrust his moral outlook.",
+      "sourceRefs": [
+        "narrative.Gnosis.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A researcher first",
+      "paraphrase": "Gnosis criticizes the Doctor for spending too much time outside the laboratory and advises more time in research.",
+      "sourceRefs": [
+        "narrative.Gnosis.dialogue"
+      ]
+    },
+    {
+      "context": "Oripathy",
+      "paraphrase": "He objects to treating Oripathy merely as a disease to control rather than a phenomenon that reshapes human society.",
+      "sourceRefs": [
+        "narrative.Gnosis.dialogue"
+      ]
+    },
+    {
+      "context": "Shining",
+      "paraphrase": "Gnosis acknowledges Shining as an excellent scholar and admits that they once collaborated before she disappeared.",
+      "sourceRefs": [
+        "narrative.Gnosis.dialogue"
+      ]
+    }
+  ]
+}

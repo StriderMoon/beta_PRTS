@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_4211_snhunt",
+    "fileNo": "KJ07",
+    "codeName": "Snow Hunter",
+    "realName": null,
+    "DateofBirth": "September 12th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Hunter",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "Crowd-Control",
+      "Nuker"
+    ],
+    "gender": "Female",
+    "race": "Ursus",
+    "Height": "161 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kjerag",
+    "team": [],
+    "faction": [
+      "Kjerag"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Retracing Our Steps",
+        "date": "2026-04-14"
+      },
+      "China": {
+        "event": "Retracing Our Steps",
+        "date": "2025-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1710,
+    "ATK": 981,
+    "DEF": 222,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 19,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Cloud-Rifting Shot"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Cloud-Rifting Shot",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "On skill activation, sends out Rift Cloudbeast to attack, dealing 150% ATK as Physical damage and inflicting Cold for 2 seconds",
+            "On skill activation, sends out Rift Cloudbeast to attack, dealing 155% (+5%) ATK as Physical damage and inflicting Cold|nolink=true for 2 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "On skill activation, sends out Rift Cloudbeast to attack, dealing 180% ATK as Physical damage and inflicting Cold|nolink=true for 3 seconds",
+            "On skill activation, sends out Rift Cloudbeast to attack, dealing 185% (+5%) ATK as Physical damage and inflicting Cold|nolink=true for 3 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Power Strike β",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Increases the ATK of next attack to 200%"
+        },
+        {
+          "level": "M3",
+          "sp": "0,3",
+          "effect": "Increases the ATK of next attack to 230%"
+        }
+      ]
+    },
+    {
+      "name": "Twin Blizzard Bolts",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,14",
+          "effect": "Immediately fires special bullets dealing 180% ATK for two shots (increases to 210% when hitting non-mobile enemies) Can store 2 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "7,10",
+          "effect": "Immediately fires special bullets dealing 220% ATK for two shots (increases to 260% when hitting non-mobile enemies) Can store 2 charge(s)"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Devout Faith",
+      "condition": "Base",
+      "effect": "Factory: effect values +20%, +20, +0.25.",
+      "buffId": "manu_prod_spd&limit&cost[101]"
+    },
+    {
+      "name": "Stand on One's Own",
+      "condition": "Elite 2",
+      "effect": "Factory: effect values +30%, +30, +0.25.",
+      "buffId": "manu_prod_spd&limit&cost[110]"
+    }
+  ]
+}

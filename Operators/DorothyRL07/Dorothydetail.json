@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "InternalName": "char_4048_doroth",
+    "fileNo": "RL07",
+    "codeName": "Dorothy",
+    "realName": null,
+    "DateofBirth": "May 8th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Trapmaster",
+    "Trait": "Can use traps to assist in combat, but traps cannot be placed on tiles already occupied by an enemy",
+    "position": "Ranged",
+    "tag": [
+      "Summon",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "170 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhine Lab"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhine Lab"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dorothy's Vision",
+        "date": "2023-03-14"
+      },
+      "China": {
+        "event": "Dorothy's Vision",
+        "date": "2022-07-04"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1502,
+    "ATK": 581,
+    "DEF": 172,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 0.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Resonator"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Dreamer"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Resonator",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Can deploy up to 4 Resonators (Can store up to 6); The first enemy that steps on a Resonator will trigger its effect",
+            "Can deploy up to 6 (+2) Resonator traps (Can store up to 6); The first enemy that steps on a Resonator will trigger its effect"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Cnt 6; Attack max cnt 1",
+            "Effect values: Cnt 8; Attack max cnt 1"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 8; Attack max cnt 2",
+            "Effect values: Cnt 10; Attack max cnt 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dreamer",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After a trap activates, Dorothy gains +2% ATK, stacking up to 10 times",
+            "After a trap activates, Dorothy gains +2% ATK, stacking up to 12 (+2) times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Dangerous Entity Removal",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Passive Effect: When a trap is triggered, deals 370% ATK as Physical damage and inflicts -30% DEF to the target for 5 seconds Active Effect: Immediately gain 1 trap"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Passive Effect: When a trap is triggered, deals 450% ATK as Physical damage and inflicts -35% DEF to the target for 5 seconds Active Effect: Immediately gain 1 trap"
+        }
+      ]
+    },
+    {
+      "name": "Quicksand Generation",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Effect values: Cnt 1; ATK damage scale 260%; Cnt 2 1; Duration 2.5; Duration 2 5"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Effect values: Cnt 1; ATK damage scale 300%; Cnt 2 1; Duration 3.5; Duration 2 6"
+        }
+      ]
+    },
+    {
+      "name": "High-speed Resonating Troubleshooter",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,16",
+          "effect": "Effect values: Cnt 1; ATK damage scale 280%; Slow duration 3.5 s; Interval 2 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,12",
+          "effect": "Effect values: Cnt 1; ATK damage scale 350%; Slow duration 5 s; Interval 2 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Applied Originium Arts Theory",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, gain +5% productivity for each Rhine Tech-type skill in this Factory",
+      "buffId": "manu_skill_spd1[010]"
+    },
+    {
+      "name": "Rhine Tech β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Factory, productivity +25%",
+      "buffId": "manu_prod_spd[011]"
+    }
+  ]
+}

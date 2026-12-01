@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4208_wintim",
+    "fileNo": "US38",
+    "codeName": "Snegurochka",
+    "realName": "Ksenia Markovna Nelidova",
+    "DateofBirth": "December 1st",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Agent",
+    "Trait": "Has reduced Redeployment Time, can use ranged attacks",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Fast-Redeploy"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "170 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Ursus",
+    "team": [],
+    "faction": [
+      "Ursus"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Abnormal Spectrum",
+        "date": "2026-03-19"
+      },
+      "China": {
+        "event": "Abnormal Spectrum",
+        "date": "2025-10-08"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1645,
+    "ATK": 537,
+    "DEF": 230,
+    "RES": 0,
+    "redeploymentTime": 35,
+    "DP": 9,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": 100,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +5"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Swift Stenography"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Swift Stenography",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +5; this effect is lost when damage is received",
+            "ASPD +7 (+2); this effect is lost when damage is received"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +10; this effect is lost when damage is received",
+            "ASPD +12 (+2); this effect is lost when damage is received"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Data Analysis",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,7",
+          "effect": "The next attack deals 210% ATK as Physical damage, and gains 3 DP"
+        },
+        {
+          "level": "M3",
+          "sp": "2,7",
+          "effect": "The next attack deals 280% ATK as Physical damage, and gains 3 DP"
+        }
+      ]
+    },
+    {
+      "name": "Rational Attribution",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "9",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "17,33",
+          "duration": "9",
+          "effect": "ASPD +25, attacks generate 1 DP and Slow|nolink=true the target for 1s"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "9",
+          "effect": "ASPD +40, attacks generate 1 DP and Slow|nolink=true the target for 1s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Scientific Modification",
+      "condition": "Base",
+      "effect": "Factory: effect values +5.",
+      "buffId": "manu_prod_spd&manu[000]"
+    },
+    {
+      "name": "Process Optimization",
+      "condition": "Elite 1",
+      "effect": "Factory: effect values +10%, +10, +5.",
+      "buffId": "manu_prod_spd&manu[100]"
+    }
+  ]
+}

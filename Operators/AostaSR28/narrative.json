@@ -1,0 +1,56 @@
+{
+  "operator": "Aosta",
+  "story": [
+    {
+      "title": "Aosta and Chiave's Gang",
+      "summary": "Aosta once hoped to become a public officer and live quietly, but his father drew him into Siracusa's family politics. After meeting Chiave and Broca, he helped form a street gang. When the three contracted Oripathy and were abandoned by their former family, they wandered the barrens before joining Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Aosta.story"
+      ]
+    },
+    {
+      "title": "A craftsman in the gang",
+      "summary": "Aosta is the serious, practical member of the trio and handles much of their craftwork. He uses his experience in Siracusa's turbulent underworld to keep the gang grounded and contributes his skills to Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Aosta.story"
+      ]
+    },
+    {
+      "title": "Boundless Wilds",
+      "summary": "During the gang's time on the road, Aosta helps manage their practical needs and tries to keep Chiave's impulsive plans from causing unnecessary trouble.",
+      "sourceRefs": [
+        "narrative.Aosta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Craftwork and the assistant role",
+      "paraphrase": "Aosta is willing to assist the Doctor as long as he can continue his craftwork nearby.",
+      "sourceRefs": [
+        "narrative.Aosta.dialogue"
+      ]
+    },
+    {
+      "context": "Siracusa's excitement",
+      "paraphrase": "He warns that Siracusa may seem exciting at first, but its danger and chaos quickly wear on people.",
+      "sourceRefs": [
+        "narrative.Aosta.dialogue"
+      ]
+    },
+    {
+      "context": "Chiave's recklessness",
+      "paraphrase": "Aosta dryly wonders how Chiave has managed to survive his own reckless personality.",
+      "sourceRefs": [
+        "narrative.Aosta.dialogue"
+      ]
+    },
+    {
+      "context": "A serious disposition",
+      "paraphrase": "He is reserved and practical, often responding to the gang's antics with understated concern.",
+      "sourceRefs": [
+        "narrative.Aosta.dialogue"
+      ]
+    }
+  ]
+}

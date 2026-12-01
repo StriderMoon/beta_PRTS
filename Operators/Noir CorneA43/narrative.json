@@ -1,0 +1,56 @@
+{
+  "operator": "Noir Corne",
+  "story": [
+    {
+      "title": "From Higashi to Rhodes Island",
+      "summary": "Noir Corne was drawn into the Higashi civil war and forced into work as an assassin, despite disliking the role. When he and Yato encountered each other over the same target, they chose to spare the target and desert together. He later became a veteran member of Op A4 and a reliable defender at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Noir Corne.story"
+      ]
+    },
+    {
+      "title": "The Other Side of the Deck",
+      "summary": "During a card game with younger operators, Noir Corne helps Chard talk through shame after a difficult battle. The conversation turns to Noir Corne's past with Yato, and he uses a lightly disguised story to explain why they left their former lives behind together.",
+      "sourceRefs": [
+        "narrative.Noir Corne.story"
+      ]
+    },
+    {
+      "title": "A veteran behind the mask",
+      "summary": "Noir Corne keeps many masks and chooses among them for different situations, but his mask is not meant to hide a sinister secret. His cautious deference toward Yato remains an affectionate mystery to the rest of the team, while his easygoing manner makes him approachable to junior operators.",
+      "sourceRefs": [
+        "narrative.Noir Corne.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Shield and VIP protection",
+      "paraphrase": "Noir Corne describes himself as a dependable defender who stands between danger and the people he is assigned to protect. He takes pride in holding the line and in contributing his own strength to his shield.",
+      "sourceRefs": [
+        "narrative.Noir Corne.dialogue"
+      ]
+    },
+    {
+      "context": "Masks and personal boundaries",
+      "paraphrase": "He keeps his face private and enjoys choosing a mask for the occasion, but treats the subject with humor rather than mystery. He is comfortable enough with the Doctor to offer them one from his collection.",
+      "sourceRefs": [
+        "narrative.Noir Corne.dialogue"
+      ]
+    },
+    {
+      "context": "Yato and the team",
+      "paraphrase": "Noir Corne does not want Yato to worry about him and values the trust he has built with the Doctor. He is friendly with younger operators and encourages them when they doubt themselves.",
+      "sourceRefs": [
+        "narrative.Noir Corne.dialogue"
+      ]
+    },
+    {
+      "context": "Operations and downtime",
+      "paraphrase": "He approaches missions as a steady frontline defender, then prefers to relax with the team afterward. His holiday greetings focus on sharing food and drinks and thanking the Doctor for their work.",
+      "sourceRefs": [
+        "narrative.Noir Corne.dialogue"
+      ]
+    }
+  ]
+}

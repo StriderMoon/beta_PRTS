@@ -1,0 +1,35 @@
+{
+  "operator": "Valarqvin",
+  "story": [
+    {
+      "title": "Arges",
+      "summary": "Valarqvin is Arges, a Cyclops of Sami who can glimpse possible futures, usually bleak ones. She saves and raises Typhon as a surrogate daughter.",
+      "sourceRefs": [
+        "narrative.Valarqvin.story"
+      ]
+    },
+    {
+      "title": "Expeditioner's Joklumarkar",
+      "summary": "Arges assists Rhodes Island expeditions into Sami and keeps her dark foresight from overwhelming those around her.",
+      "sourceRefs": [
+        "narrative.Valarqvin.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Foresight",
+      "paraphrase": "Valarqvin sees possible futures filled with loss and asks whether the Doctor will resist writing such outcomes.",
+      "sourceRefs": [
+        "narrative.Valarqvin.dialogue"
+      ]
+    },
+    {
+      "context": "Sami and the Cyclopes",
+      "paraphrase": "She explains that Cyclopean foresight and Sami divination are separate paths that have difficulty cooperating.",
+      "sourceRefs": [
+        "narrative.Valarqvin.dialogue"
+      ]
+    }
+  ]
+}

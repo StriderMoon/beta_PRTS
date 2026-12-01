@@ -1,0 +1,21 @@
+{
+  "operator": "Zima",
+  "story": [
+    {
+      "title": "Operator file and Ursus story",
+      "summary": "Zima, whose real name is Sonya Mikhailivna, was a Peterheim student who became the de facto leader of the Ursus Student Self-Governing Group during Chernobog's crisis. A fire and later violence left her burdened with guilt and severe nightmares. She escaped with Istina, Gummy, Rosa, Leto, and the others, and Rhodes Island gave the group a new home; Zima still uses her rough courage to protect her comrades and has begun finding a place beyond her identity as their general.",
+      "sourceRefs": [
+        "narrative.Zima.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Assistant, squad, and trust conversations",
+      "paraphrase": "Zima is blunt, impatient, and combative, but fiercely protective of the people in her care. She rejects planning and nostalgia, yet reveals that Chernobog's violence still haunts her and quietly hopes Rhodes Island can become a strong, stable home for her comrades.",
+      "sourceRefs": [
+        "narrative.Zima.dialogue"
+      ]
+    }
+  ]
+}

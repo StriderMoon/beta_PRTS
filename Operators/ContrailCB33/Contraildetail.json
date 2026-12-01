@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "InternalName": "char_4165_ctrail",
+    "fileNo": "CB33",
+    "codeName": "Contrail",
+    "realName": null,
+    "DateofBirth": "March 16th",
+    "rarity": 4,
+    "class": "Specialist",
+    "branch": "Skyranger",
+    "Trait": "After Taking Off, can block 2 flying enemies",
+    "position": "Melee",
+    "tag": [
+      "Soar",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Zalak",
+    "Height": "155 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "I Portatori dei Velluti",
+        "date": "2025-04-24"
+      },
+      "China": {
+        "event": "I Portatori dei Velluti",
+        "date": "2024-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2255,
+    "ATK": 692,
+    "DEF": 393,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 35,
+      "DEF": 35
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Low-Altitude Turbulence"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Low-Altitude Turbulence",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Gains DEF +5% while on the ground; while attacking enemies after Take Off|Taking Off, increases ATK to 105%",
+            "Gains DEF +7% (+2%) while on the ground; while attacking enemies after Take Off|Taking Off|nolink=true, increases ATK to 107% (+2%)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Gains DEF +10% while on the ground; while attacking enemies after Take Off|Taking Off|nolink=true, increases ATK to 110%",
+            "Gains DEF +12% (+2%) while on the ground; while attacking enemies after Take Off|Taking Off|nolink=true, increases ATK to 112% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Emergency Take-Off",
+      "activation": "passive",
+      "spType": null,
+      "duration": "25–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "35",
+          "effect": "After deployment, immediately Take Off|Takes Off|nolink=true, Attack Range expands, ATK +60%, and gains 60% Physical Dodge"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "40",
+          "effect": "After deployment, immediately Take Off|Takes Off|nolink=true, Attack Range expands, ATK +80%, and gains 60% Physical Dodge"
+        }
+      ]
+    },
+    {
+      "name": "Skyswoop Shot",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,17",
+          "duration": "30",
+          "effect": "Effect values: ATK +60%; Slow duration 1.5 s; Attack max walk target 2; Attack max target 3; Attack height offset 0.8"
+        },
+        {
+          "level": "M3",
+          "sp": "5,15",
+          "duration": "30",
+          "effect": "Effect values: ATK +90%; Slow duration 1.5 s; Attack max walk target 2; Attack max target 3; Attack height offset 0.8"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Airflow Drive",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Workshop to process elite material, the production rate of byproduct increases by 70%",
+      "buffId": "workshop_formula_probability[102]"
+    },
+    {
+      "name": "Specialist Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Specialist Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[1081]"
+    }
+  ]
+}

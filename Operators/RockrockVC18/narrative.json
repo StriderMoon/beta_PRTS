@@ -1,0 +1,35 @@
+{
+  "operator": "Rockrock",
+  "story": [
+    {
+      "title": "Rochelle Rockwell",
+      "summary": "Rockrock is a Feline drone engineer and deputy leader of the Londinium Citizens' Self-Salvation Corps. Her father was executed after Londinium fell to Kazdelian occupants.",
+      "sourceRefs": [
+        "narrative.Rockrock.story"
+      ]
+    },
+    {
+      "title": "The Londinium resistance",
+      "summary": "Rockrock initially distrusts Rhodes Island because of its Sarkaz operators, but cooperation changes her view. She remains committed to protecting ordinary Londinium citizens.",
+      "sourceRefs": [
+        "narrative.Rockrock.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A modest worker",
+      "paraphrase": "Rockrock says she cannot be a useful assistant with documents but can repair and build machinery.",
+      "sourceRefs": [
+        "narrative.Rockrock.dialogue"
+      ]
+    },
+    {
+      "context": "Race and judgment",
+      "paraphrase": "She admits that grief made her treat all Sarkaz as bad people, but now recognizes that character matters more than race.",
+      "sourceRefs": [
+        "narrative.Rockrock.dialogue"
+      ]
+    }
+  ]
+}

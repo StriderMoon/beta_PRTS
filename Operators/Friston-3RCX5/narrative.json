@@ -1,0 +1,35 @@
+{
+  "operator": "Friston-3",
+  "story": [
+    {
+      "title": "Trevor Friston",
+      "summary": "Trevor was a Predecessor who survived Terra's ancient disaster and transferred his mind into the Preserver Project. As Friston-3, he carries fragments of the original Trevor's personality.",
+      "sourceRefs": [
+        "narrative.Friston-3.story"
+      ]
+    },
+    {
+      "title": "Lone Trail",
+      "summary": "Trevor helps Kristen and Kal'tsit confront the future of Terra, then agrees to have his memory purged so he can be reborn into a different mission.",
+      "sourceRefs": [
+        "narrative.Friston-3.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Closure's modifications",
+      "paraphrase": "Friston-3 objects to Closure's planned modifications and asks to keep his current form.",
+      "sourceRefs": [
+        "narrative.Friston-3.dialogue"
+      ]
+    },
+    {
+      "context": "Human evolution",
+      "paraphrase": "He is confused by Terran biological changes and says Kal'tsit must explain them again.",
+      "sourceRefs": [
+        "narrative.Friston-3.dialogue"
+      ]
+    }
+  ]
+}

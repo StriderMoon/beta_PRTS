@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "InternalName": "char_179_cgbird",
+    "fileNo": "FO03",
+    "codeName": "Nightingale",
+    "realName": "Liz",
+    "DateofBirth": "May 4th",
+    "rarity": 6,
+    "class": "Medic",
+    "branch": "Multi-target",
+    "Trait": "Restores the HP of 3 allies simultaneously",
+    "position": "Ranged",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "164 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Showed physical signs of Originium, infection confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Flawed",
+      "PhysicalResilience": "Flawed",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Outstanding"
+    },
+    "organization": [],
+    "nation": "Kazdel",
+    "team": [
+      "Followers"
+    ],
+    "faction": [
+      "Followers"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1705,
+    "ATK": 350,
+    "DEF": 169,
+    "RES": 5,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "RES +10"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves White Fiend's Protection"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "White Fiend's Protection",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "RES of allies within range +5",
+            "RES of allies within range +7 (+2)"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "RES of allies within range +10",
+            "RES of allies within range +12 (+2)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "RES of allies within range +15",
+            "RES of allies within range +17 (+2)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fleeting Phantom",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Cnt 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Healing Up γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ATK +70%"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ATK +90%"
+        }
+      ]
+    },
+    {
+      "name": "Arts Shield",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,10",
+          "effect": "Effect values: ATK damage scale 60%; Magic resistance 15; Duration 4; Ct 2"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Effect values: ATK damage scale 90%; Magic resistance 20; Duration 5; Ct 3"
+        }
+      ]
+    },
+    {
+      "name": "Sanctuary",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "60",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "110,120",
+          "duration": "60",
+          "effect": "Range expands; ATK +50%; RES of allies within range +105% and grants them 20% Arts Dodge"
+        },
+        {
+          "level": "M3",
+          "sp": "115,120",
+          "duration": "60",
+          "effect": "Range expands; ATK +80%; RES of allies within range +150% and grants them 25% Arts Dodge"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Inspiration",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.1 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[000]"
+    },
+    {
+      "name": "Lady of the Lamp",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[021]"
+    }
+  ]
+}

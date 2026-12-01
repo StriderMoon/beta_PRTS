@@ -1,0 +1,49 @@
+{
+  "operator": "Conviction",
+  "story": [
+    {
+      "title": "A hero of justice from a pulp magazine",
+      "summary": "Conviction is a real Minoan who resembles the flamboyant hero of an out-of-print pulp fiction magazine. They use Arts-infused martial techniques to punish those who mistreat the Infected and have joined Rhodes Island to continue that mission.",
+      "sourceRefs": [
+        "narrative.Conviction.story"
+      ]
+    },
+    {
+      "title": "Barrage Fortress",
+      "summary": "In the Barrage Fortress story, Conviction appears as a self-appointed champion of justice, mixing theatrical declarations with an earnest desire to defend the vulnerable.",
+      "sourceRefs": [
+        "narrative.Conviction.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A dramatic entrance",
+      "paraphrase": "Conviction expects to be admired for their elegant dancing, but is easily diverted into ordinary chores when the Doctor asks for help.",
+      "sourceRefs": [
+        "narrative.Conviction.dialogue"
+      ]
+    },
+    {
+      "context": "The art of conviction",
+      "paraphrase": "They describe their martial style as a secret technique that combines dance and traditional combat, presenting themself as its latest successor.",
+      "sourceRefs": [
+        "narrative.Conviction.dialogue"
+      ]
+    },
+    {
+      "context": "Justice and the Doctor",
+      "paraphrase": "Conviction theatrically criticizes the Doctor's leadership, while claiming to spare them because Amiya would be upset.",
+      "sourceRefs": [
+        "narrative.Conviction.dialogue"
+      ]
+    },
+    {
+      "context": "A self-fashioned legend",
+      "paraphrase": "Their grand claims and dramatic manner blur the line between a genuine fighter and the larger-than-life hero they portray.",
+      "sourceRefs": [
+        "narrative.Conviction.dialogue"
+      ]
+    }
+  ]
+}

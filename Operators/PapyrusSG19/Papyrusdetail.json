@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "InternalName": "char_4139_papyrs",
+    "fileNo": "SG19",
+    "codeName": "Papyrus",
+    "realName": "Anat El-Aydin",
+    "DateofBirth": "July 12th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Chain",
+    "Trait": "Restores HP of allies, bouncing between 3 allies. Healing reduced by 25% per bounce.",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Sargon",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2025-01-16"
+      },
+      "China": {
+        "event": "Adventure That Cannot Wait for the Sun",
+        "date": "2024-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1715,
+    "ATK": 440,
+    "DEF": 160,
+    "RES": 0,
+    "redeploymentTime": 80,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Erudite of Ancient Scrolls"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Erudite of Ancient Scrolls",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Healing grants the target Operator a Barrier equal to 5% of Papyrus's ATK, lasting 8 seconds",
+            "Healing grants the target Operator a Barrier|nolink=true equal to 7% (+2%) of Papyrus's ATK, lasting 8 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Healing grants the target Operator a Barrier|nolink=true equal to 10% of Papyrus's ATK, lasting 8 seconds",
+            "Healing grants the target Operator a Barrier|nolink=true equal to 12% (+2%) of Papyrus's ATK, lasting 8 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Healing grants the target Operator a Barrier|nolink=true equal to 20% of Papyrus's ATK, lasting 8 seconds",
+            "Healing grants the target Operator a Barrier|nolink=true equal to 22% (+2%) of Papyrus's ATK, lasting 8 seconds"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flash of Ingenuity",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,9",
+          "effect": "Increases the heal amount of the next heal to 175% ATK; Barrier provided by talent increases to 200% Can store 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,8",
+          "effect": "Increases the heal amount of the next heal to 200% ATK; Barrier provided by talent increases to 200% Can store 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "Pre-Exhibit Examination",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,34",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -1.1 s; ATK +35%; Attack chain.extra value 1"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "15",
+          "effect": "Effect values: Attack interval change -1.1 s; ATK +50%; Attack chain.extra value 1"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Medic Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Medic Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession3[182]"
+    },
+    {
+      "name": "Combat Techniques: Chain Medic",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession3[183]"
+    }
+  ]
+}

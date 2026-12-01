@@ -1,0 +1,28 @@
+{
+  "operator": "Zinogre S Catapult",
+  "story": [
+    {
+      "title": "Zinogre S Catapult",
+      "summary": "Zinogre S Catapult is Catapult in the Monster Hunter crossover, mixing game gear with Zinogre-themed equipment.",
+      "sourceRefs": [
+        "narrative.Zinogre S Catapult.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Work or games",
+      "paraphrase": "Catapult jokes that the office can start with work or a traditional gaming session.",
+      "sourceRefs": [
+        "narrative.Zinogre S Catapult.dialogue"
+      ]
+    },
+    {
+      "context": "Zinogre gear",
+      "paraphrase": "She describes a sword-and-shield hybrid that looks like an axe and muses about entering tournaments.",
+      "sourceRefs": [
+        "narrative.Zinogre S Catapult.dialogue"
+      ]
+    }
+  ]
+}

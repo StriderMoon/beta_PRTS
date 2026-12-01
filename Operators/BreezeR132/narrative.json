@@ -1,0 +1,56 @@
+{
+  "operator": "Breeze",
+  "story": [
+    {
+      "title": "Breeze: Prisoner's Dream",
+      "summary": "Grace Arizona, an heir to a Victorian noble family, quietly helps people despite the restrictions of her household. After learning that a missing girl she hoped to help has died and realizing how little power her status gives the vulnerable, she leaves home to pursue her own path.",
+      "sourceRefs": [
+        "narrative.Breeze.story"
+      ]
+    },
+    {
+      "title": "Breeze's Warmth, Chilled Forest",
+      "summary": "As a medic among Leithanian refugees in Victoria, Grace treats illness and teaches children how to find safe food through a harsh winter. When the refugees face danger and deprivation, she keeps working to protect them, even after contracting Oripathy herself.",
+      "sourceRefs": [
+        "narrative.Breeze.story"
+      ]
+    },
+    {
+      "title": "A field medic at Rhodes Island",
+      "summary": "After Rhodes Island helps the refugee group find a safer place, Grace joins as an operator and continues medical work. She remains grateful for the landship's shelter and hopes others can find their way home as she did.",
+      "sourceRefs": [
+        "narrative.Breeze.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Leaving the Arizona household",
+      "paraphrase": "Breeze once saw her parents' caution as coldness, but travel and hardship helped her understand their perspective without abandoning her own choices.",
+      "sourceRefs": [
+        "narrative.Breeze.dialogue"
+      ]
+    },
+    {
+      "context": "Herbal medicine and generosity",
+      "paraphrase": "She gladly shares her knowledge of herbs and food, while lightly teasing the Doctor when her cooking tastes medicinal.",
+      "sourceRefs": [
+        "narrative.Breeze.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island as a safe harbor",
+      "paraphrase": "Breeze compares the landship to a guiding light that helped her return to safety, and encourages the Doctor to help others find their way too.",
+      "sourceRefs": [
+        "narrative.Breeze.dialogue"
+      ]
+    },
+    {
+      "context": "Service and trust",
+      "paraphrase": "She offers help willingly but believes assistance should be mutual, and is pleased to repay kindness through her work as a medic.",
+      "sourceRefs": [
+        "narrative.Breeze.dialogue"
+      ]
+    }
+  ]
+}

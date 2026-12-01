@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_103_angel",
+    "fileNo": "PL03",
+    "codeName": "Exusiai",
+    "realName": "Lemuel",
+    "DateofBirth": "December 24th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Sankta",
+    "Height": "159 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Non-infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Penguin Logistics"
+    ],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Penguin Logistics",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1673,
+    "ATK": 540,
+    "DEF": 161,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 90,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Fast Cartridge"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +27"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Angel's Blessings"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Fast Cartridge",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6",
+            "ASPD +9 (+3)"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +12",
+            "ASPD +15 (+3)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Angel's Blessings",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ATK +6%; Max HP +10%; The same buff is given to a random ally when Exusiai is deployed",
+            "ATK +8% (+2%); Max HP +13% (+3%); The same buff is given to a random ally when Exusiai is deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charging Mode",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "Shoots 3 times in a row in the next attack, dealing 121% of ATK damage with every shot"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "Shoots 3 times in a row in the next attack, dealing 145% of ATK damage with every shot"
+        }
+      ]
+    },
+    {
+      "name": "Shooting Mode",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "18,39",
+          "duration": "15",
+          "effect": "Shoots 4 times in a row, dealing 110% of ATK damage with every shot"
+        },
+        {
+          "level": "M3",
+          "sp": "25,35",
+          "duration": "15",
+          "effect": "Shoots 4 times in a row, dealing 125% of ATK damage with every shot"
+        }
+      ]
+    },
+    {
+      "name": "Overloading Mode",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,38",
+          "duration": "15",
+          "effect": "Shoots 5 times in a row; Minor Attack Interval reduction Automatically activated"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "15",
+          "effect": "Shoots 5 times in a row; Slight Attack Interval reduction; ATK increases to 110% Automatically activated"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Penguin Logistics α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +20%",
+      "buffId": "trade_ord_spd[010]"
+    },
+    {
+      "name": "Logistics Expert",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +35%",
+      "buffId": "trade_ord_spd[020]"
+    }
+  ]
+}

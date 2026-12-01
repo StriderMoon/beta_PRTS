@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_1015_aglna2",
+    "fileNo": "R102",
+    "codeName": "Angelina the Mellow Wish",
+    "realName": null,
+    "DateofBirth": "May 14th",
+    "rarity": 6,
+    "class": "Specialist",
+    "branch": "Skyranger",
+    "Trait": "After Taking Off, can block 2 flying enemies",
+    "position": "Melee",
+    "tag": [
+      "Soar",
+      "DPS",
+      "Crowd-Control"
+    ],
+    "gender": "Female",
+    "race": "Vulpo",
+    "Height": "162 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Originium crystals distributed across skin surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Outstanding",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Siracusa",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Siracusa"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": true,
+    "alterOf": "char_291_aglina",
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Till the Lands Become an Orange",
+        "date": "2026-07-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2385,
+    "ATK": 796,
+    "DEF": 520,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 2,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 40,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Floating Above the Earth"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +33"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Dancing in the Sky"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Floating Above the Earth",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: Atk scale hi 0.2; Atk scale lo 0.13; Mass level 3",
+            "Effect values: Atk scale hi 0.3; Atk scale lo 0.18; Mass level 3"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Effect values: Atk scale hi 0.35; Atk scale lo 0.25; Mass level 3",
+            "Effect values: Atk scale hi 0.45; Atk scale lo 0.3; Mass level 3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dancing in the Sky",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all allied units in Take Off gain ATK +13% and recover +8% HP every second when blocking",
+            "When deployed, all allied units in Take Off gain ATK +18% (+5%) and recover +10% (+2%) HP every second when blocking"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Express Delivery",
+      "activation": "passive",
+      "spType": null,
+      "duration": "55",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,0",
+          "duration": "56",
+          "effect": "After deployment, immediately Take Off|nolink=true, Attack Range expands, ATK +100%, attacks 2 enemies at once"
+        },
+        {
+          "level": "M3",
+          "sp": "0,0",
+          "duration": "60",
+          "effect": "After deployment, immediately Take Off|nolink=true, Attack Range expands, ATK +135%, attacks 2 enemies at once"
+        }
+      ]
+    },
+    {
+      "name": "Customized Gravity",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "22",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,29",
+          "duration": "22",
+          "effect": "Effect values: ATK +135%; Attack interval change -0.8 s; Attack max target 5; Chant duration 2.5; Mass level 10; Buff duration ground bound 22; Buff duration levitate 12"
+        },
+        {
+          "level": "M3",
+          "sp": "21,25",
+          "duration": "22",
+          "effect": "Effect values: ATK +165%; Attack interval change -0.8 s; Attack max target 5; Chant duration 2.5; Mass level 10; Buff duration ground bound 22; Buff duration levitate 12"
+        }
+      ]
+    },
+    {
+      "name": "Thoughts of Citrus",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "22,36",
+          "effect": "Effect values: ATK damage scale 305%; Attack max target 4; Movement speed -40%; Aglna2 s 3[unblocked].attack speed 0; Aglna2 s 3[blocked].attack speed 0; ATK +30%; Damage resistance 60%; Attack attack range id x-4; Attack max walk target 3; Attack trigger time 31"
+        },
+        {
+          "level": "M3",
+          "sp": "24,30",
+          "effect": "Effect values: ATK damage scale 380%; Attack max target 4; Movement speed -60%; Aglna2 s 3[unblocked].attack speed 0; Aglna2 s 3[blocked].attack speed 0; ATK +30%; Damage resistance 65%; Attack attack range id x-4; Attack max walk target 3; Attack trigger time 33"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Senior Courier",
+      "condition": "Base",
+      "effect": "Reception Room: improves the chance of obtaining clues missing from the Clue Board.",
+      "buffId": "meet_spd_notOwned[004]"
+    },
+    {
+      "name": "My Own Wish",
+      "condition": "Elite 2",
+      "effect": "Reception Room: clue search speed 50%.",
+      "buffId": "meet_spd&cost_condChar[002]"
+    }
+  ]
+}

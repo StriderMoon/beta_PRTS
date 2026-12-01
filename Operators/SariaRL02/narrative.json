@@ -1,0 +1,56 @@
+{
+  "operator": "Saria",
+  "story": [
+    {
+      "title": "A researcher and Rhine Lab co-founder",
+      "summary": "Saria helped establish Rhine Lab and became director of its Defense Section, driven by a determination to prevent others from suffering as she had. Her growing concern over Kristen's increasingly extreme experiments culminated in the Diabolical Crisis and her break with the company.",
+      "sourceRefs": [
+        "narrative.Saria.story"
+      ]
+    },
+    {
+      "title": "Protecting Ifrit",
+      "summary": "When Rhine Lab's treatment of Ifrit and the danger of Project Diabolical came to light, Saria intervened to prevent a catastrophe and protect the child. She later joined Rhodes Island, where she keeps watch over Ifrit even as her relationship with Silence remains strained.",
+      "sourceRefs": [
+        "narrative.Saria.story"
+      ]
+    },
+    {
+      "title": "Fertile Soil",
+      "summary": "After becoming Rhine Lab's Control, Saria inherits a company unsettled by Kristen's departure. She reviews projects, redirects resources, and assesses new talent directly, showing that her priority is guiding Rhine through change rather than preserving its old ways.",
+      "sourceRefs": [
+        "narrative.Saria.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Discipline and leadership",
+      "paraphrase": "Saria expects clear plans, disciplined teams, and careful review of operational decisions. Her direct manner reflects the responsibility she feels for preventing avoidable harm.",
+      "sourceRefs": [
+        "narrative.Saria.dialogue"
+      ]
+    },
+    {
+      "context": "Rhine Lab's research ethics",
+      "paraphrase": "She criticizes attempts to control nature and is wary of experiments that cross ethical boundaries, drawing on her own experience at Rhine Lab.",
+      "sourceRefs": [
+        "narrative.Saria.dialogue"
+      ]
+    },
+    {
+      "context": "Ifrit and Silence",
+      "paraphrase": "Saria remains determined to protect Ifrit but is not ready to repair her relationship with Silence. Her concern comes through more readily in promises of protection than in personal conversation.",
+      "sourceRefs": [
+        "narrative.Saria.dialogue"
+      ]
+    },
+    {
+      "context": "Strength and protection",
+      "paraphrase": "She explains that her calcification Arts can reinforce her body and shield, and views strength as a means to defend others rather than seek recognition.",
+      "sourceRefs": [
+        "narrative.Saria.dialogue"
+      ]
+    }
+  ]
+}

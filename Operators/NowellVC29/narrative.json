@@ -1,0 +1,35 @@
+{
+  "operator": "Nowell",
+  "story": [
+    {
+      "title": "An Ageless Vulpo",
+      "summary": "Nowell is an immortal Vulpo who spent centuries studying his curse and former family.",
+      "sourceRefs": [
+        "narrative.Nowell.story"
+      ]
+    },
+    {
+      "title": "Passing",
+      "summary": "Nowell evicts Reunion and later searches for the source of his immortality, eventually becoming mortal again.",
+      "sourceRefs": [
+        "narrative.Nowell.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Whiling time",
+      "paraphrase": "Nowell calls himself a jack of all trades and says his only skill is passing time.",
+      "sourceRefs": [
+        "narrative.Nowell.dialogue"
+      ]
+    },
+    {
+      "context": "Sight",
+      "paraphrase": "He compares proper glasses with the difficulty of truly seeing a land and its people.",
+      "sourceRefs": [
+        "narrative.Nowell.dialogue"
+      ]
+    }
+  ]
+}

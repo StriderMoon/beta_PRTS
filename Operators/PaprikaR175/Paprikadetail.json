@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_4071_peper",
+    "fileNo": "R175",
+    "codeName": "Paprika",
+    "realName": null,
+    "DateofBirth": "March 13th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Chain",
+    "Trait": "Restores HP of allies, bouncing between 3 allies. Healing reduced by 25% per bounce.",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Sarkaz",
+    "Height": "155 cm",
+    "combatExperience": "2 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Return to Mist",
+        "date": "2023-04-27"
+      },
+      "China": {
+        "event": "Return to Mist",
+        "date": "2022-10-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1666,
+    "ATK": 439,
+    "DEF": 171,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 18,
+    "block": 1,
+    "attackInterval": 2.85,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 50,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +24"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Focused Attention"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Focused Attention",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When healing, heal an extra 80 HP if target HP is below 40%",
+            "When healing, heal an extra 90 (+10) HP if target HP is below 40%"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When healing, heal an extra 140 HP if target HP is below 40%",
+            "When healing, heal an extra 150 (+10) HP if target HP is below 40%"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Shielding Tactics γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,32",
+          "duration": "30",
+          "effect": "ASPD +55"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "30",
+          "effect": "ASPD +85"
+        }
+      ]
+    },
+    {
+      "name": "Camaraderie",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "25,35",
+          "duration": "25",
+          "effect": "ATK +50%, bounces per heal +1, Talent activation threshold becomes 70% HP"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "25",
+          "effect": "ATK +70%, bounces per heal +1, Talent activation threshold becomes 80% HP"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Full of Vigor",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, all Trading Posts' order efficiency +7% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_tra_spd[020]"
+    },
+    {
+      "name": "Tailoring α",
+      "condition": "Base",
+      "effect": "Trading Post: Morale consumption -0.25/hour.",
+      "buffId": "trade_ord_wt&cost[000]"
+    }
+  ]
+}

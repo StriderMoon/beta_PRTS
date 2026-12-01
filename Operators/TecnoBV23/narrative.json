@@ -1,0 +1,35 @@
+{
+  "operator": "Tecno",
+  "story": [
+    {
+      "title": "A Durin street artist",
+      "summary": "Tecno is a Durin graffiti artist from Dossoles who joined Rhodes Island after her Oripathy worsened.",
+      "sourceRefs": [
+        "narrative.Tecno.story"
+      ]
+    },
+    {
+      "title": "Tecno: A Dance Together",
+      "summary": "Tecno and the Dossoles street artists use art and music to resist a military and business acquisition.",
+      "sourceRefs": [
+        "narrative.Tecno.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Many talents",
+      "paraphrase": "Tecno offers to handle street art, choreography, puppets, or any other task the Doctor assigns.",
+      "sourceRefs": [
+        "narrative.Tecno.dialogue"
+      ]
+    },
+    {
+      "context": "Graffiti",
+      "paraphrase": "She apologizes to Closure and tries to make amends with Aciddrop and Purestream.",
+      "sourceRefs": [
+        "narrative.Tecno.dialogue"
+      ]
+    }
+  ]
+}

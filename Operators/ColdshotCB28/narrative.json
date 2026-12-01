@@ -1,0 +1,35 @@
+{
+  "operator": "Coldshot",
+  "story": [
+    {
+      "title": "Anna Mitterrand",
+      "summary": "Anna left an arranged marriage and later lived in the barrenlands as Madeline, becoming an infamous wanted gunwoman.",
+      "sourceRefs": [
+        "narrative.Coldshot.story"
+      ]
+    },
+    {
+      "title": "A Davistown bartender",
+      "summary": "Helena runs a restaurant in Davistown and befriends the local pioneers. She joins Jessica's bank-heist effort and later becomes a Rhodes Island operator.",
+      "sourceRefs": [
+        "narrative.Coldshot.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A bartender's care",
+      "paraphrase": "Coldshot offers a break and a drink, and asks whether the Doctor has eaten enough.",
+      "sourceRefs": [
+        "narrative.Coldshot.dialogue"
+      ]
+    },
+    {
+      "context": "The barrenlands",
+      "paraphrase": "She shares practical cooking and survival advice from her time in Columbian Pioneer camps.",
+      "sourceRefs": [
+        "narrative.Coldshot.dialogue"
+      ]
+    }
+  ]
+}

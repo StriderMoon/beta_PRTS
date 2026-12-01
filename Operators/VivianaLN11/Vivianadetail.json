@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "InternalName": "char_4098_vvana",
+    "fileNo": "LN11",
+    "codeName": "Viviana",
+    "realName": "Viviana Droste",
+    "DateofBirth": "July 21st",
+    "rarity": 6,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Elafia",
+    "Height": "171 cm",
+    "combatExperience": "8 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Leithanien",
+    "team": [],
+    "faction": [
+      "Leithanien",
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2024-04-30"
+      },
+      "China": {
+        "event": "Zwillingstürme im Herbst",
+        "date": "2023-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2920,
+    "ATK": 646,
+    "DEF": 447,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 100,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Nova"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Candlelight"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Candlelight",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Deal +5% Arts damage and take -5% Physical and Arts damage. Double effect if there is an elite or leader enemy within attack range",
+            "Deal +6% (+1%) Arts damage and take -6% (+1%) Physical and Arts damage. Double effect if there is an elite or leader enemy within attack range"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Deal +8% Arts damage and take -8% Physical and Arts damage. Double effect if there is an elite or leader enemy within attack range",
+            "Deal +9% (+1%) Arts damage and take -9% (+1%) Physical and Arts damage. Double effect if there is an elite or leader enemy within attack range"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nova",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking an elite or leader enemy, there is a 18% chance to gain a Shield that only blocks melee attacks (max 1 stack)",
+            "When attacking an elite or leader enemy, there is a 20% (+2%) chance to gain a Shield|nolink=true that only blocks melee attacks (max 1 stack)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Blade of Fleeting Shadows",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "For the next attack, ATK is increased to 170%, and hits twice; Charged|nolink=true effect: Attack range +2, and hits 3 times"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "For the next attack, ATK is increased to 200%, and hits twice; Charged|nolink=true effect: Attack range +2, and hits 3 times"
+        }
+      ]
+    },
+    {
+      "name": "Shadowed by Candlelight",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,30",
+          "duration": "30",
+          "effect": "Effect values: ATK +30%; DEF +110%; Block cnt 1; Attack atk scale twice 140%; Attack prob once 0.8; Attack prob twice 20%; Attack steal atk speed 30; Attack steal atk speed max 30"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "35",
+          "effect": "Effect values: ATK +40%; DEF +160%; Block cnt 1; Attack atk scale twice 150%; Attack prob once 0.8; Attack prob twice 20%; Attack steal atk speed 40; Attack steal atk speed max 40"
+        }
+      ]
+    },
+    {
+      "name": "\"Flicker\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15/25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,30",
+          "duration": "15/25",
+          "effect": "Effect values: Attack interval change 0.5 s; ATK +75%; DEF +60%; Magic resistance 20; Enhance duration 25; Talent scale 2; Duration plus 15"
+        },
+        {
+          "level": "M3",
+          "sp": "18,25",
+          "duration": "15/25",
+          "effect": "Effect values: Attack interval change 0.5 s; ATK +110%; DEF +90%; Magic resistance 25; Enhance duration 25; Talent scale 2.5; Duration plus 15"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Marigold Poetry Gathering",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[010]"
+    },
+    {
+      "name": "The Candle Knight's Glimmer",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, all Knight Operators assigned to Factories gain productivity +7%",
+      "buffId": "control_prod_fraction[000]"
+    }
+  ]
+}

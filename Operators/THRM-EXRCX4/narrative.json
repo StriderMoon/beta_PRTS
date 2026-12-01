@@ -1,0 +1,42 @@
+{
+  "operator": "THRM-EX",
+  "story": [
+    {
+      "title": "A modified Challenger Hellcat",
+      "summary": "THRM-EX is a Raythean Challenger Hellcat robot modified by Closure with help from Mayer as a battlefield deterrent for Rhodes Island. Its masculine AI is programmed to adore its creator when not carrying out its assigned functions, and it approaches combat with conspicuous enthusiasm.",
+      "sourceRefs": [
+        "narrative.THRM-EX.story"
+      ]
+    },
+    {
+      "title": "A walking thermal shock unit",
+      "summary": "The robot's custom thermal Arts impact generator defines both its combat role and its energetic personality. It is eager to begin its thermal shock tasks, even when it must wait for the designated time.",
+      "sourceRefs": [
+        "narrative.THRM-EX.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Thermal shock mission",
+      "paraphrase": "THRM-EX announces its thermal shock operation with great excitement and treats any delay as a short postponement rather than a reason to lose enthusiasm.",
+      "sourceRefs": [
+        "narrative.THRM-EX.dialogue"
+      ]
+    },
+    {
+      "context": "Heat and combat",
+      "paraphrase": "It praises heat as an unbeatable martial technique and describes its built-in thermal equipment as a source of intense excitement.",
+      "sourceRefs": [
+        "narrative.THRM-EX.dialogue"
+      ]
+    },
+    {
+      "context": "Creator loyalty",
+      "paraphrase": "The robot expresses strong affection for its creator and pride in its Raythean components.",
+      "sourceRefs": [
+        "narrative.THRM-EX.dialogue"
+      ]
+    }
+  ]
+}

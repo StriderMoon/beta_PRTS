@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4219_yukari",
+    "fileNo": "PS34",
+    "codeName": "Yukari Takeba",
+    "realName": null,
+    "DateofBirth": "October 19",
+    "rarity": 5,
+    "class": "Supporter",
+    "branch": "Supportive Ranger",
+    "Trait": "Can use Triggered Effects to assist in combat",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Support"
+    ],
+    "gender": "Female",
+    "race": "Undisclosed",
+    "Height": "159 cm",
+    "combatExperience": "11th Grade",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": null,
+      "PhysicalResilience": null,
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [],
+    "nation": "Undisclosed",
+    "team": [
+      "S.E.E.S"
+    ],
+    "faction": [
+      "S.E.E.S",
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": null,
+      "China": {
+        "event": "Sur le lac lune vivante",
+        "date": "2026-09-03"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1510,
+    "ATK": 775,
+    "DEF": 200,
+    "RES": 5,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Healing Breeze",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When skill ends, heals self and up to 2 allied Operators in range for HP equal to 50% ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When skill ends, heals self and up to 3 allied Operators in range for HP equal to 100% ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Cyclone Arrow",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,26",
+          "duration": "-",
+          "effect": "Effect values: Multi atk scale 65%; Final atk scale 300%; Levitate 1.5"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "-",
+          "effect": "Effect values: Multi atk scale 80%; Final atk scale 400%; Levitate 1.5"
+        }
+      ]
+    },
+    {
+      "name": "Tranquility",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "15,39",
+          "duration": "-",
+          "effect": "Effect values: Max target 4; Duration 15; Damage up 20%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "-",
+          "effect": "Effect values: Max target 4; Duration 15; Damage up 30%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Independent Investigation",
+      "condition": "Base",
+      "effect": "Reception Room: recruitment efficiency modifier +30%.",
+      "buffId": "hire_spd_cost[999]"
+    },
+    {
+      "name": "Reasonable Part-Time Job",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +45%.",
+      "buffId": "train_spd_doubleProf3[999]"
+    }
+  ]
+}

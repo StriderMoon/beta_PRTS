@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "InternalName": "char_472_pasngr",
+    "fileNo": "SG07",
+    "codeName": "Passenger",
+    "realName": "Elliot Glover",
+    "DateofBirth": "September 1st",
+    "rarity": 6,
+    "class": "Caster",
+    "branch": "Chain",
+    "Trait": null,
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Male",
+    "race": "Liberi",
+    "Height": "187 cm",
+    "combatExperience": "16 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Sargon"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "A Walk in the Dust",
+        "date": "2021-09-30"
+      },
+      "China": {
+        "event": "A Walk in the Dust",
+        "date": "2021-04-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1558,
+    "ATK": 689,
+    "DEF": 130,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 33,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 85,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Improves Lone Soldier"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Mechanism Analysis"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mechanism Analysis",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When attacking enemies with more than 80% HP, Passenger will deal 10% increased damage to them for 3 seconds",
+            "When attacking enemies with more than 80% HP, Passenger will deal 15% (+5%) increased damage to them for 3 seconds"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When attacking enemies with more than 80% HP, Passenger will deal 20% increased damage to them for 3 seconds",
+            "When attacking enemies with more than 80% HP, Passenger will deal 25% (+5%) increased damage to them for 3 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lone Soldier",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When there are no enemies in the surrounding 4 tiles, ATK +8%",
+            "When there are no enemies in the surrounding 4 tiles, ATK +10% (+2%)"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Touch of Static",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,6",
+          "effect": "Increases the ATK of the next attack to 210%; The attack will jump between 4 enemies and the duration of the Slow|nolink=true is increased to 1.5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,5",
+          "effect": "Increases the ATK of the next attack to 250%; The attack will jump between 4 enemies and the duration of the Slow|nolink=true is increased to 1.5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Focus Command",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,44",
+          "duration": "31",
+          "effect": "Attack Range +1 tile, ATK +20%, Attack Interval decreases. Increase the maximum number of jumps to 5"
+        },
+        {
+          "level": "M3",
+          "sp": "20,40",
+          "duration": "35",
+          "effect": "Attack Range +1 tile, ATK +30%, Attack Interval decreases moderately. Increase the maximum number of jumps to 5"
+        }
+      ]
+    },
+    {
+      "name": "Glorious Shards",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,34",
+          "effect": "Effect values: ATK damage scale 130%; Duration 4; Ct 2; Projectile delay time 4; Interval 0.5 s; Chain.max target 4; Slow duration 0.5 s"
+        },
+        {
+          "level": "M3",
+          "sp": "0,30",
+          "effect": "Effect values: ATK damage scale 150%; Duration 4; Ct 2; Projectile delay time 4; Interval 0.5 s; Chain.max target 4; Slow duration 0.5 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Electromagnetic Charge α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[003]"
+    },
+    {
+      "name": "Energy Gathering",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +15%",
+      "buffId": "power_rec_spd[016]"
+    }
+  ]
+}

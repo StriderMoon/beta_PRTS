@@ -1,0 +1,56 @@
+{
+  "operator": "Nightmare",
+  "story": [
+    {
+      "title": "Gloria's interrupted studies",
+      "summary": "Gloria Pasbelletti was a Victorian student with an interest in medicine and counseling. After contracting Oripathy, she came to Rhodes Island for treatment; the condition is associated with memory gaps and a second persona she calls Nightmare.",
+      "sourceRefs": [
+        "narrative.Nightmare.story"
+      ]
+    },
+    {
+      "title": "Care and observation at Rhodes Island",
+      "summary": "The medical team works with Gloria to manage her condition, using aromatherapy to help her feel safer during treatment. She is both a patient and a capable operator, able to use healing and combat Arts with the staff inherited from her father.",
+      "sourceRefs": [
+        "narrative.Nightmare.story"
+      ]
+    },
+    {
+      "title": "Two sides of one operator",
+      "summary": "Rhodes Island's records describe Gloria as meek and anxious, while Nightmare is more aggressive and has combat experience Gloria cannot clearly recall. The cause and history of this difference remain uncertain in the available records.",
+      "sourceRefs": [
+        "narrative.Nightmare.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Gloria and Nightmare",
+      "paraphrase": "Gloria introduces herself cautiously and worries about the other persona's influence. Her apologies show that she is afraid of upsetting people but wants to be understood.",
+      "sourceRefs": [
+        "narrative.Nightmare.dialogue"
+      ]
+    },
+    {
+      "context": "Treatment and trust",
+      "paraphrase": "She asks whether Rhodes Island intends to treat or monitor her, and remains uncertain about what Kal'tsit and the medical staff expect from her.",
+      "sourceRefs": [
+        "narrative.Nightmare.dialogue"
+      ]
+    },
+    {
+      "context": "Arts and the inherited staff",
+      "paraphrase": "Nightmare explains that her staff can create an illusion-like effect that makes people difficult to wake. She sometimes uses this knowledge playfully, while the medical team continues to study its effects.",
+      "sourceRefs": [
+        "narrative.Nightmare.dialogue"
+      ]
+    },
+    {
+      "context": "Loneliness and reassurance",
+      "paraphrase": "Gloria is used to being alone and worries that her condition may become harder to control. Her exchanges with the Doctor reveal a wish for reassurance and companionship.",
+      "sourceRefs": [
+        "narrative.Nightmare.dialogue"
+      ]
+    }
+  ]
+}

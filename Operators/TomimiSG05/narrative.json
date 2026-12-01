@@ -1,0 +1,56 @@
+{
+  "operator": "Tomimi",
+  "story": [
+    {
+      "title": "Gavial's childhood friend",
+      "summary": "Tomimi grew up with Gavial in Acahualla and once rescued her from an Originium-infested mine. After Gavial left to pursue a career, Tomimi renamed her tribe Gavial's Will and later invited her to the Mahuizzotia festival.",
+      "sourceRefs": [
+        "narrative.Tomimi.story"
+      ]
+    },
+    {
+      "title": "The Great Chief Returns",
+      "summary": "Wanting Gavial to stay in Acahualla, Tomimi tried to stop the aircraft carrying Gavial and her Rhodes Island companions when they returned. Her plan failed, and she eventually joined Rhodes Island so she could remain near her friend.",
+      "sourceRefs": [
+        "narrative.Tomimi.story"
+      ]
+    },
+    {
+      "title": "Learning alongside Rhodes Island",
+      "summary": "At Rhodes Island, Tomimi undergoes specialized Arts training to refine her crude but powerful abilities. She also helps with practical duties and continues to support Gavial and the people around her.",
+      "sourceRefs": [
+        "narrative.Tomimi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Helping her tribe",
+      "paraphrase": "Tomimi explains that she helps with tasks that Gavial or the others do not want to handle, and offers to pitch in when she has time.",
+      "sourceRefs": [
+        "narrative.Tomimi.dialogue"
+      ]
+    },
+    {
+      "context": "Basic medical care",
+      "paraphrase": "She is willing to help at the Medical Department when there is no trainee nurse available, drawing on the basic nursing knowledge she has.",
+      "sourceRefs": [
+        "narrative.Tomimi.dialogue"
+      ]
+    },
+    {
+      "context": "Gavial and loyalty",
+      "paraphrase": "Tomimi's conversations often reveal how strongly she cares about Gavial and wants to stay by her side.",
+      "sourceRefs": [
+        "narrative.Tomimi.dialogue"
+      ]
+    },
+    {
+      "context": "Making do with supplies",
+      "paraphrase": "She tries to salvage useful items, such as an empty pen, rather than throw them away unnecessarily.",
+      "sourceRefs": [
+        "narrative.Tomimi.dialogue"
+      ]
+    }
+  ]
+}

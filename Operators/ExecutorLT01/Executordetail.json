@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_279_excu",
+    "fileNo": "LT01",
+    "codeName": "Executor",
+    "realName": "Federico Giallo",
+    "DateofBirth": "July 7th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Spreadshooter",
+    "Trait": "Attacks all enemies within range, and deals 150% damage to enemies in the row directly in front of this unit.",
+    "position": "Ranged",
+    "tag": [
+      "AoE"
+    ],
+    "gender": "Male",
+    "race": "Sankta",
+    "Height": "181 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operational Intelligence",
+        "date": "2020-03-25"
+      },
+      "China": {
+        "event": "Operational Intelligence",
+        "date": "2019-10-14"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2330,
+    "ATK": 720,
+    "DEF": 185,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 31,
+    "block": 1,
+    "attackInterval": 2.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +29"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Final Modification"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Final Modification",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks ignore 80 DEF",
+            "Attacks ignore 95 (+15) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks ignore 160 DEF",
+            "Attacks ignore 175 (+15) DEF"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Muzzle's Elegy",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–35",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "19,45",
+          "duration": "31",
+          "effect": "ATK +50%, attacks apply this unit's Trait effect to all enemies within range."
+        },
+        {
+          "level": "M3",
+          "sp": "25,45",
+          "duration": "35",
+          "effect": "ATK +70%, attacks apply this unit's Trait effect to all enemies within range."
+        }
+      ]
+    },
+    {
+      "name": "Final Journey",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "29,74",
+          "duration": "17",
+          "effect": "Normal attacks strike twice, and the attack interval is moderately shortened"
+        },
+        {
+          "level": "M3",
+          "sp": "35,70",
+          "duration": "20",
+          "effect": "Normal attacks strike twice, and the attack interval is significantly shortened"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Sniper Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Sniper Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[040]"
+    },
+    {
+      "name": "Cleaning Agreement",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[003]"
+    }
+  ]
+}

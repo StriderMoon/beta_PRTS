@@ -1,0 +1,56 @@
+{
+  "operator": "Skyfire",
+  "story": [
+    {
+      "title": "A noble of King's Wand",
+      "summary": "Ethelflaed Mountbelan is a Victorian noble and member of King's Wand, trained in powerful pyrokinetic Arts. After a Reunion attack in Gododdin killed Phil, she joined Rhodes Island seeking vengeance against those responsible.",
+      "sourceRefs": [
+        "narrative.Skyfire.story"
+      ]
+    },
+    {
+      "title": "Reconsidering her purpose",
+      "summary": "With Reunion's organization broken, Skyfire turns more attention to the strained relationship between infected and uninfected people. She seeks to use her status and political connections to support laws that improve life for the Infected.",
+      "sourceRefs": [
+        "narrative.Skyfire.story"
+      ]
+    },
+    {
+      "title": "A mentor and a teammate",
+      "summary": "In later stories, Skyfire guides Mint through fieldwork and research, insisting that the mission's purpose matters as much as the use of Arts. Her stern teaching style is balanced by genuine concern for her companions.",
+      "sourceRefs": [
+        "narrative.Skyfire.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Reunion and revenge",
+      "paraphrase": "Skyfire speaks openly about the attack that changed her life and her desire to punish those responsible. Her anger is intense, though later remarks suggest she is reconsidering what justice should mean.",
+      "sourceRefs": [
+        "narrative.Skyfire.dialogue"
+      ]
+    },
+    {
+      "context": "King's Wand and her power",
+      "paraphrase": "She is proud of her training and status, and often measures others against the standards of King's Wand. Her confidence can come across as condescending.",
+      "sourceRefs": [
+        "narrative.Skyfire.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island's ideals",
+      "paraphrase": "Skyfire criticizes the organization's restraint but also appreciates the hope and determination of its people. She is willing to work alongside those whose methods differ from hers.",
+      "sourceRefs": [
+        "narrative.Skyfire.dialogue"
+      ]
+    },
+    {
+      "context": "Pyrokinetic Arts and daily life",
+      "paraphrase": "Her powerful fire Arts sometimes create accidental hazards, despite her belief that she has excellent control. She is embarrassed when others point out the gap between her confidence and the results.",
+      "sourceRefs": [
+        "narrative.Skyfire.dialogue"
+      ]
+    }
+  ]
+}

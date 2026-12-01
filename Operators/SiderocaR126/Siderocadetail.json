@@ -1,0 +1,166 @@
+{
+  "profile": {
+    "InternalName": "char_333_sidero",
+    "fileNo": "R126",
+    "codeName": "Sideroca",
+    "realName": null,
+    "DateofBirth": "March 17th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts damage",
+    "position": "Melee",
+    "tag": [
+      "Survival",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Forte",
+    "Height": "164 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Minos",
+    "team": [],
+    "faction": [
+      "Minos"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Darknights Memoir",
+        "date": "2020-12-10"
+      },
+      "China": {
+        "event": "Darknights Memoir",
+        "date": "2020-04-20"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2845,
+    "ATK": 620,
+    "DEF": 369,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 23,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": 500,
+      "ATK": null,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Mercenary's Tenacity"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Mercenary's Tenacity",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After defeating 7 enemies, Sideroca gains +15 ASPD and Status Resistance|status resistance",
+            "After defeating 5 (-2) enemies, Sideroca gains +15 ASPD and Status Resistance|status resistance|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Regeneration γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,24",
+          "effect": "Restores HP by 50% of Max HP"
+        },
+        {
+          "level": "M3",
+          "sp": "12,20",
+          "effect": "Restores HP by 70% of Max HP"
+        }
+      ]
+    },
+    {
+      "name": "Restorative Surge",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,34",
+          "duration": "27",
+          "effect": "Attack Range decreases, ATK +80%, restores 7% Max HP each second"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "30",
+          "effect": "Attack Range decreases, ATK +110%, restores 8% Max HP each second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession2[020]"
+    },
+    {
+      "name": "Whole-Heartedness",
+      "condition": "Elite 2",
+      "effect": "Training Room: specialization training speed +30%, +45%.",
+      "buffId": "train_spd&profession2[320]"
+    }
+  ]
+}

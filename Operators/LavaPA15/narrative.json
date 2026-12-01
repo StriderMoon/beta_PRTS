@@ -1,0 +1,21 @@
+{
+  "operator": "Lava",
+  "story": [
+    {
+      "title": "Operator profile and archive",
+      "summary": "Lava is the younger twin of Hibiscus and grew up in Londinium. After contracting Oripathy, she came to Rhodes Island for treatment and chose to train as an operator, developing Originium Arts with unusual speed and using them to help save lives.",
+      "sourceRefs": [
+        "narrative.Lava.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Arts, family, and trust conversations",
+      "paraphrase": "Lava complains about her sister's habits and healthy cooking but remains closely tied to her. She discusses her Arts training, music, and efforts to deal with Oripathy, gradually showing more trust in Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Lava.dialogue"
+      ]
+    }
+  ]
+}

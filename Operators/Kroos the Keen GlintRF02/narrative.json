@@ -1,0 +1,35 @@
+{
+  "operator": "Kroos the Keen Glint",
+  "story": [
+    {
+      "title": "A1 sharpshooter",
+      "summary": "Kroos became Oripathy-infected after the Blackwasp Catastrophe and joined Rhodes Island with Fang and Beagle. Her playful attitude helped her cope while she trained as a Reserve A1 sharpshooter.",
+      "sourceRefs": [
+        "narrative.Kroos the Keen Glint.story"
+      ]
+    },
+    {
+      "title": "A changing team",
+      "summary": "After A1 disbanded and her teammates were injured or displaced, Kroos became quieter and more somber. The Keen Glint form reflects the anger and purpose she develops through later missions.",
+      "sourceRefs": [
+        "narrative.Kroos the Keen Glint.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Work and rest",
+      "paraphrase": "Kroos urges the Doctor to sleep rather than sort every file and insists she can now write complete reports.",
+      "sourceRefs": [
+        "narrative.Kroos the Keen Glint.dialogue"
+      ]
+    },
+    {
+      "context": "Apples",
+      "paraphrase": "She prefers eating apples or baking pies for others rather than wasting them as archery targets.",
+      "sourceRefs": [
+        "narrative.Kroos the Keen Glint.dialogue"
+      ]
+    }
+  ]
+}

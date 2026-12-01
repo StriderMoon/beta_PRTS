@@ -1,0 +1,35 @@
+{
+  "operator": "Snow Hunter",
+  "story": [
+    {
+      "title": "Joanna",
+      "summary": "Snow Hunter is Joanna, a Kjeragi Ursus hunter and sculptor descended from a Paleroche offshoot.",
+      "sourceRefs": [
+        "narrative.Snow Hunter.story"
+      ]
+    },
+    {
+      "title": "Retracing Our Steps",
+      "summary": "Joanna confronts the truth of her father's work and chooses to hunt toward the mountains rather than read his final message.",
+      "sourceRefs": [
+        "narrative.Snow Hunter.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A strict hunter",
+      "paraphrase": "Snow Hunter threatens to make the Doctor run laps if the work is not completed on time.",
+      "sourceRefs": [
+        "narrative.Snow Hunter.dialogue"
+      ]
+    },
+    {
+      "context": "A cloudbeast",
+      "paraphrase": "She says the Rift Cloudbeast follows her for scraps and guides lost hunters through storms.",
+      "sourceRefs": [
+        "narrative.Snow Hunter.dialogue"
+      ]
+    }
+  ]
+}

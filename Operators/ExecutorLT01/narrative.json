@@ -1,0 +1,56 @@
+{
+  "operator": "Executor",
+  "story": [
+    {
+      "title": "A childhood shaped by Arturia",
+      "summary": "Federico Giallo lost his parents while they were serving the Laterano Notarial Hall and was raised by relatives alongside his cousin Arturia. After witnessing the consequences of her emotion-amplifying Arts and the tragedy surrounding his aunt, he resolved to understand emotion and eventually became an Executor tasked with finding Arturia.",
+      "sourceRefs": [
+        "narrative.Executor.story"
+      ]
+    },
+    {
+      "title": "Executor: Executor",
+      "summary": "During a mission with Bertoni, Federico chooses to carry his badly injured partner to safety rather than follow a plan that would abandon him, honoring the deceased's wish that Laterans return home. The experience leads him to reflect on emotion, duty, and his parents' wish that he learn to understand others.",
+      "sourceRefs": [
+        "narrative.Executor.story"
+      ]
+    },
+    {
+      "title": "Pursuing Arturia",
+      "summary": "As he investigates incidents linked to Arturia's Arts, Federico tries to stop her while seeking to understand her motives. His work in Laterano and at Rhodes Island keeps bringing him into contact with the people affected by her actions and forces him to weigh procedure against compassion.",
+      "sourceRefs": [
+        "narrative.Executor.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Logic and interpersonal understanding",
+      "paraphrase": "Executor approaches people and problems analytically, openly acknowledging that machines are easier for him to understand than human relationships.",
+      "sourceRefs": [
+        "narrative.Executor.dialogue"
+      ]
+    },
+    {
+      "context": "Service to the Notarial Hall",
+      "paraphrase": "He explains that his work concerns the rights and legal affairs of Laterano's citizens, including matters involving the deceased, and sees his contract with Rhodes Island as compatible with that duty.",
+      "sourceRefs": [
+        "narrative.Executor.dialogue"
+      ]
+    },
+    {
+      "context": "Arturia and family",
+      "paraphrase": "Executor remains intent on finding Arturia, his cousin, whose musical Arts caused serious harm. His comments reveal an effort to judge her actions clearly without erasing their family connection.",
+      "sourceRefs": [
+        "narrative.Executor.dialogue"
+      ]
+    },
+    {
+      "context": "Protecting the Doctor",
+      "paraphrase": "He takes the Doctor's safety seriously and offers practical help with security and technical problems, even when his warnings sound unusually literal.",
+      "sourceRefs": [
+        "narrative.Executor.dialogue"
+      ]
+    }
+  ]
+}

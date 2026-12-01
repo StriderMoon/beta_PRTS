@@ -1,0 +1,56 @@
+{
+  "operator": "Ceobe",
+  "story": [
+    {
+      "title": "A wanderer and her named axe",
+      "summary": "Ceobe spent years traveling across Terra, trying to find someone who could read the name carved on her Minoan axe and tell her where she belonged. She contracted Oripathy along the way and began collecting weapons, relying on instinct and her own unusual Arts to survive.",
+      "sourceRefs": [
+        "narrative.Ceobe.story"
+      ]
+    },
+    {
+      "title": "Stories of Afternoon",
+      "summary": "After Rhodes Island operators mistake Ceobe for a bandit in Leithanien, they bring her aboard for care. Vulcan examines her axe, helps her understand its name, and offers her a place as an operator under her supervision.",
+      "sourceRefs": [
+        "narrative.Ceobe.story"
+      ]
+    },
+    {
+      "title": "Learning to live at Rhodes Island",
+      "summary": "Ceobe's life at Rhodes Island centers on food, equipment, and learning how to care for her weapons. Her growing trust in Vulcan and the squad helps turn a solitary wanderer into a valued teammate.",
+      "sourceRefs": [
+        "narrative.Ceobe.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Weapons and combat",
+      "paraphrase": "Ceobe trusts her ability to recognize danger and believes that having more weapons makes her better prepared to protect the Doctor.",
+      "sourceRefs": [
+        "narrative.Ceobe.dialogue"
+      ]
+    },
+    {
+      "context": "Food and daily routines",
+      "paraphrase": "She is often hungry and eagerly explores the canteen, sometimes mistaking unfamiliar sauces or supplies for snacks.",
+      "sourceRefs": [
+        "narrative.Ceobe.dialogue"
+      ]
+    },
+    {
+      "context": "Vulcan and the landship",
+      "paraphrase": "Ceobe thinks of the workshop and nearby rooms as familiar dens, and depends on Vulcan to help maintain her weapons.",
+      "sourceRefs": [
+        "narrative.Ceobe.dialogue"
+      ]
+    },
+    {
+      "context": "Memories of the journey",
+      "paraphrase": "She is fascinated by maps that show where she started and how far she traveled, and asks the Doctor to help her make sense of her past.",
+      "sourceRefs": [
+        "narrative.Ceobe.dialogue"
+      ]
+    }
+  ]
+}

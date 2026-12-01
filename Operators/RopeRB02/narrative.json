@@ -1,0 +1,49 @@
+{
+  "operator": "Rope",
+  "story": [
+    {
+      "title": "Surviving Lungmen's slums",
+      "summary": "After being cast out by her family, Rope grew up in Lungmen's slums and relied on pickpocketing to stay alive. Her criminal record brought her into contact with the Lungmen Guard Department, but her skills and Ch'en's recommendation led to a place at Rhodes Island instead of a return to the streets.",
+      "sourceRefs": [
+        "narrative.Rope.story"
+      ]
+    },
+    {
+      "title": "A place to start over",
+      "summary": "Rope is assigned intelligence work, using her grappling hook and thief's instincts to disrupt enemies. Life on the landship gives her food, shelter, and medical care, though she is still learning to trust a community where she no longer needs to steal to survive.",
+      "sourceRefs": [
+        "narrative.Rope.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Life in the slums",
+      "paraphrase": "Rope explains that stealing was how she avoided starvation after being forced to fend for herself. She is practical and wary, but does not romanticize the hard choices she made.",
+      "sourceRefs": [
+        "narrative.Rope.dialogue"
+      ]
+    },
+    {
+      "context": "Grappling hook and field skills",
+      "paraphrase": "She is proud of the rope and hook that let her climb, move through difficult spaces, and avoid direct fights. Her experience makes her attentive to routes and useful loot.",
+      "sourceRefs": [
+        "narrative.Rope.dialogue"
+      ]
+    },
+    {
+      "context": "Rhodes Island and treatment",
+      "paraphrase": "Rope recognizes that Rhodes Island rescued her from prison and gives her a safer life and care for her infection. She is grateful but expresses it awkwardly and still worries about her future.",
+      "sourceRefs": [
+        "narrative.Rope.dialogue"
+      ]
+    },
+    {
+      "context": "Trust and daily life",
+      "paraphrase": "Her teasing, bargaining attitude remains, but she is beginning to enjoy having enough to eat and a place to rest. The contrast with her former life makes her attachment to Rhodes Island clear.",
+      "sourceRefs": [
+        "narrative.Rope.dialogue"
+      ]
+    }
+  ]
+}

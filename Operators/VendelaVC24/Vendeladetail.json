@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_494_vendla",
+    "fileNo": "VC24",
+    "codeName": "Vendela",
+    "realName": "Magdalene Shaw",
+    "DateofBirth": "May 14th",
+    "rarity": 5,
+    "class": "Medic",
+    "branch": "Incantation",
+    "Trait": "Attacks deal Arts damage and heal the HP of an ally within Attack Range for 50% of the damage dealt",
+    "position": "Ranged",
+    "tag": [
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Flawed",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Victoria"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "The Whirlpool that is Passion",
+        "date": "2024-04-16"
+      },
+      "China": {
+        "event": "The Whirlpool that is Passion",
+        "date": "2023-10-07"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1370,
+    "ATK": 550,
+    "DEF": 100,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 17,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 180,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +22"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Soil Fertilizer Enhancement"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Soil Fertilizer Enhancement",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "The ally with the highest Max HP within range receives 8% more healing",
+            "The ally with the highest Max HP within range receives 11% (+3%) more healing"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "The ally with the highest Max HP within range receives 15% more healing",
+            "The ally with the highest Max HP within range receives 18% (+3%) more healing"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tactical Chant γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "30",
+          "effect": "ASPD +60"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ASPD +90"
+        }
+      ]
+    },
+    {
+      "name": "Umbrage of Thorns",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,32",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 30%; Taunt level 1; ATK +75%"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "15",
+          "effect": "Effect values: ATK damage scale 50%; Taunt level 1; ATK +80%"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Aroma Convalescence α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[023]"
+    },
+    {
+      "name": "Aroma Convalescence β",
+      "condition": "Elite 2",
+      "effect": "Dormitory: Morale recovery +0.15, +0.1/hour.",
+      "buffId": "dorm_rec_all&tired[000]"
+    }
+  ]
+}

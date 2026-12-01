@@ -1,0 +1,42 @@
+{
+  "operator": "Blitz",
+  "story": [
+    {
+      "title": "The Team Rainbow mission",
+      "summary": "Blitz is among the Rainbow operators displaced from Earth to Terra after the Watchtower 33 incident. He helps the team and Rhodes Island complete their mission in Long Spring, then travels with his teammates while they seek a route home.",
+      "sourceRefs": [
+        "narrative.Blitz.story"
+      ]
+    },
+    {
+      "title": "Blitz: The Team's Sturdy Shield",
+      "summary": "Blitz's protective instincts and steady humor support his teammates during dangerous operations. His shield becomes a key tool for protecting allies as Team Rainbow adjusts to the unfamiliar world.",
+      "sourceRefs": [
+        "narrative.Blitz.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Humor under pressure",
+      "paraphrase": "Blitz jokes with the Doctor and tries to put nervous colleagues at ease.",
+      "sourceRefs": [
+        "narrative.Blitz.dialogue"
+      ]
+    },
+    {
+      "context": "The G52 Tactical Shield",
+      "paraphrase": "He invites people to suggest improvements to his shield and is eager to test useful ideas.",
+      "sourceRefs": [
+        "narrative.Blitz.dialogue"
+      ]
+    },
+    {
+      "context": "A friendly competitor",
+      "paraphrase": "Blitz enjoys sports, games, and trying interesting activities with the people around him.",
+      "sourceRefs": [
+        "narrative.Blitz.dialogue"
+      ]
+    }
+  ]
+}

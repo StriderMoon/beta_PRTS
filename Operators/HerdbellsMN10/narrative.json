@@ -1,0 +1,28 @@
+{
+  "operator": "Herdbells",
+  "story": [
+    {
+      "title": "Melitta and the Burdenbeast",
+      "summary": "Herdbells is a Minos Burdenbeast herder who travels with her partner Cauliflower.",
+      "sourceRefs": [
+        "narrative.Herdbells.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Animal care",
+      "paraphrase": "Melitta teaches Cauliflower to communicate and tries to protect old Burdenbeasts from being sold for meat.",
+      "sourceRefs": [
+        "narrative.Herdbells.dialogue"
+      ]
+    },
+    {
+      "context": "Shared hardship",
+      "paraphrase": "She sees trust with a Burdenbeast as a bond formed through falls, injuries, and many years together.",
+      "sourceRefs": [
+        "narrative.Herdbells.dialogue"
+      ]
+    }
+  ]
+}

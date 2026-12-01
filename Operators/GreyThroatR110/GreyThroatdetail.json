@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "InternalName": "char_367_swllow",
+    "fileNo": "R110",
+    "codeName": "GreyThroat",
+    "realName": null,
+    "DateofBirth": "November 14th",
+    "rarity": 5,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "162 cm",
+    "combatExperience": "3 years",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Undisclosed",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Partial Necrosis",
+        "date": "2020-06-30"
+      },
+      "China": {
+        "event": "Partial Necrosis",
+        "date": "2019-12-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1493,
+    "ATK": 513,
+    "DEF": 152,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 13,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tailwind",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "ASPD +6"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "ASPD +6, 15% chance to increase ATK to 150% when attacking"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Flying Feathers",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,5",
+          "effect": "The next attack shoots 2 times, each shot dealing 125% ATK as physical damage Can store up to 2 charges"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack shoots 2 times, each shot dealing 140% ATK as physical damage Can store up to 3 charges"
+        }
+      ]
+    },
+    {
+      "name": "Counterflow",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": "15–20",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,34",
+          "duration": "17",
+          "effect": "ATK +20%, attacks 3 times consecutively"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "20",
+          "effect": "ATK +40%, attacks 3 times consecutively"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Necessary Responsibility",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, increases Morale of all Operators in the Control Center by +0.05 per hour.",
+      "buffId": "control_mp_cost[005]"
+    },
+    {
+      "name": "Solitude",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, self Morale recovered +0.7 per hour",
+      "buffId": "dorm_rec_oneself[000]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Firewhistle",
+  "story": [
+    {
+      "title": "Agni",
+      "summary": "Agni was a Rim Billiton mercenary who quit after her employers tried to kill her Infected teammate.",
+      "sourceRefs": [
+        "narrative.Firewhistle.story"
+      ]
+    },
+    {
+      "title": "Firewhistle Security Services",
+      "summary": "She founded a PMC that employs Infected people and later formed a cooperation agreement with Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Firewhistle.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Mercenary work",
+      "paraphrase": "Firewhistle offers Rim Billiton escorts and explains that proper protection makes hiring Infected employees practical.",
+      "sourceRefs": [
+        "narrative.Firewhistle.dialogue"
+      ]
+    },
+    {
+      "context": "Incendiary ammunition",
+      "paraphrase": "She prefers incendiary shells because they can replace several specialized types of ammunition.",
+      "sourceRefs": [
+        "narrative.Firewhistle.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Morgan",
+  "story": [
+    {
+      "title": "Kate Morrigan",
+      "summary": "Morgan is the strategic mind of Glasgow and grew up with Indra and Baird in Londinium. She submits to Siege after losing to her and becomes her loyal knight.",
+      "sourceRefs": [
+        "narrative.Morgan.story"
+      ]
+    },
+    {
+      "title": "The Victorian Crisis",
+      "summary": "Morgan accompanies Glasgow to Rhodes Island and witnesses Siege mature through war and Baird's death.",
+      "sourceRefs": [
+        "narrative.Morgan.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Glasgow's brain",
+      "paraphrase": "Morgan says she is the brains of Glasgow and offers to help plan operations.",
+      "sourceRefs": [
+        "narrative.Morgan.dialogue"
+      ]
+    },
+    {
+      "context": "Street survival",
+      "paraphrase": "She explains that her large machete is meant to discourage enemies and that street fighting taught her efficiency.",
+      "sourceRefs": [
+        "narrative.Morgan.dialogue"
+      ]
+    }
+  ]
+}

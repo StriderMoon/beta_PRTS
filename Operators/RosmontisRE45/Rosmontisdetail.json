@@ -1,0 +1,207 @@
+{
+  "profile": {
+    "InternalName": "char_391_rosmon",
+    "fileNo": "RE45",
+    "codeName": "Rosmontis",
+    "realName": "Narcissa",
+    "DateofBirth": "July 6th",
+    "rarity": 6,
+    "class": "Sniper",
+    "branch": "Flinger",
+    "Trait": "Attacks deal two instances of Physical damage to ground enemies in a small area (The second instance is a shockwave that has half the normal ATK)",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Feline",
+    "Height": "142 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Crystals have appeared on her body. Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal/■■",
+      "Mobility": "Standard/Excellent",
+      "PhysicalResilience": "Normal/Outstanding",
+      "TacticalAcumen": "Standard/&ndash;&ndash;",
+      "CombatSkill": "Normal/Standard",
+      "OriginiumArtsAssimilation": "Outstanding/&ndash;&ndash;"
+    },
+    "organization": [
+      "Elite Operators",
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Elite Op",
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Fan Appreciation Event",
+        "date": "2021-04-30"
+      },
+      "China": {
+        "event": "Fan Appreciation Event",
+        "date": "2020-10-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1944,
+    "ATK": 688,
+    "DEF": 245,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 25,
+    "block": 1,
+    "attackInterval": 2.1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 30
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +32"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Armaments of Annihilation"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Armaments of Annihilation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Attacks ignore 90 DEF",
+            "Attacks ignore 105 (+15) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Attacks ignore 160 DEF",
+            "Attacks ignore 175 (+15) DEF"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stable Esthesia",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, grants +8% ATK to this unit and a random deployed Caster Operator"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Expanded Cognition",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals an additional hit equal to 120% ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals an additional hit equal to 180% ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Nociceptor Inhibition",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "20,34",
+          "duration": "36",
+          "effect": "Effect values: Attack interval change 0.5 s; ATK +30%; Add times 2; Attack prob 20%; Attack stun 1.1"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "duration": "40",
+          "effect": "Effect values: Attack interval change 0.5 s; ATK +55%; Add times 2; Attack prob 20%; Attack stun 1.5"
+        }
+      ]
+    },
+    {
+      "name": "\"As You Wish\"",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "35,74",
+          "duration": "27",
+          "effect": "Effect values: Attack interval change -0.5 s; ATK +40%; Attack max target 2; DEF +100%; Attack append atk scale 0.5; Stun duration 2.5 s"
+        },
+        {
+          "level": "M3",
+          "sp": "35,60",
+          "duration": "30",
+          "effect": "Effect values: Attack interval change -0.5 s; ATK +75%; Attack max target 2; DEF +100%; Attack append atk scale 0.5; Stun duration 3 s"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Extrasensory",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, for every 1 operator in the Dormitory, Perception Information+1. Additionally, every 1 points of Perception Information is converted into 1 points of Chain of Thought",
+      "buffId": "manu_prod_spd_bd_n1[000]"
+    },
+    {
+      "name": "Psychokinesis",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to Factory, for every 2 points of Chain of Thought, productivity +1%",
+      "buffId": "manu_prod_spd_bd[000]"
+    }
+  ]
+}

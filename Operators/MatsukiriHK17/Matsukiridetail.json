@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_4199_makiri",
+    "fileNo": "HK17",
+    "codeName": "Matsukiri",
+    "realName": "Tooru Moriuchi",
+    "DateofBirth": "June 16th",
+    "rarity": 5,
+    "class": "Vanguard",
+    "branch": "Strategist",
+    "Trait": "Blocks 2 enemies, and can support allies in the Deployment Waiting Zone",
+    "position": "Melee",
+    "tag": [
+      "Support",
+      "DP-Recovery"
+    ],
+    "gender": "Male",
+    "race": "Lupo",
+    "Height": "183 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Ato",
+        "date": "2026-01-16"
+      },
+      "China": {
+        "event": "Ato",
+        "date": "2025-08-01"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2002,
+    "ATK": 600,
+    "DEF": 400,
+    "RES": 15,
+    "redeploymentTime": 80,
+    "DP": 14,
+    "block": 2,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 50,
+      "DEF": 20
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -10 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Slowpoke's Gambit"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Slowpoke's Gambit",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "After being deployed for 30s, all Defender and Supporter Operators on the field and in the Deployment Waiting Zone gain ATK +5%; can only activate once",
+            "After being deployed for 30s, all Defender and Supporter Operators on the field and in the Deployment Waiting Zone gain ATK +7% (+2%); can only activate once"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "After being deployed for 30s, all Defender and Supporter Operators on the field and in the Deployment Waiting Zone gain ATK +10%; can only activate once",
+            "After being deployed for 30s, all Defender and Supporter Operators on the field and in the Deployment Waiting Zone gain ATK +12% (+2%); can only activate once"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Entry Plan",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,34",
+          "effect": "Immediately generates 10 DP, and DP cost for the rightmost 1 Operator in the Deployment Waiting Zone -4"
+        },
+        {
+          "level": "M3",
+          "sp": "20,30",
+          "effect": "Immediately generates 10 DP, and DP cost for the rightmost 1 Operator in the Deployment Waiting Zone -4"
+        }
+      ]
+    },
+    {
+      "name": "Match of Myriad Tricks",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "12,29",
+          "duration": "15",
+          "effect": "Effect values: DP gained 1; Max HP +12%; Makiri s 2[passive].hp recovery per sec by max hp ratio 8%; Makiri s 2[passive].atk 55%; Max stack cnt 2; Cost decrease -1; Interval 1 s; Value 15"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "duration": "15",
+          "effect": "Effect values: DP gained 1; Max HP +15%; Makiri s 2[passive].hp recovery per sec by max hp ratio 10%; Makiri s 2[passive].atk 70%; Max stack cnt 2; Cost decrease -1; Interval 1 s; Value 15"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd[1000]"
+    },
+    {
+      "name": "The Art of Deduction",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, increases the likelihood of obtaining clues that are not on the Clue Board.",
+      "buffId": "meet_spd_notOwned[002]"
+    }
+  ]
+}

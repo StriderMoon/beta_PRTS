@@ -1,0 +1,183 @@
+{
+  "profile": {
+    "InternalName": "char_286_cast3",
+    "fileNo": "RCX3",
+    "codeName": "Castle-3",
+    "realName": null,
+    "DateofBirth": null,
+    "rarity": 1,
+    "class": "Guard",
+    "branch": "Dreadnought",
+    "Trait": "Blocks 1 enemy and ignores the Deployment Limit, but has a long Redeployment Time",
+    "position": "Melee",
+    "tag": [
+      "Support",
+      "Robot"
+    ],
+    "gender": "Male",
+    "race": null,
+    "Height": "167 cm",
+    "combatExperience": null,
+    "InfectionStatus": null,
+    "PhysicalExam": {
+      "PhysicalStrength": null,
+      "Mobility": "Normal",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": null,
+      "CombatSkill": null,
+      "OriginiumArtsAssimilation": null
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 0",
+      "level": 30,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1191,
+    "ATK": 353,
+    "DEF": 90,
+    "RES": 0,
+    "redeploymentTime": 200,
+    "DP": 3,
+    "block": 1,
+    "attackInterval": 1.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Tactical Configuration 1 becomes Tactical Configuration 2"
+    },
+    {
+      "rank": 3,
+      "effect": "Tactical Configuration 2 becomes Tactical Configuration 3"
+    },
+    {
+      "rank": 4,
+      "effect": "Tactical Configuration 3 becomes Tactical Configuration 4"
+    },
+    {
+      "rank": 5,
+      "effect": "Tactical Configuration 4 becomes Tactical Configuration 5"
+    },
+    {
+      "rank": 6,
+      "effect": "Tactical Configuration 5 becomes Tactical Configuration 6"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Tactical Configuration 1",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 10% for 10 seconds after deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Configuration 2",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 12% for 12 seconds after deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Configuration 3",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 14% for 14 seconds after deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Configuration 4",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 16% for 16 seconds after deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Configuration 5",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 18% for 18 seconds after deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tactical Configuration 6",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Increases the ATK and DEF of all [Melee] allies by 20% for 20 seconds after deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [],
+  "baseskill": [
+    {
+      "name": "Backup Energy",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Power Plant, increases the drone recovery rate by +10%",
+      "buffId": "power_rec_spd[000]"
+    },
+    {
+      "name": "Combat Guidance Video",
+      "condition": "Level 30",
+      "effect": "When this Operator is assigned to a Factory, Battle Record formula related productivity +30%",
+      "buffId": "manu_formula_spd[010]"
+    }
+  ]
+}

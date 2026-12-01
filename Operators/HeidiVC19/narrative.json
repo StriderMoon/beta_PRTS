@@ -1,0 +1,42 @@
+{
+  "operator": "Heidi",
+  "story": [
+    {
+      "title": "Heidi Thomson",
+      "summary": "Heidi is a Victorian Feline writer and journalist who also works as a Messenger for the Londinium Citizens' Self-Salvation Corps. Kal'tsit befriended Heidi and her father years before.",
+      "sourceRefs": [
+        "narrative.Heidi.story"
+      ]
+    },
+    {
+      "title": "A Walk in the Dust",
+      "summary": "As a young girl, Heidi helps Kal'tsit pass secret letters at a Victorian party and protects the gathering during an Emperor's Blade incident.",
+      "sourceRefs": [
+        "narrative.Heidi.story"
+      ]
+    },
+    {
+      "title": "Londinium",
+      "summary": "Heidi uses her novels and social connections to gather intelligence and helps Rhodes Island coordinate with the Self-Salvation Corps.",
+      "sourceRefs": [
+        "narrative.Heidi.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Writing in Victoria",
+      "paraphrase": "Heidi says romance is the only kind of writing she can produce under Victoria's present conditions.",
+      "sourceRefs": [
+        "narrative.Heidi.dialogue"
+      ]
+    },
+    {
+      "context": "Aristocratic theater",
+      "paraphrase": "She compares Victorian parties to a fearful stage performance and points out how the gentry wait for disaster.",
+      "sourceRefs": [
+        "narrative.Heidi.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Rose Salt",
+  "story": [
+    {
+      "title": "Pascuala",
+      "summary": "Rose Salt is Pascuala, an Iberian Phidia trickster who fled an Inquisition branding as an immoral thief.",
+      "sourceRefs": [
+        "narrative.Rose Salt.story"
+      ]
+    },
+    {
+      "title": "Exodus from the Pale Sea",
+      "summary": "Pascuala travels with Thorns and other pirates through Iberia's Salt Flats.",
+      "sourceRefs": [
+        "narrative.Rose Salt.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Working for Rhodes Island",
+      "paraphrase": "Rose Salt complains about fieldwork but is eager to complete tasks once she receives a Rhodes Island pass.",
+      "sourceRefs": [
+        "narrative.Rose Salt.dialogue"
+      ]
+    },
+    {
+      "context": "Dizzyleaf smoke",
+      "paraphrase": "She uses smoke to make someone sleep and teases Thorns for his similar sleeping habits.",
+      "sourceRefs": [
+        "narrative.Rose Salt.dialogue"
+      ]
+    }
+  ]
+}

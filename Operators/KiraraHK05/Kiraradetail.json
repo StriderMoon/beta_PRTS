@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_478_kirara",
+    "fileNo": "HK05",
+    "codeName": "Kirara",
+    "realName": null,
+    "DateofBirth": "November 29th",
+    "rarity": 5,
+    "class": "Specialist",
+    "branch": "Ambusher",
+    "Trait": "Deals Damage to all targets within range50% chance to dodge Physical and Arts attacks and is less likely to be targeted by enemies",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Survival"
+    ],
+    "gender": "Female",
+    "race": "Aegir",
+    "Height": "160 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Originium crystals are present on the body's surface, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Normal"
+    },
+    "organization": [],
+    "nation": "Higashi",
+    "team": [],
+    "faction": [
+      "Higashi"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Preluding Lights",
+        "date": "2021-12-09"
+      },
+      "China": {
+        "event": "Preluding Lights",
+        "date": "2021-05-31"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1780,
+    "ATK": 798,
+    "DEF": 340,
+    "RES": 30,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 0,
+    "attackInterval": 3.5,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 60,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Lonesome Protector"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Lonesome Protector",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Restores 1% HP per second. If there are no allied Operators in the surrounding 8 tiles, restores 2% HP per second instead",
+            "Restores 1% HP per second. If there are no allied Operators in the surrounding 8 tiles, restores 2.5% (+0.5%) HP per second instead"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores 2% HP per second. If there are no allied Operators in the surrounding 8 tiles, restores 3.5% HP per second instead",
+            "Restores 2% HP per second. If there are no allied Operators in the surrounding 8 tiles, restores 4% (+0.5%) HP per second instead"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Anchor Strike",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,3",
+          "effect": "The next attack deals an additional hit equal to 110% of ATK as Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "0,2",
+          "effect": "The next attack deals an additional hit equal to 150% of ATK as Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "Anchor Point Snap",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "5,30",
+          "duration": "8",
+          "effect": "The effect of this unit's Talent increases to 2.7 times. Deals 75% of ATK as Arts damage to enemies within Attack Range every second"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "8",
+          "effect": "The effect of this unit's Talent increases to 3 times. Deals 100% of ATK as Arts damage to enemies within Attack Range every second"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Order Flow Visualization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +5%, and for every 4 Pure Gold Production Line, Trading Post gains another 2 Pure Gold Production Line",
+      "buffId": "trade_ord_line_gold[000]"
+    },
+    {
+      "name": "Order Flow Visualization β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +5%, and for every 2 Pure Gold Production Line, Trading Post gains another 2 Pure Gold Production Line",
+      "buffId": "trade_ord_line_gold[010]"
+    }
+  ]
+}

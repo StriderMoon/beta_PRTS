@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "InternalName": "char_274_astesi",
+    "fileNo": "RR01",
+    "codeName": "Astesia",
+    "realName": null,
+    "DateofBirth": "July 10th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Arts Fighter",
+    "Trait": "Deals Arts damage",
+    "position": "Melee",
+    "tag": [
+      "DPS",
+      "Defense"
+    ],
+    "gender": "Female",
+    "race": "Liberi",
+    "Height": "165 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Excellent"
+    },
+    "organization": [],
+    "nation": "Columbia",
+    "team": [],
+    "faction": [
+      "Columbia"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 1",
+        "date": "2020-04-15"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 1",
+        "date": "2019-09-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2523,
+    "ATK": 660,
+    "DEF": 393,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 21,
+    "block": 1,
+    "attackInterval": 1.25,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 30,
+      "DEF": 55
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Redeployment time -6 seconds"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Celestial Globe",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "For every 20 seconds Astesia stays on the battlefield, ASPD +3, stacking up to 5 times"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "For every 20 seconds Astesia stays on the battlefield, ASPD +5, stacking up to 5 times"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Astral Protection",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,34",
+          "duration": "30",
+          "effect": "ATK +40%, DEF +60%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,30",
+          "duration": "30",
+          "effect": "ATK +50%, DEF +80%"
+        }
+      ]
+    },
+    {
+      "name": "Astral Sword",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "10–15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,24",
+          "duration": "12",
+          "effect": "ATK +60%, DEF +60%, Blocked enemies +1, attack all blocked enemies"
+        },
+        {
+          "level": "M3",
+          "sp": "10,20",
+          "duration": "15",
+          "effect": "ATK +80%, DEF +80%, Blocked enemies +1, attack all blocked enemies"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Clue Search α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 10%",
+      "buffId": "meet_spd&team[000]"
+    },
+    {
+      "name": "Astrology",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to the Reception Room, Clue search speed increases by 25%",
+      "buffId": "meet_spd&team[110]"
+    }
+  ]
+}

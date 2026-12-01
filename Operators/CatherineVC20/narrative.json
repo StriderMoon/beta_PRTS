@@ -1,0 +1,35 @@
+{
+  "operator": "Catherine",
+  "story": [
+    {
+      "title": "Catherine Fletcher",
+      "summary": "Catherine is a Victorian factory forewoman and grandmother of Feist who joins the Londinium Self-Salvation Corps.",
+      "sourceRefs": [
+        "narrative.Catherine.story"
+      ]
+    },
+    {
+      "title": "A Gentle Sun",
+      "summary": "Catherine helps Londinium workers build a mutual-aid association and supports reconstruction after the crisis.",
+      "sourceRefs": [
+        "narrative.Catherine.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A strict supervisor",
+      "paraphrase": "Catherine offers to supervise the Doctor and refuses to accept bunking off.",
+      "sourceRefs": [
+        "narrative.Catherine.dialogue"
+      ]
+    },
+    {
+      "context": "Children and work",
+      "paraphrase": "She jokes that Londinium children fall asleep to the sound of hammers and rebuilders.",
+      "sourceRefs": [
+        "narrative.Catherine.dialogue"
+      ]
+    }
+  ]
+}

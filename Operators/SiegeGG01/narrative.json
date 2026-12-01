@@ -1,0 +1,56 @@
+{
+  "operator": "Siege",
+  "story": [
+    {
+      "title": "Vina and the Glasgow gang",
+      "summary": "Known on Londinium's streets as Siege, Vina survived in exile and became the leader of Glasgow. She gathered allies including Indra, Dagda, and Morgan, building a close-knit group while trying to protect the people of the city.",
+      "sourceRefs": [
+        "narrative.Siege.story"
+      ]
+    },
+    {
+      "title": "A return to Victoria",
+      "summary": "When the Victorian Crisis reaches Londinium, Vina and her companions seek refuge with Rhodes Island and ask for help reclaiming her birthright. She returns to face the conflict around the throne and the forces occupying her home.",
+      "sourceRefs": [
+        "narrative.Siege.story"
+      ]
+    },
+    {
+      "title": "A new role for the Lion",
+      "summary": "After overcoming the rival claims to Victoria, Vina chooses a political future that gives sovereignty to the people rather than restoring absolute rule. As Lord Protector, she intends to advise and guide the country's new order.",
+      "sourceRefs": [
+        "narrative.Siege.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Glasgow and life on the streets",
+      "paraphrase": "Siege remembers Glasgow's rough beginnings with warmth and speaks like a practical street leader rather than a royal heir.",
+      "sourceRefs": [
+        "narrative.Siege.dialogue"
+      ]
+    },
+    {
+      "context": "Londinium and home",
+      "paraphrase": "Her comments reveal that she misses her hometown and is uncertain whether she will ever return, even as she accepts the life of a drifter.",
+      "sourceRefs": [
+        "narrative.Siege.dialogue"
+      ]
+    },
+    {
+      "context": "Leadership and combat",
+      "paraphrase": "Siege is direct about danger and expects allies to stay alert. Her battle lines reflect a hard-earned view of leadership and survival.",
+      "sourceRefs": [
+        "narrative.Siege.dialogue"
+      ]
+    },
+    {
+      "context": "Trust with the Doctor",
+      "paraphrase": "She hints that her motives may eventually put her at odds with the Doctor, but hopes they will understand her and stand with her when that moment comes.",
+      "sourceRefs": [
+        "narrative.Siege.dialogue"
+      ]
+    }
+  ]
+}

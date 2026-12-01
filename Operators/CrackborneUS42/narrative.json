@@ -1,0 +1,35 @@
+{
+  "operator": "Crackborne",
+  "story": [
+    {
+      "title": "Tonya",
+      "summary": "Crackborne is Tonya, an Ursus construction worker whose family suffered in Zelgrad.",
+      "sourceRefs": [
+        "narrative.Crackborne.story"
+      ]
+    },
+    {
+      "title": "Episode 17",
+      "summary": "Tonya rebuilds and trains at Rhodes Island after her home and family were destroyed.",
+      "sourceRefs": [
+        "narrative.Crackborne.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Eager to learn",
+      "paraphrase": "Crackborne agrees to take assistant work and says she can learn whatever the Doctor teaches.",
+      "sourceRefs": [
+        "narrative.Crackborne.dialogue"
+      ]
+    },
+    {
+      "context": "Zelgrad",
+      "paraphrase": "She remembers building the city and grieves when authorities destroyed their home.",
+      "sourceRefs": [
+        "narrative.Crackborne.dialogue"
+      ]
+    }
+  ]
+}

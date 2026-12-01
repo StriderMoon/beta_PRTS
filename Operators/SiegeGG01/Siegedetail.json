@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "InternalName": "char_112_siege",
+    "fileNo": "GG01",
+    "codeName": "Siege",
+    "realName": "Alexandrina Vina Victoria",
+    "DateofBirth": "July 10th",
+    "rarity": 6,
+    "class": "Vanguard",
+    "branch": "Pioneer",
+    "Trait": "Blocks 2 enemies",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Aslan",
+    "Height": "172 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Non-Infected as confirmed by medical report.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Excellent",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Glasgow Gang"
+    ],
+    "nation": "Victoria",
+    "team": [],
+    "faction": [
+      "Glasgow"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 90,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2251,
+    "ATK": 515,
+    "DEF": 384,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 14,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 60,
+      "DEF": 25
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves King of Beasts"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "King of Beasts",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Effect values: ATK +4%; DEF +4%",
+            "When deployed, all Vanguard Operators' ATK and DEF +6% (+2%)name=talent"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When deployed, all Vanguard Operators' ATK and DEF +8%name=talent",
+            "When deployed, all Vanguard Operators' ATK and DEF +10% (+2%)name=talent"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crushing",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Obtain 1 Skill Point when an enemy in the four surrounding grids is killed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Charge γ",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "14,38",
+          "effect": "Instantly gains 12 Deployment Points."
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "effect": "Instantly gains 12 Deployment Points."
+        }
+      ]
+    },
+    {
+      "name": "Aerial Hammer",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "6,11",
+          "effect": "Deals 280% of ATK Physical damage to all nearby enemies in the next attack; Gains 3 DP Can store 3 charge(s)"
+        },
+        {
+          "level": "M3",
+          "sp": "10,10",
+          "effect": "Deals 340% of ATK Physical damage to all nearby enemies in the next attack; Gains 3 DP Can store 3 charge(s)"
+        }
+      ]
+    },
+    {
+      "name": "Skull Breaker",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15–25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,30",
+          "duration": "21",
+          "effect": "Attack Interval increases. Increases ATK to 320% when attacking and has 40% chance to Stun|nolink=true the target for 1.1 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "25,30",
+          "duration": "25",
+          "effect": "Attack Interval increases. Increases ATK to 380% when attacking and has 40% chance to Stun|nolink=true the target for 1.5 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Leader",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[013]"
+    },
+    {
+      "name": "Lionheart",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[022]"
+    }
+  ]
+}

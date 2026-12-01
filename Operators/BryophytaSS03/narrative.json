@@ -1,0 +1,35 @@
+{
+  "operator": "Bryophyta",
+  "story": [
+    {
+      "title": "Enis Visser",
+      "summary": "Enis is a Siestan Liberi handyman who contracted Oripathy while working in unsafe volcanic mines.",
+      "sourceRefs": [
+        "narrative.Bryophyta.story"
+      ]
+    },
+    {
+      "title": "So Long, Adele",
+      "summary": "Ceylon helps Enis reach Rhodes Island after the Siestan volcano crisis. He works in Logistics and learns to be a guide and combatant.",
+      "sourceRefs": [
+        "narrative.Bryophyta.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Life choices",
+      "paraphrase": "Bryophyta sees work at Rhodes Island as a way to earn money, meet friends, and seize the life he wants.",
+      "sourceRefs": [
+        "narrative.Bryophyta.dialogue"
+      ]
+    },
+    {
+      "context": "Siesta",
+      "paraphrase": "He invites the Doctor to relax on deck and recalls childhood naps at his family's store.",
+      "sourceRefs": [
+        "narrative.Bryophyta.dialogue"
+      ]
+    }
+  ]
+}

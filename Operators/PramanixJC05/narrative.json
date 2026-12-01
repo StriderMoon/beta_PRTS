@@ -1,0 +1,56 @@
+{
+  "operator": "Pramanix",
+  "story": [
+    {
+      "title": "The burden of the Karlan Saintess",
+      "summary": "Enya Silverash was selected for the punishing rite that made her Kjerag's Saintess, a role that isolated her on the sacred mountain and filled her days with ceremonies and state duties. She tried to use her authority to change the conservative Vine-Bead Court, while privately struggling with the burden and distance from her siblings.",
+      "sourceRefs": [
+        "narrative.Pramanix.story"
+      ]
+    },
+    {
+      "title": "The Snowcap Incident",
+      "summary": "When political tensions among Kjerag's great clans threatened to turn into bloodshed, Enya used her standing as Saintess to help settle the conflict. She accepted a larger governing responsibility, even though it complicated her already strained relationship with Enciodes.",
+      "sourceRefs": [
+        "narrative.Pramanix.story"
+      ]
+    },
+    {
+      "title": "Beyond the snowy mountain",
+      "summary": "As Kjerag begins engaging more with the outside world, Enya arranges diplomatic contact and secretly takes a break at Rhodes Island under the name Pramanix. There she gets a first taste of life beyond her homeland and hopes to meet Kjarr and learn more about the world.",
+      "sourceRefs": [
+        "narrative.Pramanix.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "The Saintess and her workload",
+      "paraphrase": "Pramanix jokes about taking time off despite her religious and administrative responsibilities. She treats occasional rest as necessary and resists being defined only by formal duties.",
+      "sourceRefs": [
+        "narrative.Pramanix.dialogue"
+      ]
+    },
+    {
+      "context": "Kjerag's faith and the goddess",
+      "paraphrase": "Her remarks connect her bell, blessings, and prayers with her role as Saintess and her relationship with Kjeragandr.",
+      "sourceRefs": [
+        "narrative.Pramanix.dialogue"
+      ]
+    },
+    {
+      "context": "Enciodes and Ensia",
+      "paraphrase": "Pramanix remains protective of Ensia and reflects on both the good memories and disappointment tied to her older brother. Her feelings are complicated rather than simply hostile or forgiving.",
+      "sourceRefs": [
+        "narrative.Pramanix.dialogue"
+      ]
+    },
+    {
+      "context": "Private time with the Doctor",
+      "paraphrase": "She gradually invites the Doctor into quiet moments away from her public role, sharing a view and a drink while asking that the time remain private.",
+      "sourceRefs": [
+        "narrative.Pramanix.dialogue"
+      ]
+    }
+  ]
+}

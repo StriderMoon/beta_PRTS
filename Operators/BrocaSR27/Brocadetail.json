@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "InternalName": "char_356_broca",
+    "fileNo": "SR27",
+    "codeName": "Broca",
+    "realName": null,
+    "DateofBirth": "February 4th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Centurion",
+    "Trait": "Attacks all blocked enemies",
+    "position": "Melee",
+    "tag": [
+      "AoE",
+      "Survival"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "189 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Originium crystals are distributed across the surface of his body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Excellent",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Normal",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Siracusa",
+    "team": [
+      "Chiave's Gang"
+    ],
+    "faction": [
+      "Chiave's Gang"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Half Year Anniversary/Warm-Up",
+        "date": "2020-07-15"
+      },
+      "China": {
+        "event": "Drillelectric",
+        "date": "2019-12-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2335,
+    "ATK": 762,
+    "DEF": 366,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 23,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 80,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +28"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Drill Strengthening"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Drill Strengthening",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases ATK and DEF by 6% when blocking 2 or more enemies",
+            "Increases ATK and DEF by 8% (+2%) when blocking 2 or more enemies"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases ATK and DEF by 12% when blocking 2 or more enemies",
+            "Increases ATK and DEF by 14% (+2%) when blocking 2 or more enemies"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Galvanize",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25–30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,50",
+          "duration": "27",
+          "effect": "ATK +50%, normal attacks deal Arts damage"
+        },
+        {
+          "level": "M3",
+          "sp": "20,50",
+          "duration": "30",
+          "effect": "ATK +80%, normal attacks deal Arts damage"
+        }
+      ]
+    },
+    {
+      "name": "High-Voltage Current",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "16,39",
+          "duration": "25",
+          "effect": "Attack Interval increases, Attack Range increases, ATK +140%, normal attacks deal Arts damage and Slow|nolink=true the targets for 0.9 second(s) This unit is Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "20,35",
+          "duration": "25",
+          "effect": "Attack Interval increases, Attack Range increases, ATK +190%, normal attacks deal Arts damage and Slow|nolink=true the targets for 1 second(s) This unit is Stun"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Guard Expert α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +30%",
+      "buffId": "train_spd&profession[020]"
+    },
+    {
+      "name": "Guard Expert β",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Guard Operators' Specialization training speed +50%",
+      "buffId": "train_spd&profession[021]"
+    }
+  ]
+}

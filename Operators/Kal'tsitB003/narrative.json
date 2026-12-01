@@ -1,0 +1,49 @@
+{
+  "operator": "Kal'tsit",
+  "story": [
+    {
+      "title": "Kal'tsit Esperanta",
+      "summary": "Kal'tsit is a re-created Feline form of an ancient bionic researcher once known as AMa-10 and Kal'tsit Esperanta. Across thousands of years, she worked with the Doctor and Priestess to prepare a future for Terra and ultimately became one of Rhodes Island's few surviving founders.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.story"
+      ]
+    },
+    {
+      "title": "Rhodes Island's leader",
+      "summary": "Kal'tsit heads the Medical Department and serves as Rhodes Island's unofficial director. She is strict and secretive, but her actions are rooted in protecting Amiya and the Doctor and preserving Rhodes Island's purpose.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.story"
+      ]
+    },
+    {
+      "title": "A Walk in the Dust",
+      "summary": "Kal'tsit rescues Elliot Glover after a raid in Sargon and becomes a defining figure in his life. Passenger later seeks out Rhodes Island partly to find her again.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Medical oversight",
+      "paraphrase": "Kal'tsit conducts regular examinations of the Doctor and insists on recording health information that only authorized medical staff can access.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.dialogue"
+      ]
+    },
+    {
+      "context": "Protecting Amiya",
+      "paraphrase": "She closely monitors Amiya's health and behavior, reflecting a mixture of medical discipline and personal concern.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.dialogue"
+      ]
+    },
+    {
+      "context": "The future of Rhodes Island",
+      "paraphrase": "Kal'tsit stresses the need to recruit more medical operators and prepare the organization for growing crises.",
+      "sourceRefs": [
+        "narrative.Kal'tsit.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "profile": {
+    "InternalName": "char_002_amiya",
+    "fileNo": "R001",
+    "codeName": "Amiya",
+    "realName": null,
+    "DateofBirth": "December 23rd",
+    "rarity": 5,
+    "class": "Caster",
+    "branch": "Core",
+    "Trait": "Deals Arts damage",
+    "position": "Ranged",
+    "tag": [
+      "DPS"
+    ],
+    "gender": "Female",
+    "race": "Cautus/Chimera",
+    "Height": "150 cm",
+    "combatExperience": "4 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Rim Billiton",
+    "team": [],
+    "faction": [
+      "Rhodes Island",
+      "Rim Billiton"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1480,
+    "ATK": 612,
+    "DEF": 121,
+    "RES": 20,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 1.6,
+    "trustBonus": {
+      "HP": 200,
+      "ATK": 70,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "Max HP +200"
+    },
+    {
+      "rank": 3,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +30"
+    },
+    {
+      "rank": 5,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 6,
+      "effect": "Improves Emotional Absorption"
+    }
+  ],
+  "talent": [
+    {
+      "name": "???",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "?????"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emotional Absorption",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Restores 2 extra Skill Points when attacking an enemy and 8 extra Skill Points when killing an enemy",
+            "Restores 3 (+1) extra Skill Points when attacking an enemy and 10 (+2) extra Skill Points when killing an enemy"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Tactical Chant γ",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,32",
+          "duration": "30",
+          "effect": "ASPD +60"
+        },
+        {
+          "level": "M3",
+          "sp": "15,30",
+          "duration": "30",
+          "effect": "ASPD +90"
+        }
+      ]
+    },
+    {
+      "name": "Spirit Burst",
+      "activation": "auto",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,100",
+          "duration": "25",
+          "effect": "Fires 7 times with 45% ATK when attacking and attacks random targets within Attack Range Automatically activated; Amiya is Stun"
+        },
+        {
+          "level": "M3",
+          "sp": "0,100",
+          "duration": "25",
+          "effect": "Fires 8 times with 60% ATK when attacking and attacks random targets within Attack Range Automatically activated; Amiya is Stun"
+        }
+      ]
+    },
+    {
+      "name": "Chimera",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "30",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,120",
+          "duration": "30",
+          "effect": "ATK +160%, Max HP +75%, Range expands, damage type changes to True; After the skill ends, Amiya will automatically be retreated"
+        },
+        {
+          "level": "M3",
+          "sp": "0,120",
+          "duration": "30",
+          "effect": "ATK +230%, Max HP +100%, Range expands, damage type changes to True; After the skill ends, Amiya will automatically be retreated"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Agreement",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Control Center, all Trading Posts' order efficiency +7% (only the most effective one will take effect when assigned Operators have the same skill effect)",
+      "buffId": "control_tra_spd[000]"
+    },
+    {
+      "name": "Violin Solo",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[010]"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "profile": {
+    "InternalName": "char_445_wscoot",
+    "fileNo": "YD22",
+    "codeName": "Windscoot",
+    "realName": null,
+    "DateofBirth": "November 5th",
+    "rarity": 4,
+    "class": "Guard",
+    "branch": "Liberator",
+    "Trait": "Normally does not attack and has 0 Block; When skill is inactive, ATK gradually increases up to +200% over 40 seconds. ATK is reset when the skill ends",
+    "position": "Melee",
+    "tag": [
+      "Nuker"
+    ],
+    "gender": "Male",
+    "race": "Feline",
+    "Height": "178 cm",
+    "combatExperience": "5 years",
+    "InfectionStatus": "Originium crystals distributed across surface of body, confirmed Infected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Average",
+      "TacticalAcumen": "Average",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Yan",
+    "team": [],
+    "faction": [
+      "Yan"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Dissociative Recombination",
+        "date": "2025-09-16"
+      },
+      "China": {
+        "event": "Dissociative Recombination",
+        "date": "2025-04-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 3355,
+    "ATK": 290,
+    "DEF": 486,
+    "RES": 15,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 3,
+    "attackInterval": 1.2,
+    "trustBonus": {
+      "HP": 300,
+      "ATK": 30,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +25"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Sheathed Blade, Studied Foe"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Sheathed Blade, Studied Foe",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When Trait ATK increase reaches its maximum, each attack is followed by an additional attack of 25% ATK",
+            "When Trait ATK increase reaches its maximum, each attack is followed by an additional attack of 28% (+3%) ATK"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When Trait ATK increase reaches its maximum, each attack is followed by an additional attack of 40% ATK",
+            "When Trait ATK increase reaches its maximum, each attack is followed by an additional attack of 43% (+3%) ATK"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "The Best Defense",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "15",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,22",
+          "duration": "15",
+          "effect": "ASPD +38, DEF +41%"
+        },
+        {
+          "level": "M3",
+          "sp": "10,18",
+          "duration": "15",
+          "effect": "ASPD +50, DEF +55%"
+        }
+      ]
+    },
+    {
+      "name": "Unerring Proficiency",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "25",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,40",
+          "duration": "25",
+          "effect": "Attack Range expands and attacks 2 enemies simultaneously. Every attack deals 170% ATK as Physical damage, and attacks cannot be dodged"
+        },
+        {
+          "level": "M3",
+          "sp": "15,40",
+          "duration": "25",
+          "effect": "Attack Range expands and attacks 2 enemies simultaneously. Every attack deals 200% ATK as Physical damage, and attacks cannot be dodged"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Making Friends",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to the Reception Room, every Recruit slot (Default slots do not count) increases Clue search speed by 5%",
+      "buffId": "meet_spd&clue[000]"
+    },
+    {
+      "name": "On the Alert",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to the Reception Room, if in Clue Exchange, increases the likelihood of obtaining clues that are not on the Clue Board",
+      "buffId": "meet_spd_notOwned&exchange[000]"
+    }
+  ]
+}

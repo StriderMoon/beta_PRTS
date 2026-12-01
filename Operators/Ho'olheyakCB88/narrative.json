@@ -1,0 +1,35 @@
+{
+  "operator": "Ho'olheyak",
+  "story": [
+    {
+      "title": "An ancient K'uk'ulkan",
+      "summary": "Ho'olheyak is a last descendant of the K'uk'ulkan who studies history and astrology to restore her race's full power.",
+      "sourceRefs": [
+        "narrative.Ho'olheyak.story"
+      ]
+    },
+    {
+      "title": "Lone Trail",
+      "summary": "She secretly cooperates with Kristen and uncovers hidden technology and secrets of the past before coming under Kal'tsit's supervision.",
+      "sourceRefs": [
+        "narrative.Ho'olheyak.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Breaking rules",
+      "paraphrase": "Ho'olheyak admits to being an immoral scientist and disloyal spy who believes rules limit full efficiency.",
+      "sourceRefs": [
+        "narrative.Ho'olheyak.dialogue"
+      ]
+    },
+    {
+      "context": "Astrology",
+      "paraphrase": "She says most astrologers seek to peek at their doom and considers Kristen's spaceflight to be proof astrology is unreliable.",
+      "sourceRefs": [
+        "narrative.Ho'olheyak.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "operator": "Iris",
+  "story": [
+    {
+      "title": "The Master of the Castle of Dreams",
+      "summary": "Iris is the Victorian keeper of the Castle of Dreams, where her Arts let her guide visitors' dreams and comfort children with stories. She came to Rhodes Island while searching for Mabel Grimm, hoping to return an old radio left as a keepsake.",
+      "sourceRefs": [
+        "narrative.Iris.story"
+      ]
+    },
+    {
+      "title": "Fairytale Everlasting",
+      "summary": "Iris searches villages for Mabel and meets Dora, an Infected child worried about leaving her beloved doll behind. Iris cannot grant every wish, but the encounter shows how stories and the Castle of Dreams can give children comfort and hope.",
+      "sourceRefs": [
+        "narrative.Iris.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Children at the Castle",
+      "paraphrase": "Iris takes pride in welcoming children to the Castle of Dreams and sees their innocence and cherished keepsakes as precious.",
+      "sourceRefs": [
+        "narrative.Iris.dialogue"
+      ]
+    },
+    {
+      "context": "Searching for Mabel",
+      "paraphrase": "She continues looking for Mabel, whom she last knew as a child, and struggles to accept that the person she seeks may already be gone.",
+      "sourceRefs": [
+        "narrative.Iris.dialogue"
+      ]
+    },
+    {
+      "context": "Storytime and dreams",
+      "paraphrase": "Iris shares fairy tales and offers to let the Doctor experience one of her dreamlike worlds.",
+      "sourceRefs": [
+        "narrative.Iris.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "InternalName": "char_302_glaze",
+    "fileNo": "LT02",
+    "codeName": "Ambriel",
+    "realName": null,
+    "DateofBirth": "January 13th",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Deadeye",
+    "Trait": "Prioritizes attacking the enemy with lowest DEF within range first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Slow"
+    ],
+    "gender": "Female",
+    "race": "Sankta",
+    "Height": "160 cm",
+    "combatExperience": "1 year",
+    "InfectionStatus": "Confirmed uninfected by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Normal",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Laterano",
+    "team": [],
+    "faction": [
+      "Laterano"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Partial Necrosis",
+        "date": "2020-06-30"
+      },
+      "China": {
+        "event": "Partial Necrosis",
+        "date": "2019-12-10"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1595,
+    "ATK": 977,
+    "DEF": 122,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 20,
+    "block": 1,
+    "attackInterval": 2.7,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 75,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ASPD +6"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Precise Strike"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Precise Strike",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Has a 25% chance to Stun target for 2 seconds when attacking an enemy outside this unit's normal Attack Range",
+            "Has a 28% (+3%) chance to Stun|nolink=true target for 2 seconds when attacking an enemy outside this unit's normal Attack Range"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Snaring Shell",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "26–36",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,29",
+          "duration": "30",
+          "effect": "Attack Range +1 tiles, and attacks Slow|nolink=true the target for 0.8 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "36",
+          "effect": "Attack Range +1 tiles, and attacks Slow|nolink=true the target for 1.2 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Radar Sweep",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "26–40",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "34",
+          "effect": "ATK +60%, Attack Range becomes global, but Attack Interval increases a bit, and attack wind-up takes longer when attacking an enemy outside of this unit's original range."
+        },
+        {
+          "level": "M3",
+          "sp": "10,25",
+          "duration": "40",
+          "effect": "ATK +100%, Attack Range becomes global, but Attack Interval increases a bit, and attack wind-up takes longer when attacking an enemy outside of this unit's original range."
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Laziness",
+      "condition": "Base",
+      "effect": "Dormitory: Morale recovery -0.1, +0.2/hour.",
+      "buffId": "dorm_rec_all&oneself[000]"
+    },
+    {
+      "name": "Order Distribution β",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Trading Post, order acquisition efficiency +30%",
+      "buffId": "trade_ord_spd[001]"
+    }
+  ]
+}

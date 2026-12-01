@@ -1,0 +1,35 @@
+{
+  "operator": "Odda",
+  "story": [
+    {
+      "title": "Goodluck's son",
+      "summary": "Odda is a Sarkaz former mercenary who overcame childhood frailty through training in Babel.",
+      "sourceRefs": [
+        "narrative.Odda.story"
+      ]
+    },
+    {
+      "title": "A Rhodes Island Messenger",
+      "summary": "After stability returns to Kazdel, Odda becomes a Messenger who smuggles letters and packages across the Military Commission's borders.",
+      "sourceRefs": [
+        "narrative.Odda.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Organizing the office",
+      "paraphrase": "Odda tidies the Doctor's office and labels where supplies are stored before leaving on a mission.",
+      "sourceRefs": [
+        "narrative.Odda.dialogue"
+      ]
+    },
+    {
+      "context": "Babel memories",
+      "paraphrase": "He admits he rarely spoke to the Doctor during Babel but remembers watching them on deck.",
+      "sourceRefs": [
+        "narrative.Odda.dialogue"
+      ]
+    }
+  ]
+}

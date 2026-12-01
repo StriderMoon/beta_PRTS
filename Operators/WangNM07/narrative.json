@@ -1,0 +1,35 @@
+{
+  "operator": "Wang",
+  "story": [
+    {
+      "title": "Second Sui Proxy",
+      "summary": "Wang is the second of Sui's proxies and an expert in weiqi who foresees conflict across his siblings and Yan.",
+      "sourceRefs": [
+        "narrative.Wang.story"
+      ]
+    },
+    {
+      "title": "Jie's death",
+      "summary": "Wang tried to kill Sui and accidentally triggered a chain that cost Jie her life and forced Sui's revival.",
+      "sourceRefs": [
+        "narrative.Wang.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Weiqi",
+      "paraphrase": "Wang says office work and weiqi do not place him into two places at once and resists treating the game as military doctrine.",
+      "sourceRefs": [
+        "narrative.Wang.dialogue"
+      ]
+    },
+    {
+      "context": "Sui",
+      "paraphrase": "He speaks of his siblings and the future of Yan with cold detachment.",
+      "sourceRefs": [
+        "narrative.Wang.dialogue"
+      ]
+    }
+  ]
+}

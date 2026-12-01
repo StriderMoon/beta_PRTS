@@ -1,0 +1,197 @@
+{
+  "profile": {
+    "InternalName": "char_4125_rdoc",
+    "fileNo": "RS06",
+    "codeName": "Doc",
+    "realName": null,
+    "DateofBirth": "September 16th",
+    "rarity": 5,
+    "class": "Guard",
+    "branch": "Instructor",
+    "Trait": "Can attack enemies from range; When attacking enemies not blocked by self, increase ATK to 120%",
+    "position": "Melee",
+    "tag": [
+      "Healing",
+      "Support"
+    ],
+    "gender": "Male",
+    "race": "Unknown",
+    "Height": "177 cm",
+    "combatExperience": "Unknown",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Normal",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Excellent",
+      "OriginiumArtsAssimilation": "■■"
+    },
+    "organization": [],
+    "nation": "Unknown",
+    "team": [
+      "Team Rainbow"
+    ],
+    "faction": [
+      "Team Rainbow"
+    ]
+  },
+  "recruitment": {
+    "limited": true,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-09-05"
+      },
+      "China": {
+        "event": "Operation Lucent Arrowhead",
+        "date": "2024-03-06"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 80,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 2217,
+    "ATK": 657,
+    "DEF": 360,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 16,
+    "block": 2,
+    "attackInterval": 1.05,
+    "trustBonus": {
+      "HP": 150,
+      "ATK": null,
+      "DEF": 40
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "Max HP +200"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Field Medic"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Field Medic",
+      "details": [
+        {
+          "condition": "Base",
+          "descriptions": [
+            "Max HP +3%, attacks ignore 30 DEF",
+            "Max HP +3%, attacks ignore 50 (+20) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Max HP +6%, attacks ignore 60 DEF",
+            "Max HP +6%, attacks ignore 80 (+20) DEF"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Max HP +12%, attacks ignore 120 DEF",
+            "Max HP +12%, attacks ignore 140 (+20) DEF"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Symphaticus Simulation",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "When healing an allied unit, any healing in excess of that unit's Max HP will be converted into a rapidly-decaying Barrier"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "When healing an allied unit, any healing in excess of that unit's Max HP will be converted into a decaying Barrier|nolink=true"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Violent Response",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "toggled",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "11,30",
+          "effect": "Effect values: Skill max trigger time 3; Attack trigger time 31; Healing bonus 300%; Attack interval change -0.7 s"
+        },
+        {
+          "level": "M3",
+          "sp": "15,25",
+          "effect": "Effect values: Skill max trigger time 3; Attack trigger time 31; Healing bonus 400%; Attack interval change -0.7 s"
+        }
+      ]
+    },
+    {
+      "name": "Stim Pistol",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "9,20",
+          "effect": "Immediately fires an Epinephrine Shot forward; healing the first allied Operator it hits by 600% of ATK Can only be used 3 times per deployment"
+        },
+        {
+          "level": "M3",
+          "sp": "15,20",
+          "effect": "Immediately fires an Epinephrine Shot forward; healing the first allied Operator it hits by 750% of ATK Can only be used 3 times per deployment"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Tactic Guidance: Defense",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to be the Trainer in the Training Room, Operators' Specialization training speed +10% for each Operator in the Base (excluding Assistants and Activity Room users, caps at 4 Operators)",
+      "buffId": "train_spd_tag[1020]"
+    },
+    {
+      "name": "Altruism",
+      "condition": "Elite 2",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.2 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[026]"
+    }
+  ]
+}

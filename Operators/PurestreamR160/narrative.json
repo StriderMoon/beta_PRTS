@@ -1,0 +1,42 @@
+{
+  "operator": "Purestream",
+  "story": [
+    {
+      "title": "Restoring a polluted reservoir",
+      "summary": "Purestream grew up in a Yan village whose water source was contaminated by Originium waste. Through persistent study and work, she helped decontaminate the reservoir and became known as a local hero. She later joined Rhodes Island to continue water management and Originium decontamination efforts across Terra.",
+      "sourceRefs": [
+        "narrative.Purestream.story"
+      ]
+    },
+    {
+      "title": "Rewinding Breeze",
+      "summary": "Purestream helps prepare a Yanese festival aboard Rhodes Island, coordinating with operators from Yan and Lungmen. Her enthusiasm for the gathering reflects her desire to bring people together through shared food and celebration.",
+      "sourceRefs": [
+        "narrative.Purestream.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Water safety and permits",
+      "paraphrase": "Purestream checks Rhodes Island's permits and sewage treatment, relieved that the organization follows regulations and takes water safety seriously.",
+      "sourceRefs": [
+        "narrative.Purestream.dialogue"
+      ]
+    },
+    {
+      "context": "A positive outlook",
+      "paraphrase": "She encourages the Doctor to smile and believes a little warmth can help someone feel refreshed.",
+      "sourceRefs": [
+        "narrative.Purestream.dialogue"
+      ]
+    },
+    {
+      "context": "Decontamination work",
+      "paraphrase": "Purestream remains committed to cleaning polluted water and sharing what she has learned with communities that need help.",
+      "sourceRefs": [
+        "narrative.Purestream.dialogue"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "operator": "Closure",
+  "story": [
+    {
+      "title": "Ada Church",
+      "summary": "Closure is Ada Church, a Vampire engineer and founding member of Rhodes Island who headed Engineering and Logistics.",
+      "sourceRefs": [
+        "narrative.Closure.story"
+      ]
+    },
+    {
+      "title": "A Kazdel hacker",
+      "summary": "Before Babel, Closure became Kazdel's greatest hacker and helped renovate the Rhodes Island landship.",
+      "sourceRefs": [
+        "narrative.Closure.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Overwork",
+      "paraphrase": "Closure complains of equipment failures, HR work, procurement, and Warfarin's requests, while asking for a short break.",
+      "sourceRefs": [
+        "narrative.Closure.dialogue"
+      ]
+    },
+    {
+      "context": "Engineering",
+      "paraphrase": "She explains that making robots gain human problems can make them feel more human.",
+      "sourceRefs": [
+        "narrative.Closure.dialogue"
+      ]
+    }
+  ]
+}

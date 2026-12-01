@@ -1,0 +1,171 @@
+{
+  "profile": {
+    "InternalName": "char_126_shotst",
+    "fileNo": "ST02",
+    "codeName": "Meteor",
+    "realName": null,
+    "DateofBirth": "May 1st",
+    "rarity": 4,
+    "class": "Sniper",
+    "branch": "Marksman",
+    "Trait": "Attacks aerial enemies first",
+    "position": "Ranged",
+    "tag": [
+      "DPS",
+      "Debuff"
+    ],
+    "gender": "Female",
+    "race": "Kuranta",
+    "Height": "164 cm",
+    "combatExperience": "6 years",
+    "InfectionStatus": "Infection confirmed by medical examination.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Excellent",
+      "PhysicalResilience": "Normal",
+      "TacticalAcumen": "Standard",
+      "CombatSkill": "Normal",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [],
+    "nation": "Kazimierz",
+    "team": [],
+    "faction": [
+      "Kazimierz"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Opening Event",
+        "date": "2020-01-16"
+      },
+      "China": {
+        "event": "Opening Event",
+        "date": "2019-04-29"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1370,
+    "ATK": 465,
+    "DEF": 165,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 12,
+    "block": 1,
+    "attackInterval": 1,
+    "trustBonus": {
+      "HP": null,
+      "ATK": 65,
+      "DEF": null
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "ATK +23"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Anti-Air Specialist"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Anti-Air Specialist",
+      "details": [
+        {
+          "condition": "Elite 1",
+          "descriptions": [
+            "Increases ATK to 120% when attacking aerial targets",
+            "Increases ATK to 125% (+5%) when attacking aerial targets"
+          ]
+        },
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "Increases ATK to 135% when attacking aerial targets",
+            "Increases ATK to 140% (+5%) when attacking aerial targets"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Armor Breaker",
+      "activation": "auto",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,4",
+          "effect": "The next attack deals 150% of ATK Physical damage and the target's DEF -30% for 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,4",
+          "effect": "The next attack deals 180% of ATK Physical damage and the target's DEF -35% for 5 seconds"
+        }
+      ]
+    },
+    {
+      "name": "Armor Breaker - Spread",
+      "activation": "manual",
+      "spType": "offensive",
+      "duration": null,
+      "levels": [
+        {
+          "level": "7",
+          "sp": "0,18",
+          "effect": "The next attack deals 170% of ATK Physical damage to at most 5 enemies within range and the DEF of targets hit -35% for 5 seconds"
+        },
+        {
+          "level": "M3",
+          "sp": "0,15",
+          "effect": "The next attack deals 200% of ATK Physical damage to at most 5 enemies within range and the DEF of targets hit -40% for 5 seconds"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Standardization α",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Factory, productivity +15%",
+      "buffId": "manu_prod_spd[000]"
+    },
+    {
+      "name": "Thoughtfulness",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.55 Morale per hour to another Operator assigned to that Dormitory whose Morale is not full (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_single[010]"
+    }
+  ]
+}

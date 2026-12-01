@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "InternalName": "char_151_myrtle",
+    "fileNo": "R108",
+    "codeName": "Myrtle",
+    "realName": null,
+    "DateofBirth": "December 13th",
+    "rarity": 4,
+    "class": "Vanguard",
+    "branch": "Standard Bearer",
+    "Trait": "Cannot block enemies during the skill duration",
+    "position": "Melee",
+    "tag": [
+      "DP-Recovery",
+      "Healing"
+    ],
+    "gender": "Female",
+    "race": "Durin",
+    "Height": "131 cm",
+    "combatExperience": "None",
+    "InfectionStatus": "Medical tests have confirmed that no infection is present.",
+    "PhysicalExam": {
+      "PhysicalStrength": "Standard",
+      "Mobility": "Standard",
+      "PhysicalResilience": "Standard",
+      "TacticalAcumen": "Excellent",
+      "CombatSkill": "Standard",
+      "OriginiumArtsAssimilation": "Standard"
+    },
+    "organization": [
+      "Rhodes Island"
+    ],
+    "nation": "Unknown",
+    "team": [],
+    "faction": [
+      "Rhodes Island"
+    ]
+  },
+  "recruitment": {
+    "limited": false,
+    "isAlter": false,
+    "alterOf": null,
+    "release": {
+      "global": {
+        "event": "Heart of Surging Flame/Part 1",
+        "date": "2020-04-15"
+      },
+      "China": {
+        "event": "Heart of Surging Flame/Part 1",
+        "date": "2019-09-09"
+      }
+    }
+  },
+  "stat": {
+    "Attributes": {
+      "promotion": "Elite 2",
+      "level": 70,
+      "basis": "Maximum level at highest available promotion; excludes trust and potential bonuses."
+    },
+    "HP": 1565,
+    "ATK": 520,
+    "DEF": 300,
+    "RES": 0,
+    "redeploymentTime": 70,
+    "DP": 10,
+    "block": 1,
+    "attackInterval": 1.3,
+    "trustBonus": {
+      "HP": null,
+      "ATK": null,
+      "DEF": 50
+    }
+  },
+  "potential": [
+    {
+      "rank": 1,
+      "effect": "Base potential; no potential upgrade applied."
+    },
+    {
+      "rank": 2,
+      "effect": "DP cost -1"
+    },
+    {
+      "rank": 3,
+      "effect": "Redeployment time -4 seconds"
+    },
+    {
+      "rank": 4,
+      "effect": "DEF +22"
+    },
+    {
+      "rank": 5,
+      "effect": "Improves Glistening"
+    },
+    {
+      "rank": 6,
+      "effect": "DP cost -1"
+    }
+  ],
+  "talent": [
+    {
+      "name": "Glistening",
+      "details": [
+        {
+          "condition": "Elite 2",
+          "descriptions": [
+            "All [Vanguard] Operators recover 25 HP per second while Myrtle is deployed",
+            "All [Vanguard] Operators recover 28 (+3) HP per second while Myrtle is deployed"
+          ]
+        }
+      ]
+    }
+  ],
+  "skill": [
+    {
+      "name": "Support β",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "8",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "10,25",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 14 DP over the skill duration"
+        },
+        {
+          "level": "M3",
+          "sp": "13,22",
+          "duration": "8",
+          "effect": "Stops attacking and recovers 14 DP over the skill duration"
+        }
+      ]
+    },
+    {
+      "name": "Healing Wings",
+      "activation": "manual",
+      "spType": "auto",
+      "duration": "16",
+      "levels": [
+        {
+          "level": "7",
+          "sp": "7,27",
+          "duration": "16",
+          "effect": "Stops attacking and recovers 16 DP over the skill duration, healing a nearby friendly unit's HP equal to 35% of Myrtle's ATK"
+        },
+        {
+          "level": "M3",
+          "sp": "10,24",
+          "duration": "16",
+          "effect": "Stops attacking and recovers 16 DP over the skill duration, healing a nearby friendly unit's HP equal to 50% of Myrtle's ATK"
+        }
+      ]
+    }
+  ],
+  "baseskill": [
+    {
+      "name": "Negotiation",
+      "condition": "Base",
+      "effect": "When this Operator is assigned to a Trading Post, order limit +5 and Morale consumed per hour -0.25",
+      "buffId": "trade_ord_limit&cost[000]"
+    },
+    {
+      "name": "Leader",
+      "condition": "Elite 1",
+      "effect": "When this Operator is assigned to a Dormitory, restores +0.15 Morale per hour to all Operators assigned to that Dormitory (Only the strongest effect of this type takes place)",
+      "buffId": "dorm_rec_all[013]"
+    }
+  ]
+}

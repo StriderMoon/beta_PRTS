@@ -1,0 +1,35 @@
+{
+  "operator": "Erato",
+  "story": [
+    {
+      "title": "A Minoan bard",
+      "summary": "Erato fought Sargonian forces in the Minos-Sargon War and later became a celebrated harpist and storyteller. Rhodes Island brings her to Pallas after she searches for the Minoan hero.",
+      "sourceRefs": [
+        "narrative.Erato.story"
+      ]
+    },
+    {
+      "title": "Erato: The Epic of Heroes",
+      "summary": "Erato develops a friendship with Pallas and joins Rhodes Island as a sharpshooter who uses somniferous Arts.",
+      "sourceRefs": [
+        "narrative.Erato.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "A confident bard",
+      "paraphrase": "Erato claims to be the finest harpist and archer in Minos and lets her medals and harp speak for her.",
+      "sourceRefs": [
+        "narrative.Erato.dialogue"
+      ]
+    },
+    {
+      "context": "Pallas's story",
+      "paraphrase": "She says Pallas's tragedy deserves compassion and that great epics should not reduce real suffering to comedy.",
+      "sourceRefs": [
+        "narrative.Erato.dialogue"
+      ]
+    }
+  ]
+}

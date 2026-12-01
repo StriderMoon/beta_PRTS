@@ -1,0 +1,35 @@
+{
+  "operator": "Chestnut",
+  "story": [
+    {
+      "title": "A Durin geologist",
+      "summary": "Chestnut is an introverted Durin geologist who left his underground homeland after a collapse to study Terra's surface. He combines geology and Arts in his work as a Rhodes Island doctor.",
+      "sourceRefs": [
+        "narrative.Chestnut.story"
+      ]
+    },
+    {
+      "title": "Chestnut: Black Rocks",
+      "summary": "Chestnut investigates mineral phenomena that connect geology to Catastrophes and decides that he can best serve others by continuing at Rhodes Island.",
+      "sourceRefs": [
+        "narrative.Chestnut.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Exploring Terra",
+      "paraphrase": "Chestnut feels that seeing tall mountains and deep lakes proves he made the right choice to leave home.",
+      "sourceRefs": [
+        "narrative.Chestnut.dialogue"
+      ]
+    },
+    {
+      "context": "A Catastrophe",
+      "paraphrase": "He becomes excited about observing a Catastrophe up close, despite the danger.",
+      "sourceRefs": [
+        "narrative.Chestnut.dialogue"
+      ]
+    }
+  ]
+}

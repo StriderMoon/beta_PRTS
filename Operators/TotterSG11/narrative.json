@@ -1,0 +1,35 @@
+{
+  "operator": "Totter",
+  "story": [
+    {
+      "title": "A patient sharpshooter",
+      "summary": "Totter was raised by hunters in Sargon's jungles and became a meticulous mercenary sniper. Oripathy and poor eyesight affected his mobility and forced him to reconsider his work.",
+      "sourceRefs": [
+        "narrative.Totter.story"
+      ]
+    },
+    {
+      "title": "A hidden plan",
+      "summary": "Totter carefully prepares ambushes and false information before acting. He later works for Allerdale during the Victorian Crisis and retires to northern Victoria.",
+      "sourceRefs": [
+        "narrative.Totter.story"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "context": "Farsightedness",
+      "paraphrase": "Totter asks for exemption from paperwork because reading strains his eyes.",
+      "sourceRefs": [
+        "narrative.Totter.dialogue"
+      ]
+    },
+    {
+      "context": "Crossbow bolts",
+      "paraphrase": "He explains that his custom bolts are designed to pierce armor and cause rapid blood loss.",
+      "sourceRefs": [
+        "narrative.Totter.dialogue"
+      ]
+    }
+  ]
+}
